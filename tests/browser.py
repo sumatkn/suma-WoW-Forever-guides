@@ -64,6 +64,10 @@ def check(context, path, width):
     assert (
         coin.evaluate("e=>e.open") and trigger.get_attribute("aria-expanded") == "true"
     )
+    # A scroll or layout-driven pointer entry at the same coordinates must
+    # not override keyboard focus. The browser may schedule that entry later.
+    page.wait_for_timeout(300)
+    assert coin.evaluate("e=>e.open"), f"Lost focused coin: {path.name} {width}"
     page.keyboard.press("Escape")
     assert not coin.evaluate("e=>e.open")
     if width < 500:

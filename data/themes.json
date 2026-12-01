@@ -2,20 +2,29 @@
   "faction": {
     "neutral": {
       "tokens": {
-        "banner": "#443b29",
-        "trim": "#cfb98a"
+        "faction-ground": "#201E19",
+        "banner": "#39342B",
+        "faction-accent": "#746854",
+        "trim": "#BAA881",
+        "faction-light": "#DDD1B9"
       }
     },
     "horde": {
       "tokens": {
-        "banner": "#522722",
-        "trim": "#ca9d73"
+        "faction-ground": "#201315",
+        "banner": "#652321",
+        "faction-accent": "#A43A35",
+        "trim": "#B87551",
+        "faction-light": "#D8B792"
       }
     },
     "alliance": {
       "tokens": {
-        "banner": "#213959",
-        "trim": "#d8b466"
+        "faction-ground": "#111C30",
+        "banner": "#233C72",
+        "faction-accent": "#5275A7",
+        "trim": "#D0AE66",
+        "faction-light": "#E5D6B4"
       }
     }
   },
@@ -24,75 +33,229 @@
       "faction": null,
       "tokens": {
         "race-trim": "transparent",
-        "race-pattern": "none"
+        "race-pattern": "none",
+        "race-deep": "transparent",
+        "race-material": "transparent",
+        "race-accent": "transparent",
+        "race-light": "inherit"
       }
     },
     "dwarf": {
       "faction": "alliance",
       "tokens": {
-        "race-trim": "#a6a2a0",
-        "race-pattern": "repeating-linear-gradient(135deg,transparent 0 6px,#a6a2a0 6px 8px,transparent 8px 14px)"
+        "race-deep": "#403B36",
+        "race-material": "#786450",
+        "race-accent": "#A57F4D",
+        "race-light": "#C3B9A7",
+        "race-trim": "#A57F4D",
+        "race-pattern": "repeating-linear-gradient(135deg,#403B36 0 6px,#786450 6px 8px,#A57F4D 8px 9px,#403B36 9px 14px)"
       }
     },
     "gnome": {
       "faction": "alliance",
       "tokens": {
-        "race-trim": "#ccab70",
-        "race-pattern": "repeating-linear-gradient(90deg,transparent 0 6px,#ccab70 6px 8px,transparent 8px 14px)"
+        "race-deep": "#45403B",
+        "race-material": "#9D7944",
+        "race-accent": "#BC985B",
+        "race-light": "#B5BFC4",
+        "race-trim": "#BC985B",
+        "race-pattern": "repeating-linear-gradient(90deg,#45403B 0 6px,#9D7944 6px 8px,#BC985B 8px 9px,#45403B 9px 14px)"
       }
     },
     "forsaken": {
       "faction": "horde",
       "tokens": {
-        "race-trim": "#9e84ab",
-        "race-pattern": "repeating-linear-gradient(45deg,transparent 0 6px,#9e84ab 6px 8px,transparent 8px 14px)"
+        "race-deep": "#302B36",
+        "race-material": "#51425F",
+        "race-accent": "#777B55",
+        "race-light": "#9A9796",
+        "race-trim": "#777B55",
+        "race-pattern": "repeating-linear-gradient(135deg,#302B36 0 6px,#51425F 6px 8px,#777B55 8px 9px,#302B36 9px 14px)"
       }
     },
     "troll": {
       "faction": "horde",
       "tokens": {
-        "race-trim": "#af825b",
-        "race-pattern": "repeating-linear-gradient(60deg,transparent 0 6px,#af825b 6px 8px,transparent 8px 14px)"
+        "race-deep": "#253C35",
+        "race-material": "#476F68",
+        "race-accent": "#8A6544",
+        "race-light": "#D7C297",
+        "race-trim": "#8A6544",
+        "race-pattern": "repeating-linear-gradient(45deg,#253C35 0 6px,#476F68 6px 8px,#8A6544 8px 9px,#253C35 9px 14px)"
+      }
+    },
+    "orc": {
+      "faction": "horde",
+      "tokens": {
+        "race-deep": "#33332A",
+        "race-material": "#713B2C",
+        "race-accent": "#967958",
+        "race-light": "#C8B091",
+        "race-trim": "#967958",
+        "race-pattern": "repeating-linear-gradient(60deg,#33332A 0 6px,#713B2C 6px 8px,#967958 8px 9px,#33332A 9px 14px)"
+      }
+    },
+    "tauren": {
+      "faction": "horde",
+      "tokens": {
+        "race-deep": "#493728",
+        "race-material": "#856047",
+        "race-accent": "#AD976D",
+        "race-light": "#DDC6A0",
+        "race-trim": "#AD976D",
+        "race-pattern": "repeating-linear-gradient(120deg,#493728 0 6px,#856047 6px 8px,#AD976D 8px 9px,#493728 9px 14px)"
+      }
+    },
+    "human": {
+      "faction": "alliance",
+      "tokens": {
+        "race-deep": "#303D52",
+        "race-material": "#536A89",
+        "race-accent": "#B49A62",
+        "race-light": "#D2C8B5",
+        "race-trim": "#B49A62",
+        "race-pattern": "repeating-linear-gradient(90deg,#303D52 0 6px,#536A89 6px 8px,#B49A62 8px 9px,#303D52 9px 14px)"
+      }
+    },
+    "night-elf": {
+      "faction": "alliance",
+      "tokens": {
+        "race-deep": "#29273E",
+        "race-material": "#594E77",
+        "race-accent": "#5C8272",
+        "race-light": "#C3C4D6",
+        "race-trim": "#5C8272",
+        "race-pattern": "repeating-linear-gradient(45deg,#29273E 0 6px,#594E77 6px 8px,#5C8272 8px 9px,#29273E 9px 14px)"
+      }
+    },
+    "skyborne": {
+      "faction": null,
+      "tokens": {
+        "race-deep": "#293D50",
+        "race-material": "#6C9DB1",
+        "race-accent": "#B69A60",
+        "race-light": "#E1E5DE",
+        "race-trim": "#B69A60",
+        "race-pattern": "repeating-linear-gradient(120deg,#293D50 0 6px,#6C9DB1 6px 8px,#B69A60 8px 9px,#293D50 9px 14px)"
       }
     }
   },
   "class": {
     "general": {
       "tokens": {
-        "accent": "#f1dfb2"
+        "accent": "#f1dfb2",
+        "class-anchor": "#f1dfb2"
       }
     },
     "mage": {
       "tokens": {
         "accent": "#8cd9ff",
-        "casting-seal": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20240%20240%22%20aria-hidden%3D%22true%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%239ed8ff%22%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22120%22%20r%3D%22104%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%223%207%22%2F%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22120%22%20r%3D%2291%22%20stroke-width%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22120%22%20r%3D%2276%22%20stroke%3D%22%23c6a5ff%22%2F%3E%3Cpath%20d%3D%22M120%2029%20199%20166%2041%20166Z%20M120%20211%2041%2074%20199%2074Z%22%20stroke-width%3D%221.4%22%2F%3E%3Cpath%20d%3D%22M120%2055%20158%20120%20120%20185%2082%20120Z%22%20fill%3D%22%239bd3ff%22%20fill-opacity%3D%22.09%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M120%2078V162M84%2099l72%2042M84%20141l72-42M120%2078l-9%2016m9-16%209%2016m-9%2068-9-16m9%2016%209-16M84%2099l18%201m-18-1%208%2016m64%2026-18-1m18%201-8-16M84%20141l18-1m-18%201%208-16m64-26-18%201m18-1-8%2016%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22120%22%20r%3D%229%22%20fill%3D%22%23bfeaff%22%20fill-opacity%3D%22.5%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23d5b778%22%3E%3Cpath%20d%3D%22M120%209l4%208-4%208-4-8zM120%20215l4%208-4%208-4-8zM9%20120l8-4%208%204-8%204zM215%20120l8-4%208%204-8%204z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\")"
+        "casting-seal": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20240%20240%22%20aria-hidden%3D%22true%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%239ed8ff%22%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22120%22%20r%3D%22104%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%223%207%22%2F%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22120%22%20r%3D%2291%22%20stroke-width%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22120%22%20r%3D%2276%22%20stroke%3D%22%23c6a5ff%22%2F%3E%3Cpath%20d%3D%22M120%2029%20199%20166%2041%20166Z%20M120%20211%2041%2074%20199%2074Z%22%20stroke-width%3D%221.4%22%2F%3E%3Cpath%20d%3D%22M120%2055%20158%20120%20120%20185%2082%20120Z%22%20fill%3D%22%239bd3ff%22%20fill-opacity%3D%22.09%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M120%2078V162M84%2099l72%2042M84%20141l72-42M120%2078l-9%2016m9-16%209%2016m-9%2068-9-16m9%2016%209-16M84%2099l18%201m-18-1%208%2016m64%2026-18-1m18%201-8-16M84%20141l18-1m-18%201%208-16m64-26-18%201m18-1-8%2016%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22120%22%20r%3D%229%22%20fill%3D%22%23bfeaff%22%20fill-opacity%3D%22.5%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23d5b778%22%3E%3Cpath%20d%3D%22M120%209l4%208-4%208-4-8zM120%20215l4%208-4%208-4-8zM9%20120l8-4%208%204-8%204zM215%20120l8-4%208%204-8%204z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\")",
+        "class-anchor": "#69CCF0"
       }
     },
     "rogue": {
       "tokens": {
-        "accent": "#ffd195"
+        "accent": "#FFF569",
+        "class-anchor": "#FFF569"
       }
     },
     "warrior": {
       "tokens": {
-        "accent": "#e5b199"
+        "accent": "#C79C6E",
+        "class-anchor": "#C79C6E"
+      }
+    },
+    "paladin": {
+      "tokens": {
+        "class-anchor": "#F58CBA",
+        "accent": "#F58CBA"
+      }
+    },
+    "hunter": {
+      "tokens": {
+        "class-anchor": "#ABD473",
+        "accent": "#ABD473"
+      }
+    },
+    "priest": {
+      "tokens": {
+        "class-anchor": "#FFFFFF",
+        "accent": "#FFFFFF"
+      }
+    },
+    "shaman": {
+      "tokens": {
+        "class-anchor": "#0070DE",
+        "accent": "#80BAFF"
+      }
+    },
+    "warlock": {
+      "tokens": {
+        "class-anchor": "#9482C9",
+        "accent": "#9482C9"
+      }
+    },
+    "druid": {
+      "tokens": {
+        "class-anchor": "#FF7D0A",
+        "accent": "#FF7D0A"
       }
     }
   },
   "subject": {
     "mining": {
       "tokens": {
-        "motif": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%20200%22%20fill%3D%22none%22%20stroke%3D%22%23dcc39a%22%20stroke-width%3D%221.5%22%3E%3Cg%20opacity%3D%22.6%22%3E%3Cpath%20d%3D%22M8%20181%20L68%20107%2091%20127%20136%2064%20190%20145%20214%20101%20310%20181Z%20M68%20107%20l-4%2036%2013-16%2014%200%20M136%2064%20l-10%2054%2015-14%2021%2020%20M214%20101%20l-3%2030%2011-8%22%2F%3E%3Cpath%20d%3D%22M156%2048%20Q194%2022%20242%2055%20Q215%2044%20196%2047%20L193%2058%20185%2056%20184%2049%20Q169%2047%20156%2048Z%20M187%2056%20l-33%2073%206%203%2033-75Z%22%2F%3E%3Cpath%20d%3D%22M36%20183h249%20M54%20189h216%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\")"
+        "motif": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%20200%22%20fill%3D%22none%22%20stroke%3D%22%23dcc39a%22%20stroke-width%3D%221.5%22%3E%3Cg%20opacity%3D%22.6%22%3E%3Cpath%20d%3D%22M8%20181%20L68%20107%2091%20127%20136%2064%20190%20145%20214%20101%20310%20181Z%20M68%20107%20l-4%2036%2013-16%2014%200%20M136%2064%20l-10%2054%2015-14%2021%2020%20M214%20101%20l-3%2030%2011-8%22%2F%3E%3Cpath%20d%3D%22M156%2048%20Q194%2022%20242%2055%20Q215%2044%20196%2047%20L193%2058%20185%2056%20184%2049%20Q169%2047%20156%2048Z%20M187%2056%20l-33%2073%206%203%2033-75Z%22%2F%3E%3Cpath%20d%3D%22M36%20183h249%20M54%20189h216%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\")",
+        "subject-deep": "#292B2E",
+        "subject-material": "#64696E",
+        "subject-accent": "#98754F",
+        "subject-detail": "#C2B8A7"
       }
     },
     "angling": {
       "tokens": {
-        "motif": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%20200%22%20fill%3D%22none%22%20stroke%3D%22%23dcc39a%22%20stroke-width%3D%221.5%22%3E%3Cg%20opacity%3D%22.7%22%3E%3Ccircle%20cx%3D%22204%22%20cy%3D%2283%22%20r%3D%2249%22%2F%3E%3Ccircle%20cx%3D%22204%22%20cy%3D%2283%22%20r%3D%2242%22%20stroke-dasharray%3D%229%206%22%2F%3E%3Cpath%20d%3D%22M204%2031%20l40%2075h-80z%20M204%20135%20l40-75h-80z%22%2F%3E%3Cpath%20d%3D%22M70%20123%20q33-37%2075-8%20l20-20%20-2%2037%20-20-10%20q-35%2026-73%201Z%20M92%20111q7%2011%200%2021%20M108%20110l12-11%2013%2012%22%2F%3E%3Ccircle%20cx%3D%2283%22%20cy%3D%22119%22%20r%3D%221.8%22%2F%3E%3Cpath%20d%3D%22M48%20154q32-12%2064%200t64%200%2064%200%2064%200%20M62%20163q32-12%2064%200t64%200%2064%200%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\")"
+        "motif": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%20200%22%20fill%3D%22none%22%20stroke%3D%22%23dcc39a%22%20stroke-width%3D%221.5%22%3E%3Cg%20opacity%3D%22.7%22%3E%3Ccircle%20cx%3D%22204%22%20cy%3D%2283%22%20r%3D%2249%22%2F%3E%3Ccircle%20cx%3D%22204%22%20cy%3D%2283%22%20r%3D%2242%22%20stroke-dasharray%3D%229%206%22%2F%3E%3Cpath%20d%3D%22M204%2031%20l40%2075h-80z%20M204%20135%20l40-75h-80z%22%2F%3E%3Cpath%20d%3D%22M70%20123%20q33-37%2075-8%20l20-20%20-2%2037%20-20-10%20q-35%2026-73%201Z%20M92%20111q7%2011%200%2021%20M108%20110l12-11%2013%2012%22%2F%3E%3Ccircle%20cx%3D%2283%22%20cy%3D%22119%22%20r%3D%221.8%22%2F%3E%3Cpath%20d%3D%22M48%20154q32-12%2064%200t64%200%2064%200%2064%200%20M62%20163q32-12%2064%200t64%200%2064%200%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\")",
+        "subject-deep": "#203438",
+        "subject-material": "#487477",
+        "subject-accent": "#987855",
+        "subject-detail": "#CDB78B"
       }
     },
     "general": {
       "tokens": {
-        "motif": "none"
+        "motif": "none",
+        "subject-deep": "#282722",
+        "subject-material": "#676055",
+        "subject-accent": "#A89878",
+        "subject-detail": "#DED4BD"
+      }
+    },
+    "zul-farrak": {
+      "tokens": {
+        "motif": "none",
+        "subject-deep": "#39291F",
+        "subject-material": "#987344",
+        "subject-accent": "#C5A466",
+        "subject-detail": "#587568"
+      }
+    },
+    "darkspear-islands": {
+      "tokens": {
+        "motif": "none",
+        "subject-deep": "#19382F",
+        "subject-material": "#426C59",
+        "subject-accent": "#846044",
+        "subject-detail": "#CCB98C"
+      }
+    },
+    "scarlet-crusade": {
+      "tokens": {
+        "motif": "none",
+        "subject-deep": "#301D20",
+        "subject-material": "#A43132",
+        "subject-accent": "#C6A967",
+        "subject-detail": "#E3DBCC"
       }
     }
   }

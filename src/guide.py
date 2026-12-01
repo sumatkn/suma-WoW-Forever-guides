@@ -761,6 +761,8 @@ class Renderer:
             layer = theme[role][g["theme"][role]]["tokens"]
             require(not (tokens.keys() & layer.keys()), f"Overlapping theme token roles: {role}")
             tokens.update(layer)
+        # The binding original Mage guide keeps its established palette rather
+        # than acquiring generic layer styles on revision.
         css += "\n:root{" + "".join(f"--{k}:{v};" for k, v in tokens.items()) + "}"
         if "chapters" in g:
             by_id = dict(zip((s["id"] for s in g["sections"]), sections))

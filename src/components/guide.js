@@ -62,6 +62,7 @@
     position();
   }
   function leave(details) {
+    if (active !== details) return;
     clearTimeout(timer);
     timer = setTimeout(() => {
       if (
@@ -73,28 +74,39 @@
         dismiss();
     }, 250);
   }
+  function focusPreview(details) {
+    if (closing) return;
+    if (active && active !== details) dismiss();
+    show(details, false);
+  }
+  // Only physical pointer movement opens a hover preview. A scroll, focus-induced
+  // layout shift or floating panel appearing beneath a stationary pointer must
+  // not steal the keyboard-selected preview.
+  let pointerX = null, pointerY = null;
+  document.addEventListener("pointermove", (e) => {
+    if (e.pointerType === "touch") return;
+    if (e.clientX === pointerX && e.clientY === pointerY) return;
+    pointerX = e.clientX;
+    pointerY = e.clientY;
+    let details = e.target.closest(".preview");
+    if (!details) {
+      const next = e.target.closest("a")?.nextElementSibling;
+      if (next?.matches(".preview.info")) details = next;
+    }
+    if (details) show(details, false);
+    else if (active) leave(active);
+  }, {passive: true});
   document.querySelectorAll(".preview").forEach((details) => {
     const summary = details.querySelector("summary");
     summary.setAttribute("aria-expanded", "false");
     const link = details.previousElementSibling;
     if (details.classList.contains("info") && link?.tagName === "A") {
-      link.addEventListener("pointerenter", (e) => {
-        if (e.pointerType !== "touch") show(details, false);
-      });
       link.addEventListener("pointerleave", () => leave(details));
-      link.addEventListener("focus", () => show(details, false));
+      link.addEventListener("focus", () => focusPreview(details));
       link.addEventListener("blur", () => leave(details));
     }
-    details.addEventListener("pointerenter", (e) => {
-      if (e.pointerType !== "touch") show(details, false);
-    });
     details.addEventListener("pointerleave", () => leave(details));
-    summary.addEventListener("focus", () => {
-      // Moving keyboard focus to another trigger must supersede an older pin.
-      if (closing) return;
-      if (active && active !== details) dismiss();
-      show(details, false);
-    });
+    summary.addEventListener("focus", () => focusPreview(details));
     details.addEventListener("focusout", () => leave(details));
     summary.addEventListener("click", (e) => {
       e.preventDefault();

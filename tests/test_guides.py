@@ -190,3 +190,38 @@ class GuideContracts(unittest.TestCase):
             self.assertIn("Honored / Revered / Exalted", html)
             self.assertIn("Honored <b>≈ ", html)
             self.assertIn("Evidence note: profession training discount", html)
+
+    def test_approved_theme_library_and_role_isolation(self):
+        themes = self.db["themes"]
+        self.assertEqual(set(themes["faction"]), {"horde", "alliance", "neutral"})
+        self.assertEqual(len(themes["class"]), 10)
+        self.assertEqual(len(themes["race"]), 10)
+        self.assertEqual(len(themes["subject"]), 6)
+        self.assertEqual(themes["race"]["skyborne"]["tokens"]["race-deep"], "#293D50")
+        self.assertIsNone(themes["race"]["skyborne"]["faction"])
+        self.assertEqual(themes["class"]["shaman"]["tokens"]["class-anchor"], "#0070DE")
+        self.assertEqual(themes["subject"]["mining"]["tokens"]["subject-material"], "#64696E")
+        for faction in ("horde", "alliance"):
+            fixture = copy.deepcopy(self.mining if faction == "alliance" else self.mage)
+            fixture["id"] = "skyborne-" + faction + "-fixture"
+            fixture.pop("chapters", None)
+            fixture["theme"].update(race="skyborne", subject="scarlet-crusade")
+            validate(fixture, self.db)
+            html = Renderer(fixture, self.db).render()
+            self.assertIn("--race-deep:#293D50", html)
+            self.assertIn("--race-accent:#B69A60", html)
+            self.assertIn("--subject-deep:#301D20", html)
+            self.assertIn("--faction-ground:" + themes["faction"][faction]["tokens"]["faction-ground"], html)
+            self.assertNotIn("The Mage’s Grimoire", html)
+        for role, choices in themes.items():
+            expected = None
+            for name, rec in choices.items():
+                keys = set(rec["tokens"])
+                if role == "class":
+                    keys.discard("casting-seal")
+                if expected is None:
+                    expected = keys
+                self.assertEqual(keys, expected, (role, name))
+        reference = Renderer(self.mage, self.db).render()
+        self.assertIn("The Mage’s Grimoire", reference)
+        self.assertIn("#0b101b", reference)

@@ -60,3 +60,6 @@ No Classic gameplay fallback used for the Skyborne sample. Recheck specific moti
 | Scarlet Crusade | #301D20 | #A43132 | #C6A967 | #E3DBCC | Scarlet heraldry, ecclesiastical stonework, gilded military ornament |
 
 Use Wowhead Forever, Warcraft Wiki and Petopia Forever according to their thematic expertise; validate specific cultural/visual references when producing a guide. Subject examples are not gameplay assertions and are not a substitute for source research. 
+
+## Implementation status (2026-12-01)
+All above approved swatches are stored in `data/themes.json` and composed by `src/guide.py`, with actual generic surface application in `src/themes/guide.css`. Class reference anchors remain distinct from supporting readable colors. Existing Mage-specific visual palette remains separate. Geometric bands and generic frames are routine CSS decoration; dedicated race/class/subject artwork and actual visual review are still pending. No generated imagery has been adopted. CI verification of this implementation is pending.

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — approved palette library and preview arbitration (2026-12-01)
+- Populate and apply the approved faction, class, race and content decorative swatches; preserve original Mage reference styling and shared semantic colors.
+- Prevent layout-induced pointer entry from superseding keyboard focus; add coverage for palette composition, Skyborne cross-faction use and delayed focus loss.
+- Targeted Chromium checks on downloaded HTML passed; full CI and factual/visual review remain pending.
+
 ## Unreleased — seller reputation price coverage (2026-12-01)
 - Restore seller reputation faction heading; group verified vendor standing prices; show provisional Honored rank-training estimates with separate evidence notes.
 - Add Forever-specific source records and coverage tests; preserve base totals, leave rank verification and prior browser focus issue open.

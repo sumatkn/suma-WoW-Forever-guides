@@ -673,3 +673,41 @@ header:before {
 }
 
 .coin .bubble li{align-items:baseline;gap:.7rem}.coin .bubble li b{flex:none;white-space:nowrap;text-align:right}.coin .bubble ul{margin:.45rem 0}
+
+/* Independent approved decorative layer roles. Keep the archived Mage revision
+   palette isolated. None of these values replace rarity, stat or currency colors. */
+@media screen {
+  body:not([data-guide="mage-fishing-cooking"]){
+    background:radial-gradient(ellipse at 50% 0,color-mix(in srgb,var(--banner) 50%,var(--faction-ground)) 0,transparent 40rem),var(--faction-ground);
+    color:#f0ecdf;
+  }
+  body:not([data-guide="mage-fishing-cooking"]) header{
+    background:linear-gradient(110deg,var(--faction-ground),var(--banner));
+    border-bottom:3px double var(--trim);
+  }
+  body:not([data-guide="mage-fishing-cooking"]) .mast{color:var(--faction-light);border-bottom:1px solid var(--faction-accent)}
+  body:not([data-guide="mage-fishing-cooking"]) .hero{
+    box-shadow:inset 0 -1px var(--race-trim);
+  }
+  body:not([data-guide="mage-fishing-cooking"]) .hero:before{
+    content:"";position:absolute;inset:.6rem .8rem;pointer-events:none;border:1px solid var(--race-trim);
+  }
+  body:not([data-guide="mage-fishing-cooking"]) section{
+    margin-top:1.3rem;padding:clamp(12px,2.5vw,22px);
+    background:linear-gradient(135deg,color-mix(in srgb,var(--subject-deep) 82%,var(--faction-ground)),var(--faction-ground));
+    border:1px solid var(--subject-material);border-radius:6px;
+    box-shadow:inset 0 1px var(--subject-accent),0 4px 14px #0003;
+  }
+  body:not([data-guide="mage-fishing-cooking"]) h2{color:var(--subject-detail);border-bottom:1px solid var(--subject-accent);padding-bottom:.45rem}
+  body:not([data-guide="mage-fishing-cooking"]) h3,body:not([data-guide="mage-fishing-cooking"]) h4{color:var(--accent)}
+  body:not([data-guide="mage-fishing-cooking"]) .scroll{background:var(--subject-deep);border-color:var(--subject-material)}
+  body:not([data-guide="mage-fishing-cooking"]) th{background:color-mix(in srgb,var(--subject-material) 28%,var(--subject-deep));color:var(--subject-detail)}
+  body:not([data-guide="mage-fishing-cooking"]) td{border-color:color-mix(in srgb,var(--subject-material) 55%,transparent)}
+  body:not([data-guide="mage-fishing-cooking"]) tbody tr:nth-child(even){background:#ffffff04}
+  body:not([data-guide="mage-fishing-cooking"]) tbody tr:hover{background:#ffffff0a}
+  body:not([data-guide="mage-fishing-cooking"]) nav a,body:not([data-guide="mage-fishing-cooking"]) button{
+    background:var(--faction-ground);color:var(--faction-light);border:1px solid var(--trim);border-radius:4px;
+  }
+  body:not([data-guide="mage-fishing-cooking"]) nav a{padding:.3rem .65rem}
+  body:not([data-guide="mage-fishing-cooking"]) input[type=checkbox]{accent-color:var(--accent)}
+}
