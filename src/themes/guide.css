@@ -711,3 +711,54 @@ header:before {
   body:not([data-guide="mage-fishing-cooking"]) nav a{padding:.3rem .65rem}
   body:not([data-guide="mage-fishing-cooking"]) input[type=checkbox]{accent-color:var(--accent)}
 }
+
+/* Approved continuous navigation and local component controls. */
+@media screen {
+  html{scroll-padding-top:var(--guide-nav-offset,4.5rem)}
+  .guide-navigation{
+    position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:.45rem;
+    padding:.32rem .4rem;border:1px solid var(--trim);border-radius:4px;
+    background:var(--faction-ground);box-shadow:0 4px 12px #0006;
+  }
+  .guide-navigation nav{
+    flex:1 1 auto;min-width:0;display:flex;flex-wrap:nowrap;align-items:center;
+    gap:.35rem;overflow-x:auto;overflow-y:hidden;margin:0;padding:.15rem;
+    border:0;scrollbar-width:thin;
+  }
+  .guide-navigation nav a,.guide-navigation .return-top{
+    flex:none;white-space:nowrap;font-size:.8rem;line-height:1.4;text-decoration:none;
+    padding:.4rem .55rem;color:var(--faction-light);background:transparent;
+    border:1px solid transparent;border-radius:3px;
+  }
+  .guide-navigation nav a[aria-current="location"]{
+    color:var(--accent);border-color:var(--trim);background:var(--banner);
+  }
+  .guide-navigation .return-top{border-left:1px solid var(--trim);border-radius:0}
+  .guide-navigation a:focus-visible{outline-offset:-2px}
+  body[data-guide="mage-fishing-cooking"] .guide-navigation{background:#101827;border-color:#796747}
+  body[data-guide="mage-fishing-cooking"] .guide-navigation nav a{background:#101827;color:#e2ebf5;border-color:#364b63;padding:.4rem .55rem}
+  body[data-guide="mage-fishing-cooking"] .guide-navigation nav a[aria-current="location"]{color:#f1dba2;border-color:#d5b778;background:#263347}
+  body[data-guide="mage-fishing-cooking"] .guide-navigation .return-top{color:#f1dba2;border-color:#796747}
+  .internal-jump{color:var(--accent);text-underline-offset:.18em}
+  .enhanced .quest-progress,.enhanced .quest-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}
+  .quest-progress{margin:.6rem 0}.quest-progress output{font-size:.85rem;color:#68b77d;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .quest-progress progress{height:.5rem;min-width:3rem;flex:1;accent-color:#68b77d}
+  .quest-controls{margin-top:.6rem}.quest-controls button,[data-calc-reset]{font-size:.82rem}
+  .quest-objective{display:flex;align-items:baseline;gap:.6rem}
+  .quest-objective input{flex:none}.quest-objective small{display:block}
+  .quest-objective:has(input:checked) .quest-task{text-decoration:line-through;opacity:.65}
+  .quest-objective:has(input:checked) small{opacity:.75}
+  .calc output{color:#89dec6;font-variant-numeric:tabular-nums}
+  .calc output.invalid{color:#ff8b82}
+  .calc [data-calc-status]{flex-basis:100%}
+  .calc [data-calc-status]:empty,.quest-controls [data-quest-status]:empty{display:none}
+}
+@media screen and (max-width:680px){
+  .guide-navigation{gap:.2rem;padding:.2rem .25rem}
+  .guide-navigation nav a,.guide-navigation .return-top{font-size:.78rem}
+  .calc{display:flex;gap:.65rem}
+  .enhanced .calc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end}
+  .calc label{min-width:0}.calc input{width:100%;max-width:100%}
+  .calc output,.calc [data-calc-status]{grid-column:1/-1}
+}
+@media print{.guide-navigation{display:none!important}}

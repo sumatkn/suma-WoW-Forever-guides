@@ -98,10 +98,11 @@ Use responsive adjustments for mobile and user zoom, keeping readable contrast, 
 ## 12. Layered themes — owner approved
 Use faction → class → race → content as the four independent decorative layers; shared components and fixed gameplay-semantic colors remain separate. Follow THEMES.md and the accepted palette and material specimens in THEME-PALETTES.md, including the Skyborne race direction with either faction. Ground new cultural, color and lore choices in the designated references; use only Forever-applicable gameplay data as authoritative. These are flexible design references, not fixed skins, verified official client RGB, or exhaustive assets. Preserve the individual established guide identity on revision. The owner discontinued image generation for this reference exercise; do not require generated image drafts or treat them as accepted production assets. Palette/format implementation and actual render verification remain pending.
 
-## Review queue (not yet newly approved)
-13. Guide layout/navigation
+## 13. Guide layout and navigation — owner approved
+Keep a compact persistent section navigation within continuous responsive HTML. Link to actual stable section anchors and include a small return-to-top control, useful internal cross-references to applicable sections, recipes, quests and calculators, and clearly labeled current section when enhanced. Never replace the guide contents with tab-only views or force Mage chapter ordering on other guides. Navigation must not cover content or tooltip controls. Keep essential instructions inline and secondary details accessible in local disclosures. Maintain local, guide/component-scoped checklist and calculator state with explicit resets, sane defaults and graceful handling of changed data or unavailable storage. Offline operation and usable no-JS reading remain mandatory.
 
-Previously approved project policies remain in effect while component reviews proceed. Do not mark queued proposals as newly approved. Update this document and reconcile older examples when owner approves refinements.
+## Review complete
+All thirteen component categories have established requirements. Design approval does not imply that implementation or gameplay data has passed review. Routine styling choices within these standards need no new approval.
 
 ## Cross-component owner corrections (2026-12-01)
 All shared tooltips prefer right-side placement, then left-side placement, rather than covering subsequent item rows. Narrow-screen vertical fallback must not intercept links during transient hover; pinning permits interaction. See TOOLTIPS.md. All gold/silver/copper monetary amounts use fixed semantic denomination colors and explicit units across static and dynamic presentations, per PRICING.md.

@@ -128,6 +128,50 @@
   });
   window.addEventListener("scroll", position, true);
   window.addEventListener("resize", position);
+  // Native anchors remain usable without JavaScript; JS only enhances the
+  // compact sticky navigation and highlights the current chapter.
+  const navigation = document.querySelector(".guide-navigation");
+  if (navigation) {
+    const nav = navigation.querySelector("nav");
+    const links = [...nav.querySelectorAll("a[href^='#']")];
+    const targets = links.map(link => document.getElementById(link.hash.slice(1)));
+    let selected = -1, scheduled = false;
+    function refreshNavigation() {
+      scheduled = false;
+      document.documentElement.style.setProperty("--guide-nav-offset", (navigation.offsetHeight + 12) + "px");
+      const edge = Math.max(0, navigation.getBoundingClientRect().bottom) + 16;
+      let index = -1;
+      if (navigation.getBoundingClientRect().top <= 1) {
+        targets.forEach((target, i) => {
+          if (target && target.getBoundingClientRect().top <= edge) index = i;
+        });
+      }
+      if (index === selected) return;
+      selected = index;
+      links.forEach((link, i) => {
+        if (i === index) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+      if (index >= 0) {
+        const rect = links[index].getBoundingClientRect();
+        const area = nav.getBoundingClientRect();
+        if (rect.left < area.left) nav.scrollLeft -= area.left - rect.left + 4;
+        else if (rect.right > area.right) nav.scrollLeft += rect.right - area.right + 4;
+      }
+    }
+    function scheduleNavigation() {
+      if (scheduled) return;
+      scheduled = true;
+      requestAnimationFrame(refreshNavigation);
+    }
+    navigation.addEventListener("click", (event) => {
+      if (event.target.closest("a")) dismiss();
+    });
+    window.addEventListener("scroll", scheduleNavigation, {passive: true});
+    window.addEventListener("resize", scheduleNavigation);
+    if (typeof ResizeObserver !== "undefined") new ResizeObserver(scheduleNavigation).observe(navigation);
+    refreshNavigation();
+  }
   let printOpen = [];
   window.addEventListener("beforeprint", () => {
     dismiss();
@@ -147,8 +191,12 @@
     const status = tools.querySelector("output");
     try {
       const saved = JSON.parse(localStorage.getItem(key));
-      if (Array.isArray(saved))
+      if (Array.isArray(saved)) {
+        // Legacy records contain no quantity; preserve existing matching keys.
         boxes.forEach((b) => (b.checked = saved.includes(b.dataset.key)));
+      } else if (saved?.version === 2 && saved.items && typeof saved.items === "object") {
+        boxes.forEach((b) => (b.checked = saved.items[b.dataset.key] === b.dataset.copy));
+      }
     } catch {
       /* Browser may deny file storage; controls still work in memory. */
     }
@@ -158,7 +206,8 @@
         localStorage.setItem(
           key,
           JSON.stringify(
-            boxes.filter((b) => b.checked).map((b) => b.dataset.key),
+            {version: 2, items: Object.fromEntries(boxes.filter((b) => b.checked)
+              .map((b) => [b.dataset.key, b.dataset.copy]))},
           ),
         );
       } catch {
@@ -206,24 +255,89 @@
   });
   document.querySelectorAll(".calc").forEach((calc) => {
     const fields = [...calc.querySelectorAll("input")];
-    function update() {
-      calc.querySelector("output").textContent = fields.every((f) =>
-        f.checkValidity(),
-      )
-        ? calc.dataset.result +
-          ": " +
-          fields.reduce((n, f) => n + f.valueAsNumber, 0)
-        : "Enter a whole number within each field’s range.";
+    const key = ["suma", "calc", "v1", document.body.dataset.guide, calc.closest("section").id].join("/");
+    const schema = JSON.stringify([calc.dataset.result, ...fields.map(f => [f.dataset.field, f.min, f.max, f.step, f.defaultValue])]);
+    const status = calc.querySelector("[data-calc-status]");
+    const result = calc.querySelector("output");
+    const valid = () => fields.every(f => f.checkValidity() && Number.isSafeInteger(f.valueAsNumber));
+    try {
+      const saved = JSON.parse(localStorage.getItem(key));
+      if (saved?.schema === schema && Array.isArray(saved.values) && saved.values.length === fields.length
+          && saved.values.every((v, i) => Number.isSafeInteger(v) && v >= Number(fields[i].min) && v <= Number(fields[i].max))) {
+        fields.forEach((f, i) => f.value = saved.values[i]);
+      }
+    } catch {
+      status.textContent = "Settings apply to this visit.";
     }
-    calc.addEventListener("input", update);
+    function update(persist = false) {
+      const ready = valid();
+      result.textContent = ready ? calc.dataset.result + ": " + fields.reduce((n, f) => n + f.valueAsNumber, 0)
+        : "Enter a whole number within each field’s range.";
+      result.classList.toggle("invalid", !ready);
+      if (persist && ready) {
+        try {
+          localStorage.setItem(key, JSON.stringify({schema, values: fields.map(f => f.valueAsNumber)}));
+          status.textContent = "";
+        } catch {
+          status.textContent = "Settings apply to this visit.";
+        }
+      }
+    }
+    calc.addEventListener("input", () => update(true));
+    calc.querySelector("[data-calc-reset]").addEventListener("click", () => {
+      fields.forEach(f => f.value = f.defaultValue);
+      update(true);
+    });
     update();
   });
-})();
 
-document.querySelectorAll("[data-quest]").forEach(box => {
-  const key = ["suma", "quest", document.body.dataset.guide, box.dataset.quest].join("/");
-  try { box.checked = localStorage.getItem(key) === "1"; } catch {}
-  box.addEventListener("change", () => {
-    try { localStorage.setItem(key, box.checked ? "1" : "0"); } catch {}
+  document.querySelectorAll("section[data-component='quest-checklist']").forEach(section => {
+    const boxes = [...section.querySelectorAll("[data-quest]")];
+    const lists = [...section.querySelectorAll("[data-quest-list]")];
+    const key = ["suma", "quest", "v2", document.body.dataset.guide, section.id].join("/");
+    let storageDenied = false;
+    try {
+      const raw = localStorage.getItem(key);
+      if (raw !== null) {
+        const saved = JSON.parse(raw);
+        if (saved && typeof saved === "object")
+          boxes.forEach(b => b.checked = saved[b.dataset.quest] === b.dataset.task);
+      } else {
+        // Migrate legacy per-objective state once, retaining the current task text.
+        boxes.forEach(b => b.checked = localStorage.getItem(
+          ["suma", "quest", document.body.dataset.guide, b.dataset.quest].join("/")) === "1");
+        localStorage.setItem(key, JSON.stringify(Object.fromEntries(boxes.filter(b => b.checked)
+          .map(b => [b.dataset.quest, b.dataset.task]))));
+      }
+    } catch {
+      storageDenied = true;
+    }
+    function refresh() {
+      lists.forEach(list => {
+        const tasks = [...list.querySelectorAll("[data-quest]")];
+        const count = tasks.filter(b => b.checked).length;
+        list.querySelector("output").textContent = count + "/" + tasks.length + " complete";
+        list.querySelector("progress").value = count;
+        list.querySelector("[data-quest-status]").textContent = storageDenied ? "Progress applies to this visit." : "";
+      });
+    }
+    function save() {
+      try {
+        localStorage.setItem(key, JSON.stringify(Object.fromEntries(boxes.filter(b => b.checked)
+          .map(b => [b.dataset.quest, b.dataset.task]))));
+        storageDenied = false;
+      } catch {
+        storageDenied = true;
+      }
+      refresh();
+    }
+    boxes.forEach(b => b.addEventListener("change", save));
+    lists.forEach(list => list.querySelector("[data-quest-reset]").addEventListener("click", () => {
+      const tasks = [...list.querySelectorAll("[data-quest]")];
+      if (tasks.some(b => b.checked) && !confirm("Clear this quest’s objectives?")) return;
+      tasks.forEach(b => b.checked = false);
+      save();
+    }));
+    refresh();
   });
-});
+})();

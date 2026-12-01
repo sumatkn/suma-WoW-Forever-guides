@@ -7,7 +7,7 @@
     1,
     300
   ],
-  "revision": "Component conformance work in progress; gameplay evidence and rendered review pending.",
+  "revision": "Intermediate implementation draft: themed surfaces, persistent navigation and scoped component controls; factual and visual review pending.",
   "id": "mage-fishing-cooking",
   "request": "Rebuild the Horde Mage Fishing & Cooking guide from 1 to 300, keeping smallfish for Fish Bowls.",
   "title": "Fishing & Cooking for Mages",
@@ -276,7 +276,7 @@
           "id": "fish-train",
           "title": "Training & rank unlocks",
           "subtitle": "Fishing",
-          "intro": "At character level 35 and Fishing 225, accept Nat Pagle’s quest before catching the four quest fish. See Rank unlocks & Artisan quests for the fishing locations."
+          "intro": "At character level 35 and Fishing 225, accept Nat Pagle’s quest before catching the four quest fish. See [[jump:artisan|Artisan quest objectives]] for the fishing locations."
         },
         {
           "id": "level",
@@ -382,7 +382,7 @@
       "id": "fish",
       "title": "Fishing progression",
       "skill": "Fishing",
-      "intro": "Base skill controls rank unlocks. Effective skill includes bonuses and determines which waters you can use. Move for the fish you need; successful catches also raise skill in easier water.",
+      "intro": "Base skill controls rank unlocks. Effective skill includes bonuses and determines which waters you can use. Move for the fish you need; successful catches also raise skill in easier water. See the [[jump:calculator|effective Fishing skill calculator]] for your current bonuses.",
       "source": "fishing",
       "rows": [
         {
@@ -445,7 +445,8 @@
           "[[nat-pagle-angler-extreme]] · Dustwallow Marsh (58.6, 60.0)",
           "Accept first. Catch Feralas Ahi southeast of Dire Maul (63.5, 53.6), Sar’theris Striker at Sar’theris Strand in Desolace, Savage Coast Blue Sailfin along western Stranglethorn, and Misty Reed Mahi Mahi along the eastern Swamp of Sorrows coast. Return to Nat."
         ]
-      ]
+      ],
+      "intro": " Use the [[jump:artisan|Artisan quest checklists]] to track the required supplies and catches."
     },
     {
       "type": "thresholds",

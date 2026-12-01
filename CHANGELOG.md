@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — compact navigation and scoped component state (2026-12-01)
+- Add persistent anchor navigation, active location indication and top link, plus validated internal cross-references.
+- Preserve scoped shopping, quest and calculator state; add quest progress and independent reset, calculator validation/reset and no-JS manual guidance.
+- Prior theme/tooltip CI passed (14 contract tests); new regression suite pending. Reconcile stale component 13 approval status.
+
 ## Unreleased — approved palette library and preview arbitration (2026-12-01)
 - Populate and apply the approved faction, class, race and content decorative swatches; preserve original Mage reference styling and shared semantic colors.
 - Prevent layout-induced pointer entry from superseding keyboard focus; add coverage for palette composition, Skyborne cross-faction use and delayed focus loss.

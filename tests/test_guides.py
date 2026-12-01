@@ -225,3 +225,22 @@ class GuideContracts(unittest.TestCase):
         reference = Renderer(self.mage, self.db).render()
         self.assertIn("The Mage’s Grimoire", reference)
         self.assertIn("#0b101b", reference)
+
+    def test_navigation_and_scoped_component_markup(self):
+        for guide in (self.mage, self.mining):
+            validate(guide, self.db)
+            html = Renderer(guide, self.db).render()
+            self.assertIn('class="guide-navigation" id="guide-nav"', html)
+            self.assertIn('href="#guide-top"', html)
+            self.assertIn('id="guide-top"', html)
+        html = Renderer(self.mage, self.db).render()
+        self.assertIn('href="#artisan">Artisan quest objectives</a>', html)
+        self.assertIn('href="#calculator">effective Fishing skill calculator</a>', html)
+        self.assertEqual(html.count("data-quest-reset>"), 2)
+        self.assertEqual(html.count("data-calc-reset>"), 1)
+        self.assertIn('data-task="12 × Giant Egg"', html)
+        self.assertIn("Manual calculation:", html)
+        invalid = copy.deepcopy(self.mage)
+        invalid["quick"].append("[[jump:missing-section|Broken link]]")
+        with self.assertRaises(ValueError):
+            validate(invalid, self.db)

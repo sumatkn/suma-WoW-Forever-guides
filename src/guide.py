@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TOKEN = re.compile(r"\[\[([a-z0-9-]+)\]\]")
 KEY = re.compile(r"[a-z][a-z0-9-]*")
 LOCATION_TOKEN = re.compile(r"\[\[loc:([a-z0-9-]+)\]\]")
+JUMP_TOKEN = re.compile(r"\[\[jump:([a-z0-9-]+)\|([^\[\]]+)\]\]")
 DIFFICULTY = ["Orange", "Yellow", "Green", "Grey"]
 THEME_ROLES = ("faction", "class", "race", "subject")
 STAT_STYLES = {"Spell Damage": "spell", "Intellect": "int", "Attack Power": "ap",
@@ -166,6 +167,11 @@ def validate(g, db):
         "Incompatible race ornament",
     )
     require(len(g["quick"]) > 0 and len(g["sections"]) > 0, "Empty guide")
+    anchors = {s["id"] for s in g["sections"]} | {"sources", "guide-top"}
+    if "chapters" in g:
+        anchors.update("chapter-" + ids[0] for _, _, ids in g["chapters"] if ids)
+    for target, label in JUMP_TOKEN.findall(json.dumps(g, ensure_ascii=False)):
+        require(target in anchors and label.strip(), f"Invalid internal jump: {target}")
     for reference in TOKEN.findall(json.dumps(g)):
         entity(reference)
     # Mapped acquisition references are explicit guide choices, not inferred from names.
@@ -196,7 +202,7 @@ def validate(g, db):
     for section in g["sections"]:
         sid = section["id"]
         require(
-            KEY.fullmatch(sid) and sid not in sections | {"sources"},
+            KEY.fullmatch(sid) and sid not in sections | {"sources", "guide-top", "guide-nav"},
             f"Invalid or duplicate section: {sid}",
         )
         sections.add(sid)
@@ -339,13 +345,17 @@ def validate(g, db):
             require(all(entity(key)["food_bonus"]["stat"] == "Spell Damage" for key in section["items"]), "Mixed chart units")
         elif kind == "quest-checklist":
             keys = [key for _, _, tasks in section["lists"] for key, _, _ in tasks]
-            require(keys and len(set(keys)) == len(keys), "Duplicate quest step")
+            require(keys and len(set(keys)) == len(keys) and all(KEY.fullmatch(k) for k in keys),
+                    "Invalid or duplicate quest step")
+            require(all(title and tasks and all(task.strip() for _, task, _ in tasks)
+                        for title, _, tasks in section["lists"]), "Empty quest objective")
         elif kind == "calculator":
             require(
                 section["inputs"]
                 and all(
-                    0 <= low <= initial <= high
-                    for _, low, high, initial in section["inputs"]
+                    label.strip() and all(type(v) is int for v in (low, high, initial))
+                    and 0 <= low <= initial <= high
+                    for label, low, high, initial in section["inputs"]
                 ),
                 "Invalid calculator range",
             )
@@ -514,6 +524,7 @@ class Renderer:
             re.escape(stat) for stat in sorted(STAT_STYLES, key=len, reverse=True)
         ) + r")\b"
         text = re.sub(stat_pattern, lambda m: f'<b class="stat-{STAT_STYLES[m[0].split(" ", 1)[1]]}">{m[0]}</b>', text)
+        text = JUMP_TOKEN.sub(lambda m: f'<a class="internal-jump" href="#{m[1]}">{m[2]}</a>', text)
         text = LOCATION_TOKEN.sub(lambda m: self.location(m[1], named=True), text)
         return TOKEN.sub(expand, text)
 
@@ -603,7 +614,7 @@ class Renderer:
                     heading = spec["title"] + (" — " + spec["subtitle"] if spec["subtitle"] else "")
                     parts.append("<h4>" + escape(heading) + "</h4>")
                     if spec["intro"]:
-                        parts.append("<p>" + escape(spec["intro"]) + "</p>")
+                        parts.append("<p>" + self.prose(spec["intro"]) + "</p>")
                 parts.extend(['<div data-component="shopping">', table(headers, rows), "</div>"])
             parts.append("</div>")
         progress = [[label, '<span data-count></span>', '<span data-checked></span>',
@@ -635,10 +646,15 @@ class Renderer:
         if kind == "quest-checklist":
             cards = []
             for title, instruction, tasks in s["lists"]:
-                checks = "".join(f'<label><input type="checkbox" data-quest="{escape(key)}">'
-                                 f'<span>{escape(task)}<small>{escape(location)}</small></span></label>'
+                checks = "".join(f'<label class="quest-objective"><input type="checkbox" data-quest="{escape(key)}" data-task="{escape(task)}">'
+                                 f'<span><span class="quest-task">{escape(task)}</span><small>{escape(location)}</small></span></label>'
                                  for key, task, location in tasks)
-                cards.append(f'<div class="food-card"><h4>{escape(title)}</h4><p>{escape(instruction)}</p>{checks}</div>')
+                cards.append(f'<div class="food-card quest-list" data-quest-list><h4>{escape(title)}</h4>'
+                             f'<p>{self.prose(instruction)}</p>'
+                             f'<div class="quest-progress only-js"><output aria-live="polite">0/{len(tasks)} complete</output>'
+                             f'<progress max="{len(tasks)}" value="0" aria-label="{escape(title)} progress"></progress></div>'
+                             f'{checks}<div class="quest-controls only-js"><button type="button" data-quest-reset>Reset quest</button>'
+                             f'<small data-quest-status aria-live="polite"></small></div></div>')
             return '<div class="quest-grid">' + "".join(cards) + '</div>'
         if kind == "shopping":
             return self.shopping(s)
@@ -703,7 +719,7 @@ class Renderer:
                 + table(["Target", *DIFFICULTY], rows)
             )
         fields = "".join(
-            f'<label>{escape(label)}<input type="number" min="{lo}" max="{hi}" value="{v}" required></label>'
+            f'<label>{escape(label)}<input type="number" min="{lo}" max="{hi}" step="1" value="{v}" data-field="{escape(label)}" required></label>'
             for label, lo, hi, v in s["inputs"]
         )
         return (
@@ -713,7 +729,12 @@ class Renderer:
             + escape(s["result_label"])
             + '">'
             + fields
-            + '<output aria-live="polite"></output></div>'
+            + '<output aria-live="polite"></output>'
+            + '<button type="button" data-calc-reset>Reset calculator</button>'
+            + '<small data-calc-status aria-live="polite"></small></div>'
+            + '<noscript><p>Manual calculation: use the formula above. '
+            + 'Default inputs: ' + '; '.join(f'{escape(label)} {v} ({lo}–{hi})' for label, lo, hi, v in s["inputs"])
+            + '. Default result: ' + str(sum(v for _, _, _, v in s["inputs"])) + '.</p></noscript>'
         )
 
     def render(self):
@@ -737,7 +758,7 @@ class Renderer:
             )
             component_style = "grouped-shopping" if s["type"] == "shopping" else s["type"]
             sections.append(
-                f'<section id="{s["id"]}" data-component="{component_style}"><h2>{escape(s["title"])}</h2>{intro}{content}</section>'
+                f'<section id="{s["id"]}" tabindex="-1" data-component="{component_style}"><h2>{escape(s["title"])}</h2>{intro}{content}</section>'
             )
         sources = "".join(
             f'<li><a href="{url(self.db["sources"][k]["url"])}">{escape(self.db["sources"][k]["title"])}</a></li>'
@@ -781,7 +802,7 @@ class Renderer:
                     else:
                         block = block.replace("<h2>", "<h3>").replace("</h2>", "</h3>")
                     blocks.append(block)
-                sections.append(f'<article class="chapter" id="{anchor}"><h2><span class="rune">{number:02}</span>'
+                sections.append(f'<article class="chapter" id="{anchor}" tabindex="-1"><h2><span class="rune">{number:02}</span>'
                                 f'{escape(heading)}</h2>{"".join(blocks)}</article>')
             nav = "".join(links)
         scope = " · ".join(
@@ -792,18 +813,19 @@ class Renderer:
         self.route_faction = g["scope"]["faction"]
         self.notes = {}
         quick = "".join("<li>" + self.prose(v) + "</li>" for v in g["quick"])
-        navigation = f'<nav aria-label="Guide sections">{nav}<a href="#sources">Sources & revision</a></nav>'
+        navigation = (f'<div class="guide-navigation" id="guide-nav"><nav aria-label="Guide sections">'
+                      f'{nav}<a href="#sources">Sources & revision</a></nav>'
+                      '<a class="return-top" href="#guide-top" aria-label="Return to top">↑ Top</a></div>')
         start = f'<section class="start"><h2>Before you start</h2><p>{escape(g["assumptions"])}</p><ul>{quick}</ul></section>'
         if "chapters" in g:
-            start = navigation + '<aside class="planning"><b>Planning rule</b> · ' + escape(g["objective"]) + '</aside>'
-            navigation = ""
+            start = '<aside class="planning"><b>Planning rule</b> · ' + escape(g["objective"]) + '</aside>'
         return (
             f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
             f"<title>{escape(g['title'])} | Suma’s WoW: Forever Guides</title><style>{css}</style>"
-            f'<body data-guide="{g["id"]}"><header><div class="mast">Suma’s WoW: Forever Guides</div><div class="hero">'
+            f'<body data-guide="{g["id"]}"><header id="guide-top" tabindex="-1"><div class="mast">Suma’s WoW: Forever Guides</div><div class="hero">'
             f'<div class="eyebrow">{scope} · Skill {g["range"][0]}–{g["range"][1]}</div><h1>{title}</h1>'
             f"<p>{escape(g['subtitle'])}</p><small>{escape(g['status'].title())} · v{g['version']} · Sources checked {g['checked']}</small>"
-            f'</div></header><main>{start}{navigation}{"".join(sections)}'
-            f'<section id="sources"><h2>Sources & revision</h2><ul class="refs">{sources}</ul><p>v{g["version"]} · {escape(g["revision"])}</p></section>'
+            f'</div></header><main>{navigation}{start}{"".join(sections)}'
+            f'<section id="sources" tabindex="-1"><h2>Sources & revision</h2><ul class="refs">{sources}</ul><p>v{g["version"]} · {escape(g["revision"])}</p></section>'
             f"</main><script>{js}</script></body></html>\n"
         )
