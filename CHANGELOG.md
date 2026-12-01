@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — direct item evidence audit (2026-12-01)
+- Compare 35 item records/embedded output panels against exact Forever database pages, add verified stack fields, separate recipe scroll and canonical output presentation, record checked field provenance.
+- Add Nat Pagle location and Feralas search start, smallfish area and qualify high-level fishing catch claim. Reopen evidence criteria explicitly for both drafts. Remaining quality, sell coin denomination, seller and other item evidence audit pending.
+
 ## Unreleased — compact navigation and scoped component state (2026-12-01)
 - Add persistent anchor navigation, active location indication and top link, plus validated internal cross-references.
 - Preserve scoped shopping, quest and calculator state; add quest progress and independent reset, calculator validation/reset and no-JS manual guidance.

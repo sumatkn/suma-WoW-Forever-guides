@@ -7,7 +7,7 @@
     1,
     300
   ],
-  "revision": "Intermediate implementation draft: themed surfaces, persistent navigation and scoped component controls; factual and visual review pending.",
+  "revision": "Intermediate draft: direct recipe/food and selected equipment record audit, corrected quest locations and high-level fishing caveat. Remaining item and pricing evidence audit pending.",
   "id": "mage-fishing-cooking",
   "request": "Rebuild the Horde Mage Fishing & Cooking guide from 1 to 300, keeping smallfish for Fish Bowls.",
   "title": "Fishing & Cooking for Mages",
@@ -60,7 +60,31 @@
     "vendor-rep",
     "wulan-faction",
     "vials",
-    "honored-vendors"
+    "honored-vendors",
+    "nat-pagle-location",
+    "nat-pagle-quest",
+    "item-audit-recipe-slitherskin-mackerel",
+    "item-audit-recipe-longjaw-mud-snapper",
+    "item-audit-recipe-bristle-whisker-catfish",
+    "item-audit-recipe-mithril-head-trout",
+    "item-audit-recipe-spotted-yellowtail",
+    "item-audit-recipe-rainbow-fin-albacore",
+    "item-audit-recipe-smoked-sagefish",
+    "item-audit-recipe-sagefish-delight",
+    "item-audit-recipe-filet-of-redgill",
+    "item-audit-recipe-nightfin-soup",
+    "item-audit-food-nightfin-soup",
+    "item-audit-recipe-baked-salmon",
+    "item-audit-recipe-lobster-stew",
+    "item-audit-recipe-bat-hachee",
+    "item-audit-fishing-pole",
+    "item-audit-strong-fishing-pole",
+    "item-audit-shiny-bauble",
+    "item-audit-bright-baubles",
+    "item-audit-expert-cookbook",
+    "item-audit-expert-fishing-the-bass-and-you",
+    "item-audit-raw-brilliant-smallfish",
+    "item-audit-empty-vial"
   ],
   "sections": [
     {
@@ -495,7 +519,7 @@
         [
           "100",
           "Aquadynamic Fish Attractor",
-          "+100 for 5 minutes. Zansoa carries limited stock. At base 300, the attractor plus a +20 pole and +8 catfish food reaches 428, enough for the 425 no-escape waters."
+          "+100 for 5 minutes. Zansoa carries limited stock. At base 300, the attractor plus a +20 pole and +8 catfish food reaches 428, above the listed 425 threshold for high-level waters; recent Forever reports still describe escapes above that value."
         ]
       ]
     },
@@ -601,7 +625,7 @@
         [
           "High-skill inland waters such as Winterspring",
           "[[raw-whitescale-salmon]]",
-          "[[food-baked-salmon]] · one fish and one [[soothing-spices]], Iron Oven. Aim for 425 effective Fishing in Winterspring to avoid escapes."
+          "[[food-baked-salmon]] · one fish and one [[soothing-spices]], Iron Oven. The Forever fishing overview lists 425 effective skill for this water, but a current player report describes escapes even above 425; do not rely on a guaranteed catch."
         ],
         [
           "Bay of Storms, Azshara · coast",
@@ -656,12 +680,12 @@
       "lists": [
         [
           "Nat Pagle, Angler Extreme",
-          "Accept Nat’s quest before fishing.",
+          "At character level 35 and base Fishing 225, accept the quest from [[loc:nat-pagle]] (58.6, 60.0) before catching the four fish. Return to him to unlock Artisan Fishing.",
           [
             [
               "feralas-ahi",
               "Feralas Ahi",
-              "Verdantis River, southeast of Dire Maul"
+              "Verdantis River, southeast of Dire Maul; search start near (63.5, 53.6)."
             ],
             [
               "sartheris-striker",
@@ -921,6 +945,15 @@
     ],
     "darkclaw-lobster": [
       "bay-of-storms"
+    ],
+    "nat-pagle": [
+      "nat-pagle"
+    ],
+    "nat-pagle-angler-extreme": [
+      "nat-pagle"
+    ],
+    "raw-brilliant-smallfish": [
+      "thunder-ridge-smallfish"
     ]
   }
 }

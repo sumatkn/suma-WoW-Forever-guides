@@ -244,3 +244,22 @@ class GuideContracts(unittest.TestCase):
         invalid["quick"].append("[[jump:missing-section|Broken link]]")
         with self.assertRaises(ValueError):
             validate(invalid, self.db)
+
+    def test_audited_recipe_output_is_canonical(self):
+        record = self.db["entities"]["recipe-spotted-yellowtail"]
+        tooltip = record["tooltip"]
+        self.assertEqual(tooltip["output"], "food-spotted-yellowtail")
+        self.assertNotIn("Spotted Yellowtail", tooltip["lines"])
+        self.assertEqual(self.db["entities"][tooltip["output"]]["tooltip"]["max_stack"], 20)
+        self.assertEqual(tooltip["audit"]["source"], "item-audit-recipe-spotted-yellowtail")
+        fragment = Renderer(self.mage, self.db).item(record)
+        self.assertEqual(fragment.count("Sell Price:"), 2)
+        self.assertIn("Max Stack: 20", fragment)
+        self.assertLess(fragment.index("Sell Price:"), fragment.index('class="item-output'))
+        self.assertIn('class="output-source" href="https://www.wowhead.com/forever/item=6887/spotted-yellowtail"', fragment)
+        self.assertIn("Requires Raw Spotted Yellowtail", fragment)
+        self.assertIn("Max Stack: 20", Renderer(self.mage, self.db).item(self.db["entities"]["shiny-bauble"]))
+        self.assertIn("58.6, 60", Renderer(self.mage, self.db).entity("nat-pagle"))
+        self.db["entities"]["recipe-spotted-yellowtail"]["tooltip"]["output"] = "recipe-spotted-yellowtail"
+        with self.assertRaises(ValueError):
+            validate(self.mage, self.db)

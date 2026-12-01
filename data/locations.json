@@ -171,5 +171,43 @@
     "area": "Coastal water in Bay of Storms, Azshara",
     "source": "fish-spots",
     "status": "live"
+  },
+  "nat-pagle": {
+    "name": "Nat Pagle",
+    "kind": "fixed",
+    "area": "Dustwallow Marsh",
+    "coordinates": [
+      58.6,
+      60
+    ],
+    "coordinate_role": "exact",
+    "entity": "nat-pagle",
+    "source": "fishing",
+    "status": "live",
+    "faction": "both"
+  },
+  "feralas-ahi-search": {
+    "name": "Feralas Ahi fishing area",
+    "kind": "distributed",
+    "area": "Verdantis River, southeast of Dire Maul, Feralas",
+    "start": "Riverbank southeast of Dire Maul",
+    "coordinates": [
+      63.5,
+      53.6
+    ],
+    "coordinate_role": "approx-search-start",
+    "source": "fishing",
+    "status": "live",
+    "faction": "both",
+    "route": "Fish open water while Nat's quest is active."
+  },
+  "thunder-ridge-smallfish": {
+    "name": "River west of Thunder Ridge",
+    "kind": "distributed",
+    "area": "River west of Thunder Ridge, Durotar",
+    "start": "Riverbank west of Thunder Ridge",
+    "source": "item-audit-raw-brilliant-smallfish",
+    "status": "live",
+    "faction": "horde"
   }
 }

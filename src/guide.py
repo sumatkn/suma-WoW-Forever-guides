@@ -129,6 +129,20 @@ def validate(g, db):
                     and tip.get("lines") and all(isinstance(line, str) and line for line in tip["lines"])
                     and (tip["sell_copper"] is None or positive(tip["sell_copper"], 0)),
                     f"Incomplete item tooltip: {key}")
+            if "max_stack" in tip:
+                require(positive(tip["max_stack"]), f"Invalid stack count: {key}")
+            if "audit" in tip:
+                audit = tip["audit"]
+                check_source(db, audit["source"])
+                require(audit.get("checked") and audit.get("fields") and audit.get("method"),
+                        f"Invalid tooltip evidence: {key}")
+            if "output" in tip:
+                output = db["entities"][tip["output"]]
+                require(output["kind"] == "item" and output["status"] == "live"
+                        and output.get("tooltip", {}).get("lines") and output.get("url")
+                        and tip.get("reagent_line") and output["name"] not in tip["lines"]
+                        and "output" not in output["tooltip"], f"Invalid recipe output: {key}")
+                entity(tip["output"])
         if rec["url"]:
             require(
                 re.fullmatch(
@@ -400,12 +414,10 @@ class Renderer:
             '<button class="close only-js" type="button">Close</button></div></details>'
         )
 
-    def item(self, rec):
-        self.counter += 1
-        ident = f"item-{self.counter}"
-        name = escape(rec["name"])
+    def item_body(self, rec):
+        tip = rec["tooltip"]
         lines = []
-        for line in rec["tooltip"]["lines"]:
+        for line in tip["lines"]:
             if " | " in line:
                 left, right = line.split(" | ", 1)
                 lines.append(f'<div class="item-pair"><span>{escape(left)}</span><span>{escape(right)}</span></div>')
@@ -414,14 +426,32 @@ class Renderer:
             if line.startswith(('"', "Item Level ")):
                 style = "item-gold"
             lines.append(f'<div class="{style}">{escape(line)}</div>')
-        copper = rec["tooltip"]["sell_copper"]
+        if "max_stack" in tip:
+            lines.append(f'<div class="item-stack">Max Stack: {tip["max_stack"]}</div>')
+        copper = tip["sell_copper"]
         if copper is not None:
             coins = "".join(f'<span class="currency-{unit}">{amount}<i aria-label="{unit}"></i></span>'
                             for amount, unit in [(copper // 10000, "gold"), (copper // 100 % 100, "silver"),
                                                  (copper % 100, "copper")] if amount)
+            if not coins:
+                coins = money_markup(0)
             lines.append(f'<div class="item-sell">Sell Price: {coins}</div>')
+        return "".join(lines)
+
+    def item(self, rec):
+        self.counter += 1
+        ident = f"item-{self.counter}"
+        name = escape(rec["name"])
+        tip = rec["tooltip"]
+        body = self.item_body(rec)
+        if tip.get("output"):
+            output = self.db["entities"][tip["output"]]
+            body += (f'<div class="item-output quality-{output["quality"]}"><strong>{escape(output["name"])}</strong>'
+                     f'{self.item_body(output)}'
+                     f'<a class="output-source" href="{url(output["url"])}">Wowhead · crafted item</a></div>'
+                     f'<div class="item-reagents">{escape(tip["reagent_line"])}</div>')
         return (f'<details class="preview item quality-{rec["quality"]}"><summary aria-controls="{ident}">[{name}]</summary>'
-                f'<div class="bubble" id="{ident}"><strong>{name}</strong>{"".join(lines)}'
+                f'<div class="bubble" id="{ident}"><strong>{name}</strong>{body}'
                 f'<a class="item-source" href="{url(rec["url"])}">Wowhead</a></div></details>')
 
     def location_preview(self, title, area, body, source, label=None):

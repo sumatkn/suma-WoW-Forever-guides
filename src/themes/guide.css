@@ -762,3 +762,5 @@ header:before {
   .calc output,.calc [data-calc-status]{grid-column:1/-1}
 }
 @media print{.guide-navigation{display:none!important}}
+
+.item-output{border-top:1px solid #565663;margin-top:6px;padding-top:6px}.item-output .output-source{display:block;font-size:12px;margin-top:4px;color:#aebfd1}.item-reagents{margin-top:6px}.item-stack{color:#fff}

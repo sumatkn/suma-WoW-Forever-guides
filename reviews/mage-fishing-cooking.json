@@ -42,8 +42,8 @@
       "evidence": "Both skills span 1–300 with Horde/Mage access and the fish reservation."
     },
     "evidence": {
-      "result": "pass",
-      "evidence": "Cross-checked Forever spell, scroll and vendor records, rank quests and water thresholds. See research/2026-12-01.md."
+      "result": "fail",
+      "evidence": "Current factual audit incomplete. Direct Forever recipe/food and selected equipment record comparison documented in research/2026-12-01-item-audit.json; remaining item quality, exact currency units, vendor transactions, rank rules and source precision require verification. Prior evidence pass does not apply to current revision."
     },
     "playability": {
       "result": "pass",
@@ -77,7 +77,8 @@
   "limits": [
     "Chromium desktop and emulated touch; no physical Safari/VoiceOver run.",
     "Only substantiated standing prices shown; base-only offers remain usable.",
-    "No direct game-client tooltip comparison. Fractional purchase rounding and profession-trainer discounts remain unverified."
+    "No direct game-client tooltip comparison. Fractional purchase rounding and profession-trainer discounts remain unverified.",
+    "2026-12-01 audit: plain-text database rendering does not independently establish exact quality colors or coin-icon denominations; actual in-game comparison absent."
   ],
   "disposition": "blocked draft",
   "owner_feedback": {
