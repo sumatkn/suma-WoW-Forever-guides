@@ -277,4 +277,5 @@ class GuideContracts(unittest.TestCase):
         self.assertIn('class="preview info named-info"', mage)
         self.assertIn('class="skill-boundaries"', mage)
         self.assertIn('Beyond 300: Grey 305', mage)
+        self.assertEqual(Renderer(self.mage, self.db).skill_ticks(), [1,75,150,225,300])
         self.assertNotIn("pointermove", mage)

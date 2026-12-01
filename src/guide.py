@@ -678,13 +678,16 @@ class Renderer:
         low, high = self.g["range"]
         return 100 * (n-low)/(high-low)
 
-    def skill_axis(self):
+    def skill_ticks(self):
         low, high = self.g["range"]
-        ticks = [low] + [round(low+(high-low)*i/4) for i in range(1,4)] + [high]
+        return [low] + [int(low+(high-low)*i/4) for i in range(1,4)] + [high]
+
+    def skill_axis(self):
+        ticks = self.skill_ticks()
         return '<div class="skill-axis" aria-hidden="true">' + "".join(f'<span style="left:{self.skill_percent(n):.6f}%">{n}</span>' for n in ticks) + "</div>"
 
     def skill_grid(self):
-        return "".join(f'<i class="skill-gridline" style="left:{p}%"></i>' for p in (25,50,75))
+        return "".join(f'<i class="skill-gridline" style="left:{self.skill_percent(n):.6f}%"></i>' for n in self.skill_ticks()[1:-1])
 
     def skill_plot(self, values):
         colors = ("#E99A4C","#E2C75B","#68B77D","#7E8998")
@@ -932,6 +935,8 @@ class Renderer:
         start = f'<section class="start"><h2>Before you start</h2><p>{escape(g["assumptions"])}</p><ul>{quick}</ul></section>'
         if "chapters" in g:
             start = '<aside class="planning"><b>Planning rule</b> · ' + escape(g["objective"]) + '</aside>'
+        if not g.get("show_quick", True):
+            start = ""
         css += (ROOT / "src/themes/compact.css").read_text()
         result = (
             f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'

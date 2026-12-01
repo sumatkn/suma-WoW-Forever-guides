@@ -102,7 +102,7 @@
           "start": 65,
           "end": 125,
           "entity": "tin-vein",
-          "action": "From Sentinel Hill in Westfall, head west to Gold Coast Quarry. Sweep the rim, then the tunnels if safe. Add [[silver-vein]] from 75. If the quarry is crowded, try Thelgen Rock north of Dun Algaz in Wetlands.",
+          "action": "From Sentinel Hill in Westfall, head west to Gold Coast Quarry. Sweep the rim, then the tunnels if safe. If the quarry is crowded, try Thelgen Rock north of Dun Algaz in Wetlands.",
           "requires": [
             "mining-pick",
             "apprentice-mining",
@@ -116,7 +116,7 @@
           "start": 125,
           "end": 175,
           "entity": "iron-deposit",
-          "action": "Start at Refuge Pointe in Arathi Highlands. Sweep the slopes between Boulderfist Hall and Witherbark Village, then the northern ridge near Northfold Manor. Avoid Hammerfall guards. Take [[gold-vein]] from 155.",
+          "action": "Start at Refuge Pointe in Arathi Highlands. Sweep the slopes between Boulderfist Hall and Witherbark Village, then the northern ridge near Northfold Manor. Avoid Hammerfall guards.",
           "requires": [
             "mining-pick",
             "apprentice-mining",
@@ -131,7 +131,7 @@
           "start": 175,
           "end": 245,
           "entity": "mithril-deposit",
-          "action": "At Gadgetzan, loop west past Sandsorrow Watch, south along the mountain edge and back by Broken Pillar. At 200, visit Pikkle in Gadgetzan (51.0, 28.0) for Artisan before you cap at 225. Add [[truesilver-deposit]] at 230.",
+          "action": "At Gadgetzan, loop west past Sandsorrow Watch, south along the mountain edge and back by Broken Pillar. At 200, visit Pikkle in Gadgetzan (51.0, 28.0) for Artisan before you cap at 225.",
           "requires": [
             "mining-pick",
             "apprentice-mining",
@@ -167,9 +167,6 @@
             "journeyman-mining",
             "expert-mining",
             "artisan-mining"
-          ],
-          "alternatives": [
-            "small-thorium-vein"
           ]
         }
       ]

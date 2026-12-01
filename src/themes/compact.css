@@ -92,3 +92,6 @@
  .gathering-table .target,.gathering-table .action{grid-column:1/-1;grid-row:auto}
  .gathering-table .node-line:first-child .mobile-axis{display:block}
 }
+
+/* Inline entity and location controls must remain in the same text flow. */
+@media screen{.node-name .preview,.named-info + .location{display:inline-block;vertical-align:baseline}.node-name .named-info>summary{display:inline-block}.node-name .location{margin-left:3px}.node-name .location summary{display:inline-block}}

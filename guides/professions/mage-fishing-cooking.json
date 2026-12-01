@@ -88,7 +88,7 @@
     {
       "type": "shopping",
       "id": "pack",
-      "title": "Budget & shopping checklist",
+      "title": "Shopping checklist",
       "intro": "Use your catch to level Cooking and feed your Mage. The required budget covers both professions from a fresh start. Optional purchases assume the quantities shown. Coin previews show prices per purchase.",
       "rows": [
         {
@@ -335,7 +335,7 @@
     {
       "type": "route",
       "id": "cook",
-      "title": "Cooking progression",
+      "title": "Cooking progression · 1–300",
       "skill": "Cooking",
       "intro": "Use one fish per craft. Estimates allow for skill-ups slowing down; stop at each skill gate. Reserve Raw Brilliant Smallfish for Fish Bowls.",
       "source": "cook-route",
@@ -407,7 +407,7 @@
     {
       "type": "route",
       "id": "fish",
-      "title": "Fishing progression",
+      "title": "Fishing progression · 1–300",
       "skill": "Fishing",
       "intro": "Base skill controls training; effective skill includes equipment, lures and food. [[jump:ranks|Advance ranks before reaching the cap]]. See the [[jump:calculator|effective Fishing skill calculator]] for your current bonuses.",
       "source": "fishing",
@@ -495,7 +495,7 @@
     },
     {
       "id": "artisan",
-      "title": "Artisan quest checklists",
+      "title": "Artisan quests",
       "type": "quest-checklist",
       "source": "fishing",
       "lists": [
@@ -789,5 +789,6 @@
     "raw-brilliant-smallfish": [
       "thunder-ridge-smallfish"
     ]
-  }
+  },
+  "show_quick": false
 }
