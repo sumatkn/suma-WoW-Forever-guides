@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — component review 1–4 approvals (2026-12-01)
+- Confirmed real game skill-up grades, approved table formatting and stat colors, item references [Exact Item Name] without underline, hover/click/tap preview and small Wowhead icon/exact Forever item link in tooltip footer.
+- Reconciled prior direct-link/no-bracket requirements. No production renderer, gameplay audit or browser validation changed.
+
 ## Unreleased — component review 1–2 (2026-12-01)
 - Owner approved shopping with two primary required/optional sections, per-row vendor/trainer name, zone and coordinates, no duplicate recipes, and separate class relevance emphasis. Skill progression design approved for now.
 - Added COMPONENTS.md, reconciled conflicting guide/template guidance, updated synthetic shopping specimen. No production renderer changes or browser testing in this commit.
