@@ -33,7 +33,7 @@ Excluded expenses and assumptions: [text]
 [Sources, desired items, location, best practical use, alternatives.]
 
 ## Supported exceptions and alternatives
-[Only established conditions or actionable, supported alternatives. Keep unresolved evidence in development records; omit this section when unnecessary.]
+[Only established conditions or actionable, supported alternatives. Use a compact evidence-note marker on an otherwise supported entry for a non-blocking uncertainty, with a concise explanation and source link when available. Keep essential restrictions inline and detailed unresolved research in development records. Omit this section when unnecessary.]
 
 ## Sources and changes
 [Source IDs, links, checked dates and build; concise changelog.]

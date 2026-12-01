@@ -4,13 +4,15 @@ Unofficial, player-focused guides for WoW: Forever, with class-specific themes, 
 
 **Status:** foundation direction approved by project owner; draft pull request remains unmerged. Not a verified gameplay release.
 
-Research starts with Wowhead (database entries, editorial guides and relevant comments). Publish only reasonably substantiated, Forever-applicable guidance; keep unresolved findings in internal research records.
+Research starts with Wowhead (database entries, editorial guides and relevant comments). Publish reasonably substantiated, Forever-applicable guidance. Use discreet linked evidence-note popovers for narrowly scoped uncertainty on otherwise useful, supported content; keep unsupported claims and unresolved mandatory steps out of published routes.
 
 ## Start here
 - [Project charter and inventory](docs/PROJECT.md)
 - [Research and verification workflow](docs/RESEARCH.md)
 - [Guide format and visual standard](docs/GUIDE-STANDARD.md)
 - [Architecture and delivery](docs/ARCHITECTURE.md)
+- [Entity tooltips and evidence notes](docs/TOOLTIPS.md)
+- [Interactive tooltip design prototype](templates/tooltip-demo.html)
 - [Content authoring template](templates/guide.md)
 - [HTML layout template](templates/guide.html)
 - [Changelog](CHANGELOG.md)

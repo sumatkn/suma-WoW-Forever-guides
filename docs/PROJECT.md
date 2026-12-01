@@ -14,7 +14,9 @@ All seven foundation decisions approved:
 - Reference implementation: Mage Fishing & Cooking.
 - Hosting direction: potential GitHub Pages and offline downloads; no deployment authorized yet.
 
-Editorial policy: publish only information trusted to a reasonable degree. Keep unsubstantiated, unresolved or speculative claims out of player-facing guides, rather than publishing them with caution labels. Maintain evidence, conflicts, rejected claims and research gaps in development records. Honest estimates, actual gameplay conditions and material limitations of an otherwise supported route still belong in guides.
+Editorial policy (refined by owner): publish information trusted to a reasonable degree. Add a compact amber exclamation-point marker with a short, optionally linked popover for narrowly scoped uncertainty on an otherwise supported entry. Do not use warnings to rescue speculation or incomplete mandatory routes. Maintain full evidence, conflicts, rejected claims and research gaps in development records. Honest estimates, actual gameplay conditions and material limitations still belong in guides. Material restrictions must remain visible rather than hidden in hover-only text.
+
+Interaction direction: in-game-style hover/tap tooltips for game entities with Wowhead Forever links, plus evidence-note popovers. Support standalone offline viewing using locally generated tooltip data, with optional Wowhead live enhancement subject to validation. See [TOOLTIPS.md](TOOLTIPS.md).
 
 Approval of direction does not authorize merging PR #1. Detailed implementation choices, final visual assets, licensing and actual hosting deployment remain open.
 

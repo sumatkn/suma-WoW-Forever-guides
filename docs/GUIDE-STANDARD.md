@@ -9,7 +9,7 @@
 6. Mechanics and comparisons: only charts that improve decisions; include numeric table/text equivalents.
 7. Equipment, consumables, quests and unlocks.
 8. Farming/acquisition reference and class-specific recommendations.
-9. Supported exceptions and rare options, sources and changelog. Unresolved data belongs in development records, never in the published guide.
+9. Supported exceptions and rare options, sources and changelog. Keep detailed unresolved research in development records; use compact evidence-note markers on supported entries when a specific non-blocking uncertainty is useful to the player.
 
 Sections are conditional by guide type; omit irrelevant sections rather than fill them with boilerplate. The quick reference moves ahead of detailed data so a player can use it during gameplay.
 
@@ -51,4 +51,7 @@ Single column reading flow; limited multi-column summaries when space permits. T
 Shopping lists use stable item IDs, derived totals and locally saved state, with copy remaining and explicit reset. No hidden state tracking or telemetry. Calculators show formula/units and valid ranges. Charts must be readable offline and without color alone; static data should remain usable without JS. Prefer HTML/CSS/SVG and native controls; no external CDNs.
 
 ## Content voice
-Direct, concise and practical. Start with useful decisions, then evidence. Aesthetics may use thematic titles, but primary headings remain descriptive. Avoid unsupported superlatives. Use concise source links and last-checked dates; do not display internal evidence classifications or speculative callouts. Omit weakly supported claims instead of qualifying them with disclaimers. Retain genuine estimates, supported alternatives and material gameplay conditions. Wowhead is the primary reference; synthesize original guide text and credit sources.
+Direct, concise and practical. Start with useful decisions, then evidence. Aesthetics may use thematic titles, but primary headings remain descriptive. Avoid unsupported superlatives. Use concise source links and last-checked dates; do not display internal evidence classifications or speculative callouts. Omit weakly supported claims. For a supported entry with a specific non-blocking uncertainty, use an amber exclamation-point marker with a short hover/focus/tap note and optional source link, rather than cluttering the main table. Keep essential gameplay conditions inline. Retain genuine estimates, supported alternatives and material gameplay conditions. Wowhead is the primary reference; synthesize original guide text and credit sources.
+
+## Entity tooltips and evidence notes
+Apply [the tooltip specification](TOOLTIPS.md) throughout guide types. Item, spell, recipe, quest and NPC names link to exact Forever records when established; previews use the corresponding entity and quality colors. Provide keyboard and touch interaction, offline fallback and a clear route to the source. Distinguish evidence notes from game quest icons and do not use color alone.
