@@ -8,6 +8,8 @@ A short request is sufficient, e.g. "Make the most efficient Mining leveling gui
 
 Select a practical primary route for the stated objective; compare credible alternatives, including time/cost/accessibility tradeoffs. Use the relevant reusable tables, charts, checklists, source links, entity tooltips, and evidence-note popovers. Apply faction, race, class and subject theme layers without altering actual route eligibility. Generate standalone responsive offline HTML and deliver the file when available, not merely a prose plan.
 
+Use verified vendor purchase costs and applicable reputation discounts through gold coin tooltips, with labeled vendor-only shopping totals. Omit AH estimates by default; keep non-vendor quantities visible. Follow docs/PRICING.md.
+
 Keep unsupported claims out of routes and calculations. Evidence notes are for specific non-blocking uncertainties on supported entries. Never invent metrics, source URLs, coordinates, prices or availability. Keep essential requirements visible. If data or implementation blockers prevent a complete guide, disclose them and provide the supported portion as a draft rather than claiming release readiness.
 
 ## Repository workflow

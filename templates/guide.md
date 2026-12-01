@@ -13,13 +13,14 @@ Version: [version] | Data checked: [date or unknown] | Build: [or unknown]
 [Top targets, requirements, route preference, concise rationale.]
 
 ## Shopping and preparation
-| Required? | Recipe/item | Skill/level | Price | Binding | NPC/zone/coordinates or other source |
-|---|---|---|---|---|---|
-| | | | | | |
+| Required? | Recipe/item | Quantity | Skill/level | Vendor coin tooltip | Binding | NPC/zone/coordinates or other source |
+|---|---|---|---|---|---|---|
+| | | | | | | |
 
-Required total: [derived]  
-Optional total: [derived]  
-Excluded expenses and assumptions: [text]
+Required vendor-only total: [derived]  
+Optional vendor-only total: [derived]  
+Unpriced materials / fixed fees / reputation assumptions: [text; no AH estimates by default]
+[Price detail belongs in a gold coin hover/focus/tap tooltip.]
 
 ## Progression
 | Skill/level range | Action | Estimated crafts/materials | Location | Gates / alternatives |

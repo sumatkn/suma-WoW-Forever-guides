@@ -16,7 +16,7 @@ Sections are conditional by guide type; omit irrelevant sections rather than fil
 ## Table conventions
 | Table | Required columns when relevant |
 |---|---|
-| Shopping | Item/recipe, requirement, cost, binding, acquisition/vendor/zone/coordinates, required/optional |
+| Shopping | Item/recipe, quantity, requirement, gold coin price tooltip where verified, binding, acquisition/vendor/zone/coordinates, required/optional |
 | Progression | Skill/level range, action, materials or quantity estimate, location, prerequisites, alternative |
 | Buffs | Item, effect/value, duration, requirements, reagents, source |
 | Farming | Raw item, source, zone/subzone, pool/open water, effective skill/time, intended use |
@@ -49,6 +49,8 @@ Mage motif: arcane sigil, restrained frost/arcane highlights. Rogue motif propos
 
 ## Layout and interaction
 Single column reading flow; limited multi-column summaries when space permits. Table wrappers scroll horizontally without overflowing the entire page. Use readable sizing, visible keyboard focus, labeled controls, semantic headings and table headers, contrast checks, responsive and print styling. No autoplay or distracting motion.
+
+Shopping lists use compact gold coin price controls for verified vendor costs and applicable reputation discounts, not per-row inline prices or default Auction House estimates. Keep quantities, source and required/optional status visible; provide labeled vendor-only totals and explicitly distinguish unpriced materials. See [PRICING.md](PRICING.md).
 
 Shopping lists use stable item IDs, derived totals and locally saved state, with copy remaining and explicit reset. No hidden state tracking or telemetry. Calculators show formula/units and valid ranges. Charts must be readable offline and without color alone; static data should remain usable without JS. Prefer HTML/CSS/SVG and native controls; no external CDNs.
 

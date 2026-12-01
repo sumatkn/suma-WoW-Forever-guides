@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — vendor pricing standard (2026-12-01)
+- Owner requested vendor purchase costs and reputation discounts in compact gold coin tooltips instead of default AH pricing.
+- Defined vendor-price provenance, package/discount handling, accessible coin interaction and vendor-only totals; updated production instructions and templates.
+- Actual Forever prices, discount tiers and component implementation remain pending verification and testing.
+
 ## Unreleased — guide production contract (2026-12-01)
 - Specified short-request workflow, proposed defaults, category-specific optimization, component selection and acceptance criteria for autonomous guide authoring.
 - Added repository-root AGENTS.md for agent handoff; Mage remains first implementation, Alliance Mining is a cross-category acceptance scenario.

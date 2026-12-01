@@ -18,6 +18,8 @@ Editorial policy (refined by owner): publish information trusted to a reasonable
 
 Interaction direction: in-game-style hover/tap tooltips for game entities with Wowhead Forever links, plus evidence-note popovers. Support standalone offline viewing using locally generated tooltip data, with optional Wowhead live enhancement subject to validation. See [TOOLTIPS.md](TOOLTIPS.md).
 
+Pricing direction (owner refinement): show verified vendor purchase costs and applicable reputation discounts through a compact gold coin hover/focus/tap tooltip. Do not publish Auction House price estimates by default. Keep quantities, acquisition and required/optional status visible, and retain separate vendor-only shopping totals; see [PRICING.md](PRICING.md).
+
 Theme direction: faction establishes heraldry and structural materials; race establishes cultural texture and ornament; class establishes character accents; subject adds relevant motifs. Use explicit scope and preserve semantic colors, readability and correct faction access. See [THEMES.md](THEMES.md).
 
 Production objective: a short natural-language request (e.g. most efficient Alliance Mining leveling guide) is sufficient to initiate research, route optimization, appropriate component selection, thematic rendering, validation and HTML delivery. Ordinary defaults should not require repeated clarification. See [PRODUCTION.md](PRODUCTION.md). Proposed operational defaults are subject to owner override.
