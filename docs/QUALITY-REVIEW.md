@@ -56,3 +56,5 @@ Open the archived Mage HTML beside the generated candidate at desktop width and 
 
 ## Binding Mage reference
 For revisions of `mage-fishing-cooking` only, follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). Its archived original governs that guide's visual fidelity; the generic template and rejected implementation are not authority for that correction. Other guides use their own composed visual identity and appropriate content structure under [THEMES.md](THEMES.md) and [PRODUCTION.md](PRODUCTION.md). Owner rejection reopens the affected guide's review. Targeted corrections and rendered comparison, including tooltip-content audit, must precede renewed acceptance.
+
+For roaming/distributed targets, verify that the reader has a practical supported area or representative coordinate to begin searching, and that any approximate search-start coordinate is not presented as an exact spawn or guaranteed encounter.

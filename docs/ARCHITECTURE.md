@@ -46,3 +46,5 @@ Check references, duplicate IDs, valid status/source combinations, nonnegative i
 
 ## Delivery
 Distribute each guide as standalone HTML (no server required); optionally build a browsable index and GitHub Pages later, after approval. Version guides and data separately when appropriate. Preserve previous releases and changelogs. Potential GitHub Pages hosting with offline downloads is approved as a direction; actual deployment, exact build stack, licensing and release authorization remain open. Do not merge the foundation PR without explicit approval.
+
+For roaming/distributed location records, distinguish a search-start area or landmark and optional representative starting coordinate from verified fixed or observed spawn coordinates. Store coordinate role, precision, evidence and derivation where applicable; label approximate search-start coordinates in the guide. See COMPONENTS.md section 9.

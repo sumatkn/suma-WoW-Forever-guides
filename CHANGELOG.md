@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — roaming search-start clarification (2026-12-01)
+- Owner clarified roaming and distributed targets need practical starting areas or representative search-start coordinates, distinguished from exact spawn points. Record evidence and label derived coordinates approximate.
+- Updated location component, research, tooltip, architecture and review requirements. No production implementation or testing changed.
+
 ## Unreleased — digital-first location specificity (2026-12-01)
 - Owner required specific applicable locations, subareas, NPCs and coordinates, not generalities for space or research convenience; prefer interactive location/acquisition disclosure throughout guide components.
 - Recorded component 9 refinements, research/provenance, shared location data and quality checks; preserved prior per-row shopping fields and distinct item/coin tooltip content. No production data, renderer or browser tests changed.
