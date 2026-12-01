@@ -199,7 +199,7 @@ def main():
             for width in [360, 390, 1280]:
                 with browser.new_context(offline=True, has_touch=width < 500) as ctx:
                     check(ctx, path, width)
-            with browser.new_context(offline=True, java_script_enabled=False) as ctx:
+            with browser.new_context(offline=True, java_script_enabled=False, viewport={"width": 390, "height": 820}) as ctx:
                 page = ctx.new_page()
                 page.goto(path.as_uri())
                 page.locator(".coin summary").first.click()
@@ -211,6 +211,7 @@ def main():
                 if page.locator(".quest-controls").count():
                     assert not page.locator(".quest-controls").first.is_visible()
                 if page.locator(".calc").count():
+                    assert not page.locator(".calc").is_visible()
                     assert page.locator("noscript").inner_text().startswith("Manual calculation:")
                 page.locator('nav a[href="#sources"]').click()
                 assert page.evaluate("location.hash") == "#sources"
