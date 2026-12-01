@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — component review complete (2026-12-01)
+- Owner approved layout/navigation (13): compact themed persistent section navigation, internal anchors, continuous responsive content, scoped local state and accessible offline disclosure.
+- Closed the thirteen-category design review; location-control ornament remains a flexible implementation detail. Updated handoff and acceptance criteria. No production code, game data, assets or browser tests changed; no merge or deployment.
+
 ## Unreleased — component review 10–11 approvals (2026-12-01)
 - Owner approved quick-reference and typography/formatting conventions, including digital-first item/location previews, objective-specific compact references, serif/sans-serif hierarchy and responsive font-size baselines.
 - Updated shared component, guide, implementation and quality-review requirements. Layout/navigation remains for review. No production code, assets or browser tests changed.

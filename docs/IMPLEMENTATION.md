@@ -58,3 +58,6 @@ Audit existing canonical sources for actual Forever applicability (including Pet
 
 ## Quick reference and typography approval — pending verification
 Implement/reuse objective-specific compact quick-reference tiles/tables with canonical values, item and location previews, visible essential restrictions and marked Classic fallback where applicable. Implement responsive typography tokens per COMPONENTS.md sections 10–11, without coupling the style to the Mage guide. Verify numeric alignment, contrast, heading hierarchy, text zoom, desktop/mobile readability and tooltip accessibility in the actual rendered candidate. No production change implied by approval.
+
+## Layout/navigation approval — pending implementation verification
+Apply COMPONENTS.md section 13. Test actual section anchors, internal links, compact persistent navigation, return-to-top, narrow-screen behavior, focus and scroll offsets, tooltip interaction, scoped persisted checklist/calculator state, resets and unavailable-storage/no-JS fallback. Select guide-specific section structure and theme; do not hardcode Mage chapters. The completed component design review is not a production pass; existing renderer/data deficiencies remain open.
