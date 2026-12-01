@@ -125,9 +125,10 @@ class GuideContracts(unittest.TestCase):
         self.assertIn("Recipe: Nightfin Soup", optional)
         self.assertNotIn("Recipe: Nightfin Soup", required)
         self.assertIn('class="class-relevant"', required)
-        self.assertIn("Optional subtotal", html)
+        self.assertIn('data-budget-scope="optional"', html)
         self.assertEqual(html.count('data-key="pack/recipe-spotted-yellowtail"'), 1)
-        self.assertIn("Steamwheedle Port, Tanaris (66.6, 22)", required)
+        self.assertIn("Steamwheedle Port, Tanaris", required)
+        self.assertIn("(66.6, 22)", required)
 
     def test_item_name_and_source_are_distinct(self):
         fragment = Renderer(self.mage, self.db).entity("recipe-spotted-yellowtail")
@@ -234,7 +235,7 @@ class GuideContracts(unittest.TestCase):
             self.assertIn('href="#guide-top"', html)
             self.assertIn('id="guide-top"', html)
         html = Renderer(self.mage, self.db).render()
-        self.assertIn('href="#artisan">Artisan quest objectives</a>', html)
+        self.assertIn('href="#artisan">Quest checklist ↓</a>', html)
         self.assertIn('href="#calculator">effective Fishing skill calculator</a>', html)
         self.assertEqual(html.count("data-quest-reset>"), 2)
         self.assertEqual(html.count("data-calc-reset>"), 1)
@@ -263,3 +264,17 @@ class GuideContracts(unittest.TestCase):
         self.db["entities"]["recipe-spotted-yellowtail"]["tooltip"]["output"] = "recipe-spotted-yellowtail"
         with self.assertRaises(ValueError):
             validate(self.mage, self.db)
+
+    def test_condensed_layout_contract(self):
+        mage = Renderer(self.mage, self.db).render()
+        mining = Renderer(self.mining, self.db).render()
+        self.assertEqual(mage.count('class="shop-table"'), 2)
+        self.assertEqual(mage.count('class="cooking-table"'), 1)
+        self.assertEqual(mage.count('class="fishing-table"'), 1)
+        self.assertNotIn('id="skill" tabindex', mage)
+        self.assertNotIn('id="nodes" tabindex', mining)
+        self.assertIn('class="gathering-table"', mining)
+        self.assertIn('class="preview info named-info"', mage)
+        self.assertIn('class="skill-boundaries"', mage)
+        self.assertIn('Beyond 300: Grey 305', mage)
+        self.assertNotIn("pointermove", mage)

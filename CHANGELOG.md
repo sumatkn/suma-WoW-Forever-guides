@@ -152,3 +152,6 @@
 - Proposed guide format, visual tokens, research/release workflow and static architecture.
 - Added content template and standalone HTML layout template.
 - No gameplay data newly verified; historical prototype not imported; no production release.
+
+## Unreleased — approved condensed presentation
+- Consolidated budgets and shopping tables, Cooking/Fishing/Mining progression, integrated skill scales and click-only reference panels, removed repeated sections. Shared responsive layout retains faction/class/race/content tokens and semantic colors.

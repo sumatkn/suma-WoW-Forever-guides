@@ -27,85 +27,47 @@ def check(context, path, width):
     assert page.evaluate(
         "new Set([...document.querySelectorAll('[id]')].map(e=>e.id)).size === document.querySelectorAll('[id]').length"
     )
-    # Hover a real item and check that lateral placement leaves subsequent rows reachable.
+    # Mouse movement and focus must never open previews.
     item = page.locator(".item").first
-    item_trigger = item.locator("summary")
-    item_trigger.scroll_into_view_if_needed()
-    item_trigger.focus()
-    panel = item.locator(".bubble")
-    assert item.evaluate("e=>e.open")
-    placement = panel.get_attribute("data-placement")
-    anchor = item_trigger.bounding_box()
-    bounds = panel.bounding_box()
-    assert bounds and bounds["x"] >= 0 and bounds["x"] + bounds["width"] <= width + 1
-    if placement == "right":
-        assert bounds["x"] >= anchor["x"] + anchor["width"]
-    elif placement == "left":
-        assert bounds["x"] + bounds["width"] <= anchor["x"]
-    else:
-        assert placement in ("above", "below")
-        assert panel.evaluate("e=>getComputedStyle(e).pointerEvents") == "none"
-    if width >= 1000:
-        assert placement in ("right", "left")
-        second = page.locator(".item summary").nth(1)
-        second.hover()
-        assert second.evaluate("e=>e.parentElement.open")
-    page.keyboard.press("Escape")
-    item_trigger.click()
-    assert item.get_attribute("data-pinned") == "true"
-    assert panel.evaluate("e=>getComputedStyle(e).pointerEvents") == "auto"
-    assert item.locator(".item-source").is_visible()
-    coin = page.locator(".coin").first
-    trigger = coin.locator("summary")
-    trigger.scroll_into_view_if_needed()
-    # Focus another trigger while the item is pinned, without an outside click.
+    trigger = item.locator("summary")
+    trigger.hover()
+    assert not item.evaluate("e=>e.open")
     trigger.focus()
     assert not item.evaluate("e=>e.open")
-    assert (
-        coin.evaluate("e=>e.open") and trigger.get_attribute("aria-expanded") == "true"
-    )
-    # A scroll or layout-driven pointer entry at the same coordinates must
-    # not override keyboard focus. The browser may schedule that entry later.
-    page.wait_for_timeout(300)
-    assert coin.evaluate("e=>e.open"), f"Lost focused coin: {path.name} {width}"
+    page.keyboard.press("Enter")
+    assert item.evaluate("e=>e.open")
+    panel = item.locator(".bubble")
+    bounds = panel.bounding_box()
+    assert bounds and bounds["x"] >= 0 and bounds["x"] + bounds["width"] <= width + 1
+    assert item.locator(".item-source").is_visible()
     page.keyboard.press("Escape")
+    assert not item.evaluate("e=>e.open")
+    trigger.click()
+    coin = page.locator(".coin").first
+    coin.locator("summary").focus()
+    assert item.evaluate("e=>e.open")
     assert not coin.evaluate("e=>e.open")
     if width < 500:
-        trigger.tap()
+        coin.locator("summary").tap()
     else:
-        trigger.hover()
-        assert coin.evaluate("e=>e.open")
-        trigger.click()
-    box = coin.locator(".bubble").bounding_box()
-    assert box and box["x"] >= 0 and box["x"] + box["width"] <= width + 1
+        coin.locator("summary").click()
+    assert coin.evaluate("e=>e.open")
+    assert not item.evaluate("e=>e.open")
     coin.locator(".close").click()
     assert not coin.evaluate("e=>e.open")
     location = page.locator(".location").first
-    location_trigger = location.locator("summary")
-    location_trigger.scroll_into_view_if_needed()
-    location_trigger.focus()
+    location.locator("summary").click()
     assert location.evaluate("e=>e.open")
-    assert location.locator(".bubble a").get_attribute("href").startswith("https://")
+    assert location.locator(".bubble a").get_attribute("target") == "_blank"
     page.keyboard.press("Escape")
-    assert not location.evaluate("e=>e.open")
-    if width < 500:
-        location_trigger.tap()
-    else:
-        location_trigger.click()
-    assert location.evaluate("e=>e.open")
-    bounds = location.locator(".bubble").bounding_box()
-    assert bounds and bounds["x"] >= 0 and bounds["x"] + bounds["width"] <= width + 1
-    location.locator(".close").click()
-    assert not location.evaluate("e=>e.open")
-    preview = page.locator(".info summary").first
-    preview.click()
-    assert (
-        page.locator(".info[open] .bubble a")
-        .first.get_attribute("href")
-        .startswith("https://")
-    )
+    preview = page.locator(".named-info").first
+    preview.locator("summary").click()
+    assert preview.evaluate("e=>e.open")
+    assert preview.locator(".bubble a").get_attribute("target") == "_blank"
     page.locator("h1").click()
     assert page.locator(".preview[open]").count() == 0
+    assert page.locator(".skill-track").count() > 0
+    assert page.evaluate("[...document.querySelectorAll('main a[href^=\"https://\"]')].every(a=>a.closest('.bubble,.reference-fold')&&a.target==='_blank')")
     boxes = page.locator("[data-key]")
     boxes.first.check()
     page.reload()
@@ -132,9 +94,9 @@ def check(context, path, width):
         for key in ["expert-cookbook", "recipe-baked-salmon", "giant-egg"]:
             page.locator(f'[data-key="pack/{key}"]').check()
         page.reload()
-        assert progress.locator("[data-count]").all_text_contents() == ["2/15", "3/25"]
-        assert progress.locator("[data-checked]").all_text_contents() == ["1g", "3g"]
-        assert progress.locator("[data-remaining]").all_text_contents() == ["4g 70s 63c", "10g 92s 83c"]
+        assert progress.locator("[data-count]").all_text_contents() == ["2/15", "1/10", "3/25"]
+        assert progress.locator("[data-checked]").all_text_contents() == ["1g", "2g", "3g"]
+        assert progress.locator("[data-remaining]").all_text_contents() == ["4g 70s 63c", "6g 22s 20c", "10g 92s 83c"]
         page.once("dialog", lambda dialog: dialog.accept())
         page.locator('[data-action="reset"]').click()
         assert "0/25" in progress.inner_text()

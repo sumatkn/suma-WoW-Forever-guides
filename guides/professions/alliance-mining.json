@@ -7,7 +7,7 @@
     1,
     300
   ],
-  "revision": "First structured edition. Routes, shopping lists and rank gates rebuilt from Forever sources.",
+  "revision": "Condensed layout: integrate node difficulty into gathering circuits; evidence audit pending.",
   "id": "alliance-mining",
   "request": "Make the most efficient Mining leveling guide for the Alliance.",
   "title": "Alliance Mining",
@@ -33,8 +33,7 @@
   "assumptions": "No mount, ore stockpile or outside help assumed. Move on only when you can handle the mobs along the next circuit.",
   "quick": [
     "Buy one [[mining-pick]], carry it, then enable Find Minerals. Each vein can award at most one Mining point, even when it takes several taps to empty.",
-    "Gather as you level your character. Smelt ore already in your bags on a town visit. Buying an entire smelting list is optional.",
-    "Train at the next base-skill gate: 50, 125, then 200. [[gelman-stonehand]] and [[brock-stoneseeker]] teach all four ranks."
+    "Gather as you level your character. Smelt ore already in your bags on a town visit. Buying an entire smelting list is optional."
   ],
   "sources": [
     "mining",
@@ -108,6 +107,9 @@
             "mining-pick",
             "apprentice-mining",
             "journeyman-mining"
+          ],
+          "alternatives": [
+            "silver-vein"
           ]
         },
         {
@@ -120,6 +122,9 @@
             "apprentice-mining",
             "journeyman-mining",
             "expert-mining"
+          ],
+          "alternatives": [
+            "gold-vein"
           ]
         },
         {
@@ -133,6 +138,9 @@
             "journeyman-mining",
             "expert-mining",
             "artisan-mining"
+          ],
+          "alternatives": [
+            "truesilver-deposit"
           ]
         },
         {
@@ -159,6 +167,9 @@
             "journeyman-mining",
             "expert-mining",
             "artisan-mining"
+          ],
+          "alternatives": [
+            "small-thorium-vein"
           ]
         }
       ]
@@ -175,23 +186,6 @@
         "artisan-mining"
       ],
       "intro": "Use Gelman in Stormwind (59.0, 37.6), Brock in Thelsamar (37.2, 46.8), or Geofram in Ironforge (50.4, 26.0). Ask at the listed base skill; if the trainer shows a character-level restriction, follow that requirement before returning to the circuit."
-    },
-    {
-      "type": "thresholds",
-      "id": "nodes",
-      "title": "Vein difficulty",
-      "source": "mining",
-      "items": [
-        "copper-vein",
-        "tin-vein",
-        "silver-vein",
-        "iron-deposit",
-        "gold-vein",
-        "mithril-deposit",
-        "truesilver-deposit",
-        "small-thorium-vein",
-        "rich-thorium-vein"
-      ]
     },
     {
       "type": "table",
@@ -248,14 +242,12 @@
     "shopping",
     "route",
     "ranks",
-    "thresholds",
     "table"
   ],
   "required_sections": [
     "kit",
     "circuits",
     "ranks",
-    "nodes",
     "forge"
   ],
   "location_refs": {

@@ -58,3 +58,6 @@ Price headings include the relevant seller reputation faction. Standing groups w
 
 ## Direct-record audit and recipe projection
 Separate recipe scroll fields (including its sell value) from a visually divided crafted item panel referencing the canonical output record and its own Wowhead link, sell value, and recorded stack size. Do not duplicate output text in recipe data. `tooltip.audit` records the exact source and reviewed field names, not blanket verification of all item fields. Database text is not a direct game-client comparison: where extraction loses coin-icon denominations or rarity colors, retain the draft gate until independently checked. See research/2026-12-01-item-audit.json.
+
+## Superseding interaction approval (2026-12-01)
+All tooltip types are click/tap/Enter/Space only. No pointer-hover/focus activation or delayed dismissal. One open at a time, toggle, outside click and Escape dismiss. Non-item name and information glyph constitute one native summary; external reference inside the panel opens a new tab (noopener noreferrer). Lateral positioning remains preferred; narrow vertical fallback remains accessible. This supersedes all earlier hover-preview instructions.

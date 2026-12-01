@@ -257,6 +257,9 @@ def validate(g, db):
                             row["start"] >= low and (grey is None or current <= grey),
                             f"Unusable route: {key}",
                         )
+                for alternative in row.get("alternatives", []):
+                    entity(alternative)
+                    require(alternative in db["nodes"], "Invalid route alternative")
                 if "estimate" in row:
                     require(positive(row["estimate"]), "Invalid craft estimate")
                     check_source(db, section["estimateSource"])
@@ -485,10 +488,9 @@ class Renderer:
         body = ""
         if offer.get("coordinates") is not None:
             x, y = offer["coordinates"]
-            label += f" ({x:g}, {y:g})"
             body += f'<p><b>Coordinates:</b> ({x:g}, {y:g})</p>'
         if offer.get("pack", 1) != 1:
-            label += f' · Pack of {offer["pack"]}'
+            body += f'<p>Pack of {offer["pack"]}</p>'
         source = self.db["sources"][offer["faction_source"]]["url"]
         return self.location_preview(offer["vendor"], area, body, source, label if named else None)
 
@@ -510,7 +512,6 @@ class Renderer:
         if rec["kind"] == "item":
             return self.item(rec) + location
         name = escape(rec["name"])
-        link = f'<a href="{url(rec["url"])}">{name}</a>' if rec["url"] else name
         source = rec["url"] or self.db["sources"][rec["source"]]["url"]
         body = f'<p>{escape(rec["description"])}</p><a href="{url(source)}">Open reference ↗</a>'
         facts = "".join(
@@ -524,8 +525,9 @@ class Renderer:
         )
         if facts:
             body = "<ul>" + facts + "</ul>" + body
-        return link + self.preview(
-            "ⓘ", "Preview " + rec["name"], rec["name"], body, "info"
+        return self.preview(
+            name + ' <span class="named-info-icon" aria-hidden="true">ⓘ</span>',
+            "Preview " + rec["name"], rec["name"], body, "info named-info"
         ) + location
 
     def prose(self, value):
@@ -611,30 +613,33 @@ class Renderer:
             else:
                 details.extend(line for line in rec.get("tooltip", {}).get("lines", [])
                                if re.match(r"Requires (?:Cooking|Fishing|Mining) \\(\\d+\\)$", line))
-            binding = "".join(f'<div class="sub">{escape(value)}</div>' for value in dict.fromkeys(details))
-            label = self.entity(key, acquisition=not bool(offer)) + binding
+            skill = " · ".join(dict.fromkeys(details + ([row["use"]] if row.get("use") else [])))
+            if not skill and rec.get("rank"):
+                skill = "Start"
+            label = (f'<span class="qty">{qty} × </span>' if qty != 1 else "") + self.entity(key, acquisition=False)
             if row.get("class_relevant"):
                 label = (f'<div class="class-relevant">{label}<small>{escape(row["class_relevant"])} appropriate</small></div>')
             purpose = row.get("purpose", "") if groups else ""
             by_scope[group].setdefault(purpose, []).append(
-                [check, label, str(qty), location, escape(row.get("use", group)), cost]
+                [check, label, escape(skill or "—"), location, cost]
             )
         required = sum(budget["Required"].values())
         optional = sum(budget["Optional"].values())
         full = required + optional
         overview = []
-        for scope, heading, total in [("Required", "Required subtotal", required),
-                                      ("Optional", "Optional subtotal", optional)]:
-            overview.extend([escape(label), money_markup(value)] for label, value in budget[scope].items())
-            overview.append([f"<strong>{heading}</strong>", money_markup(total)])
-        overview.append(["<strong>Full vendor cost</strong>", money_markup(full)])
-        parts = ['<h3>Budget at base prices</h3>', table(["Purchase category", "Base cost"], overview)]
-        headers = ["Have", "Supply", "Qty", "Where to get it", "Use", "Price"]
-        for scope, title in [("Required", "Required for efficient progression"),
-                             ("Optional", "Optional & class-specific")]:
+        for scope, label, total in [("required", "Required", required), ("optional", "Optional", optional), ("all", "All supplies", full)]:
+            count = sum(len(rows) for rows in by_scope[scope.title()].values()) if scope != "all" else len(s["rows"])
+            overview.append(f'<tr data-budget-scope="{scope}"><td>{label}</td><td><span data-count>0/{count}</span></td>'
+                            f'<td><span data-remaining>{money_markup(total)}</span></td>'
+                            f'<td>{money_markup(total)}<span data-checked hidden></span></td></tr>')
+        parts = ['<h3>Budget at base prices</h3><div class="check-progress budget-summary">',
+                 self.compact_table(["Scope", "Have", "Remaining", "Base total"], "".join(overview), [35,16,24,25], "budget-table"),
+                 '</div><p class="fine">Vendor-only totals at base prices; gathered supplies count toward progress, not cost.</p>']
+        for scope in ("Required", "Optional"):
             if not by_scope[scope]:
                 continue
-            parts.append(f'<div class="shopping-scope" data-shopping-scope="{scope.lower()}"><h3>{escape(title)}</h3>')
+            parts.append(f'<div class="shopping-scope" data-shopping-scope="{scope.lower()}"><h3>{scope}</h3>')
+            body = []
             for purpose in order:
                 rows = by_scope[scope].get(purpose)
                 if not rows:
@@ -642,21 +647,100 @@ class Renderer:
                 spec = group_specs.get(purpose)
                 if spec:
                     heading = spec["title"] + (" — " + spec["subtitle"] if spec["subtitle"] else "")
-                    parts.append("<h4>" + escape(heading) + "</h4>")
-                    if spec["intro"]:
-                        parts.append("<p>" + self.prose(spec["intro"]) + "</p>")
-                parts.extend(['<div data-component="shopping">', table(headers, rows), "</div>"])
+                    body.append(f'<tr class="group-row"><th colspan="5" scope="rowgroup">{escape(heading)}</th></tr>')
+                body.extend(self.compact_row(row, ["have","supply","skill","seller","price"], ["Have","Supply","Skill / use","Source","Price"], "shop-row") for row in rows)
+            parts.append(self.compact_table(["Have","Supply","Skill / use","Seller · location","Price"], "".join(body), [5,36,18,34,7], "shop-table"))
             parts.append("</div>")
-        progress = [[label, '<span data-count></span>', '<span data-checked></span>',
-                     '<span data-remaining></span>', money_markup(total)]
-                    for label, total in [("Required route", required), ("Full checklist", full)]]
-        controls = ('<div class="tools only-js"><button data-action="copy">Copy remaining</button>'
-                    '<button data-action="reset">Reset checklist</button><output aria-live="polite"></output></div>')
-        parts.extend(['<div class="check-progress" hidden><h3>Checklist progress</h3>',
-                      '<p>Checked value uses base prices for items you have and training you know. Gathered supplies count toward completion; unpriced supplies are excluded from vendor totals.</p>',
-                      table(["Scope", "Have", "Checked value", "Remaining value", "Full value"], progress),
-                      '</div>', controls])
+        parts.append('<div class="tools only-js"><button data-action="copy">Copy remaining</button>'
+                     '<button data-action="reset">Reset checklist</button><output aria-live="polite"></output></div>')
         return "".join(parts)
+
+    def compact_table(self, headers, body, widths, style, chart_header=None):
+        columns = "".join(f'<col style="width:{w}%">' for w in widths)
+        head = "".join(f'<th scope="col">{escape(h)}{self.skill_axis() if i == chart_header else ""}</th>' for i,h in enumerate(headers))
+        return f'<div class="scroll compact-scroll"><table class="{style}"><colgroup>{columns}</colgroup><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+
+    def compact_row(self, cells, classes, labels, style=""):
+        return f'<tr class="{style}">' + "".join(f'<td class="{cls}" data-label="{escape(label)}">{cell}</td>' for cell,cls,label in zip(cells,classes,labels)) + "</tr>"
+
+    def skill_percent(self, n):
+        low, high = self.g["range"]
+        return 100 * (n-low)/(high-low)
+
+    def skill_axis(self):
+        low, high = self.g["range"]
+        ticks = [low] + [round(low+(high-low)*i/4) for i in range(1,4)] + [high]
+        return '<div class="skill-axis" aria-hidden="true">' + "".join(f'<span style="left:{self.skill_percent(n):.6f}%">{n}</span>' for n in ticks) + "</div>"
+
+    def skill_grid(self):
+        return "".join(f'<i class="skill-gridline" style="left:{p}%"></i>' for p in (25,50,75))
+
+    def skill_plot(self, values):
+        colors = ("#E99A4C","#E2C75B","#68B77D","#7E8998")
+        names = ("Orange","Yellow","Green","Grey")
+        low, high = self.g["range"]
+        segments, labels, outside, description = [], [], [], []
+        for i,(v,name,color) in enumerate(zip(values,names,colors)):
+            if v is None:
+                description.append(name + " unlisted")
+                outside.append(name + " unlisted")
+                continue
+            description.append(f"{name} begins at {v}")
+            if v > high:
+                outside.append(f"Beyond {high}: {name} {v}")
+                continue
+            next_value = values[i+1] if i<3 else high
+            end = min(high,next_value) if next_value is not None else v
+            pos = max(0,self.skill_percent(v))
+            width = max(0,self.skill_percent(end)-pos)
+            if width:
+                segments.append(f'<i class="skill-segment" style="left:{pos:.6f}%;width:{width:.6f}%;background:{color}"></i>')
+            if v >= low:
+                edge = " first" if v==low else " last" if v==high else ""
+                labels.append(f'<span class="boundary lane-{i%2}{edge}" style="left:{pos:.6f}%;color:{color}">{v}</span>')
+        foot = '<div class="beyond-cap">' + escape("; ".join(outside)) + '</div>' if outside else ""
+        return (f'<div class="mobile-axis">{self.skill_axis()}</div><div class="skill-plot" role="img" aria-label="{escape(", ".join(description))}">'
+                f'<div class="skill-track">{self.skill_grid()}{"".join(segments)}</div><div class="skill-boundaries">{"".join(labels)}</div>{foot}</div>')
+
+    def skill_legend(self):
+        return ('<p class="fine">' + "".join(f'<span class="skill-key"><i style="background:{c}"></i>{label}</span>' for c,label in zip(("#E99A4C","#E2C75B","#68B77D","#7E8998"),("Orange","Yellow","Green","Grey")))
+                + ' <span class="key-explain">Numbers mark the start of each difficulty; unfilled = not yet learnable or unlisted.</span></p>')
+
+    def range_plot(self, start, end):
+        return (f'<div class="mobile-axis">{self.skill_axis()}</div><div class="fishing-range-label">{start}–{end}</div>'
+                f'<div class="skill-track fishing-track" role="img" aria-label="Skill stage {start}–{end}">{self.skill_grid()}'
+                f'<i class="skill-segment fishing-segment" style="left:{self.skill_percent(start):.6f}%;width:{self.skill_percent(end)-self.skill_percent(start):.6f}%"></i></div>')
+
+    def compact_route(self, s):
+        rows = []
+        if s["skill"] == "Cooking" and all("estimate" in row for row in s["rows"]):
+            for row in s["rows"]:
+                recipe = self.db["recipes"][row["entity"]]
+                rec = self.db["entities"][recipe["output"]]
+                bonus = rec.get("food_bonus")
+                food = self.entity(recipe["output"], acquisition=False)
+                if bonus:
+                    food += '<div class="buff">' + self.prose("+" + str(bonus["value"]) + " " + bonus["stat"]) + '</div>'
+                materials = "".join(f'<div class="material-line">~{qty*row["estimate"]} × {self.entity(key, acquisition=False)}</div>' for key,qty in recipe["ingredients"].items())
+                area = self.prose(row.get("compact_area",row["action"]))
+                rows.append(self.compact_row([f'{row["start"]}–{row["end"]}',food,materials,self.skill_plot(recipe["thresholds"]),area],
+                           ["range","food","materials","difficulty","area"],["Cooking","Food","Materials","Thresholds","Fishing area"]))
+            return self.compact_table(["Cooking","Food / buff","Estimated materials","Recipe difficulty","Fishing area"],"".join(rows),[9,23,23,30,15],"cooking-table",3)+self.skill_legend()
+        if s["skill"] == "Fishing":
+            for row in s["rows"]:
+                retain = "<br>".join(self.prose(v) for v in row.get("retain",[]))
+                rows.append(self.compact_row([self.range_plot(row["start"],row["end"]),self.prose(row.get("label","")),retain or "—",self.prose(row.get("compact_action",row["action"]))],
+                            ["range","area","retain","action"],["Fishing skill","Location","Retain","Requirements / action"]))
+            return self.compact_table(["Fishing skill","Location","Retain","Requirements / action"],"".join(rows),[24,23,23,30],"fishing-table",0)
+        # Gathering routes use the same proportional difficulty chart, with
+        # alternative nodes explicitly attached to the relevant stage.
+        for row in s["rows"]:
+            targets = [row["entity"], *row.get("alternatives",[])] if "entity" in row else []
+            target = "<br>".join(self.entity(k) for k in targets) or self.prose(row["label"])
+            plots = "".join(self.skill_plot(self.db["nodes"][k]["thresholds"]) for k in targets if k in self.db["nodes"])
+            rows.append(self.compact_row([f'{row["start"]}–{row["end"]}',target,plots or self.range_plot(row["start"],row["end"]),self.prose(row["action"])],
+                        ["range","target","difficulty","action"],[s["skill"],"Target","Difficulty","Field instructions"]))
+        return self.compact_table([s["skill"],"Target","Difficulty","Field instructions"],"".join(rows),[9,23,30,38],"gathering-table",2)+self.skill_legend()
 
     def component(self, s):
         kind = s["type"]
@@ -689,29 +773,13 @@ class Renderer:
         if kind == "shopping":
             return self.shopping(s)
         if kind == "table":
+            if s["id"] == "ranks" and len(s["headers"]) == 3:
+                return self.compact_table(s["headers"], "".join(self.compact_row([self.prose(v) for v in row], ["when","where","action"],s["headers"]) for row in s["rows"]), [22,38,40], "ranks-table")
             return table(
                 s["headers"], [[self.prose(cell) for cell in row] for row in s["rows"]]
             )
         if kind == "route":
-            rows = []
-            for row in s["rows"]:
-                target = (
-                    self.entity(row["entity"])
-                    if "entity" in row
-                    else self.prose(row["label"])
-                )
-                if "estimate" in row:
-                    recipe = self.db["recipes"][row["entity"]]
-                    target = self.entity(recipe["output"])
-                    materials = ", ".join(
-                        f"{qty * row['estimate']} × {self.entity(key)}"
-                        for key, qty in recipe["ingredients"].items()
-                    )
-                    target += f'<div class="sub">Plan ~{materials}</div>'
-                rows.append(
-                    [f"{row['start']}–{row['end']}", target, self.prose(row["action"])]
-                )
-            return table([s["skill"], "Target", "Field instructions"], rows)
+            return self.compact_route(s)
         if kind == "ranks":
             rows = []
             for key in s["items"]:
@@ -849,13 +917,15 @@ class Renderer:
         start = f'<section class="start"><h2>Before you start</h2><p>{escape(g["assumptions"])}</p><ul>{quick}</ul></section>'
         if "chapters" in g:
             start = '<aside class="planning"><b>Planning rule</b> · ' + escape(g["objective"]) + '</aside>'
-        return (
+        css += (ROOT / "src/themes/compact.css").read_text()
+        result = (
             f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
             f"<title>{escape(g['title'])} | Suma’s WoW: Forever Guides</title><style>{css}</style>"
-            f'<body data-guide="{g["id"]}"><header id="guide-top" tabindex="-1"><div class="mast">Suma’s WoW: Forever Guides</div><div class="hero">'
-            f'<div class="eyebrow">{scope} · Skill {g["range"][0]}–{g["range"][1]}</div><h1>{title}</h1>'
+            f'<body data-guide="{g["id"]}"><header id="guide-top" tabindex="-1"><div class="hero">'
+            f'<div class="eyebrow">Suma’s WoW: Forever Guides · {scope} · Skill {g["range"][0]}–{g["range"][1]}</div><h1>{title}</h1>'
             f"<p>{escape(g['subtitle'])}</p><small>{escape(g['status'].title())} · v{g['version']} · Sources checked {g['checked']}</small>"
-            f'</div></header><main>{navigation}{start}{"".join(sections)}'
-            f'<section id="sources" tabindex="-1"><h2>Sources & revision</h2><ul class="refs">{sources}</ul><p>v{g["version"]} · {escape(g["revision"])}</p></section>'
+            f'</div></header><main>{navigation}<p class="review-notice">{escape(g["status"].title())} · Gameplay evidence audit outstanding.</p>{start}{"".join(sections)}'
+            f'<section id="sources" tabindex="-1"><details class="reference-fold"><summary>Sources & revision</summary><ul class="refs">{sources}</ul><p>v{g["version"]} · {escape(g["revision"])}</p></details></section>'
             f"</main><script>{js}</script></body></html>\n"
         )
+        return result.replace('href="https://', 'target="_blank" rel="noopener noreferrer" href="https://')

@@ -1,0 +1,84 @@
+/* Owner-approved condensed specimen, 2026-12-01.
+   Layout shared; decorative palette remains independent. */
+@media screen {
+ body{font-size:15px;line-height:1.45}
+ header,main{width:min(1240px,100%);max-width:1240px;margin:auto;padding-inline:clamp(12px,2.1vw,26px)}
+ header{padding-top:20px;padding-bottom:12px}
+ .hero{max-width:none;padding:20px 26px;border-radius:5px}
+ .hero h1{font-size:34px;line-height:1.18;margin:4px 0 7px;max-width:90%;letter-spacing:0}
+ .hero h1 span{font:19px Georgia,serif;display:block;margin-bottom:4px}
+ .hero p{margin:0;max-width:none}.hero small{margin-top:5px;font-size:13px}
+ .hero .eyebrow{font-size:11px;letter-spacing:.08em}
+ body[data-guide="mage-fishing-cooking"] .hero{border:1px solid #796747;background:linear-gradient(110deg,#182438,#111928);box-shadow:inset 0 0 0 3px #101826}
+ body[data-guide="mage-fishing-cooking"] .hero:before{display:none}
+ body[data-guide="mage-fishing-cooking"] .hero:after{inset:6px 20px 6px 68%;opacity:.36}
+ .guide-navigation nav{padding:.15rem;gap:.3rem}
+ .guide-navigation nav a,.guide-navigation .return-top{font-size:14px;padding:6px 10px}
+ .review-notice{font-size:13px;color:#aebfd1;margin:10px 0 12px}
+ main>section,body:not([data-guide="mage-fishing-cooking"]) main>section{margin:0 0 16px;padding:17px 18px 19px;border-radius:5px;box-shadow:none}
+ main>section h2{font:normal 25px/1.2 Georgia,serif;margin:0 0 9px;padding:0 0 7px}
+ main>section h3, [data-component=grouped-shopping] h3{font:normal 20px/1.25 Georgia,serif;margin:17px 0 6px}
+ .intro,.lead{font-size:15px;margin:7px 0 12px;max-width:100ch}
+ .fine{font-size:13px;color:#aebfd1;margin:5px 0 11px}
+ .compact-scroll,.scroll{border-radius:3px;margin:0 0 7px;overflow:visible}
+ table{width:100%;font-size:15px;line-height:1.42;border-collapse:collapse;min-width:0!important}
+ .compact-scroll table{table-layout:fixed}
+ th{font-size:14px;font-weight:600;letter-spacing:0;text-transform:none;text-align:left}
+ th,td{padding:8px 10px;vertical-align:middle;overflow-wrap:anywhere}
+ td{border-top:1px solid #35465a80}
+ .shop-table .group-row th{font-size:14px;padding:5px 10px;font-weight:600;text-align:left!important}
+ body[data-guide="mage-fishing-cooking"] .shop-table .group-row th{background:#192638;color:#d5b778;border-top:1px solid #42556b}
+ .shop-table .have{padding:5px;text-align:center}.shop-table .price{text-align:center;white-space:nowrap;padding-inline:3px}.shop-table th:last-child{text-align:center}
+ .shop-table input[type=checkbox]{width:18px;height:18px;margin:0;vertical-align:middle}
+ .shop-table .skill{color:#bac8d8;font-size:14px}.shop-table .seller{font-size:15px}
+ .shop-table .seller .location summary{font-size:15px;line-height:1.45;padding:0;text-align:left;min-height:auto}
+ .shop-table .supply{font-size:15px}.shop-table .class-relevant{padding:0 0 0 6px;margin:0;box-shadow:none;border-left:2px solid var(--accent);background:none}
+ .shop-table .class-relevant small,.shop-table .sub{font-size:13px;color:#aebfd1}
+ .shop-table .preview.item summary,.cooking-table .preview.item summary{font-size:inherit;line-height:inherit;padding:0;min-height:0;text-align:left;overflow-wrap:anywhere}
+ .shop-table .coin summary{min-width:20px;margin:0;vertical-align:middle}
+ .budget-summary{margin:0;max-width:760px}.budget-summary table{font-size:15px}.budget-summary th,.budget-summary td{padding:7px 10px}
+ .budget-table th:not(:first-child),.budget-table td:not(:first-child){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+ .budget-table tbody tr:last-child{font-weight:650;background:#ffffff08}.check-progress .scroll{margin:0}
+ .range{font-variant-numeric:tabular-nums;font-weight:650;white-space:nowrap}.buff{font-size:14px;margin-top:3px;font-weight:600}.material-line{font-size:15px}
+ body[data-guide="mage-fishing-cooking"] :is(.range,.fishing-range-label,.ranks-table td:first-child){color:#f1dba2}
+ .tools{margin-top:8px}.tools button{font-size:14px;padding:6px 10px}.reference-fold{font-size:13px;padding:10px}.reference-fold summary{cursor:pointer}.reference-fold .refs{columns:2}
+ .quest-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.food-card{border-radius:3px;padding:12px}.food-card h4{font:19px Georgia,serif;margin:0 0 6px}.food-card p{font-size:14px;margin:6px 0}.quest-objective{font-size:15px}.quest-objective small{font-size:13px}
+ .bubble{background:#080910;font-size:13px;line-height:1.4;overflow-wrap:normal}.bubble strong{font-size:14px}.bubble .item-source,.bubble .output-source{font-size:12px}.bubble .item-effect,.bubble .item-sell{font-size:13px}
+ .preview.info.named-info{display:inline;vertical-align:baseline}.preview.info.named-info>summary{display:inline;color:#8cd9ff;font-size:inherit;font-weight:inherit;line-height:inherit;min-width:0;min-height:0;padding:0;border:0;background:none;white-space:normal;border-radius:0;text-decoration:none;cursor:pointer}.named-info-icon{font-size:12px;vertical-align:baseline;margin-left:2px}.preview.info.named-info>summary:focus-visible{outline:2px solid #8cd9ff;outline-offset:3px}
+}
+.skill-axis{position:relative;height:18px;margin:5px 0 0;font-size:11px;font-weight:400;color:#c4cdd7;line-height:1.2;font-variant-numeric:tabular-nums}
+.skill-axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.skill-axis span:first-child{transform:none}.skill-axis span:last-child{transform:translateX(-100%)}
+.skill-track{position:relative;height:13px;overflow:hidden;border-radius:2px;background:#0a111c;box-shadow:inset 0 0 0 1px #35465a}
+.skill-segment{display:block;position:absolute;top:1px;bottom:1px;box-shadow:inset -1px 0 #0005}
+.skill-gridline{position:absolute;top:0;bottom:0;width:1px;background:#ffffff23;z-index:2}
+.skill-boundaries{position:relative;height:31px;font-variant-numeric:tabular-nums;font-size:12px;font-weight:600;line-height:1}
+.boundary{position:absolute;transform:translateX(-50%);white-space:nowrap;top:4px}
+.boundary.lane-1{top:17px}.boundary.first{transform:none}.boundary.last{transform:translateX(-100%)}
+.boundary:before{content:"";position:absolute;height:4px;top:-4px;left:50%;border-left:1px solid currentColor}.boundary.lane-1:before{height:16px;top:-16px;opacity:.65}.boundary.first:before{left:0}.boundary.last:before{left:100%}
+.beyond-cap{color:#aebfd1;font-size:12px;margin-top:0;line-height:1.25}
+.fishing-range-label{font-weight:650;margin-bottom:6px}.fishing-segment{background:#8cd9ff}
+.skill-key{display:inline-flex;align-items:center;gap:5px;margin-right:12px;white-space:nowrap}.skill-key i{width:10px;height:10px;border-radius:2px}.key-explain{display:inline-block}
+.mobile-axis{display:none}
+@media screen and (max-width:760px){
+ header,main{padding-inline:10px}.hero{padding:13px 15px}.hero h1{font-size:27px;max-width:100%}.hero h1 span{font-size:17px}.hero .eyebrow{font-size:10px}
+ main>section,body:not([data-guide="mage-fishing-cooking"]) main>section{padding:12px;margin-bottom:12px}main>section h2{font-size:23px}.guide-navigation nav a,.guide-navigation .return-top{font-size:13px;padding:5px 7px}
+ .budget-summary th,.budget-summary td{padding:6px 4px;font-size:13px;white-space:normal!important}
+ .compact-scroll table:not(.budget-table) colgroup,.compact-scroll table:not(.budget-table) thead{display:none}
+ .compact-scroll table:not(.budget-table),.compact-scroll table:not(.budget-table) tbody{display:block;width:100%;table-layout:auto}
+ .shop-table .group-row{display:block}.shop-table .group-row th{display:block;width:100%;padding:6px 8px}
+ .shop-table .shop-row{display:grid;grid-template-columns:25px minmax(0,1fr) 43px;grid-template-areas:'check item price' '. skill price' '. seller seller';gap:2px 5px;padding:8px 7px;border-top:1px solid #35465a80}
+ .shop-table td{display:block;border:0;padding:0;font-size:15px}.shop-table .have{grid-area:check;padding:0;align-self:start}.shop-table .supply{grid-area:item;min-width:0}.shop-table .skill{grid-area:skill;font-size:13px}.shop-table .seller{grid-area:seller;font-size:14px}.shop-table .seller .location summary{font-size:14px}.shop-table .price{grid-area:price;white-space:normal;align-self:start;padding:0}
+ .cooking-table tr,.gathering-table tr{display:grid;grid-template-columns:67px minmax(0,1fr);gap:4px 8px;border-top:1px solid #35465a80;padding:9px 8px}
+ .cooking-table td,.gathering-table td,.fishing-table td{border:0;display:block;padding:0;font-size:15px}
+ .cooking-table .range,.gathering-table .range{grid-column:1;grid-row:1}.cooking-table .food,.gathering-table .target{grid-column:2;grid-row:1}
+ .cooking-table .materials,.cooking-table .area,.gathering-table .action{grid-column:2}
+ .cooking-table .materials:before,.cooking-table .area:before,.fishing-table .retain:before{content:attr(data-label) ": ";font-size:13px;color:#aebfd1}.cooking-table .material-line{display:inline}
+ .cooking-table .difficulty,.gathering-table .difficulty{grid-column:1/-1;margin:5px 0 2px}
+ .mobile-axis{display:block}.fishing-table tr{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;padding:10px 9px;border-top:1px solid #35465a80}
+ .fishing-table .range{margin-bottom:3px}.fishing-range-label{font-size:15px}
+ .ranks-table tr{display:block;border-top:1px solid #35465a80;padding:8px}.ranks-table td{display:block;border:0;padding:2px 0;font-size:15px}
+ .quest-grid{grid-template-columns:1fr}.reference-fold .refs{columns:1}
+ .skill-axis{margin-bottom:2px}.skill-key{margin-right:9px}.key-explain{margin-top:4px}
+}
+@media print{.skill-segment,.skill-key i{-webkit-print-color-adjust:exact;print-color-adjust:exact}}

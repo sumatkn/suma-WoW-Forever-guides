@@ -1,10 +1,7 @@
 (() => {
   "use strict";
   document.documentElement.classList.add("enhanced");
-  let active = null,
-    pinned = false,
-    closing = false,
-    timer;
+  let active = null;
   function position() {
     if (!active) return;
     const anchor = active.querySelector("summary").getBoundingClientRect();
@@ -36,86 +33,26 @@
     panel.style.top = clamp(top, margin, innerHeight - height - margin) + "px";
   }
   function dismiss(restore = false) {
-    clearTimeout(timer);
     if (!active) return;
     const summary = active.querySelector("summary");
     active.open = false;
-    delete active.dataset.pinned;
     summary.setAttribute("aria-expanded", "false");
     active = null;
-    pinned = false;
-    if (restore) {
-      closing = true;
-      summary.focus({ preventScroll: true });
-      closing = false;
-    }
+    if (restore) summary.focus({preventScroll:true});
   }
-  function show(details, pin) {
-    clearTimeout(timer);
-    if (closing || (pinned && !pin && active !== details)) return;
-    if (active !== details) dismiss();
-    active = details;
-    pinned ||= pin;
-    details.dataset.pinned = pinned ? "true" : "false";
-    details.open = true;
-    details.querySelector("summary").setAttribute("aria-expanded", "true");
-    position();
-  }
-  function leave(details) {
-    if (active !== details) return;
-    clearTimeout(timer);
-    timer = setTimeout(() => {
-      if (
-        active === details &&
-        !pinned &&
-        !details.matches(":hover") &&
-        !details.contains(document.activeElement)
-      )
-        dismiss();
-    }, 250);
-  }
-  function focusPreview(details) {
-    if (closing) return;
-    if (active && active !== details) dismiss();
-    show(details, false);
-  }
-  // Only physical pointer movement opens a hover preview. A scroll, focus-induced
-  // layout shift or floating panel appearing beneath a stationary pointer must
-  // not steal the keyboard-selected preview.
-  let pointerX = null, pointerY = null;
-  document.addEventListener("pointermove", (e) => {
-    if (e.pointerType === "touch") return;
-    if (e.clientX === pointerX && e.clientY === pointerY) return;
-    pointerX = e.clientX;
-    pointerY = e.clientY;
-    let details = e.target.closest(".preview");
-    if (!details) {
-      const next = e.target.closest("a")?.nextElementSibling;
-      if (next?.matches(".preview.info")) details = next;
-    }
-    if (details) show(details, false);
-    else if (active) leave(active);
-  }, {passive: true});
-  document.querySelectorAll(".preview").forEach((details) => {
+  document.querySelectorAll(".preview").forEach(details => {
     const summary = details.querySelector("summary");
-    summary.setAttribute("aria-expanded", "false");
-    const link = details.previousElementSibling;
-    if (details.classList.contains("info") && link?.tagName === "A") {
-      link.addEventListener("pointerleave", () => leave(details));
-      link.addEventListener("focus", () => focusPreview(details));
-      link.addEventListener("blur", () => leave(details));
-    }
-    details.addEventListener("pointerleave", () => leave(details));
-    summary.addEventListener("focus", () => focusPreview(details));
-    details.addEventListener("focusout", () => leave(details));
-    summary.addEventListener("click", (e) => {
-      e.preventDefault();
-      if (pinned && active === details) dismiss();
-      else show(details, true);
+    summary.setAttribute("aria-expanded","false");
+    summary.addEventListener("click", event => {
+      event.preventDefault();
+      if (active === details) { dismiss(); return; }
+      dismiss();
+      active = details;
+      details.open = true;
+      summary.setAttribute("aria-expanded","true");
+      position();
     });
-    details
-      .querySelector(".close")
-      ?.addEventListener("click", () => dismiss(true));
+    details.querySelector(".close")?.addEventListener("click", () => dismiss(true));
   });
   document.addEventListener("pointerdown", (e) => {
     if (active && !active.contains(e.target)) dismiss();
