@@ -1,5 +1,5 @@
 # Binding Mage design reference and correction handoff
-Owner feedback, 2026-12-01: the delivered Work guide was rejected for formatting, coloring, theme and tooltip content. Prior review pass is superseded. The user is a private individual with a limited Work-credit budget. Do not restart the project, conduct unrelated guide research, create more decorative concepts, or spend a session on broad refactoring. Make narrow corrections and verify them before delivery.
+Owner feedback, 2026-12-01: the delivered Work guide was rejected for formatting, coloring, theme and tooltip content. Prior review pass is superseded. Do not restart the project, conduct unrelated guide research, create more decorative concepts, or spend a session on broad refactoring. Make narrow corrections and verify them before delivery.
 
 ## Authority
 - [Original Mage HTML](../archive/wow-forever-mage-fishing-cooking.html) is the binding visual baseline, not just an archive of gameplay information. Original Git blob 77e5952c8fd5f32eee9c7d99e30b501934b1520b; archived SHA-256 514e3dca40c5a87e182f5ad81b1113f555f9fc624c6b8a069517efed5dd830ee. Open it in a browser and inspect its original markup and stylesheet. Never modify the archive.

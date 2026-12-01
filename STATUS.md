@@ -1,6 +1,6 @@
 # Project status • 1 December 2026
 
-**Owner correction: Mage v0.3 rejected for formatting, colors, theme and tooltip content. Previous pass superseded. Current priority is a targeted Mage design correction, not additional guide production. Read [binding visual reference](docs/MAGE-DESIGN-REFERENCE.md) and open the original archive before proceeding. Owner has limited personal Work credits; avoid redundant research or rebuilding the project.**
+**Owner correction: Mage v0.3 rejected for formatting, colors, theme and tooltip content. Previous pass superseded. Current priority is a targeted Mage design correction, not additional guide production. Read [binding visual reference](docs/MAGE-DESIGN-REFERENCE.md) and open the original archive before proceeding. Avoid redundant research or rebuilding the project.**
 
 Implementation branch: `feat/standalone-guide-production`, based on `docs/project-foundation` at `795755e`. Foundation [PR #1](https://github.com/sumatkn/suma-WoW-Forever-guides/pull/1) was open and unmerged at the implementation handoff. Changes are for review only.
 
