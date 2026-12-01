@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — foundation handoff (2026-12-01)
+- Added root STATUS.md as a living catch-up, implementation status, blocker and next-action reference.
+- Updated AGENTS.md and documentation index with explicit onboarding and status-maintenance procedures.
+- Foundation specification considered ready for implementation by the owner; commit authorized, merge and deployment not authorized. No production implementation or gameplay verification added.
+
 ## Unreleased — simplified price tooltip (2026-12-01)
 - Owner clarified coin tooltip is a minimal reputation-standing/price list, without percentages, selectors, market data or elaborate calculations. Keep pricing research and arithmetic internal; ordinary shopping totals remain separate.
 

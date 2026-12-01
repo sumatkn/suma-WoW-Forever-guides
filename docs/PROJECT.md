@@ -45,6 +45,9 @@ Approval of direction does not authorize merging PR #1. Detailed implementation 
 ## Known data issues / audit backlog
 Prototype data is inherited, not independently verified. Its listed twelve recipe prices total 101740 copper (10g 17s 40c); books add 20000 copper (2g). Neither the individual prices nor availability is confirmed. Reconcile raw/cooked item names, recipe source and faction access, binding vs recipe learnability, actual skill thresholds and estimates, live food buffs, stacking, Fish Bowl mechanics, oven access, and the feasibility of fishing routes. Verify exact game build and live vs planned status. Some historical citations lack portable URLs. Rebuild source records rather than treating chat citations as evidence.
 
+## Development handoff
+[STATUS.md](../STATUS.md) is the living state and restart reference. [AGENTS.md](../AGENTS.md) is the entry point for AI contributors. Keep them current alongside implementation; this charter records durable objectives rather than per-session progress.
+
 ## Milestones
 1. Foundation direction approved; refine actual template/components and seek detailed design review.
 2. Recover original Mage HTML and full Rogue content; archive drafts unchanged.

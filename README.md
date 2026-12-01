@@ -2,7 +2,7 @@
 
 Unofficial, player-focused guides for WoW: Forever, with composable faction, race, class and subject themes, practical reference tables and offline interactive HTML.
 
-**Status:** foundation direction approved by project owner; draft pull request remains unmerged. Not a verified gameplay release.
+**Status:** foundation specification ready for implementation handoff; draft pull request remains unmerged. Not a verified gameplay release. See [STATUS.md](STATUS.md) for the living development state.
 
 Research starts with Wowhead (database entries, editorial guides and relevant comments). Publish reasonably substantiated, Forever-applicable guidance. Use discreet linked evidence-note popovers for narrowly scoped uncertainty on otherwise useful, supported content; keep unsupported claims and unresolved mandatory steps out of published routes.
 
@@ -10,6 +10,8 @@ Research starts with Wowhead (database entries, editorial guides and relevant co
 Example: "Make the most efficient Mining leveling guide for the Alliance." A guide-producing agent should resolve ordinary defaults, research current Forever mechanics, compare practical routes, select relevant components and theme, validate the result, and deliver a standalone HTML guide. See [guide production workflow](docs/PRODUCTION.md) and [agent instructions](AGENTS.md). This is a target capability, not an implemented generator yet.
 
 ## Start here
+- [AI agent entry point](AGENTS.md)
+- [Current project status and handoff](STATUS.md)
 - [Project charter and inventory](docs/PROJECT.md)
 - [Research and verification workflow](docs/RESEARCH.md)
 - [Guide production workflow and acceptance tests](docs/PRODUCTION.md)
