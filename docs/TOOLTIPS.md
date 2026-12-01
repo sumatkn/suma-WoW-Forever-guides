@@ -39,3 +39,7 @@ See templates/tooltip-demo.html for a synthetic offline interaction concept, not
 ## Item references
 
 Use the bracketed item name itself as the hover, focus and tap target. Apply the verified quality to both brackets and title. Source ordered item lines and sell value from that exact Forever item record. Render the panel locally with only one external action, Open in Wowhead. Keep buying prices, route advice, drop estimates and evidence notes outside the item panel.
+
+
+## Binding Mage reference
+For Mage Fishing & Cooking follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). The actual archived original governs visual fidelity; the generic template and rejected implementation are not authority. Owner rejection reopens the review. Targeted corrections and actual rendered comparison, including tooltip-content audit, must precede renewed acceptance.

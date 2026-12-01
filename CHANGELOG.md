@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — owner-rejected Mage presentation correction (2026-12-01)
+- Established archived Mage HTML as binding visual baseline, added exact design contract and synthetic specimen using original stylesheet and hero.
+- Reopened Mage review after owner rejection; prior pass no longer authorizes publication readiness.
+- Limited next task to targeted visual/tooltip corrections and owner review, preserving existing research and implementation to conserve personal Work credits. No production renderer change or new browser/gameplay audit performed in this commit.
 ## Unreleased — Mage v0.3
 
 - Restored the archived Mage’s Grimoire hierarchy, charts, cards and quest checklists alongside the grouped shopping list.

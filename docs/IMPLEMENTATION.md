@@ -34,3 +34,7 @@ The Mage manifest uses ordered shopping groups and budget labels. Each row has o
 ## Mage chapters and item facts
 
 The manifest groups individual components into ordered chapters. Food cards and bars read the same item bonus. Quest checks have a separate saved-state key from purchases. Seller scope and reputation faction are independent. Each vendor offer selects the shared documented discount rule; the compiler applies it to its base pack price.
+
+
+## Binding Mage reference
+For Mage Fishing & Cooking follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). The actual archived original governs visual fidelity; the generic template and rejected implementation are not authority. Owner rejection reopens the review. Targeted corrections and actual rendered comparison, including tooltip-content audit, must precede renewed acceptance.

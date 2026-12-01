@@ -62,3 +62,7 @@ Apply [QUALITY-REVIEW.md](QUALITY-REVIEW.md) after the generated guide is verifi
 
 ## Entity tooltips and evidence notes
 Apply [the tooltip specification](TOOLTIPS.md) throughout guide types. Item, spell, recipe, quest and NPC names link to exact Forever records when established; previews use the corresponding entity and quality colors. Provide keyboard and touch interaction, offline fallback and a clear route to the source. Distinguish evidence notes from game quest icons and do not use color alone.
+
+
+## Binding Mage reference
+For Mage Fishing & Cooking follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). The actual archived original governs visual fidelity; the generic template and rejected implementation are not authority. Owner rejection reopens the review. Targeted corrections and actual rendered comparison, including tooltip-content audit, must precede renewed acceptance.

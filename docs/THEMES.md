@@ -59,3 +59,7 @@ Test neutral, Horde, Alliance, race-specific and mixed-faction designs at mobile
 ## Approved Mage reference
 
 The Mage’s Grimoire in archive/wow-forever-mage-fishing-cooking.html establishes the visual baseline. Use its dark navy panels, antique-gold rules and headings, frost and arcane accents, teal Fishing bonuses and casting seal. Its nine chapters lead with Mage food decisions and end with compact production targets. Keep the faction identity subordinate to that class treatment. Shared item quality and skill-difficulty colors retain their game meanings.
+
+
+## Binding Mage reference
+For Mage Fishing & Cooking follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). The actual archived original governs visual fidelity; the generic template and rejected implementation are not authority. Owner rejection reopens the review. Targeted corrections and actual rendered comparison, including tooltip-content audit, must precede renewed acceptance.

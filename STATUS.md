@@ -1,12 +1,14 @@
 # Project status • 1 December 2026
 
+**Owner correction: Mage v0.3 rejected for formatting, colors, theme and tooltip content. Previous pass superseded. Current priority is a targeted Mage design correction, not additional guide production. Read [binding visual reference](docs/MAGE-DESIGN-REFERENCE.md) and open the original archive before proceeding. Owner has limited personal Work credits; avoid redundant research or rebuilding the project.**
+
 Implementation branch: `feat/standalone-guide-production`, based on `docs/project-foundation` at `795755e`. Foundation [PR #1](https://github.com/sumatkn/suma-WoW-Forever-guides/pull/1) was open and unmerged at the implementation handoff. Changes are for review only.
 
 | Deliverable | State |
 |---|---|
 | Data, compiler, themes and components | Implemented in data/, src/, scripts/ and guides/. See [build and authoring](docs/IMPLEMENTATION.md). |
 | Archived Mage HTML | Unchanged original under archive/, with SHA-256 and provenance. |
-| Horde Mage Fishing & Cooking | [Standalone HTML](dist/mage-fishing-cooking.html). Passed editorial and rendered-artifact review on the exact revision in [review record](reviews/mage-fishing-cooking.json). |
+| Horde Mage Fishing & Cooking | [Standalone HTML](dist/mage-fishing-cooking.html). Earlier recorded pass superseded by owner rejection; [review record](reviews/mage-fishing-cooking.json) reopened. |
 | Alliance Mining | [Standalone draft](dist/alliance-mining.html). The same compiler renders its circuits, training, tools, costs and forge alternative. Low-level character gates at Expert/Artisan remain disputed; [review record](reviews/alliance-mining.json). |
 | Rogue historical text | Prior consolidated response identified, but a partial retrieval returned only a summary. No unchanged source available to archive. Rogue migration remains a later milestone. |
 
@@ -18,10 +20,12 @@ Deterministic rebuild and checked-in artifact comparison; seven contract tests; 
 
 ## Resume here
 
+0. Correct Mage using [MAGE-DESIGN-REFERENCE.md](docs/MAGE-DESIGN-REFERENCE.md), [the original guide](archive/wow-forever-mage-fishing-cooking.html) and [the specimen](templates/mage-design-reference.html). Compare actual rendered design and tooltip content. Deliver only the corrected Mage candidate for review before taking on subsequent work. The steps below remain later priorities.
+
 1. Consult [research audit](research/2026-12-01.md). Resolve the Mining training conflict with unambiguous live Forever trainer requirements at base Mining 125 and 200. Rebuild and repeat the complete review before changing its disposition.
 2. Check out this branch for owner review of the Mage candidate. Preserve the evidence, thematic roles, interaction semantics and exact-artifact review gate on revisions.
 3. Recover the complete historical Rogue source if it becomes available. Separate future decisions include licensing, release and hosting. Merge and deployment require explicit authorization.
 
 ## Mage v0.3 review candidate
 
-Rebuilt the original nine-chapter layout with the archived casting seal, class palette, food cards, chart and Artisan checklists. Corrected item data and seller-specific coin displays. Offline Chromium checks passed on both generated guides. Desktop reference comparison and narrow-screen inspection completed. Owner visual review pending. Confirm the fractional-copper pole price and profession-trainer tiers in game.
+Rebuilt the original nine-chapter layout with the archived casting seal, class palette, food cards, chart and Artisan checklists. Corrected item data and seller-specific coin displays. Offline Chromium checks passed on both generated guides. Desktop reference comparison and narrow-screen inspection completed. Owner visual review rejected this candidate; corrections and renewed review required. Confirm the fractional-copper pole price and profession-trainer tiers in game.

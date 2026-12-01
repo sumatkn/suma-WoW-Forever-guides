@@ -1,5 +1,7 @@
 # Agent instructions — Suma's WoW: Forever Guides
 
+**Current priority: owner rejected Mage presentation. Read [MAGE-DESIGN-REFERENCE.md](docs/MAGE-DESIGN-REFERENCE.md), open the actual archived HTML and inspect the concrete specimen before modifying Mage or shared visuals. Use the original visual baseline, not the generic template or rejected candidate. Limit work to targeted corrections; preserve existing verified work and conserve the owner's Work credits. Do not start unrelated guide development until the corrected Mage preview is accepted.**
+
 ## Start here
 1. Read [STATUS.md](STATUS.md) first to determine the current phase, active branch, completed work, blockers and next tasks. Verify its claims against the actual repository and Git state; it may lag if a prior session was interrupted.
 2. Read [PROJECT.md](docs/PROJECT.md), [PRODUCTION.md](docs/PRODUCTION.md), [RESEARCH.md](docs/RESEARCH.md), [GUIDE-STANDARD.md](docs/GUIDE-STANDARD.md), [THEMES.md](docs/THEMES.md), [TOOLTIPS.md](docs/TOOLTIPS.md), [PRICING.md](docs/PRICING.md) and [ARCHITECTURE.md](docs/ARCHITECTURE.md) and [QUALITY-REVIEW.md](docs/QUALITY-REVIEW.md). Consult [CHANGELOG.md](CHANGELOG.md) for historical decisions and changes.

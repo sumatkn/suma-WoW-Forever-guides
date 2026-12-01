@@ -58,12 +58,12 @@
       "evidence": "Independent purchase arithmetic: 55863c required vendor, 1200c basic trainer, 82220c optional. Calculator 150+5+75+8=238. Ingredient counts are per craft."
     },
     "information": {
-      "result": "pass",
-      "evidence": "Restored the archived chapter sequence with revised shopping. Compared item panels for a scroll, raw fish and fishing pole on phone/desktop; inspected the faction-specific Baked Salmon price coin."
+      "result": "fail",
+      "evidence": "Owner rejected formatting and tooltip content; audit actual content and presentation against binding design."
     },
     "theme": {
-      "result": "pass",
-      "evidence": "Compared the archived and current desktop openings side by side and inspected the 390px candidate. Verified navy panels, gold frame, archived casting seal, header typography and cards."
+      "result": "fail",
+      "evidence": "Owner rejected theme and formatting; new visual comparison and owner review required."
     },
     "function": {
       "result": "pass",
@@ -79,5 +79,11 @@
     "Only substantiated standing prices shown; base-only offers remain usable.",
     "No direct game-client tooltip comparison. Fractional purchase rounding and profession-trainer discounts remain unverified."
   ],
-  "disposition": "pass"
+  "disposition": "blocked draft",
+  "owner_feedback": {
+    "date": "2026-12-01",
+    "result": "rejected",
+    "reason": "Formatting, coloring, theme and tooltip content rejected by owner; previous review pass superseded. Correct against binding original and reverify.",
+    "reference": "docs/MAGE-DESIGN-REFERENCE.md"
+  }
 }
