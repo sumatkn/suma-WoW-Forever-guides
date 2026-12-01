@@ -55,11 +55,12 @@ def check(context, path, width):
     assert item.get_attribute("data-pinned") == "true"
     assert panel.evaluate("e=>getComputedStyle(e).pointerEvents") == "auto"
     assert item.locator(".item-source").is_visible()
-    page.keyboard.press("Escape")
     coin = page.locator(".coin").first
     trigger = coin.locator("summary")
     trigger.scroll_into_view_if_needed()
+    # Focus another trigger while the item is pinned, without an outside click.
     trigger.focus()
+    assert not item.evaluate("e=>e.open")
     assert (
         coin.evaluate("e=>e.open") and trigger.get_attribute("aria-expanded") == "true"
     )

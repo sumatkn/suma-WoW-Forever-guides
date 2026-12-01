@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased — owner approval and preview focus correction (2026-12-01)
+- Owner approved lateral tooltip placement and currency color design. Browser regression on next-trigger focus identified in CI, corrected focus handling and strengthened test; verification pending.
+
 ## Unreleased — owner tooltip/currency corrections (2026-12-01)
 - Prefer right-side preview placement, flip left, retain non-intercepting vertical fallback on narrow viewports and pinned links.
 - Apply consistent denomination colors to static and dynamic money amounts; add contract and browser tests. Tranche-2 CI passed; new verification pending.

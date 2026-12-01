@@ -89,7 +89,12 @@
       if (e.pointerType !== "touch") show(details, false);
     });
     details.addEventListener("pointerleave", () => leave(details));
-    summary.addEventListener("focus", () => show(details, false));
+    summary.addEventListener("focus", () => {
+      // Moving keyboard focus to another trigger must supersede an older pin.
+      if (closing) return;
+      if (active && active !== details) dismiss();
+      show(details, false);
+    });
     details.addEventListener("focusout", () => leave(details));
     summary.addEventListener("click", (e) => {
       e.preventDefault();
@@ -104,8 +109,10 @@
     if (active && !active.contains(e.target)) dismiss();
   });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && active)
+    if (e.key === "Escape" && active) {
+      e.preventDefault();
       dismiss(active.contains(document.activeElement));
+    }
   });
   window.addEventListener("scroll", position, true);
   window.addEventListener("resize", position);
