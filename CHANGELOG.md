@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — component review 7–8 approvals (2026-12-01)
+- Owner approved actionable quest/unlock presentations, scoped persistent objective checklists, and compact offline calculators with canonical inputs, visible formula, validation, immediate result and reset.
+- Updated shared component standards, guide specification and implementation verification requirements. No production renderer changes or gameplay/browser tests.
+
 ## Unreleased — component review 5–6 approvals (2026-12-01)
 - Owner approved distinct vendor-price/evidence/context/reference controls and quantitative comparison chart conventions, including semantic colors, item previews and exact values.
 - Updated shared component standards, tooltip/guide specifications and implementation handoff. No production renderer changes or new gameplay/browser tests.

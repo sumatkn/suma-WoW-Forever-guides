@@ -26,6 +26,8 @@ Browser verification uses the Python Playwright package and its Chromium install
 ## Component review additions pending verification
 Implement and verify the approved informational icon/popup vocabulary and comparison chart contract in COMPONENTS.md sections 5–6. Chart labels that represent items must support the same bracketed hover/click/tap tooltip as table/prose references; preserve semantic colors and proportional scales. Check the actual content of each popup and link target, not only opening and closing. This documentation approval does not establish that the current components conform.
 
+Verify quest objective ordering, prerequisite gates, persistent scoped checklist IDs, reset and progress display against COMPONENTS.md section 7. Calculator verification must exercise valid/invalid input, zero/maximum values, actual stacking and caps, immediate updates, reset and offline/manual fallback according to section 8. Reuse canonical facts and distinguish illustrative fixtures from actual game data. These are approval-driven verification requirements, not a claim that the current implementation has passed them.
+
 ## Boundaries tested
 
 The browser suite exercises local file URLs with the network offline, three viewport widths, local source previews, coins, evidence notes when present, focus/touch/hover, dismissal, check/reload/reset, unavailable clipboard and storage, numeric validation, PDF generation and reading with JavaScript disabled. Unit tests exercise failed route coverage, missing supplies, incompatible themes and offers, invalid thresholds, exact-edition URLs and pack arithmetic. Live Wowhead scripts, game-client automation and hosting are outside the build.

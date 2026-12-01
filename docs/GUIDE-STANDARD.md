@@ -63,6 +63,9 @@ Direct, concise and practical. Start with useful decisions, then evidence. Aesth
 ## Comparison charts and informational controls
 Apply approved COMPONENTS.md sections 5–6. Prefer proportional horizontal comparison bars with exact numeric labels, consistent units, approved stat colors, requirements and item previews. Other chart types are conditional on the data. Use distinct gold vendor coin, amber evidence, blue context and neutral reference controls; keep essential information inline.
 
+## Quests, unlocks and calculators
+Apply approved COMPONENTS.md sections 7–8. Quest requirements and objective sequence must be actionable and visible; use persistent objective checklists for involved chains and compact tables for simple quests. Calculators are conditional, compact, immediate, canonical-data-driven and offline; display formula, units, valid input ranges and relevant stacking restrictions.
+
 ## Final guide quality
 Apply [QUALITY-REVIEW.md](QUALITY-REVIEW.md) after the generated guide is verified. Judge the actual reader experience against the original request, not just conformity to the template. Correct omissions, inconsistency, visual or functional defects, and unnecessary clutter before publication readiness.
 
