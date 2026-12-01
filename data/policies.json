@@ -1,0 +1,21 @@
+{
+  "faction-vendor": {
+    "source": "honored-vendors",
+    "corroboration": "vendor-rep",
+    "standing": "Honored / Revered / Exalted",
+    "basis_points": 1000,
+    "kind": "vendor",
+    "base_standings": "Neutral / Friendly",
+    "evidence_note": "Forever same-faction vendor reports support the Honored 10% rate and no further standing discount; excludes separate Bartering."
+  },
+  "faction-profession-trainer": {
+    "source": "profession-training-rep",
+    "corroboration": "honored-vendors",
+    "kind": "trainer",
+    "base_standings": "Base",
+    "standing": "Honored",
+    "basis_points": 1000,
+    "evidence_note": "ForeverDB reports observed reputation discounts on profession recipe training, and First Pull Academy reports the 10% Honored rate for capital training. Applied provisionally to profession rank fees; exact rank transactions and other standings are not independently confirmed. Mark the projection approximate in the draft.",
+    "approximate": true
+  }
+}

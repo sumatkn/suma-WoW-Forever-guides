@@ -1,0 +1,92 @@
+{
+  "copper-vein": {
+    "skill": "Mining",
+    "thresholds": [
+      1,
+      25,
+      65,
+      100
+    ],
+    "source": "mining"
+  },
+  "tin-vein": {
+    "skill": "Mining",
+    "thresholds": [
+      65,
+      90,
+      130,
+      165
+    ],
+    "source": "mining"
+  },
+  "silver-vein": {
+    "skill": "Mining",
+    "thresholds": [
+      75,
+      100,
+      140,
+      175
+    ],
+    "source": "mining"
+  },
+  "iron-deposit": {
+    "skill": "Mining",
+    "thresholds": [
+      125,
+      150,
+      190,
+      225
+    ],
+    "source": "mining"
+  },
+  "gold-vein": {
+    "skill": "Mining",
+    "thresholds": [
+      155,
+      180,
+      220,
+      255
+    ],
+    "source": "mining"
+  },
+  "mithril-deposit": {
+    "skill": "Mining",
+    "thresholds": [
+      175,
+      200,
+      240,
+      275
+    ],
+    "source": "mining"
+  },
+  "truesilver-deposit": {
+    "skill": "Mining",
+    "thresholds": [
+      230,
+      255,
+      295,
+      null
+    ],
+    "source": "mining"
+  },
+  "small-thorium-vein": {
+    "skill": "Mining",
+    "thresholds": [
+      245,
+      270,
+      null,
+      null
+    ],
+    "source": "mining"
+  },
+  "rich-thorium-vein": {
+    "skill": "Mining",
+    "thresholds": [
+      275,
+      null,
+      null,
+      null
+    ],
+    "source": "mining"
+  }
+}

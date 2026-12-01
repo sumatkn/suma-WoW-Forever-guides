@@ -1,0 +1,72 @@
+{
+  "guide": "alliance-mining",
+  "request": "Make the most efficient Mining leveling guide for the Alliance.",
+  "checked": "2026-12-01",
+  "artifact": "dist/alliance-mining.html",
+  "sha256": "e54360510abb149e614e9e76aec662987a55cc3f3d4be836b8fc06e922759188",
+  "source_revision": "a8f14c1a9988e5d318d855deb6d48944bafd4c5bafeb2ecb23f89b383d785418",
+  "review_method": "Separate editorial pass after browser verification. Followed route in the rendered file. Compared phone/desktop section screenshots and source evidence. No in-game run.",
+  "iterations": [
+    {
+      "candidate": "1bdf929bf29b33e84955b3e5699e271ea7242d4f87453aa856d9f844bb0161fa",
+      "finding": "Preview controls broke sentence flow. Starting circuit required avoidable travel from the named pick seller."
+    },
+    {
+      "candidate": "d2323396833a837b5c0bcb0ec82c71b2166d72656c800e3c282e27f3891a8174",
+      "finding": "Phone view required lateral scrolling to read field instructions and reach prices. Reflowed purchase and narrative rows; retained compact numeric tables."
+    },
+    {
+      "candidate": "final hash above",
+      "finding": "Repeated rendered inspection, interaction checks, arithmetic and the full rubric."
+    },
+    {
+      "candidate": "e54360510abb149e614e9e76aec662987a55cc3f3d4be836b8fc06e922759188",
+      "finding": "Verified shared item and vendor controls in the regenerated offline guide."
+    }
+  ],
+  "criteria": {
+    "scope": {
+      "result": "fail",
+      "evidence": "Alliance field and forge routes cover 1–300. Exact low-character-level rank eligibility remains unresolved."
+    },
+    "evidence": {
+      "result": "fail",
+      "evidence": "Current factual audit incomplete. Direct Forever recipe/food and selected equipment record comparison documented in research/2026-12-01-item-audit.json; remaining item quality, exact currency units, vendor transactions, rank rules and source precision require verification. Prior evidence pass does not apply to current revision."
+    },
+    "playability": {
+      "result": "fail",
+      "evidence": "Circuits and forge gap are actionable. A low-level miner could still find the trainer unavailable at the indicated base skill."
+    },
+    "optimization": {
+      "result": "pass",
+      "evidence": "Primary gathering requires no ore purchases; use banked ore near a forge; later use both thorium sizes in one zone. No timings assumed."
+    },
+    "consistency": {
+      "result": "pass",
+      "evidence": "10c pick; 55510c base training total. Bronze reuses 60 bars of each type and 140–155 is explicitly gathered."
+    },
+    "information": {
+      "result": "pass",
+      "evidence": "Read the quick reference, navigation, shopping and route in final desktop and phone screenshots. Route instructions and purchase controls stay visible in the narrow layout."
+    },
+    "theme": {
+      "result": "pass",
+      "evidence": "Reviewed Alliance frame, forged pick and mountain ornament; no arbitrary race/class restriction."
+    },
+    "function": {
+      "result": "pass",
+      "evidence": "File URL offline tests at 360/390/1280; keyboard and touch, viewport clamping, JS-disabled disclosures, copy fallback, reset, print and unavailable storage. Axe at 390/1150 returned zero WCAG rule violations."
+    },
+    "value": {
+      "result": "fail",
+      "evidence": "Useful with a character leveling alongside Mining. Minimum-level training ambiguity prevents unconditional acceptance."
+    }
+  },
+  "limits": [
+    "Chromium desktop and emulated touch; no physical Safari/VoiceOver run.",
+    "Only substantiated standing prices shown; base-only offers remain usable.",
+    "No direct game-client tooltip comparison. Fractional purchase rounding and profession-trainer discounts remain unverified.",
+    "2026-12-01 audit: plain-text database rendering does not independently establish exact quality colors or coin-icon denominations; actual in-game comparison absent."
+  ],
+  "disposition": "blocked draft"
+}

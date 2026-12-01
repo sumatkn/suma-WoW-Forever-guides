@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-01",
+  "edition": "Forever",
+  "method": "Direct Wowhead Forever item record text, including embedded crafted output panels. Compared displayed fields against existing records. Currency icon denominations and item rarity colors are not reliably available in the text extraction; direct game-client tooltip comparison and seller price audit remain open.",
+  "records": {
+    "recipe-slitherskin-mackerel": {
+      "source": "item-audit-recipe-slitherskin-mackerel",
+      "fields": [
+        "item_level",
+        "profession_requirement",
+        "teaching_use",
+        "output_identity",
+        "reagent_line"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "food-slitherskin-mackerel": {
+      "source": "item-audit-recipe-slitherskin-mackerel",
+      "fields": [
+        "item_level",
+        "character_requirement_as_displayed",
+        "use_effect",
+        "max_stack"
+      ],
+      "method": "Crafted item panel on exact Forever recipe record"
+    },
+    "recipe-longjaw-mud-snapper": {
+      "source": "item-audit-recipe-longjaw-mud-snapper",
+      "fields": [
+        "item_level",
+        "profession_requirement",
+        "teaching_use",
+        "output_identity",
+        "reagent_line"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "food-longjaw-mud-snapper": {
+      "source": "item-audit-recipe-longjaw-mud-snapper",
+      "fields": [
+        "item_level",
+        "character_requirement_as_displayed",
+        "use_effect",
+        "max_stack"
+      ],
+      "method": "Crafted item panel on exact Forever recipe record"
+    },
+    "recipe-bristle-whisker-catfish": {
+      "source": "item-audit-recipe-bristle-whisker-catfish",
+      "fields": [
+        "item_level",
+        "profession_requirement",
+        "teaching_use",
+        "output_identity",
+        "reagent_line"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "food-bristle-whisker-catfish": {
+      "source": "item-audit-recipe-bristle-whisker-catfish",
+      "fields": [
+        "item_level",
+        "character_requirement_as_displayed",
+        "use_effect",
+        "max_stack"
+      ],
+      "method": "Crafted item panel on exact Forever recipe record"
+    },
+    "recipe-mithril-head-trout": {
+      "source": "item-audit-recipe-mithril-head-trout",
+      "fields": [
+        "item_level",
+        "profession_requirement",
+        "teaching_use",
+        "output_identity",
+        "reagent_line"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "food-mithril-head-trout": {
+      "source": "item-audit-recipe-mithril-head-trout",
+      "fields": [
+        "item_level",
+        "character_requirement_as_displayed",
+        "use_effect",
+        "max_stack"
+      ],
+      "method": "Crafted item panel on exact Forever recipe record"
+    },
+    "recipe-spotted-yellowtail": {
+      "source": "item-audit-recipe-spotted-yellowtail",
+      "fields": [
+        "item_level",
+        "profession_requirement",
+        "teaching_use",
+        "output_identity",
+        "reagent_line"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "food-spotted-yellowtail": {
+      "source": "item-audit-recipe-spotted-yellowtail",
+      "fields": [
+        "item_level",
+        "character_requirement_as_displayed",
+        "use_effect",
+        "max_stack"
+      ],
+      "method": "Crafted item panel on exact Forever recipe record"
+    },
+    "recipe-rainbow-fin-albacore": {
+      "source": "item-audit-recipe-rainbow-fin-albacore",
+      "fields": [
+        "item_level",
+        "profession_requirement",
+        "teaching_use",
+        "output_identity",
+        "reagent_line"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "food-rainbow-fin-albacore": {
+      "source": "item-audit-recipe-rainbow-fin-albacore",
+      "fields": [
+        "item_level",
+        "character_requirement_as_displayed",
+        "use_effect",
+        "max_stack"
+      ],
+      "method": "Crafted item panel on exact Forever recipe record"
+    },
+    "recipe-smoked-sagefish": {
+      "source": "item-audit-recipe-smoked-sagefish",
+      "fields": [
+        "item_level",
+        "profession_requirement",
+        "teaching_use",
+        "output_identity",
+        "reagent_line"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "food-smoked-sagefish": {
+      "source": "item-audit-recipe-smoked-sagefish",
+      "fields": [
+        "item_level",
+        "character_requirement_as_displayed",
+        "use_effect",
+        "max_stack"
+      ],
+      "method": "Crafted item panel on exact Forever recipe record"
+    },
+    "recipe-sagefish-delight": {
+      "source": "item-audit-recipe-sagefish-delight",
+      "fields": [
+        "item_level",
+        "profession_requirement",
+        "teaching_use",
+        "output_identity",
+        "reagent_line"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "food-sagefish-delight": {
+      "source": "item-audit-recipe-sagefish-delight",
+      "fields": [
+        "item_level",
+        "character_requirement_as_displayed",
+        "use_effect",
+        "max_stack"
+      ],
+      "method": "Crafted item panel on exact Forever recipe record"
+    },
+    "recipe-filet-of-redgill": {
+      "source": "item-audit-recipe-filet-of-redgill",
+      "fields": [
+        "item_level",
+        "profession_requirement",
+        "teaching_use",
+        "output_identity",
+        "reagent_line"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "food-filet-of-redgill": {
+      "source": "item-audit-recipe-filet-of-redgill",
+      "fields": [
+        "item_level",
+        "character_requirement_as_displayed",
+        "use_effect",
+        "max_stack"
+      ],
+      "method": "Crafted item panel on exact Forever recipe record"
+    },
+    "recipe-nightfin-soup": {
+      "source": "item-audit-recipe-nightfin-soup",
+      "fields": [
+        "item_level",
+        "profession_requirement",
+        "teaching_use",
+        "output_identity",
+        "reagent_line"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "food-nightfin-soup": {
+      "source": "item-audit-food-nightfin-soup",
+      "fields": [
+        "item_level",
+        "character_requirement_as_displayed",
+        "use_effect",
+        "max_stack"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "recipe-baked-salmon": {
+      "source": "item-audit-recipe-baked-salmon",
+      "fields": [
+        "item_level",
+        "profession_requirement",
+        "teaching_use",
+        "output_identity",
+        "reagent_line"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "food-baked-salmon": {
+      "source": "item-audit-recipe-baked-salmon",
+      "fields": [
+        "item_level",
+        "character_requirement_as_displayed",
+        "use_effect",
+        "max_stack"
+      ],
+      "method": "Crafted item panel on exact Forever recipe record"
+    },
+    "recipe-lobster-stew": {
+      "source": "item-audit-recipe-lobster-stew",
+      "fields": [
+        "item_level",
+        "profession_requirement",
+        "teaching_use",
+        "output_identity",
+        "reagent_line"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "food-lobster-stew": {
+      "source": "item-audit-recipe-lobster-stew",
+      "fields": [
+        "item_level",
+        "character_requirement_as_displayed",
+        "use_effect",
+        "max_stack"
+      ],
+      "method": "Crafted item panel on exact Forever recipe record"
+    },
+    "recipe-bat-hachee": {
+      "source": "item-audit-recipe-bat-hachee",
+      "fields": [
+        "item_level",
+        "profession_requirement",
+        "teaching_use",
+        "output_identity",
+        "reagent_line",
+        "binding"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "food-bat-hachee": {
+      "source": "item-audit-recipe-bat-hachee",
+      "fields": [
+        "item_level",
+        "character_requirement_as_displayed",
+        "use_effect",
+        "max_stack"
+      ],
+      "method": "Crafted item panel on exact Forever recipe record"
+    },
+    "fishing-pole": {
+      "source": "item-audit-fishing-pole",
+      "fields": [
+        "item_level",
+        "displayed_requirement_and_effect_lines",
+        "weapon_damage_speed_and_durability_as_displayed"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "strong-fishing-pole": {
+      "source": "item-audit-strong-fishing-pole",
+      "fields": [
+        "item_level",
+        "displayed_requirement_and_effect_lines",
+        "weapon_damage_speed_and_durability_as_displayed"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "shiny-bauble": {
+      "source": "item-audit-shiny-bauble",
+      "fields": [
+        "item_level",
+        "displayed_requirement_and_effect_lines",
+        "max_stack"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "bright-baubles": {
+      "source": "item-audit-bright-baubles",
+      "fields": [
+        "item_level",
+        "displayed_requirement_and_effect_lines",
+        "max_stack"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "expert-cookbook": {
+      "source": "item-audit-expert-cookbook",
+      "fields": [
+        "item_level",
+        "displayed_requirement_and_effect_lines"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "expert-fishing-the-bass-and-you": {
+      "source": "item-audit-expert-fishing-the-bass-and-you",
+      "fields": [
+        "item_level",
+        "displayed_requirement_and_effect_lines"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "mining-pick": {
+      "source": "item-audit-mining-pick",
+      "fields": [
+        "item_level",
+        "displayed_requirement_and_effect_lines",
+        "weapon_damage_speed_and_durability_as_displayed"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "raw-brilliant-smallfish": {
+      "source": "item-audit-raw-brilliant-smallfish",
+      "fields": [
+        "item_level",
+        "displayed_requirement_and_effect_lines",
+        "max_stack"
+      ],
+      "method": "Direct Forever item record"
+    },
+    "empty-vial": {
+      "source": "item-audit-empty-vial",
+      "fields": [
+        "item_level",
+        "displayed_requirement_and_effect_lines",
+        "max_stack"
+      ],
+      "method": "Direct Forever item record"
+    }
+  },
+  "unresolved": [
+    "Verify exact quality from structured data or game client; no inferred color upgrades.",
+    "Independently verify item sell currency denominations where web text strips coin icons.",
+    "Verify remaining material/raw fish/ore item records and source precision.",
+    "Verify actual vendor offers, packs, reputation faction and transaction rounding, including profession-rank fees.",
+    "No confirmed exact in-client tooltip rendering comparison."
+  ]
+}

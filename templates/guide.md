@@ -13,14 +13,21 @@ Version: [version] | Data checked: [date or unknown] | Build: [or unknown]
 [Top targets, requirements, route preference, concise rationale.]
 
 ## Shopping and preparation
-| Required? | Recipe/item | Quantity | Skill/level | Vendor coin tooltip | Binding | NPC/zone/coordinates or other source |
-|---|---|---|---|---|---|---|
-| | | | | | | |
+[Separate cost breakdown table: required categories and subtotal, optional categories and subtotal, full vendor-only base cost.]
 
-Required vendor-only total: [derived]  
-Optional vendor-only total: [derived]  
-Unpriced materials / fixed fees / reputation assumptions: [text; no AH estimates by default]
-[Price detail belongs in a gold coin hover/focus/tap tooltip.]
+### Required for efficient progression
+[Training by profession, route recipes, essential tools/supplies; omit empty subsections.]
+
+| Acquired | Item/recipe/training | Qty | Skill/level | Vendor/trainer · zone · (x, y) or other source | Price coin | Binding / class relevance |
+|---|---|---:|---|---|---|---|
+
+### Optional and class-specific
+[Alternatives and additional class-use recipes/gear not already listed.]
+
+| Acquired | Item/recipe/training | Qty | Skill/level | Vendor/trainer · zone · (x, y) or other source | Price coin | Binding / class relevance |
+|---|---|---:|---|---|---|---|
+
+[Checked value vs full cost, remaining cost; copy remaining and reset. Each recipe once in shopping. No vendor group headers. See docs/COMPONENTS.md.]
 
 ## Progression
 | Skill/level range | Action | Estimated crafts/materials | Location | Gates / alternatives |

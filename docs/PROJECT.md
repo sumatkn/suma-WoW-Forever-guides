@@ -10,7 +10,7 @@ All seven foundation decisions approved:
 - Visual identity: common Warcraft-inspired shell with class-specific themes; owner refinement adds Horde, Alliance, neutral/cross-faction and relevant race/subject identity as composable layers.
 - Delivery: standalone interactive HTML.
 - Data architecture: centralized structured game data.
-- Research: Forever-specific, traceable and version-aware, with Wowhead as primary research authority.
+- Research: Forever-specific, traceable and version-aware, with Wowhead primary for general gameplay; Wowhead and Petopia Forever co-primary for Hunter pets. Wowhead, Warcraft Wiki and Petopia Forever are designated thematic/lore/color authorities in their relevant domains.
 - Reference implementation: Mage Fishing & Cooking.
 - Hosting direction: potential GitHub Pages and offline downloads; no deployment authorized yet.
 
@@ -20,7 +20,7 @@ Interaction direction: in-game-style hover/tap tooltips for game entities with W
 
 Pricing direction (owner refinement): show verified vendor purchase costs and applicable reputation discounts through a compact gold coin hover/focus/tap tooltip. Do not publish Auction House price estimates by default. Keep quantities, acquisition and required/optional status visible, and retain separate vendor-only shopping totals; see [PRICING.md](PRICING.md).
 
-Theme direction: faction establishes heraldry and structural materials; race establishes cultural texture and ornament; class establishes character accents; subject adds relevant motifs. Use explicit scope and preserve semantic colors, readability and correct faction access. See [THEMES.md](THEMES.md).
+Theme direction: owner-defined order faction, class, race, content. Faction establishes heraldry/structure, class anchors identity/colors, race provides culture/materials, content reflects the activity/objective/location and its heritage. Use the three designated thematic authorities and preserve semantic colors. Use explicit scope and preserve semantic colors, readability and correct faction access. See [THEMES.md](THEMES.md).
 
 Production objective: a short natural-language request (e.g. most efficient Alliance Mining leveling guide) is sufficient to initiate research, route optimization, appropriate component selection, thematic rendering, validation and HTML delivery. Ordinary defaults should not require repeated clarification. See [PRODUCTION.md](PRODUCTION.md). Proposed operational defaults are subject to owner override.
 
@@ -28,7 +28,9 @@ Approval of direction does not authorize merging PR #1. Detailed implementation 
 
 Quality direction (owner requirement): after verifying a rendered guide, conduct a critical, objective evaluation of its actual quality and fit to the original request. Correct deficiencies, regenerate, reverify and reassess until acceptable for publication. A passing technical check is not enough; unresolved material issues block publication. See [QUALITY-REVIEW.md](QUALITY-REVIEW.md).
 
-## Current inventory
+## Foundation inventory (historical)
+
+For the implemented system, use [the current handoff](../STATUS.md) and [compiler documentation](IMPLEMENTATION.md).
 | Asset | State | Notes |
 |---|---|---|
 | Rogue Fishing & Cooking | Historical conversation draft | Horde 1–300, coordinated skills, shopping by vendor, costs, BoP, melee food, smallfish reservation. Full original text still needs recovery. |
@@ -60,3 +62,5 @@ Prototype data is inherited, not independently verified. Its listed twelve recip
 
 ## Non-goals for initial release
 No accounts/backend, live scraping, automated gameplay, addon development, mandatory dependencies for readers or speculative game database claims. No deployment, licensing choice or public release until approved.
+
+Owner edition authority clarification: only WoW: Forever-applicable data is authoritative for gameplay. Classic may fill missing Forever information only as a visibly marked, non-authoritative fallback with the established amber evidence icon, actual source link and nuance; see RESEARCH.md.

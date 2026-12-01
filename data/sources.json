@@ -1,0 +1,492 @@
+{
+  "fishing": {
+    "title": "Wowhead · Fishing overview",
+    "url": "https://www.wowhead.com/forever/guide/professions/fishing/overview-leveling",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "cooking": {
+    "title": "Wowhead · Cooking overview",
+    "url": "https://www.wowhead.com/forever/guide/professions/cooking/overview-leveling",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "mining": {
+    "title": "Wowhead · Mining overview",
+    "url": "https://www.wowhead.com/forever/guide/professions/mining/overview-leveling",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "cook-route": {
+    "title": "Warcraft Tavern · fish ingredients and leveling",
+    "url": "https://www.warcrafttavern.com/forever/guides/cooking-leveling/",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "fish-market": {
+    "title": "The Salty Bobber · recipe vendors",
+    "url": "https://thesaltybobber.com/forever/professions/cooking/",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "zansoa": {
+    "title": "Zansoa · live inventory",
+    "url": "https://guide.wow4ever.se/en/npc/5942",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "swiss": {
+    "title": "Innkeeper Pala · purchase unit",
+    "url": "https://gamemargins.com/wow-forever/item/8932-alterac-swiss?market=us-rp-neutral",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "wulan": {
+    "title": "Wulan · cookbook offer",
+    "url": "https://everlookdb.com/item/16072/expert-cookbook",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "heming": {
+    "title": "Old Man Heming · book and base price",
+    "url": "https://wowforever.gg/en/professions/fishing/",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "buffs": {
+    "title": "Wowhead · food effects",
+    "url": "https://www.wowhead.com/news/all-cooking-food-that-currently-gives-xp-buffs-in-wow-forever-382928",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "bowl": {
+    "title": "Blizzard · camp features",
+    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24301516/versammelt-euch-in-world-of-warcraft-forever-um-das-lagerfeuer",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "loops": {
+    "title": "Icy Veins · mining routes and ranks",
+    "url": "https://www.icy-veins.com/wow-forever/mining-leveling-guide",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "pick-shop": {
+    "title": "Goldshire · observed vendor inventory",
+    "url": "https://bindonforever.com/npc/66",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "fees": {
+    "title": "Mining training costs · Timesaver",
+    "url": "https://timesaver.gg/tools/wow-forever/professions/mining",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "rank-check": {
+    "title": "Mining training · MobaAura",
+    "url": "https://mobaaura.com/wowforever/professions/mining/",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "skills": {
+    "title": "Warcraft Tavern · cooking rank and recipe thresholds",
+    "url": "https://www.warcrafttavern.com/forever/guides/cooking-leveling/",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "thorium": {
+    "title": "Un’Goro · Forever node data",
+    "url": "https://foreveroth.com/en/guides/ungoro-mining-nodes/",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "fish-ranks": {
+    "title": "Fishing · rank requirements",
+    "url": "https://www.wofwforever.com/en/guides/wow-forever-fishing-guide/",
+    "edition": "Forever",
+    "checked": "2026-12-01",
+    "status": "live"
+  },
+  "mining-ranks": {
+    "title": "WoW-Professions · undiscounted Mining ranks",
+    "url": "https://www.wow-professions.com/forever/mining-trainers",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "fishing-ranks": {
+    "title": "WoW-Professions · Fishing ranks",
+    "url": "https://www.wow-professions.com/forever/fishing-trainers",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "cook-ranks": {
+    "title": "WoW-Professions · Cooking ranks",
+    "url": "https://www.wow-professions.com/forever/cooking-trainers",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "fish-spots": {
+    "title": "TheWoWDB · inland and coastal catches",
+    "url": "https://thewowdb.com/wow-forever/guides/professions/fishing-and-cooking/",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "bats": {
+    "title": "Wowhead · recipe and reported drops",
+    "url": "https://www.wowhead.com/forever/item=250175/recipe-bat-hachee",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "camp-quest": {
+    "title": "Wowhead · Sen’jin camping instruction",
+    "url": "https://www.wowhead.com/forever/quest=97904/camping-101-fishing",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "vendor-rep": {
+    "title": "Forever field report · same-faction Honored discount",
+    "url": "https://www.reddit.com/r/wowforever/comments/1xv8cvu/vendor_discount/",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "wulan-faction": {
+    "title": "Wowhead · Wulan’s faction and observed price",
+    "url": "https://www.wowhead.com/forever/npc=12033/wulan",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "pick-faction": {
+    "title": "MetaForge · Goldshire vendor faction",
+    "url": "https://metaforge.app/wow-forever/database/npcs/tharynn-bouden",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "vials": {
+    "title": "Thunder Bluff · vial pack",
+    "url": "https://gamemargins.com/wow-forever/item/3371-empty-vial?market=us-normal-neutral",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-zansoa": {
+    "title": "Zansoa · Darkspear Trolls",
+    "url": "https://www.wowhead.com/forever/npc=5942/zansoa",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-naal-mistrunner": {
+    "title": "Naal Mistrunner · Thunder Bluff",
+    "url": "https://www.wowhead.com/forever/npc=3027/naal-mistrunner",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-shankys": {
+    "title": "Shankys · Orgrimmar",
+    "url": "https://www.wowhead.com/forever/npc=3333/shankys",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-gikkix": {
+    "title": "Gikkix · Gadgetzan",
+    "url": "https://www.wowhead.com/forever/npc=8137/gikkix",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-wulan": {
+    "title": "Wulan · Darkspear Trolls",
+    "url": "https://www.wowhead.com/forever/npc=12033/wulan",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-old-man-heming": {
+    "title": "Old Man Heming · Booty Bay",
+    "url": "https://www.wowhead.com/forever/npc=2626/old-man-heming",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-innkeeper-pala": {
+    "title": "Innkeeper Pala · Thunder Bluff",
+    "url": "https://www.wowhead.com/forever/npc=6746/innkeeper-pala",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-tharynn-bouden": {
+    "title": "Tharynn Bouden · Stormwind",
+    "url": "https://www.wowhead.com/forever/npc=66/tharynn-bouden",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-kelsey-yance": {
+    "title": "Kelsey Yance · Booty Bay",
+    "url": "https://www.wowhead.com/forever/npc=2664/kelsey-yance",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-sheendra-tallgrass": {
+    "title": "Sheendra Tallgrass · Thunder Bluff",
+    "url": "https://www.wowhead.com/forever/npc=8145/sheendra-tallgrass",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-shadi-mistrunner": {
+    "title": "Shadi Mistrunner · Thunder Bluff",
+    "url": "https://www.wowhead.com/forever/npc=8363/shadi-mistrunner",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-aska-mistrunner": {
+    "title": "Aska Mistrunner · Thunder Bluff",
+    "url": "https://www.wowhead.com/forever/npc=3026/aska-mistrunner",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-kah-mistrunner": {
+    "title": "Kah Mistrunner · Thunder Bluff",
+    "url": "https://www.wowhead.com/forever/npc=3028/kah-mistrunner",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-gelman-stonehand": {
+    "title": "Gelman Stonehand · Stormwind",
+    "url": "https://www.wowhead.com/forever/npc=5513/gelman-stonehand",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "honored-vendors": {
+    "title": "Forever faction reputation and vendor discount thresholds",
+    "url": "https://firstpullacademy.com/guides/forever-reputation",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "profession-training-rep": {
+    "title": "ForeverDB · observed reputation discounts on profession trainer recipe prices",
+    "url": "https://foreverdb.net/whats-new",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "training-honored": {
+    "title": "WoW Forever · Honored training discount, November 17",
+    "url": "https://wowforever.be/news/reputation-makes-your-class-training-cheaper/",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "item-audit-recipe-slitherskin-mackerel": {
+    "title": "Wowhead Forever · Recipe: Slitherskin Mackerel",
+    "url": "https://www.wowhead.com/forever/item=6326/recipe-slitherskin-mackerel",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-recipe-longjaw-mud-snapper": {
+    "title": "Wowhead Forever · Recipe: Longjaw Mud Snapper",
+    "url": "https://www.wowhead.com/forever/item=6328/recipe-longjaw-mud-snapper",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-recipe-bristle-whisker-catfish": {
+    "title": "Wowhead Forever · Recipe: Bristle Whisker Catfish",
+    "url": "https://www.wowhead.com/forever/item=6330/recipe-bristle-whisker-catfish",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-recipe-mithril-head-trout": {
+    "title": "Wowhead Forever · Recipe: Mithril Head Trout",
+    "url": "https://www.wowhead.com/forever/item=17062/recipe-mithril-head-trout",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-recipe-spotted-yellowtail": {
+    "title": "Wowhead Forever · Recipe: Spotted Yellowtail",
+    "url": "https://www.wowhead.com/forever/item=13939/recipe-spotted-yellowtail",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-recipe-rainbow-fin-albacore": {
+    "title": "Wowhead Forever · Recipe: Rainbow Fin Albacore",
+    "url": "https://www.wowhead.com/forever/item=6368/recipe-rainbow-fin-albacore",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-recipe-smoked-sagefish": {
+    "title": "Wowhead Forever · Recipe: Smoked Sagefish",
+    "url": "https://www.wowhead.com/forever/item=21099/recipe-smoked-sagefish",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-recipe-sagefish-delight": {
+    "title": "Wowhead Forever · Recipe: Sagefish Delight",
+    "url": "https://www.wowhead.com/forever/item=21219/recipe-sagefish-delight",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-recipe-filet-of-redgill": {
+    "title": "Wowhead Forever · Recipe: Filet of Redgill",
+    "url": "https://www.wowhead.com/forever/item=13941/recipe-filet-of-redgill",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-recipe-nightfin-soup": {
+    "title": "Wowhead Forever · Recipe: Nightfin Soup",
+    "url": "https://www.wowhead.com/forever/item=13945/recipe-nightfin-soup",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-recipe-baked-salmon": {
+    "title": "Wowhead Forever · Recipe: Baked Salmon",
+    "url": "https://www.wowhead.com/forever/item=13949/recipe-baked-salmon",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-recipe-lobster-stew": {
+    "title": "Wowhead Forever · Recipe: Lobster Stew",
+    "url": "https://www.wowhead.com/forever/item=13947/recipe-lobster-stew",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-recipe-bat-hachee": {
+    "title": "Wowhead Forever · Recipe: Bat Hachee",
+    "url": "https://www.wowhead.com/forever/item=250175/recipe-bat-hachee",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-fishing-pole": {
+    "title": "Wowhead Forever · Fishing Pole",
+    "url": "https://www.wowhead.com/forever/item=6256/fishing-pole",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-strong-fishing-pole": {
+    "title": "Wowhead Forever · Strong Fishing Pole",
+    "url": "https://www.wowhead.com/forever/item=6365/strong-fishing-pole",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-shiny-bauble": {
+    "title": "Wowhead Forever · Shiny Bauble",
+    "url": "https://www.wowhead.com/forever/item=6529/shiny-bauble",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-bright-baubles": {
+    "title": "Wowhead Forever · Bright Baubles",
+    "url": "https://www.wowhead.com/forever/item=6532/bright-baubles",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-expert-cookbook": {
+    "title": "Wowhead Forever · Expert Cookbook",
+    "url": "https://www.wowhead.com/forever/item=16072/expert-cookbook",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-expert-fishing-the-bass-and-you": {
+    "title": "Wowhead Forever · Expert Fishing - The Bass and You",
+    "url": "https://www.wowhead.com/forever/item=16083/expert-fishing-the-bass-and-you",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-mining-pick": {
+    "title": "Wowhead Forever · Mining Pick",
+    "url": "https://www.wowhead.com/forever/item=2901/mining-pick",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-raw-brilliant-smallfish": {
+    "title": "Wowhead Forever · Raw Brilliant Smallfish",
+    "url": "https://www.wowhead.com/forever/item=6291/raw-brilliant-smallfish",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-empty-vial": {
+    "title": "Wowhead Forever · Empty Vial",
+    "url": "https://www.wowhead.com/forever/item=3371/empty-vial",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "item-audit-food-nightfin-soup": {
+    "title": "Wowhead Forever · Nightfin Soup",
+    "url": "https://www.wowhead.com/forever/item=13931/nightfin-soup",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "nat-pagle-location": {
+    "title": "Wowhead Forever · Nat Pagle",
+    "url": "https://www.wowhead.com/forever/npc=12919/nat-pagle",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  },
+  "nat-pagle-quest": {
+    "title": "Wowhead Forever · Nat Pagle, Angler Extreme",
+    "url": "https://www.wowhead.com/forever/quest=6607/nat-pagle-angler-extreme",
+    "edition": "Forever",
+    "status": "live",
+    "checked": "2026-12-01"
+  }
+}

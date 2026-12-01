@@ -32,6 +32,9 @@ For each criterion record Pass, Fail, or Not applicable (with rationale); if a n
 6. Continue correction and reassessment until acceptable for publication. If evidence, access, available tools or other practical constraints prevent resolving a material defect, stop with a blocked status and explicit limitations; retain a draft if useful, not a claimed completed release. Do not promise unperformed future or background work.
 7. On pass, retain review evidence and mark the exact candidate publication-ready, subject to existing owner authorization and repository release rules. If an authorized hosted release is made, verify the actual served artifact matches the reviewed revision and check relevant live behavior; discrepancies reopen review.
 
+## Location precision and interactive disclosure check
+Review all actionable location-dependent references for the most specific supported source/NPC, subarea and coordinates or appropriate distribution/route; broad guidance must be justified, not a convenience shortcut. Verify that compact location popovers actually expose the associated canonical details offline and across input modes. Confirm that the interface is digital-first, without unnecessary repeated text/columns, while essential instructions and approved shopping-row source fields remain available. Reject fabricated precision, broken references or missing mandatory acquisition steps. See COMPONENTS.md section 9.
+
 ## Pass and release criteria
 All applicable substantive criteria pass with evidence; no known blocking or material defects, scope gaps or incongruities remain. Correct identified minor defects where feasible and do not let cosmetic perfection delay a genuinely acceptable guide. Document any accepted non-material limitations and why they do not undermine the request or standards. A necessary unverified check is not a pass. Do not hide blockers in hover notes, invent validation, or use a numerical score to average away a failed requirement. The final guide must be ready for a reader, not merely for another development iteration. Actual publication, merging and deployment remain separately authorized.
 
@@ -45,3 +48,20 @@ Store a concise review record alongside guide source/validation records when imp
 - Update STATUS.md and CHANGELOG.md at appropriate checkpoints; keep detailed records out of the end-user guide unless a limitation materially affects gameplay.
 
 No gameplay review or runtime testing is claimed by this specification itself.
+
+## Mage baseline comparison
+
+Open the archived Mage HTML beside the generated candidate at desktop width and inspect the candidate on a phone viewport. Compare the chapter order, crest, palette, heading hierarchy, food cards, spell-damage bars, skill chart, quest lists and compact vendor controls. Exercise item references and coins independently. A new shopping layout must preserve the surrounding guide. Record omissions and the reason for each intentional difference. Technical checks alone cannot close this review.
+
+
+## Binding Mage reference
+For revisions of `mage-fishing-cooking` only, follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). Its archived original governs that guide's visual fidelity; the generic template and rejected implementation are not authority for that correction. Other guides use their own composed visual identity and appropriate content structure under [THEMES.md](THEMES.md) and [PRODUCTION.md](PRODUCTION.md). Owner rejection reopens the affected guide's review. Targeted corrections and rendered comparison, including tooltip-content audit, must precede renewed acceptance.
+
+For roaming/distributed targets, verify that the reader has a practical supported area or representative coordinate to begin searching, and that any approximate search-start coordinate is not presented as an exact spawn or guaranteed encounter.
+
+For theme review, check the four owner-defined layers (faction, class, race, content), their role isolation, the guide's actual objective or location heritage, reference evidence from the designated thematic authorities, and unchanged semantic game colors. Hunter pet claims must use Wowhead/Petopia co-primary research with live applicability assessed. Do not claim source-derived RGB for invented decorative shades.
+
+## Edition authority check
+Verify every material gameplay claim is supported by Forever-applicable evidence, or is a permitted, separately marked Classic-only reference after no Forever information was found. Check amber marker, source edition/link, nuance, and propagation across all components, including tooltips and charts. Reject silent substitutions, fallback overriding Forever data, fake Forever links, or definitive calculations/mandatory guarantees based on unconfirmed fallback. Review underlying evidence, not just publisher names.
+
+Verify approved quick-reference and typography conventions (COMPONENTS.md sections 10–11): useful objective-specific summary without unnecessary duplication, consistent canonical values and interactive references, readable serif/sans-serif hierarchy and responsive text sizes, fixed semantic colors and unobtrusive decoration. Check actual rendered output at desktop/mobile widths and with text zoom.

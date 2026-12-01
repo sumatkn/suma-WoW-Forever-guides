@@ -1,5 +1,113 @@
 # Changelog
 
+## Unreleased — direct item evidence audit (2026-12-01)
+- Compare 35 item records/embedded output panels against exact Forever database pages, add verified stack fields, separate recipe scroll and canonical output presentation, record checked field provenance.
+- Add Nat Pagle location and Feralas search start, smallfish area and qualify high-level fishing catch claim. Reopen evidence criteria explicitly for both drafts. Remaining quality, sell coin denomination, seller and other item evidence audit pending.
+
+## Unreleased — compact navigation and scoped component state (2026-12-01)
+- Add persistent anchor navigation, active location indication and top link, plus validated internal cross-references.
+- Preserve scoped shopping, quest and calculator state; add quest progress and independent reset, calculator validation/reset and no-JS manual guidance.
+- Prior theme/tooltip CI passed (14 contract tests); new regression suite pending. Reconcile stale component 13 approval status.
+
+## Unreleased — approved palette library and preview arbitration (2026-12-01)
+- Populate and apply the approved faction, class, race and content decorative swatches; preserve original Mage reference styling and shared semantic colors.
+- Prevent layout-induced pointer entry from superseding keyboard focus; add coverage for palette composition, Skyborne cross-faction use and delayed focus loss.
+- Targeted Chromium checks on downloaded HTML passed; full CI and factual/visual review remain pending.
+
+## Unreleased — seller reputation price coverage (2026-12-01)
+- Restore seller reputation faction heading; group verified vendor standing prices; show provisional Honored rank-training estimates with separate evidence notes.
+- Add Forever-specific source records and coverage tests; preserve base totals, leave rank verification and prior browser focus issue open.
+
+## Unreleased — owner approval and preview focus correction (2026-12-01)
+- Owner approved lateral tooltip placement and currency color design. Browser regression on next-trigger focus identified in CI, corrected focus handling and strengthened test; verification pending.
+
+## Unreleased — owner tooltip/currency corrections (2026-12-01)
+- Prefer right-side preview placement, flip left, retain non-intercepting vertical fallback on narrow viewports and pinned links.
+- Apply consistent denomination colors to static and dynamic money amounts; add contract and browser tests. Tranche-2 CI passed; new verification pending.
+
+## Unreleased — acquisition/location components (2026-12-01)
+- Add canonical location disclosures, named location tokens, eligible seller previews and explicit distributed search-start vs exact coordinate validation. Migrate selected existing route and catch locations without adding unsupported precision.
+- Add offline location interaction and data contract tests. Previous CI run passed; new tranche verification pending. No release or data audit claim.
+
+## Unreleased — targeted implementation tranche 1 (2026-12-01)
+- Isolate Mage reference CSS/title by guide ID; compose explicit theme roles; share stat formatting across classes.
+- Render required/optional shopping groups, budget summary and class relevance; retain per-row seller/location and existing base-price arithmetic. Remove item hover underline and shorten Wowhead footer.
+- Add regression coverage; local checkout unavailable (DNS), so generated artifacts remain stale and tests unrun. No publication claim.
+
+## Unreleased — component review complete (2026-12-01)
+- Owner approved layout/navigation (13): compact themed persistent section navigation, internal anchors, continuous responsive content, scoped local state and accessible offline disclosure.
+- Closed the thirteen-category design review; location-control ornament remains a flexible implementation detail. Updated handoff and acceptance criteria. No production code, game data, assets or browser tests changed; no merge or deployment.
+
+## Unreleased — component review 10–11 approvals (2026-12-01)
+- Owner approved quick-reference and typography/formatting conventions, including digital-first item/location previews, objective-specific compact references, serif/sans-serif hierarchy and responsive font-size baselines.
+- Updated shared component, guide, implementation and quality-review requirements. Layout/navigation remains for review. No production code, assets or browser tests changed.
+
+## Unreleased — Skyborne palette approval (2026-12-01)
+- Owner approved Skyborne racial palette/direction, completing the four-layer theme design review. Preserve earlier accepted swatches and independent faction composition.
+- Owner discontinued reference image generation; image drafts are not required or binding assets. Resume remaining formatting/component review. No production renderer or assets changed.
+
+## Unreleased — preserved palette specimens and proposed Skyborne layer (2026-12-01)
+- Owner accepted prior four-layer palette samples; saved their exact values and design directions in THEME-PALETTES.md.
+- Added proposed Skyborne race palette for owner approval, grounded in Forever race sources; accommodates both factions. No production assets or game-data changes.
+
+## Unreleased — strict Forever edition authority (2026-12-01)
+- Owner restricted gameplay authority to Forever-applicable evidence; credible Classic-only references allowed solely for missing Forever fields with adjacent amber ! note, exact Classic source and explained nuance.
+- Added explicit fallback evidence classification, edition-aware projection and release checks; retained protection against unsupported mandatory steps and definitive calculations. No production data, renderer or tests changed.
+
+## Unreleased — thematic hierarchy and source authorities (2026-12-01)
+- Owner specified faction, class, race, content in that order, including objective/location lore and heritage.
+- Added Warcraft Wiki and Petopia Forever as designated thematic authorities alongside Wowhead; Petopia and Wowhead co-primary for Hunter pet research. Preserved live verification requirements and separate semantic colors.
+- Updated agent, architecture, theme, research and review guidance; decorative palette review remains open. No production code or data changed.
+
+## Unreleased — roaming search-start clarification (2026-12-01)
+- Owner clarified roaming and distributed targets need practical starting areas or representative search-start coordinates, distinguished from exact spawn points. Record evidence and label derived coordinates approximate.
+- Updated location component, research, tooltip, architecture and review requirements. No production implementation or testing changed.
+
+## Unreleased — digital-first location specificity (2026-12-01)
+- Owner required specific applicable locations, subareas, NPCs and coordinates, not generalities for space or research convenience; prefer interactive location/acquisition disclosure throughout guide components.
+- Recorded component 9 refinements, research/provenance, shared location data and quality checks; preserved prior per-row shopping fields and distinct item/coin tooltip content. No production data, renderer or browser tests changed.
+
+## Unreleased — component review 7–8 approvals (2026-12-01)
+- Owner approved actionable quest/unlock presentations, scoped persistent objective checklists, and compact offline calculators with canonical inputs, visible formula, validation, immediate result and reset.
+- Updated shared component standards, guide specification and implementation verification requirements. No production renderer changes or gameplay/browser tests.
+
+## Unreleased — component review 5–6 approvals (2026-12-01)
+- Owner approved distinct vendor-price/evidence/context/reference controls and quantitative comparison chart conventions, including semantic colors, item previews and exact values.
+- Updated shared component standards, tooltip/guide specifications and implementation handoff. No production renderer changes or new gameplay/browser tests.
+
+## Unreleased — component review 1–4 approvals (2026-12-01)
+- Confirmed real game skill-up grades, approved table formatting and stat colors, item references [Exact Item Name] without underline, hover/click/tap preview and small Wowhead icon/exact Forever item link in tooltip footer.
+- Reconciled prior direct-link/no-bracket requirements. No production renderer, gameplay audit or browser validation changed.
+
+## Unreleased — component review 1–2 (2026-12-01)
+- Owner approved shopping with two primary required/optional sections, per-row vendor/trainer name, zone and coordinates, no duplicate recipes, and separate class relevance emphasis. Skill progression design approved for now.
+- Added COMPONENTS.md, reconciled conflicting guide/template guidance, updated synthetic shopping specimen. No production renderer changes or browser testing in this commit.
+
+## Unreleased — guide-specific visual scope clarification (2026-12-01)
+- Explicitly limited binding Mage design reference to its own guide. Retained independent faction/race/class/subject composition and request-driven sections for all others.
+- Documented existing Mage class/layout/title coupling as a targeted renderer correction with isolation acceptance checks; no renderer changes or new runtime testing in this documentation commit.
+
+## Unreleased — owner-rejected Mage presentation correction (2026-12-01)
+- Established archived Mage HTML as binding visual baseline, added exact design contract and synthetic specimen using original stylesheet and hero.
+- Reopened Mage review after owner rejection; prior pass no longer authorizes publication readiness.
+- Limited next task to targeted visual/tooltip corrections and owner review, preserving existing research and implementation to minimize redundant work. No production renderer change or new browser/gameplay audit performed in this commit.
+## Unreleased — Mage v0.3
+
+- Restored the archived Mage’s Grimoire hierarchy, charts, cards and quest checklists alongside the grouped shopping list.
+- Replaced generic item summaries with quality-colored, bracketed Forever item disclosures and added seller-faction Honored vendor pricing.
+
+## Unreleased — Mage Fishing & Cooking v0.2
+
+- Added a combined route budget, separate Fishing and Cooking training lists, skill-ordered Cooking recipes and additional Mage recipes. Shared-purpose recipes count once.
+- Added live checked and remaining values for required purchases and the entire checklist, using base prices and whole vendor packs.
+
+## Unreleased — standalone guide production (2026-12-01)
+
+- Preserved the original Mage HTML and audited its recipes, costs, stations, buffs and progression.
+- Implemented a deterministic Python compiler, central evidence/recipe/offer/node records, composable themes, responsive offline components, semantic skill charts and a digest-bound editorial release check.
+- Built and reviewed the Horde Mage reference and Alliance Mining acceptance scenario. Mage passes. Mining remains a draft pending the low-level trainer gate check documented in research/.
+- Corrected mobile table readability, tooltip line breaks, a shopping-list pack price, a spice reagent, a camping quest prerequisite and the initial Alliance tool/circuit pairing during review.
+
 ## Unreleased — mandatory final quality review (2026-12-01)
 - Owner required critical evaluation of the verified rendered guide against the original request before completion/publication readiness.
 - Added objective review rubric, evidence-based pass criteria, iterative correction/rebuild/reverification workflow and review record requirements. Unresolved material defects block publication-ready status.
@@ -44,3 +152,6 @@
 - Proposed guide format, visual tokens, research/release workflow and static architecture.
 - Added content template and standalone HTML layout template.
 - No gameplay data newly verified; historical prototype not imported; no production release.
+
+## Unreleased — approved condensed presentation
+- Consolidated budgets and shopping tables, Cooking/Fishing/Mining progression, integrated skill scales and click-only reference panels, removed repeated sections. Shared responsive layout retains faction/class/race/content tokens and semantic colors.

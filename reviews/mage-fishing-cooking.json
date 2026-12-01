@@ -1,0 +1,90 @@
+{
+  "guide": "mage-fishing-cooking",
+  "request": "Rebuild the Horde Mage Fishing & Cooking guide from 1 to 300, keeping smallfish for Fish Bowls.",
+  "checked": "2026-12-01",
+  "artifact": "dist/mage-fishing-cooking.html",
+  "sha256": "e68257e9690e33222c23aca654db5cdd917ebe7dec51fc8db8c578ecb5c8521a",
+  "source_revision": "91ad55a473a5858f96213fa18d6766f3d57c56976cce3c3745b0d4968b4b3f12",
+  "review_method": "Separate editorial pass after browser verification. Followed route in the rendered file. Compared phone/desktop section screenshots and source evidence. No in-game run.",
+  "iterations": [
+    {
+      "candidate": "cffd7863f888eb3a15248c915d472e83da9ea5036bd7cbb65da496856684b1c2",
+      "finding": "Preview controls broke sentence flow. Initial pass also lacked optional caster recipes and the Fish Bowl quest gate."
+    },
+    {
+      "candidate": "9b6b7179cd0ce21668fea838beff021c2cabb5b14f0c9d7b3fc2d1d147b29e68",
+      "finding": "Phone view required lateral scrolling to read field instructions and reach prices. Reflowed purchase and narrative rows; retained compact numeric tables."
+    },
+    {
+      "candidate": "1e2f2da28c134e2ab47c2e9df78d24e03ddf237a8a847c79d40e5728702ae443",
+      "finding": "Repeated rendered inspection, interaction checks, arithmetic and the full rubric."
+    },
+    {
+      "candidate": "cd1743f2b16066c2bf796d00f354192e667a18afbada7a29eb8e2f34c6b588f0",
+      "finding": "Moved the required subtotal directly below its component costs so players can budget for both professions before considering extras."
+    },
+    {
+      "candidate": "8ddf45c9ce48350757450ad906ac6f13ec011a8a919b09bb6d30e2c57560eae4",
+      "finding": "Read the revised budget at 390 and 1150px. Confirmed required and optional amounts, shared Mage and leveling recipe, grouped Training, persistence and reset using the regenerated offline HTML."
+    },
+    {
+      "candidate": "ad9646a3cf60373fe01a94df6b232634cb8564764d5fccd8cef30fe0703992bf",
+      "finding": "Palette and sigil restored, but side-by-side review still showed a text-first opening. Restored nine numbered chapters, food cards, chart and quest lists before regenerating."
+    },
+    {
+      "candidate": "e68257e9690e33222c23aca654db5cdd917ebe7dec51fc8db8c578ecb5c8521a",
+      "finding": "Verified shared item and vendor controls in the regenerated offline guide."
+    }
+  ],
+  "criteria": {
+    "scope": {
+      "result": "pass",
+      "evidence": "Both skills span 1–300 with Horde/Mage access and the fish reservation."
+    },
+    "evidence": {
+      "result": "fail",
+      "evidence": "Current factual audit incomplete. Direct Forever recipe/food and selected equipment record comparison documented in research/2026-12-01-item-audit.json; remaining item quality, exact currency units, vendor transactions, rank rules and source precision require verification. Prior evidence pass does not apply to current revision."
+    },
+    "playability": {
+      "result": "pass",
+      "evidence": "Traced coastal mackerel, inland fish, rank books, both Artisan quests and open-water yellowtail. A placed oven is optional."
+    },
+    "optimization": {
+      "result": "pass",
+      "evidence": "Compare cheaper ordinary-fire skill-ups to oven food and pool detours. City pond avoids dangerous travel."
+    },
+    "consistency": {
+      "result": "pass",
+      "evidence": "Independent purchase arithmetic: 55863c required vendor, 1200c basic trainer, 82220c optional. Calculator 150+5+75+8=238. Ingredient counts are per craft."
+    },
+    "information": {
+      "result": "fail",
+      "evidence": "Owner rejected formatting and tooltip content; audit actual content and presentation against binding design."
+    },
+    "theme": {
+      "result": "fail",
+      "evidence": "Owner rejected theme and formatting; new visual comparison and owner review required."
+    },
+    "function": {
+      "result": "pass",
+      "evidence": "Offline Chromium tests at 360/390/1280. Selected Expert Cookbook, Baked Salmon scroll and self-gathered Giant Egg. After reload the required value was 1g against 5g 70s 63c, and the full checked value was 3g against 13g 92s 83c. Reset restored zero. Verified keyboard, touch, print and fallback checks."
+    },
+    "value": {
+      "result": "pass",
+      "evidence": "Reader can shop, plan catches, train, obtain the rank rewards and choose food for damage, mana or fishing without an AH price feed."
+    }
+  },
+  "limits": [
+    "Chromium desktop and emulated touch; no physical Safari/VoiceOver run.",
+    "Only substantiated standing prices shown; base-only offers remain usable.",
+    "No direct game-client tooltip comparison. Fractional purchase rounding and profession-trainer discounts remain unverified.",
+    "2026-12-01 audit: plain-text database rendering does not independently establish exact quality colors or coin-icon denominations; actual in-game comparison absent."
+  ],
+  "disposition": "blocked draft",
+  "owner_feedback": {
+    "date": "2026-12-01",
+    "result": "rejected",
+    "reason": "Formatting, coloring, theme and tooltip content rejected by owner; previous review pass superseded. Correct against binding original and reverify.",
+    "reference": "docs/MAGE-DESIGN-REFERENCE.md"
+  }
+}
