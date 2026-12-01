@@ -1,5 +1,5 @@
 # Layered visual identity (design specification)
-Date: 2026-12-01. Owner requested faction and race themes in addition to class themes. Detailed palettes, motifs and implementation below are proposals, not final assets.
+Date: 2026-12-01. Owner requested faction and race themes in addition to class themes. The owner accepted the previously presented layer samples as design references. See [THEME-PALETTES.md](THEME-PALETTES.md) for their exact preserved hex values and proposed Skyborne addition awaiting approval. These are design references, not final assets or verified client RGB.
 
 ## Objective
 Maintain a recognizable Suma guide identity while expressing the relevant Warcraft faction, racial culture, class and guide subject. Aim for original-era Warcraft interface craftsmanship, rich but restrained materials and lore-appropriate symbolism. Avoid generic modern UI, excessive Gothic architecture and clutter.
@@ -21,7 +21,7 @@ Owner-defined thematic hierarchy, in this order: **1. Faction → 2. Class → 3
 
 Assign tokens by role. Do not recolor the entire document for each layer or allow a race/faction overlay to replace the class accent. Semantic colors and accessible contrast take precedence over decoration. Use one dominant decorative motif per area; subordinate details should be subtle. Keep decorative elements away from table cells and charts when they impede reading. Typography and interaction remain consistent.
 
-## Proposed faction palettes
+## Approved faction palette specimens
 | Theme | Ground | Deep material | Accent | Trim | Light detail |
 |---|---|---|---|---|---|
 | Horde | #201315 | #652321 | #A43A35 | #B87551 | #D8B792 |
@@ -43,10 +43,12 @@ Neutral: parchment, brass, weathered wood, cartographic and artisan motifs. Use 
 | Dwarf | Runic stone, engraved metal, mountain and forge motifs |
 | Night Elf | Silver, living wood, moon and kaldorei botanical motifs |
 | Gnome | Brass, mechanical engraving, precise gears and compact engineering detail |
+| Skyborne (proposed) | Highborne-derived ornament, pale stone, wind/feather motifs, cool celestial blue, aged gold and ivory; both faction variants; see THEME-PALETTES.md for source evidence and proposed swatches |
 
 Choose a culture appropriate to the specific guide; do not imply racial or class eligibility from examples. Validate lore context and exact game roster during implementation. Race decoration is optional, not mandatory for general faction or class guides. No blanket fantasy stereotypes or unsupported lore symbols. Other races and subcultures can be added as relevant to Forever.
 
-## Class colors and content palettes (review pending)
+## Class colors and content palette specimens
+See [THEME-PALETTES.md](THEME-PALETTES.md) for the accepted reference swatches and directions; exact official Forever values, final artwork and renderer remain subject to verification.
 Use era-appropriate documented Warcraft class color references as the identity anchor, not an arbitrary class hue; verify Forever-specific differences. Warcraft Wiki class color reference: https://warcraft.wiki.gg/wiki/Class_colors. It documents historical color changes, so avoid silently treating Retail values as Classic/Forever values. Use adapted supporting shades for surfaces and ornament, retaining semantic rarity, stat, currency, requirement and skill-up colors from COMPONENTS.md. Content themes should draw from the specific relevant culture and environment, e.g. Zul'Farrak's Sandfury/Farraki heritage and desert city rather than a generic troll or dungeon palette (https://warcraft.wiki.gg/wiki/Zul%27Farrak_(original), https://warcraft.wiki.gg/wiki/Troll_Compendium/Sand_Trolls). Proposed decorative shades are not official game RGB unless directly substantiated. Record and reuse theme role tokens and reference evidence; do not force a generic subject overlay or a single visual skin onto every guide.
 
 ## Example compositions

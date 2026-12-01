@@ -41,3 +41,6 @@ Owner defined four thematic layers in order: faction, class, race, content (acti
 
 ## Edition authority clarification
 Owner required only WoW: Forever data to be authoritative; Classic only when no Forever information is found, with the established amber ! icon, source and explained nuance. Updated binding research, rendering and review standards. Existing game-data audit and production enforcement remain pending; no guide data was changed in this commit.
+
+## Palette specimen review
+Owner accepted previously presented layer samples. Exact faction/class/race/content sample swatches saved in docs/THEME-PALETTES.md. Proposed Skyborne palette awaiting approval; Forever Wowhead guide checked, Warcraft Wiki and Blizzard full pages were unavailable (HTTP 403, search excerpts available). No production theme or asset changes. Class-color anchors are historical decorative references, not verified Forever client RGB.
