@@ -60,6 +60,9 @@ Shopping lists use stable item IDs, derived totals and locally saved state, with
 ## Content voice
 Direct, concise and practical. Start with useful decisions, then evidence. Aesthetics may use thematic titles, but primary headings remain descriptive. Avoid unsupported superlatives. Use concise source links and last-checked dates; do not display internal evidence classifications or speculative callouts. Omit weakly supported claims. For a supported entry with a specific non-blocking uncertainty, use an amber exclamation-point marker with a short hover/focus/tap note and optional source link, rather than cluttering the main table. Keep essential gameplay conditions inline. Retain genuine estimates, supported alternatives and material gameplay conditions. Wowhead is the primary reference; synthesize original guide text and credit sources.
 
+## Comparison charts and informational controls
+Apply approved COMPONENTS.md sections 5–6. Prefer proportional horizontal comparison bars with exact numeric labels, consistent units, approved stat colors, requirements and item previews. Other chart types are conditional on the data. Use distinct gold vendor coin, amber evidence, blue context and neutral reference controls; keep essential information inline.
+
 ## Final guide quality
 Apply [QUALITY-REVIEW.md](QUALITY-REVIEW.md) after the generated guide is verified. Judge the actual reader experience against the original request, not just conformity to the template. Correct omissions, inconsistency, visual or functional defects, and unnecessary clutter before publication readiness.
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — component review 5–6 approvals (2026-12-01)
+- Owner approved distinct vendor-price/evidence/context/reference controls and quantitative comparison chart conventions, including semantic colors, item previews and exact values.
+- Updated shared component standards, tooltip/guide specifications and implementation handoff. No production renderer changes or new gameplay/browser tests.
+
 ## Unreleased — component review 1–4 approvals (2026-12-01)
 - Confirmed real game skill-up grades, approved table formatting and stat colors, item references [Exact Item Name] without underline, hover/click/tap preview and small Wowhead icon/exact Forever item link in tooltip footer.
 - Reconciled prior direct-link/no-bracket requirements. No production renderer, gameplay audit or browser validation changed.

@@ -23,6 +23,9 @@ Browser verification uses the Python Playwright package and its Chromium install
 7. Edit the shared compiler, JavaScript or theme roles for new presentation needs. Themes assign independent faction, race, class and subject tokens. Existing guides exercise Horde/Mage/angling and Alliance/mining. Race overlays are opt-in. The semantic difficulty palette remains fixed.
 8. Generate, run checks, open the actual files and follow docs/QUALITY-REVIEW.md. For each guide retain the exact artifact SHA-256 and source_revision (SHA-256 of UTF-8 Python json.dumps([manifest, database], sort_keys=True, ensure_ascii=False)). Record all rubric results and corrective iterations under reviews/. A changed shared dataset conservatively reopens both reviews even when the HTML is unchanged. Passing tests alone cannot create a passing review.
 
+## Component review additions pending verification
+Implement and verify the approved informational icon/popup vocabulary and comparison chart contract in COMPONENTS.md sections 5–6. Chart labels that represent items must support the same bracketed hover/click/tap tooltip as table/prose references; preserve semantic colors and proportional scales. Check the actual content of each popup and link target, not only opening and closing. This documentation approval does not establish that the current components conform.
+
 ## Boundaries tested
 
 The browser suite exercises local file URLs with the network offline, three viewport widths, local source previews, coins, evidence notes when present, focus/touch/hover, dismissal, check/reload/reset, unavailable clipboard and storage, numeric validation, PDF generation and reading with JavaScript disabled. Unit tests exercise failed route coverage, missing supplies, incompatible themes and offers, invalid thresholds, exact-edition URLs and pack arithmetic. Live Wowhead scripts, game-client automation and hosting are outside the build.
