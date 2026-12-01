@@ -15,6 +15,9 @@ Implementation branch: `feat/standalone-guide-production`, based on `docs/projec
 ## Owner clarification: design system scope
 The original Mage guide is binding only for its own revisions. The project's general layered faction/race/class/subject system remains authoritative for new guides; no Mage-wide default layout or visual palette. The current renderer's class-based CSS/title injection couples class identity with the reference-specific design; separate these in the targeted renderer correction. No implementation change or new runtime test in this clarification commit. Explicit new owner requests can supersede the current correction priority.
 
+## Component design review
+Owner approved shopping and skill progression with refinements: required efficient route vs optional/class-specific, flat purchase rows with seller/zone/coordinates, recipes once and class relevance independently marked. See [COMPONENTS.md](docs/COMPONENTS.md). Shopping renderer changes remain pending. Skill progression accepted for now; next review is data tables and item/entity tooltips. Other queued components are not yet newly approved.
+
 ## Verification
 
 Mage v0.2 groups training by profession, separates route and additional Mage recipes, and shows checked and remaining base-price value. Offline Chromium regression tests cover a required purchase, optional purchase, gathered item, reload and reset.

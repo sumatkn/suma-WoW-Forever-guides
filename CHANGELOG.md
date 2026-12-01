@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — component review 1–2 (2026-12-01)
+- Owner approved shopping with two primary required/optional sections, per-row vendor/trainer name, zone and coordinates, no duplicate recipes, and separate class relevance emphasis. Skill progression design approved for now.
+- Added COMPONENTS.md, reconciled conflicting guide/template guidance, updated synthetic shopping specimen. No production renderer changes or browser testing in this commit.
+
 ## Unreleased — guide-specific visual scope clarification (2026-12-01)
 - Explicitly limited binding Mage design reference to its own guide. Retained independent faction/race/class/subject composition and request-driven sections for all others.
 - Documented existing Mage class/layout/title coupling as a targeted renderer correction with isolation acceptance checks; no renderer changes or new runtime testing in this documentation commit.

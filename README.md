@@ -20,6 +20,7 @@ Example: "Make the most efficient Mining leveling guide for the Alliance." A gui
 - [Architecture and delivery](docs/ARCHITECTURE.md)
 - [Entity tooltips and evidence notes](docs/TOOLTIPS.md)
 - [Vendor price and reputation tooltips](docs/PRICING.md)
+- [Approved reusable component standards and review queue](docs/COMPONENTS.md)
 - [Layered visual themes](docs/THEMES.md)
 - [Interactive tooltip design prototype](templates/tooltip-demo.html)
 - [Content authoring template](templates/guide.md)

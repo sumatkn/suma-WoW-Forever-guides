@@ -12,6 +12,9 @@
 
 The repository must be sufficient to onboard an AI without access to prior conversations. If a required historical artifact is missing, recover it from an authorized available source or document the blocker; never reconstruct it and label it an unchanged original.
 
+## Shared component standards
+Read [COMPONENTS.md](docs/COMPONENTS.md) for approved reusable component conventions. Its latest owner-approved refinements override older conflicting examples. Use only relevant components and independently composed themes; do not treat the review queue as approved new requirements.
+
 ## Guide requests
 A short request is sufficient, e.g. "Make the most efficient Mining leveling guide for the Alliance." Resolve the scope and ordinary defaults in docs/PRODUCTION.md; record assumptions in the guide manifest. Research Wowhead first (Forever-applicable database, editorial guides, and relevant comments), supplement where needed, evaluate source applicability and current live changes, and record evidence. Do not silently use Classic data as Forever data.
 

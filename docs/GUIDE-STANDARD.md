@@ -4,7 +4,7 @@
 1. Header: project identity, descriptive title, game edition, class/spec/faction/race where applicable, level/skill span, version, verified date and status.
 2. Quick reference: primary targets, key choices and prerequisites.
 3. Local section navigation.
-4. Shopping/preparation: grouped by vendor/zone, required vs optional, individual costs, total, binding and acquisition details.
+4. Shopping/preparation: separate required progression and optional/class-specific sections; flat purchase rows with vendor/trainer, zone and coordinates on each row, individual coin tooltips, totals, binding and requirements. See [COMPONENTS.md](COMPONENTS.md).
 5. Main progression: chronological, skill/level bands, actions, estimated quantities, alternatives and prerequisites.
 6. Mechanics and comparisons: only charts that improve decisions; include numeric table/text equivalents.
 7. Equipment, consumables, quests and unlocks.
@@ -12,6 +12,9 @@
 9. Supported exceptions and rare options, sources and changelog. Keep detailed unresolved research in development records; use compact evidence-note markers on supported entries when a specific non-blocking uncertainty is useful to the player.
 
 The sequence is a starting point, not a mandatory chapter count or fixed page layout. Sections and their order are conditional by guide type and user objective; omit irrelevant sections rather than fill them with boilerplate. The Mage Fishing & Cooking chapter structure is specific to that combined profession/class guide, not a global rule. Select appropriate comparison charts, shopping checklists, route tables, equipment, maps or other components according to [production workflow](PRODUCTION.md). Never invent measurements, coordinates or shopping requirements merely to populate a template. The quick reference moves ahead of detailed data so a player can use it during gameplay.
+
+## Approved component conventions
+[COMPONENTS.md](COMPONENTS.md) records owner-approved shopping and skill progression component requirements and the remaining review queue. Newer approved rules take precedence over older sample layouts.
 
 ## Table conventions
 | Table | Required columns when relevant |
