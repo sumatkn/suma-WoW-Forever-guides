@@ -50,6 +50,9 @@ Use the composable [theme specification](THEMES.md) for faction, race, class and
 
 Mage motif: arcane sigil, restrained frost/arcane highlights. Rogue motif proposal: leather/iron, shadows, muted amber; Warrior proposal: forged metal, battle-worn red/brown. These are draft directions, not approved individual palettes.
 
+## Digital-first location and reference standard
+Follow COMPONENTS.md section 9 throughout every guide. Research and attach precise location/subarea, NPC/source and coordinates or actual routes/ranges wherever applicable. General zones are acceptable only when genuinely representative, not for research or space convenience. Prefer compact interactive previews on names/location controls for detailed contextual data; retain mandatory instructions and the approved per-row shopping acquisition fields inline. Optimize the interactive reading experience first; print is a fallback rather than the design model.
+
 ## Layout and interaction
 Single column reading flow; limited multi-column summaries when space permits. Table wrappers scroll horizontally without overflowing the entire page. Use readable sizing, visible keyboard focus, labeled controls, semantic headings and table headers, contrast checks, responsive and print styling. No autoplay or distracting motion.
 

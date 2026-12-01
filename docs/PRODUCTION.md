@@ -41,6 +41,7 @@ Compare credible candidate routes. Explain the primary recommendation and condit
 8. Deliver downloadable HTML, with concise summary of scope, meaningful assumptions, and actual limitations. Where repository workflow is authorized, preserve source, evidence, generated output, validation record and changelog in a reviewable branch; do not merge or deploy without approval. A blocked or incomplete guide is a clearly identified draft, not a production release.
 
 ## Component selection
+Digital-first: follow COMPONENTS.md section 9, attaching specific location/acquisition records to all relevant references, preferably exposing rich details through accessible local previews. Research precision is not limited by visible table space; keep the main action and essential requirements visible. Preserve the approved shopping-row source fields.
 Follow [COMPONENTS.md](COMPONENTS.md) for approved component rules, including two-section shopping lists with per-row acquisition details, deduplication and proportional skill charts. Select relevant components without forcing a fixed guide structure.
 All guides: header/scope/version, quick reference, navigation where useful, structured actionable content, source links and revision history.
 Progression: chronological table, skill/level ranges, gates, alternative routes; skill difficulty chart if relevant.

@@ -34,6 +34,9 @@ Recipes reference item IDs, reagent quantities, output quantity, profession, thr
 ## Git workflow
 Default branch holds accepted changes. Use feature branches and reviewable PRs. Keep research updates separate from rendering changes where practical. Use concise commits; record data corrections and design decisions. No credentials, tokens, personal data or unlicensed media. The repository is public.
 
+## Reusable acquisition/location records
+Store supported specific source identity, zone/subzone, fixed coordinates or area/range/route, access conditions and field evidence in canonical acquisition/location records, with stable IDs referenced from all relevant guide components. Do not flatten broad zones into false point precision. Local location popovers reuse this data to provide digital-first contextual disclosure independently of game-item and vendor-price tooltips. See COMPONENTS.md section 9; schema and renderer extension pending.
+
 ## Theme and layout isolation
 Separate the common components and semantic styles from composable role tokens/assets and optional guide-specific layout overrides. Select guide-specific overrides by explicit guide identity or manifest layout ID, never merely by class/faction. Class overlays may supply the class palette and sigil to different guides but must not hardcode a guide's title, section layout or subject. The current renderer has a class-based branch loading mage.css and injecting The Mage’s Grimoire; split guide-specific styling and title from reusable Mage class tokens when correcting the renderer. Do not introduce this coupling for other classes. Preserve existing accepted output where possible; verify a new Mage guide and a class-independent guide can select distinct content layouts without inheriting the reference guide's title or nine chapters. This is an implementation requirement, not a claim the refactor is already complete.
 

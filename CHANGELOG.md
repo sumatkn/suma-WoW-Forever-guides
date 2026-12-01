@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — digital-first location specificity (2026-12-01)
+- Owner required specific applicable locations, subareas, NPCs and coordinates, not generalities for space or research convenience; prefer interactive location/acquisition disclosure throughout guide components.
+- Recorded component 9 refinements, research/provenance, shared location data and quality checks; preserved prior per-row shopping fields and distinct item/coin tooltip content. No production data, renderer or browser tests changed.
+
 ## Unreleased — component review 7–8 approvals (2026-12-01)
 - Owner approved actionable quest/unlock presentations, scoped persistent objective checklists, and compact offline calculators with canonical inputs, visible formula, validation, immediate result and reset.
 - Updated shared component standards, guide specification and implementation verification requirements. No production renderer changes or gameplay/browser tests.

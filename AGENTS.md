@@ -15,6 +15,9 @@ The repository must be sufficient to onboard an AI without access to prior conve
 ## Shared component standards
 Read [COMPONENTS.md](docs/COMPONENTS.md) for approved reusable component conventions. Its latest owner-approved refinements override older conflicting examples. Use only relevant components and independently composed themes; do not treat the review queue as approved new requirements.
 
+## Digital-first location rule
+Research and attach the most specific supported location/source details to every relevant reference; prefer interactive location/NPC/acquisition previews over repeated long text, not vague research. Follow COMPONENTS.md section 9 and preserve existing item, coin and shopping conventions. The primary output is interactive HTML, not print-first.
+
 ## Guide requests
 A short request is sufficient, e.g. "Make the most efficient Mining leveling guide for the Alliance." Resolve the scope and ordinary defaults in docs/PRODUCTION.md; record assumptions in the guide manifest. Research Wowhead first (Forever-applicable database, editorial guides, and relevant comments), supplement where needed, evaluate source applicability and current live changes, and record evidence. Do not silently use Classic data as Forever data.
 

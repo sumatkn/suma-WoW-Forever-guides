@@ -1,5 +1,8 @@
 # Research and verification workflow (approved policy v0.2)
 
+## Location research standard
+For location-dependent claims, research exact NPC/source identity, zone, subzone, landmarks, fixed coordinates or actual spawn ranges/distribution/routes, and relevant access conditions. Wowhead Forever records, maps and relevant comments are primary. Broad zone guidance requires a supported practical rationale; lack of space or convenience is not a reason to stop researching. Do not invent point coordinates for distributed or roaming resources. Store evidence and precision limits with the acquisition record; use the most specific supported location, and resolve missing necessary steps before publication. UI brevity is achieved through interactive location previews, not omission of available facts.
+
 ## Intake
 Record game edition, live patch/build if available, faction, class/spec, level and skill ranges, goal, budget and user constraints. Distinguish required steps from optional improvements. Preserve decisions and alternatives. Resolve unspecified parameters using [production defaults](PRODUCTION.md), and evaluate efficiency using the actual guide category rather than assuming a universal metric. Ask only when an essential decision cannot be handled with conditional routes or a reasonable default.
 
