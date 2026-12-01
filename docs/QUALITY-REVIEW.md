@@ -63,3 +63,5 @@ For theme review, check the four owner-defined layers (faction, class, race, con
 
 ## Edition authority check
 Verify every material gameplay claim is supported by Forever-applicable evidence, or is a permitted, separately marked Classic-only reference after no Forever information was found. Check amber marker, source edition/link, nuance, and propagation across all components, including tooltips and charts. Reject silent substitutions, fallback overriding Forever data, fake Forever links, or definitive calculations/mandatory guarantees based on unconfirmed fallback. Review underlying evidence, not just publisher names.
+
+Verify approved quick-reference and typography conventions (COMPONENTS.md sections 10–11): useful objective-specific summary without unnecessary duplication, consistent canonical values and interactive references, readable serif/sans-serif hierarchy and responsive text sizes, fixed semantic colors and unobtrusive decoration. Check actual rendered output at desktop/mobile widths and with text zoom.

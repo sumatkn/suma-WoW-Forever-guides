@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — component review 10–11 approvals (2026-12-01)
+- Owner approved quick-reference and typography/formatting conventions, including digital-first item/location previews, objective-specific compact references, serif/sans-serif hierarchy and responsive font-size baselines.
+- Updated shared component, guide, implementation and quality-review requirements. Layout/navigation remains for review. No production code, assets or browser tests changed.
+
 ## Unreleased — Skyborne palette approval (2026-12-01)
 - Owner approved Skyborne racial palette/direction, completing the four-layer theme design review. Preserve earlier accepted swatches and independent faction composition.
 - Owner discontinued reference image generation; image drafts are not required or binding assets. Resume remaining formatting/component review. No production renderer or assets changed.

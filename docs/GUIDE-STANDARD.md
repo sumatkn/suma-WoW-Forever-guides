@@ -11,10 +11,10 @@
 8. Farming/acquisition reference and class-specific recommendations.
 9. Supported exceptions and rare options, sources and changelog. Keep detailed unresolved research in development records; use compact evidence-note markers on supported entries when a specific non-blocking uncertainty is useful to the player.
 
-The sequence is a starting point, not a mandatory chapter count or fixed page layout. Sections and their order are conditional by guide type and user objective; omit irrelevant sections rather than fill them with boilerplate. The Mage Fishing & Cooking chapter structure is specific to that combined profession/class guide, not a global rule. Select appropriate comparison charts, shopping checklists, route tables, equipment, maps or other components according to [production workflow](PRODUCTION.md). Never invent measurements, coordinates or shopping requirements merely to populate a template. The quick reference moves ahead of detailed data so a player can use it during gameplay.
+The sequence is a starting point, not a mandatory chapter count or fixed page layout. Sections and their order are conditional by guide type and user objective; omit irrelevant sections rather than fill them with boilerplate. The Mage Fishing & Cooking chapter structure is specific to that combined profession/class guide, not a global rule. Select appropriate comparison charts, shopping checklists, route tables, equipment, maps or other components according to [production workflow](PRODUCTION.md). Never invent measurements, coordinates or shopping requirements merely to populate a template. A concise quick reference may appear ahead of detailed data; a more comprehensive end reference may be useful instead or additionally. Avoid redundant summaries and use the approved digital-first quick-reference component in COMPONENTS.md section 10.
 
 ## Approved component conventions
-[COMPONENTS.md](COMPONENTS.md) records owner-approved shopping and skill progression component requirements and the remaining review queue. Newer approved rules take precedence over older sample layouts.
+[COMPONENTS.md](COMPONENTS.md) records owner-approved reusable component requirements and the remaining review queue. Newer approved rules take precedence over older sample layouts.
 
 ## Table conventions
 | Table | Required columns when relevant |
@@ -29,6 +29,7 @@ The sequence is a starting point, not a mandatory chapter count or fixed page la
 Use exact in-game names; distinguish raw ingredients, learned recipe and crafted output. Use en dash for ranges; gold/silver/copper units, clear coordinate order (x, y), explicit character vs profession level. Mark BoP, BoE or tradeable with text. Do not infer missing binding data; omit unsupported entries or withhold a route where binding matters. Show estimates and assumptions. Do not repeat identical large tables in prose.
 
 ## Visual language
+Follow approved typography baselines in COMPONENTS.md section 11: serif titles/headings, sans-serif body/tables/tooltips, 15px body, 13–14px tables, 12–14px tooltips and responsive readable scaling. Preserve semantic colors, numeric alignment, unobtrusive textures and themed headings. Quick-reference content and typography are reusable conventions rather than a required fixed chapter layout.
 Shared design language: subdued crafted surfaces, restrained ornamental details, readable serif headings and system sans-serif body. Charcoal/ink and antique gold are useful examples, not mandatory colors for every theme. Compose the palette, materials and motifs from the relevant faction, race, class and subject layers. Use CSS and original vector ornaments rather than game asset extraction. Lore-related motifs must fit the class or subject. Avoid decorative overload, glossy SaaS dashboards and generic skull/cathedral styling.
 
 Mage-specific example tokens (not global defaults):

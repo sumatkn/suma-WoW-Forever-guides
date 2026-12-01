@@ -55,3 +55,6 @@ For theme corrections implement the explicit faction → class → race → cont
 
 ## Strict Forever authority / Classic fallback — pending implementation
 Audit existing canonical sources for actual Forever applicability (including Petopia and Wowhead). Reject implicit Classic-as-live substitution. A Classic-only reference must be a separately typed field-level fallback with documented unsuccessful Forever research, actual Classic source, and an adjacent amber ! note on all rendered occurrences. Keep it out of definitive totals and mandatory route guarantees; test rejection of unmarked fallbacks and conflicts with available Forever evidence. See RESEARCH.md. No existing data audit or renderer change is implied by this policy commit.
+
+## Quick reference and typography approval — pending verification
+Implement/reuse objective-specific compact quick-reference tiles/tables with canonical values, item and location previews, visible essential restrictions and marked Classic fallback where applicable. Implement responsive typography tokens per COMPONENTS.md sections 10–11, without coupling the style to the Mage guide. Verify numeric alignment, contrast, heading hierarchy, text zoom, desktop/mobile readability and tooltip accessibility in the actual rendered candidate. No production change implied by approval.

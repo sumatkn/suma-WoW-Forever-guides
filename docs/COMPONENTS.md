@@ -77,12 +77,28 @@ Prefer interactive disclosure: an NPC/location name or small recognizable map-pi
 
 Retain actionable core instructions, scope and material gates inline. In shopping lists retain each item's seller/trainer and zone/coordinates on its own row as previously approved; hover/click on that compact acquisition entry may reveal deeper detail without extra columns. In other components keep only the necessary orientation inline and place secondary detail in the associated tooltip. Essential details must be accessible through a no-JS disclosure/fallback; print need not dictate screen layout. Digital-first does not mean omitting research or hiding a mandatory requirement.
 
+## 10. Quick reference — owner approved
+Provide a concise, reusable gameplay reference tailored to the guide objective, not a duplicate of the full guide. Use compact summary tiles, small tables and brief prioritized reminders as useful. A short overview near the beginning and a more comprehensive cheat sheet at the end are optional compositions, not mandatory duplicate sections. Profession references may include rank gates, essential tools, skill targets and retained materials; class references may include priority stats, equipment, consumables and abilities; dungeon references may include prerequisites, mechanics and key drops; reputation references may include activities, standings and rewards; farming references may include preferred targets and precise locations; leveling references may include milestones, zones and unlocks. Choose only relevant, supported information.
+Use prominent but restrained numeric values, approved semantic stat/skill colors and canonical facts. Item names retain bracketed rarity-colored hover/click/tap previews, and all applicable location/acquisition references expose specific supported NPCs, subareas, coordinates or search starts through compact location previews, per section 9. Keep essential gates and actions visible. Reuse canonical records, links and Classic fallback markers across occurrences; do not introduce new claims, conflicting values or generic zone shortcuts in the summary. Prioritize digital-first interaction over print-style duplication.
+
+## 11. Typography and formatting — owner approved
+Use Warcraft-inspired readable serif typography for guide titles, thematic subtitles and headings; use legible sans-serif for main prose, tables, controls and compact tooltips. Prefer system/local fonts (e.g. Georgia and a system sans-serif stack), or appropriately licensed embedded fonts; no required external font requests. Desktop reference sizes in CSS px:
+| Element | Baseline |
+|---|---|
+| Guide title | 30–36 |
+| Thematic subtitle | 18–22 |
+| Section heading | 22–26 |
+| Subsection heading | 17–20 |
+| Body | 15 |
+| Tables | 13–14 |
+| Game tooltips | 12–14 |
+| Supporting text | 12–13 |
+Use responsive adjustments for mobile and user zoom, keeping readable contrast, line height and spacing. Align comparable numerical data with tabular numerals. Preserve approved semantic item rarity, skill-up, stat, currency, binding and evidence colors; do not substitute decorative class/faction colors for these. Use weight and restrained color rather than oversized emphasis; muted supporting text remains legible. Headings, trim, ornament and subtle textures inherit the four thematic layers, with no clutter behind text or data. Keep decorative typography out of dense data and tooltips. Detailed contextual information belongs in accessible interactive disclosures rather than repeated prose. Baselines are shared component conventions, not a fixed Mage layout or palette.
+
 ## 12. Layered themes — owner approved
 Use faction → class → race → content as the four independent decorative layers; shared components and fixed gameplay-semantic colors remain separate. Follow THEMES.md and the accepted palette and material specimens in THEME-PALETTES.md, including the Skyborne race direction with either faction. Ground new cultural, color and lore choices in the designated references; use only Forever-applicable gameplay data as authoritative. These are flexible design references, not fixed skins, verified official client RGB, or exhaustive assets. Preserve the individual established guide identity on revision. The owner discontinued image generation for this reference exercise; do not require generated image drafts or treat them as accepted production assets. Palette/format implementation and actual render verification remain pending.
 
 ## Review queue (not yet newly approved)
-10. Quick reference
-11. Typography and formatting
 13. Guide layout/navigation
 
 Previously approved project policies remain in effect while component reviews proceed. Do not mark queued proposals as newly approved. Update this document and reconcile older examples when owner approves refinements.
