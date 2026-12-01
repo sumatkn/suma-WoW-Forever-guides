@@ -584,7 +584,7 @@ class Renderer:
             offer = self.db["offers"].get(row.get("offer", key))
             subtotal = None
             location = escape(rec["description"])
-            cost = "Self-gather"
+            cost = '<span aria-label="Self-gathered; no vendor purchase">—</span>'
             if offer:
                 pack, base = offer["pack"], offer["base_copper"]
                 subtotal = ((qty + pack - 1) // pack) * base
@@ -615,19 +615,21 @@ class Renderer:
             tracking = f' data-value="{subtotal if subtotal is not None else ""}" data-required="{int(group == "Required")}"'
             check = (f'<input type="checkbox" data-key="{s["id"]}/{key}" data-copy="{qty} × {escape(name)}" '
                      f'aria-label="Collected {escape(name)}"{tracking}>')
-            details = []
-            if rec.get("binding"):
-                details.append(rec["binding"])
-            # Reuse established requirements; do not infer unverified training gates.
-            if rec.get("rank") and rec["rank"].get("skill") is not None:
-                details.append("Skill " + str(rec["rank"]["skill"]))
-            else:
-                details.extend(line for line in rec.get("tooltip", {}).get("lines", [])
-                               if re.match(r"Requires (?:Cooking|Fishing|Mining) \\(\\d+\\)$", line))
-            skill = " · ".join(dict.fromkeys(details + ([row["use"]] if row.get("use") else [])))
+            skill = row.get("skill_label", "")
             if not skill and rec.get("rank"):
-                skill = "Start"
+                rank = rec["rank"]["skill"]
+                skill = str(rank) if rank else "Start"
+            if not skill:
+                for line in rec.get("tooltip", {}).get("lines", []):
+                    requirement = re.fullmatch(r"Requires (Cooking|Fishing|Mining) \((\d+)\)", line)
+                    if requirement:
+                        skill = f"{requirement[1]} {requirement[2]}"
+                        break
+            if not skill:
+                skill = row.get("use", "—")
             label = (f'<span class="qty">{qty} × </span>' if qty != 1 else "") + self.entity(key, acquisition=False)
+            if rec.get("binding"):
+                label += f'<div class="sub">{escape(rec["binding"])}</div>'
             if row.get("class_relevant"):
                 label = (f'<div class="class-relevant">{label}<small>{escape(row["class_relevant"])} appropriate</small></div>')
             purpose = row.get("purpose", "") if groups else ""

@@ -96,14 +96,16 @@
           "quantity": 1,
           "group": "Required",
           "purpose": "cook-train",
-          "budget": "Cooking training & Expert Cookbook"
+          "budget": "Cooking training & Expert Cookbook",
+          "skill_label": "Start"
         },
         {
           "item": "journeyman-cooking",
           "quantity": 1,
           "group": "Required",
           "purpose": "cook-train",
-          "budget": "Cooking training & Expert Cookbook"
+          "budget": "Cooking training & Expert Cookbook",
+          "skill_label": "50"
         },
         {
           "item": "expert-cookbook",
@@ -117,35 +119,40 @@
           "quantity": 12,
           "group": "Required",
           "purpose": "quest-supplies",
-          "budget": "Required gear & quest supplies"
+          "budget": "Required gear & quest supplies",
+          "skill_label": "Artisan quest"
         },
         {
           "item": "zesty-clam-meat",
           "quantity": 10,
           "group": "Required",
           "purpose": "quest-supplies",
-          "budget": "Required gear & quest supplies"
+          "budget": "Required gear & quest supplies",
+          "skill_label": "Artisan quest"
         },
         {
           "item": "alterac-swiss",
           "quantity": 20,
           "group": "Required",
           "purpose": "quest-supplies",
-          "budget": "Required gear & quest supplies"
+          "budget": "Required gear & quest supplies",
+          "skill_label": "Artisan quest"
         },
         {
           "item": "apprentice-fishing",
           "quantity": 1,
           "group": "Required",
           "purpose": "fish-train",
-          "budget": "Fishing training & Expert book"
+          "budget": "Fishing training & Expert book",
+          "skill_label": "Start"
         },
         {
           "item": "journeyman-fishing",
           "quantity": 1,
           "group": "Required",
           "purpose": "fish-train",
-          "budget": "Fishing training & Expert book"
+          "budget": "Fishing training & Expert book",
+          "skill_label": "50 · Lv 10"
         },
         {
           "item": "expert-fishing-the-bass-and-you",
@@ -248,14 +255,16 @@
           "quantity": 1,
           "group": "Required",
           "purpose": "gear",
-          "budget": "Required gear & quest supplies"
+          "budget": "Required gear & quest supplies",
+          "skill_label": "Start"
         },
         {
           "item": "shiny-bauble",
           "quantity": 1,
           "group": "Optional",
           "purpose": "gear",
-          "budget": "Optional purchases"
+          "budget": "Optional purchases",
+          "skill_label": "+25 Fishing"
         },
         {
           "item": "bright-baubles",
@@ -276,7 +285,8 @@
           "quantity": 1,
           "group": "Optional",
           "purpose": "gear",
-          "budget": "Optional purchases"
+          "budget": "Optional purchases",
+          "skill_label": "Camp supply"
         }
       ],
       "source": "cooking",
