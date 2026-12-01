@@ -1,4 +1,4 @@
-# Architecture and delivery (proposal)
+# Architecture and delivery (approved direction; implementation proposal)
 
 Keep the source maintainable and the reader's artifact simple. A static build can assemble standalone HTML files with embedded CSS, data and JS. Proposed implementation: plain HTML/CSS/JS with a small offline build script (language/tooling not finalized). No framework requirement.
 
@@ -25,7 +25,7 @@ dist/                  generated self-contained HTML
 Only docs and templates are introduced at this stage; the remaining directories are proposed. Do not create empty scaffolding unnecessarily.
 
 ## Data contracts
-Stable internal ID separate from game ID; game ID may be null. Use structured fields, not formatted prose, for numerical facts. Store currency as integer copper, duration in seconds, quantities in units, coordinates as numeric x/y plus zone, profession thresholds as explicit orange/yellow/green/grey skill boundaries. Preserve source references and status per field. Use null for unknowns. Distinguish live, planned and historical versions.
+Stable internal ID separate from game ID; game ID may be null. Use structured fields, not formatted prose, for numerical facts. Store currency as integer copper, duration in seconds, quantities in units, coordinates as numeric x/y plus zone, profession thresholds as explicit orange/yellow/green/grey skill boundaries. Preserve source references and status per field as internal metadata. Use null for unknowns. Build a publication projection that excludes unsupported claims, provisional records, internal research notes and planned-as-live facts. Validate that filtering leaves complete routes, consistent totals and no dangling references; fail the build for incomplete required content. Distinguish live, planned and historical versions.
 
 Recipes reference item IDs, reagent quantities, output quantity, profession, thresholds, acquisition IDs, level/skill requirements and station. Acquisition records include type, faction, NPC/quest/zone, coordinates, binding and price (if vendor). Guide records reference canonical IDs, define routes, class priorities, required/optional selections, route assumptions and estimated craft quantities. Do not duplicate shared item data by class. Use stable checklist IDs including guide/route context where necessary; version persisted state and handle unavailable storage gracefully.
 
@@ -36,4 +36,4 @@ Default branch holds accepted changes. Use feature branches and reviewable PRs. 
 Check references, duplicate IDs, valid status/source combinations, nonnegative integer prices/quantities, sorted skill thresholds, rank gates, aggregate totals, guide route gaps, source coverage and generated HTML. Verify accessible table headers and labels, keyboard, no network dependencies, mobile width, print, storage/copy/reset fallbacks, chart and table consistency.
 
 ## Delivery
-Distribute each guide as standalone HTML (no server required); optionally build a browsable index and GitHub Pages later, after approval. Version guides and data separately when appropriate. Preserve previous releases and changelogs. Hosting, exact build stack, licensing and release policy need owner review.
+Distribute each guide as standalone HTML (no server required); optionally build a browsable index and GitHub Pages later, after approval. Version guides and data separately when appropriate. Preserve previous releases and changelogs. Potential GitHub Pages hosting with offline downloads is approved as a direction; actual deployment, exact build stack, licensing and release authorization remain open. Do not merge the foundation PR without explicit approval.

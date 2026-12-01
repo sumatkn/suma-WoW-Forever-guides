@@ -1,8 +1,22 @@
-# Project charter (proposal v0.1)
+# Project charter (approved direction v0.2)
 Date: 2026-12-01
 
 ## Objective
 Create practical WoW: Forever guides that players can consult while playing, download for offline use, and share. Support future guide types without forcing all content into a profession-specific format.
+
+## Owner decisions (2026-12-01)
+All seven foundation decisions approved:
+- Scope: all WoW: Forever guides, not limited to professions.
+- Visual identity: common Warcraft-inspired shell with class-specific themes.
+- Delivery: standalone interactive HTML.
+- Data architecture: centralized structured game data.
+- Research: Forever-specific, traceable and version-aware, with Wowhead as primary research authority.
+- Reference implementation: Mage Fishing & Cooking.
+- Hosting direction: potential GitHub Pages and offline downloads; no deployment authorized yet.
+
+Editorial policy: publish only information trusted to a reasonable degree. Keep unsubstantiated, unresolved or speculative claims out of player-facing guides, rather than publishing them with caution labels. Maintain evidence, conflicts, rejected claims and research gaps in development records. Honest estimates, actual gameplay conditions and material limitations of an otherwise supported route still belong in guides.
+
+Approval of direction does not authorize merging PR #1. Detailed implementation choices, final visual assets, licensing and actual hosting deployment remain open.
 
 ## Current inventory
 | Asset | State | Notes |
@@ -24,7 +38,7 @@ Create practical WoW: Forever guides that players can consult while playing, dow
 Prototype data is inherited, not independently verified. Its listed twelve recipe prices total 101740 copper (10g 17s 40c); books add 20000 copper (2g). Neither the individual prices nor availability is confirmed. Reconcile raw/cooked item names, recipe source and faction access, binding vs recipe learnability, actual skill thresholds and estimates, live food buffs, stacking, Fish Bowl mechanics, oven access, and the feasibility of fishing routes. Verify exact game build and live vs planned status. Some historical citations lack portable URLs. Rebuild source records rather than treating chat citations as evidence.
 
 ## Milestones
-1. Approve guide standard and design direction.
+1. Foundation direction approved; refine actual template/components and seek detailed design review.
 2. Recover original Mage HTML and full Rogue content; archive drafts unchanged.
 3. Audit shared Fishing/Cooking data against current Forever evidence; record discrepancies.
 4. Build data model, renderer and common components. Produce Mage guide as reference implementation.

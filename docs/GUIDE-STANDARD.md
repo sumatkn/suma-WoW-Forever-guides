@@ -1,4 +1,4 @@
-# Guide format and visual standard (proposal v0.1)
+# Guide format and visual standard (approved direction v0.2; detailed visual tokens proposed)
 
 ## Universal content order
 1. Header: project identity, descriptive title, game edition, class/spec/faction where applicable, level/skill span, version, verified date and status.
@@ -9,7 +9,7 @@
 6. Mechanics and comparisons: only charts that improve decisions; include numeric table/text equivalents.
 7. Equipment, consumables, quests and unlocks.
 8. Farming/acquisition reference and class-specific recommendations.
-9. Exceptions, rare options, unresolved data, sources and changelog.
+9. Supported exceptions and rare options, sources and changelog. Unresolved data belongs in development records, never in the published guide.
 
 Sections are conditional by guide type; omit irrelevant sections rather than fill them with boilerplate. The quick reference moves ahead of detailed data so a player can use it during gameplay.
 
@@ -23,7 +23,7 @@ Sections are conditional by guide type; omit irrelevant sections rather than fil
 | Equipment | Item, benefit, requirements, source, binding |
 | Quests | Quest, NPC/location, requirements, objectives, reward |
 
-Use exact in-game names; distinguish raw ingredients, learned recipe and crafted output. Use en dash for ranges; gold/silver/copper units, clear coordinate order (x, y), explicit character vs profession level. Mark BoP, BoE or tradeable with text; unknown is not tradeable. Show estimates and assumptions. Do not repeat identical large tables in prose.
+Use exact in-game names; distinguish raw ingredients, learned recipe and crafted output. Use en dash for ranges; gold/silver/copper units, clear coordinate order (x, y), explicit character vs profession level. Mark BoP, BoE or tradeable with text. Do not infer missing binding data; omit unsupported entries or withhold a route where binding matters. Show estimates and assumptions. Do not repeat identical large tables in prose.
 
 ## Visual language
 Common shell: charcoal/ink, subdued textured surfaces, antique-gold trim, restrained corner details, serif headings and system sans-serif body. Use CSS and original vector ornaments rather than game asset extraction. Lore-related motifs must fit the class or subject. Avoid decorative overload, glossy SaaS dashboards and generic skull/cathedral styling.
@@ -51,4 +51,4 @@ Single column reading flow; limited multi-column summaries when space permits. T
 Shopping lists use stable item IDs, derived totals and locally saved state, with copy remaining and explicit reset. No hidden state tracking or telemetry. Calculators show formula/units and valid ranges. Charts must be readable offline and without color alone; static data should remain usable without JS. Prefer HTML/CSS/SVG and native controls; no external CDNs.
 
 ## Content voice
-Direct, concise and practical. Start with useful decisions, then evidence. Aesthetics may use thematic titles, but primary headings remain descriptive. Avoid unsupported superlatives. Source links and data confidence must be understandable to readers.
+Direct, concise and practical. Start with useful decisions, then evidence. Aesthetics may use thematic titles, but primary headings remain descriptive. Avoid unsupported superlatives. Use concise source links and last-checked dates; do not display internal evidence classifications or speculative callouts. Omit weakly supported claims instead of qualifying them with disclaimers. Retain genuine estimates, supported alternatives and material gameplay conditions. Wowhead is the primary reference; synthesize original guide text and credit sources.

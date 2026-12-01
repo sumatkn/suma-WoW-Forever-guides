@@ -5,7 +5,7 @@ Class/spec: [or general]
 Faction: [Horde/Alliance/both]  
 Level/skill span: [range]  
 Version: [version] | Data checked: [date or unknown] | Build: [or unknown]  
-Status: [draft / verified release]
+[Draft label only in development previews; published guides contain reasonably substantiated information.]
 
 ## Quick reference
 [Top targets, requirements, route preference, concise rationale.]
@@ -32,8 +32,8 @@ Excluded expenses and assumptions: [text]
 ## Farming and class-specific recommendations
 [Sources, desired items, location, best practical use, alternatives.]
 
-## Exceptions and unresolved evidence
-[Unknown, disputed, planned or inaccessible options.]
+## Supported exceptions and alternatives
+[Only established conditions or actionable, supported alternatives. Keep unresolved evidence in development records; omit this section when unnecessary.]
 
 ## Sources and changes
 [Source IDs, links, checked dates and build; concise changelog.]

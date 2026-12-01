@@ -2,7 +2,9 @@
 
 Unofficial, player-focused guides for WoW: Forever, with class-specific themes, practical reference tables and offline interactive HTML.
 
-**Status:** foundation proposal, not a verified gameplay release.
+**Status:** foundation direction approved by project owner; draft pull request remains unmerged. Not a verified gameplay release.
+
+Research starts with Wowhead (database entries, editorial guides and relevant comments). Publish only reasonably substantiated, Forever-applicable guidance; keep unresolved findings in internal research records.
 
 ## Start here
 - [Project charter and inventory](docs/PROJECT.md)
