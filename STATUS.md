@@ -35,3 +35,6 @@ Deterministic rebuild and checked-in artifact comparison; seven contract tests; 
 ## Mage v0.3 review candidate
 
 Rebuilt the original nine-chapter layout with the archived casting seal, class palette, food cards, chart and Artisan checklists. Corrected item data and seller-specific coin displays. Offline Chromium checks passed on both generated guides. Desktop reference comparison and narrow-screen inspection completed. Owner visual review rejected this candidate; corrections and renewed review required. Confirm the fractional-copper pole price and profession-trainer tiers in game.
+
+## Theme authority refinement
+Owner defined four thematic layers in order: faction, class, race, content (activity, objective, location and its lore/heritage). Designated Wowhead, Warcraft Wiki and Petopia Forever as authoritative thematic references; Petopia and Wowhead co-primary for Hunter pets. Recorded in THEMES.md and RESEARCH.md; palette review and implementation conformance pending. No new guide or asset generated.

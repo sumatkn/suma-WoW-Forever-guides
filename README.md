@@ -34,3 +34,5 @@ No affiliation with Blizzard Entertainment is implied. Game names and related in
 Current priority: [Mage design correction and binding reference](docs/MAGE-DESIGN-REFERENCE.md). The original [Mage HTML](archive/wow-forever-mage-fishing-cooking.html) and [design specimen](templates/mage-design-reference.html) are the visual reference, not the generic layout skeleton. Owner rejected the current candidate; publication readiness reopened.
 
 The Mage visual baseline is guide-specific, not the global template. New guides compose independent faction/race/class/subject themes and select relevant content structure under docs/THEMES.md and docs/PRODUCTION.md.
+
+Authoritative thematic and lore references: [Wowhead Forever](https://www.wowhead.com/forever), [Warcraft Wiki](https://warcraft.wiki.gg), [Petopia Forever](https://www.wow-petopia.com/forever/). Wowhead and Petopia are co-primary for Hunter pet information. Theme order: faction, class, race, content. See docs/THEMES.md and docs/RESEARCH.md.

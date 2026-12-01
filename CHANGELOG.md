@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — thematic hierarchy and source authorities (2026-12-01)
+- Owner specified faction, class, race, content in that order, including objective/location lore and heritage.
+- Added Warcraft Wiki and Petopia Forever as designated thematic authorities alongside Wowhead; Petopia and Wowhead co-primary for Hunter pet research. Preserved live verification requirements and separate semantic colors.
+- Updated agent, architecture, theme, research and review guidance; decorative palette review remains open. No production code or data changed.
+
 ## Unreleased — roaming search-start clarification (2026-12-01)
 - Owner clarified roaming and distributed targets need practical starting areas or representative search-start coordinates, distinguished from exact spawn points. Record evidence and label derived coordinates approximate.
 - Updated location component, research, tooltip, architecture and review requirements. No production implementation or testing changed.

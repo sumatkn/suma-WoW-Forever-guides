@@ -46,7 +46,7 @@ Mage-specific example tokens (not global defaults):
 
 Preserve semantic skill colors across themes: orange #e99a4c, yellow #e2c75b, green #68b77d, grey #7e8998, with explicit labels/legend. Do not use color alone for meaning. Keep spell damage, intellect, fishing and attack power distinguishable with labels.
 
-Use the composable [theme specification](THEMES.md) for faction, race, class and subject layers. Faction-specific paths must be explicitly labeled in mixed-faction guides, regardless of theme. Race is optional and never inferred from class; a visual preference must not silently change guide eligibility or routes. Semantic colors override all decorative palettes.
+Use the composable [theme specification](THEMES.md) in owner-defined order faction, class, race, content (activity/objective/location heritage), based on Wowhead, Warcraft Wiki and Petopia Forever as appropriate. Faction-specific paths must be explicitly labeled in mixed-faction guides, regardless of theme. Race is optional and never inferred from class; a visual preference must not silently change guide eligibility or routes. Semantic colors override all decorative palettes.
 
 Mage motif: arcane sigil, restrained frost/arcane highlights. Rogue motif proposal: leather/iron, shadows, muted amber; Warrior proposal: forged metal, battle-worn red/brown. These are draft directions, not approved individual palettes.
 

@@ -79,7 +79,7 @@ Retain actionable core instructions, scope and material gates inline. In shoppin
 ## Review queue (not yet newly approved)
 10. Quick reference
 11. Typography and formatting
-12. Layered themes
+12. Layered themes — owner-defined order faction, class, race, content and three thematic reference authorities recorded in THEMES.md; palette/component treatment review ongoing
 13. Guide layout/navigation
 
 Previously approved project policies remain in effect while component reviews proceed. Do not mark queued proposals as newly approved. Update this document and reconcile older examples when owner approves refinements.

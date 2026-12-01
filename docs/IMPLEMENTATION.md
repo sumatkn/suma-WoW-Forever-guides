@@ -50,3 +50,5 @@ The manifest groups individual components into ordered chapters. Food cards and 
 
 ## Binding Mage reference
 For revisions of `mage-fishing-cooking` only, follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). Its archived original governs that guide's visual fidelity; the generic template and rejected implementation are not authority for that correction. Other guides use their own composed visual identity and appropriate content structure under [THEMES.md](THEMES.md) and [PRODUCTION.md](PRODUCTION.md). Owner rejection reopens the affected guide's review. Targeted corrections and rendered comparison, including tooltip-content audit, must precede renewed acceptance.
+
+For theme corrections implement the explicit faction → class → race → content hierarchy, with named token roles and no accidental overrides by object iteration order. The existing subject key may represent content. Retain source evidence for lore/color/appearance choices. For pet data use both Wowhead and Petopia Forever as primary references; verify current live applicability. No runtime change is implied by the documentation approval.
