@@ -29,3 +29,5 @@ Update STATUS.md with meaningful changes in the same reviewable commit or pull r
 ## Current implementation
 
 Use [docs/IMPLEMENTATION.md](docs/IMPLEMENTATION.md) for the compiler, component contracts and test commands. Update canonical facts and manifests before regenerating dist/. Read the audit and per-guide review records before promoting a draft. Build, stale-output check, contract tests, browser verification and the separate quality review are distinct steps. A new review must match the exact artifact and authoring-data digest. Consult STATUS.md for which guide is blocked and why.
+
+For Mage guide revisions, use archive/wow-forever-mage-fishing-cooking.html as the visual baseline. Apply the comparison procedure in docs/QUALITY-REVIEW.md before sign-off.

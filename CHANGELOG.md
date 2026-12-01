@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — Mage v0.3
+
+- Restored the archived Mage’s Grimoire hierarchy, charts, cards and quest checklists alongside the grouped shopping list.
+- Replaced generic item summaries with quality-colored, bracketed Forever item disclosures and added seller-faction Honored vendor pricing.
+
 ## Unreleased — Mage Fishing & Cooking v0.2
 
 - Added a combined route budget, separate Fishing and Cooking training lists, skill-ordered Cooking recipes and additional Mage recipes. Shared-purpose recipes count once.

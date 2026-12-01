@@ -6,18 +6,19 @@
     "pack": 1,
     "base_copper": 40,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "zansoa",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Darkspear Trolls",
     "stock": null,
     "coordinates": [
       56.1,
       73.4
-    ]
+    ],
+    "faction_source": "npc-zansoa"
   },
   "recipe-longjaw-mud-snapper": {
     "entity": "recipe-longjaw-mud-snapper",
@@ -26,18 +27,19 @@
     "pack": 1,
     "base_copper": 400,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "fish-market",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
       51.0,
       52.8
-    ]
+    ],
+    "faction_source": "npc-naal-mistrunner"
   },
   "recipe-bristle-whisker-catfish": {
     "entity": "recipe-bristle-whisker-catfish",
@@ -46,18 +48,19 @@
     "pack": 1,
     "base_copper": 1200,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "fish-market",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
       51.0,
       52.8
-    ]
+    ],
+    "faction_source": "npc-naal-mistrunner"
   },
   "recipe-mithril-head-trout": {
     "entity": "recipe-mithril-head-trout",
@@ -66,18 +69,19 @@
     "pack": 1,
     "base_copper": 2200,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "fish-market",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Orgrimmar",
     "stock": null,
     "coordinates": [
       70.0,
       30.6
-    ]
+    ],
+    "faction_source": "npc-shankys"
   },
   "recipe-spotted-yellowtail": {
     "entity": "recipe-spotted-yellowtail",
@@ -86,18 +90,19 @@
     "pack": 1,
     "base_copper": 16000,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "fish-market",
     "status": "live",
     "faction": "both",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Gadgetzan",
     "stock": null,
     "coordinates": [
       66.6,
       22.0
-    ]
+    ],
+    "faction_source": "npc-gikkix"
   },
   "fishing-pole": {
     "entity": "fishing-pole",
@@ -106,18 +111,19 @@
     "pack": 1,
     "base_copper": 23,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "zansoa",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Darkspear Trolls",
     "stock": null,
     "coordinates": [
       56.1,
       73.4
-    ]
+    ],
+    "faction_source": "npc-zansoa"
   },
   "shiny-bauble": {
     "entity": "shiny-bauble",
@@ -126,18 +132,19 @@
     "pack": 1,
     "base_copper": 50,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "zansoa",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Darkspear Trolls",
     "stock": null,
     "coordinates": [
       56.1,
       73.4
-    ]
+    ],
+    "faction_source": "npc-zansoa"
   },
   "expert-cookbook": {
     "entity": "expert-cookbook",
@@ -146,7 +153,7 @@
     "pack": 1,
     "base_copper": 10000,
     "currency": "copper",
-    "policy": "expert-cookbook-honored",
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "wulan",
     "status": "live",
@@ -157,7 +164,8 @@
     "coordinates": [
       26.2,
       69.8
-    ]
+    ],
+    "faction_source": "npc-wulan"
   },
   "expert-fishing-the-bass-and-you": {
     "entity": "expert-fishing-the-bass-and-you",
@@ -166,18 +174,19 @@
     "pack": 1,
     "base_copper": 10000,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "heming",
     "status": "live",
     "faction": "both",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Booty Bay",
     "stock": null,
     "coordinates": [
       27.4,
       77.0
-    ]
+    ],
+    "faction_source": "npc-old-man-heming"
   },
   "alterac-swiss": {
     "entity": "alterac-swiss",
@@ -186,18 +195,19 @@
     "pack": 5,
     "base_copper": 4000,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "swiss",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
       45.9,
       64.8
-    ]
+    ],
+    "faction_source": "npc-innkeeper-pala"
   },
   "mining-pick": {
     "entity": "mining-pick",
@@ -206,7 +216,7 @@
     "pack": 1,
     "base_copper": 10,
     "currency": "copper",
-    "policy": "mining-pick-honored",
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "pick-shop",
     "status": "live",
@@ -217,7 +227,8 @@
     "coordinates": [
       41.8,
       67.2
-    ]
+    ],
+    "faction_source": "npc-tharynn-bouden"
   },
   "apprentice-mining": {
     "entity": "apprentice-mining",
@@ -232,12 +243,13 @@
     "status": "live",
     "faction": "alliance",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Stormwind",
     "stock": null,
     "coordinates": [
       59.0,
       37.6
-    ]
+    ],
+    "faction_source": "npc-gelman-stonehand"
   },
   "journeyman-mining": {
     "entity": "journeyman-mining",
@@ -252,12 +264,13 @@
     "status": "live",
     "faction": "alliance",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Stormwind",
     "stock": null,
     "coordinates": [
       59.0,
       37.6
-    ]
+    ],
+    "faction_source": "npc-gelman-stonehand"
   },
   "expert-mining": {
     "entity": "expert-mining",
@@ -272,12 +285,13 @@
     "status": "live",
     "faction": "alliance",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Stormwind",
     "stock": null,
     "coordinates": [
       59.0,
       37.6
-    ]
+    ],
+    "faction_source": "npc-gelman-stonehand"
   },
   "artisan-mining": {
     "entity": "artisan-mining",
@@ -292,12 +306,13 @@
     "status": "live",
     "faction": "alliance",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Stormwind",
     "stock": null,
     "coordinates": [
       59.0,
       37.6
-    ]
+    ],
+    "faction_source": "npc-gelman-stonehand"
   },
   "apprentice-cooking": {
     "entity": "apprentice-cooking",
@@ -312,12 +327,13 @@
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
       51.0,
       52.8
-    ]
+    ],
+    "faction_source": "npc-aska-mistrunner"
   },
   "journeyman-cooking": {
     "entity": "journeyman-cooking",
@@ -332,12 +348,13 @@
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
       51.0,
       52.8
-    ]
+    ],
+    "faction_source": "npc-aska-mistrunner"
   },
   "apprentice-fishing": {
     "entity": "apprentice-fishing",
@@ -352,12 +369,13 @@
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
       56.0,
       46.8
-    ]
+    ],
+    "faction_source": "npc-kah-mistrunner"
   },
   "journeyman-fishing": {
     "entity": "journeyman-fishing",
@@ -372,12 +390,13 @@
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
       56.0,
       46.8
-    ]
+    ],
+    "faction_source": "npc-kah-mistrunner"
   },
   "recipe-rainbow-fin-albacore": {
     "entity": "recipe-rainbow-fin-albacore",
@@ -386,18 +405,19 @@
     "pack": 1,
     "base_copper": 400,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "fish-market",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Darkspear Trolls",
     "stock": null,
     "coordinates": [
       56.1,
       73.4
-    ]
+    ],
+    "faction_source": "npc-zansoa"
   },
   "recipe-smoked-sagefish": {
     "entity": "recipe-smoked-sagefish",
@@ -406,18 +426,19 @@
     "pack": 1,
     "base_copper": 500,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "fish-market",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
       51.0,
       52.8
-    ]
+    ],
+    "faction_source": "npc-naal-mistrunner"
   },
   "recipe-sagefish-delight": {
     "entity": "recipe-sagefish-delight",
@@ -426,18 +447,19 @@
     "pack": 1,
     "base_copper": 5000,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "fish-market",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
       51.0,
       52.8
-    ]
+    ],
+    "faction_source": "npc-naal-mistrunner"
   },
   "recipe-filet-of-redgill": {
     "entity": "recipe-filet-of-redgill",
@@ -446,18 +468,19 @@
     "pack": 1,
     "base_copper": 16000,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "fish-market",
     "status": "live",
     "faction": "both",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Booty Bay",
     "stock": null,
     "coordinates": [
       28.2,
       74.3
-    ]
+    ],
+    "faction_source": "npc-kelsey-yance"
   },
   "recipe-nightfin-soup": {
     "entity": "recipe-nightfin-soup",
@@ -466,18 +489,19 @@
     "pack": 1,
     "base_copper": 20000,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "fish-market",
     "status": "live",
     "faction": "both",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Gadgetzan",
     "stock": null,
     "coordinates": [
       66.6,
       22.0
-    ]
+    ],
+    "faction_source": "npc-gikkix"
   },
   "recipe-baked-salmon": {
     "entity": "recipe-baked-salmon",
@@ -486,18 +510,19 @@
     "pack": 1,
     "base_copper": 20000,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "fish-market",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
       74.4,
       42.8
-    ]
+    ],
+    "faction_source": "npc-sheendra-tallgrass"
   },
   "recipe-lobster-stew": {
     "entity": "recipe-lobster-stew",
@@ -506,18 +531,19 @@
     "pack": 1,
     "base_copper": 20000,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "fish-market",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
       74.4,
       42.8
-    ]
+    ],
+    "faction_source": "npc-sheendra-tallgrass"
   },
   "empty-vial": {
     "entity": "empty-vial",
@@ -526,15 +552,16 @@
     "pack": 5,
     "base_copper": 20,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "vials",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Thunder Bluff",
     "stock": null,
-    "coordinates": null
+    "coordinates": null,
+    "faction_source": "npc-shadi-mistrunner"
   },
   "bright-baubles": {
     "entity": "bright-baubles",
@@ -543,17 +570,18 @@
     "pack": 1,
     "base_copper": 250,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-vendor",
     "kind": "vendor",
     "source": "zansoa",
     "status": "live",
     "faction": "horde",
     "purchase_basis": "undiscounted pack price",
-    "reputation_faction": null,
+    "reputation_faction": "Darkspear Trolls",
     "stock": null,
     "coordinates": [
       56.1,
       73.4
-    ]
+    ],
+    "faction_source": "npc-zansoa"
   }
 }

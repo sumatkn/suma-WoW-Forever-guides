@@ -3,8 +3,8 @@
   "request": "Make the most efficient Mining leveling guide for the Alliance.",
   "checked": "2026-12-01",
   "artifact": "dist/alliance-mining.html",
-  "sha256": "40803aebd9eaf755e6ae9a2b59bd8decfec5ef33b130fe2057af5a8b5b029774",
-  "source_revision": "a31435aa1e711711f81d36522dbaae42d098a6361ff557728fb5d55a5d626be7",
+  "sha256": "e54360510abb149e614e9e76aec662987a55cc3f3d4be836b8fc06e922759188",
+  "source_revision": "a8f14c1a9988e5d318d855deb6d48944bafd4c5bafeb2ecb23f89b383d785418",
   "review_method": "Separate editorial pass after browser verification. Followed route in the rendered file. Compared phone/desktop section screenshots and source evidence. No in-game run.",
   "iterations": [
     {
@@ -18,6 +18,10 @@
     {
       "candidate": "final hash above",
       "finding": "Repeated rendered inspection, interaction checks, arithmetic and the full rubric."
+    },
+    {
+      "candidate": "e54360510abb149e614e9e76aec662987a55cc3f3d4be836b8fc06e922759188",
+      "finding": "Verified shared item and vendor controls in the regenerated offline guide."
     }
   ],
   "criteria": {
@@ -60,7 +64,8 @@
   },
   "limits": [
     "Chromium desktop and emulated touch; no physical Safari/VoiceOver run.",
-    "Only substantiated standing prices shown; base-only offers remain usable."
+    "Only substantiated standing prices shown; base-only offers remain usable.",
+    "No direct game-client tooltip comparison. Fractional purchase rounding and profession-trainer discounts remain unverified."
   ],
   "disposition": "blocked draft"
 }

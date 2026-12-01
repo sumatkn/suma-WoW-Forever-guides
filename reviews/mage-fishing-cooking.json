@@ -3,8 +3,8 @@
   "request": "Rebuild the Horde Mage Fishing & Cooking guide from 1 to 300, keeping smallfish for Fish Bowls.",
   "checked": "2026-12-01",
   "artifact": "dist/mage-fishing-cooking.html",
-  "sha256": "8ddf45c9ce48350757450ad906ac6f13ec011a8a919b09bb6d30e2c57560eae4",
-  "source_revision": "f34af62cea9d3023dd995243ff603da7b688ea293aa5442c1c8d2ff10b470ace",
+  "sha256": "e68257e9690e33222c23aca654db5cdd917ebe7dec51fc8db8c578ecb5c8521a",
+  "source_revision": "91ad55a473a5858f96213fa18d6766f3d57c56976cce3c3745b0d4968b4b3f12",
   "review_method": "Separate editorial pass after browser verification. Followed route in the rendered file. Compared phone/desktop section screenshots and source evidence. No in-game run.",
   "iterations": [
     {
@@ -26,6 +26,14 @@
     {
       "candidate": "8ddf45c9ce48350757450ad906ac6f13ec011a8a919b09bb6d30e2c57560eae4",
       "finding": "Read the revised budget at 390 and 1150px. Confirmed required and optional amounts, shared Mage and leveling recipe, grouped Training, persistence and reset using the regenerated offline HTML."
+    },
+    {
+      "candidate": "ad9646a3cf60373fe01a94df6b232634cb8564764d5fccd8cef30fe0703992bf",
+      "finding": "Palette and sigil restored, but side-by-side review still showed a text-first opening. Restored nine numbered chapters, food cards, chart and quest lists before regenerating."
+    },
+    {
+      "candidate": "e68257e9690e33222c23aca654db5cdd917ebe7dec51fc8db8c578ecb5c8521a",
+      "finding": "Verified shared item and vendor controls in the regenerated offline guide."
     }
   ],
   "criteria": {
@@ -51,11 +59,11 @@
     },
     "information": {
       "result": "pass",
-      "evidence": "Read the quick reference, navigation, shopping and route in final desktop and phone screenshots. Route instructions and purchase controls stay visible in the narrow layout."
+      "evidence": "Restored the archived chapter sequence with revised shopping. Compared item panels for a scroll, raw fish and fishing pole on phone/desktop; inspected the faction-specific Baked Salmon price coin."
     },
     "theme": {
       "result": "pass",
-      "evidence": "Reviewed Horde frame, frost accent and fish/arcane ornament."
+      "evidence": "Compared the archived and current desktop openings side by side and inspected the 390px candidate. Verified navy panels, gold frame, archived casting seal, header typography and cards."
     },
     "function": {
       "result": "pass",
@@ -68,7 +76,8 @@
   },
   "limits": [
     "Chromium desktop and emulated touch; no physical Safari/VoiceOver run.",
-    "Only substantiated standing prices shown; base-only offers remain usable."
+    "Only substantiated standing prices shown; base-only offers remain usable.",
+    "No direct game-client tooltip comparison. Fractional purchase rounding and profession-trainer discounts remain unverified."
   ],
   "disposition": "pass"
 }

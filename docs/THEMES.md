@@ -55,3 +55,7 @@ Store audience and guide eligibility separately from visual theme IDs. Proposed 
 Proposed path src/themes/ with shared tokens and role-specific overlays; no requirement to implement every combination separately. Original CSS/SVG ornaments and permitted assets preferred; no extracted or redistributed assets without appropriate permission, and no online dependency in offline builds. Design drafts may use abstract placeholder heraldry, not represent it as official faction marks.
 
 Test neutral, Horde, Alliance, race-specific and mixed-faction designs at mobile and desktop widths, keyboard focus, contrast, color-independent labels, printing and offline. Verify tooltip rarity, skill difficulty, evidence notes and currency colors survive theme changes. Verify generated guide metadata and all faction/race/class routes remain correctly scoped. Final artwork, palettes and runtime testing pending.
+
+## Approved Mage reference
+
+The Mage’s Grimoire in archive/wow-forever-mage-fishing-cooking.html establishes the visual baseline. Use its dark navy panels, antique-gold rules and headings, frost and arcane accents, teal Fishing bonuses and casting seal. Its nine chapters lead with Mage food decisions and end with compact production targets. Keep the faction identity subordinate to that class treatment. Shared item quality and skill-difficulty colors retain their game meanings.

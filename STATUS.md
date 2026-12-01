@@ -21,3 +21,7 @@ Deterministic rebuild and checked-in artifact comparison; seven contract tests; 
 1. Consult [research audit](research/2026-12-01.md). Resolve the Mining training conflict with unambiguous live Forever trainer requirements at base Mining 125 and 200. Rebuild and repeat the complete review before changing its disposition.
 2. Check out this branch for owner review of the Mage candidate. Preserve the evidence, thematic roles, interaction semantics and exact-artifact review gate on revisions.
 3. Recover the complete historical Rogue source if it becomes available. Separate future decisions include licensing, release and hosting. Merge and deployment require explicit authorization.
+
+## Mage v0.3 review candidate
+
+Rebuilt the original nine-chapter layout with the archived casting seal, class palette, food cards, chart and Artisan checklists. Corrected item data and seller-specific coin displays. Offline Chromium checks passed on both generated guides. Desktop reference comparison and narrow-screen inspection completed. Owner visual review pending. Confirm the fractional-copper pole price and profession-trainer tiers in game.

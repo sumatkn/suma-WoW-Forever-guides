@@ -87,7 +87,7 @@ class GuideContracts(unittest.TestCase):
         self.assertIn("80s", fragment)
         self.assertIn("Pack of 5", fragment)
         self.assertEqual(fragment.count('class="preview coin"'), 1)
-        self.assertNotIn("Honored", fragment)
+        self.assertIn("Honored <b>36s", fragment)
         self.db["offers"]["mining-pick"]["pack"] = 0
         with self.assertRaises(ValueError):
             validate(self.mining, self.db)

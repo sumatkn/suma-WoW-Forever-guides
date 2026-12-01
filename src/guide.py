@@ -74,6 +74,12 @@ def validate(g, db):
         for field in rec.get("fields", []):
             if field["status"] == "live":
                 check_source(db, field["source"])
+        if rec["kind"] == "item":
+            tip = rec.get("tooltip", {})
+            require(type(rec.get("quality")) is int and 0 <= rec["quality"] <= 7
+                    and tip.get("lines") and all(isinstance(line, str) and line for line in tip["lines"])
+                    and (tip["sell_copper"] is None or positive(tip["sell_copper"], 0)),
+                    f"Incomplete item tooltip: {key}")
         if rec["url"]:
             require(
                 re.fullmatch(
@@ -225,15 +231,10 @@ def validate(g, db):
                         policy = db["policies"][offer["policy"]]
                         check_source(db, policy["source"])
                         check_source(db, policy["corroboration"])
-                        require(
-                            policy["offer"] == offer_id
-                            and policy["tiers"]
-                            and all(
-                                positive(v, 0) and v <= offer["base_copper"]
-                                for v in policy["tiers"].values()
-                            ),
-                            "Invalid standing price",
-                        )
+                        check_source(db, offer["faction_source"])
+                        require(offer["kind"] == "vendor" and offer["reputation_faction"]
+                                and 0 < policy["basis_points"] < 10000,
+                                "Invalid standing price")
         elif kind == "table":
             require(
                 section["rows"]
@@ -273,6 +274,14 @@ def validate(g, db):
                         for ingredient, qty in facts["ingredients"].items():
                             entity(ingredient)
                             require(positive(qty), "Invalid reagent quantity")
+        elif kind == "cards":
+            for _, token, _ in section["rows"]:
+                require(TOKEN.fullmatch(token) and "food_bonus" in entity(token[2:-2]), "Missing food bonus")
+        elif kind == "buff-chart":
+            require(all(entity(key)["food_bonus"]["stat"] == "Spell Damage" for key in section["items"]), "Mixed chart units")
+        elif kind == "quest-checklist":
+            keys = [key for _, _, tasks in section["lists"] for key, _, _ in tasks]
+            require(keys and len(set(keys)) == len(keys), "Duplicate quest step")
         elif kind == "calculator":
             require(
                 section["inputs"]
@@ -322,8 +331,34 @@ class Renderer:
             '<button class="close only-js" type="button">Close</button></div></details>'
         )
 
+    def item(self, rec):
+        self.counter += 1
+        ident = f"item-{self.counter}"
+        name = escape(rec["name"])
+        lines = []
+        for line in rec["tooltip"]["lines"]:
+            if " | " in line:
+                left, right = line.split(" | ", 1)
+                lines.append(f'<div class="item-pair"><span>{escape(left)}</span><span>{escape(right)}</span></div>')
+                continue
+            style = "item-effect" if line.startswith(("Use:", "Equip:", "Chance on hit:")) else ""
+            if line.startswith(('"', "Item Level ")):
+                style = "item-gold"
+            lines.append(f'<div class="{style}">{escape(line)}</div>')
+        copper = rec["tooltip"]["sell_copper"]
+        if copper is not None:
+            coins = "".join(f'<span class="currency-{unit}">{amount}<i aria-label="{unit}"></i></span>'
+                            for amount, unit in [(copper // 10000, "gold"), (copper // 100 % 100, "silver"),
+                                                 (copper % 100, "copper")] if amount)
+            lines.append(f'<div class="item-sell">Sell Price: {coins}</div>')
+        return (f'<details class="preview item quality-{rec["quality"]}"><summary aria-controls="{ident}">[{name}]</summary>'
+                f'<div class="bubble" id="{ident}"><strong>{name}</strong>{"".join(lines)}'
+                f'<a class="item-source" href="{url(rec["url"])}">Open in Wowhead</a></div></details>')
+
     def entity(self, key):
         rec = self.db["entities"][key]
+        if rec["kind"] == "item":
+            return self.item(rec)
         name = escape(rec["name"])
         link = f'<a href="{url(rec["url"])}">{name}</a>' if rec["url"] else name
         source = rec["url"] or self.db["sources"][rec["source"]]["url"]
@@ -363,7 +398,11 @@ class Renderer:
                 )
             return markup
 
-        return TOKEN.sub(expand, escape(value))
+        text = escape(value)
+        if self.g["theme"]["class"] == "mage":
+            for stat, style in [("Spell Damage", "spell"), ("Intellect", "int"), ("Fishing", "fish"), ("Attack Power", "ap")]:
+                text = re.sub(r"\+\d+ " + stat + r"\b", lambda m: f'<b class="stat-{style}">{m[0]}</b>', text)
+        return TOKEN.sub(expand, text)
 
     def shopping(self, s):
         rows, totals = [], {}
@@ -401,22 +440,21 @@ class Renderer:
                     location += f" ({x:g}, {y:g})"
                 if pack != 1:
                     location += f" · Pack of {pack}"
-                tiers = (
-                    self.db["policies"][offer["policy"]]["tiers"]
-                    if offer["policy"]
-                    else {}
-                )
-                prices = "".join(
-                    f"<li>{escape(k)} <b>{money(v)}</b></li>"
-                    for k, v in {"Base": base, **tiers}.items()
-                )
+                prices = f'<li>Base <b>{money(base)}</b></li>'
+                if offer["policy"]:
+                    policy = self.db["policies"][offer["policy"]]
+                    numerator = base * (10000 - policy["basis_points"])
+                    price, fraction = divmod(numerator, 10000)
+                    # Show the nearest copper as approximate until the vendor's rounding is verified.
+                    value = ("≈" if fraction else "") + money(price + int(fraction >= 5000))
+                    prices += f'<li>{escape(policy["standing"])} <b>{value}</b></li>'
                 heading = (
                     "Training fee" if offer["kind"] == "trainer" else "Vendor Price"
                 )
                 cost = self.preview(
                     "●",
                     heading + ": " + name,
-                    heading,
+                    heading + " · " + offer["reputation_faction"],
                     "<ul>" + prices + "</ul>",
                     "coin",
                 )
@@ -480,6 +518,27 @@ class Renderer:
 
     def component(self, s):
         kind = s["type"]
+        if kind == "cards":
+            cards = []
+            for label, token, detail in s["rows"]:
+                bonus = self.db["entities"][token[2:-2]]["food_bonus"]
+                cards.append(f'<div class="food-card"><small>{escape(label)}</small><h4>{self.prose(token)}</h4>'
+                             f'<div class="food-value">{self.prose("+" + str(bonus["value"]) + " " + bonus["stat"])}</div>'
+                             f'<small>{escape(detail)}</small></div>')
+            return '<div class="card-grid">' + "".join(cards) + '</div>'
+        if kind == "buff-chart":
+            values = [self.db["entities"][key]["food_bonus"]["value"] for key in s["items"]]
+            rows = [f'<div class="bar-row">{self.entity(key)}<span class="bar-track"><i style="width:{100 * value / max(values):.2f}%"></i></span>'
+                    f'<b>+{value}</b></div>' for key, value in zip(s["items"], values)]
+            return '<div class="buff-chart">' + "".join(rows) + '</div>'
+        if kind == "quest-checklist":
+            cards = []
+            for title, instruction, tasks in s["lists"]:
+                checks = "".join(f'<label><input type="checkbox" data-quest="{escape(key)}">'
+                                 f'<span>{escape(task)}<small>{escape(location)}</small></span></label>'
+                                 for key, task, location in tasks)
+                cards.append(f'<div class="food-card"><h4>{escape(title)}</h4><p>{escape(instruction)}</p>{checks}</div>')
+            return '<div class="quest-grid">' + "".join(cards) + '</div>'
         if kind == "shopping":
             return self.shopping(s)
         if kind == "table":
@@ -496,6 +555,7 @@ class Renderer:
                 )
                 if "estimate" in row:
                     recipe = self.db["recipes"][row["entity"]]
+                    target = self.entity(recipe["output"])
                     materials = ", ".join(
                         f"{qty * row['estimate']} × {self.entity(key)}"
                         for key, qty in recipe["ingredients"].items()
@@ -589,25 +649,53 @@ class Renderer:
         if any(s.get("groups") for s in g["sections"]):
             js += (ROOT/"src/components/check-progress.js").read_text()
             css += "\n[data-component=grouped-shopping] h3{font:600 1.5rem Georgia,serif;color:var(--accent);margin:2rem 0 .5rem}[data-component=grouped-shopping] h4{font-size:1.1rem;margin:1rem 0 .3rem}[data-component=grouped-shopping]>.scroll table,.check-progress table{min-width:0}.check-progress th,.check-progress td{padding:.45rem .28rem}"
+        title = escape(g["title"])
+        if g["theme"]["class"] == "mage":
+            css += (ROOT / "src/themes/mage.css").read_text()
+            title = "<span>The Mage’s Grimoire</span>" + title
         theme = self.db["themes"]
         tokens = {}
         for role, key in g["theme"].items():
             tokens.update(theme[role][key]["tokens"])
         css += "\n:root{" + "".join(f"--{k}:{v};" for k, v in tokens.items()) + "}"
+        if "chapters" in g:
+            by_id = dict(zip((s["id"] for s in g["sections"]), sections))
+            chapter_ids = [sid for _, _, ids in g["chapters"] for sid in ids]
+            require(sorted(chapter_ids) == sorted(by_id), "Chapters must contain every section exactly once")
+            sections = []
+            links = []
+            for number, (label, heading, ids) in enumerate(g["chapters"], 1):
+                anchor = "chapter-" + ids[0]
+                links.append(f'<a href="#{anchor}">{escape(label)}</a>')
+                blocks = []
+                for sid in ids:
+                    block = by_id[sid]
+                    if sid == ids[0]:
+                        block = re.sub(r"<h2>.*?</h2>", "", block, count=1)
+                    else:
+                        block = block.replace("<h2>", "<h3>").replace("</h2>", "</h3>")
+                    blocks.append(block)
+                sections.append(f'<article class="chapter" id="{anchor}"><h2><span class="rune">{number:02}</span>'
+                                f'{escape(heading)}</h2>{"".join(blocks)}</article>')
+            nav = "".join(links)
         scope = " · ".join(
             g["scope"][k].title()
             for k in ("faction", "race", "class")
             if g["scope"].get(k)
         )
         quick = "".join("<li>" + self.prose(v) + "</li>" for v in g["quick"])
+        navigation = f'<nav aria-label="Guide sections">{nav}<a href="#sources">Sources & revision</a></nav>'
+        start = f'<section class="start"><h2>Before you start</h2><p>{escape(g["assumptions"])}</p><ul>{quick}</ul></section>'
+        if "chapters" in g:
+            start = navigation + '<aside class="planning"><b>Planning rule</b> · ' + escape(g["objective"]) + '</aside>'
+            navigation = ""
         return (
             f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
             f"<title>{escape(g['title'])} | Suma’s WoW: Forever Guides</title><style>{css}</style>"
             f'<body data-guide="{g["id"]}"><header><div class="mast">Suma’s WoW: Forever Guides</div><div class="hero">'
-            f'<div class="eyebrow">{scope} · Skill {g["range"][0]}–{g["range"][1]}</div><h1>{escape(g["title"])}</h1>'
+            f'<div class="eyebrow">{scope} · Skill {g["range"][0]}–{g["range"][1]}</div><h1>{title}</h1>'
             f"<p>{escape(g['subtitle'])}</p><small>{escape(g['status'].title())} · v{g['version']} · Sources checked {g['checked']}</small>"
-            f'</div></header><main><section class="start"><h2>Before you start</h2><p>{escape(g["assumptions"])}</p><ul>{quick}</ul></section>'
-            f'<nav aria-label="Guide sections">{nav}<a href="#sources">Sources & revision</a></nav>{"".join(sections)}'
+            f'</div></header><main>{start}{navigation}{"".join(sections)}'
             f'<section id="sources"><h2>Sources & revision</h2><ul class="refs">{sources}</ul><p>v{g["version"]} · {escape(g["revision"])}</p></section>'
             f"</main><script>{js}</script></body></html>\n"
         )

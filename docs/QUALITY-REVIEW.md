@@ -45,3 +45,7 @@ Store a concise review record alongside guide source/validation records when imp
 - Update STATUS.md and CHANGELOG.md at appropriate checkpoints; keep detailed records out of the end-user guide unless a limitation materially affects gameplay.
 
 No gameplay review or runtime testing is claimed by this specification itself.
+
+## Mage baseline comparison
+
+Open the archived Mage HTML beside the generated candidate at desktop width and inspect the candidate on a phone viewport. Compare the chapter order, crest, palette, heading hierarchy, food cards, spell-damage bars, skill chart, quest lists and compact vendor controls. Exercise item references and coins independently. A new shopping layout must preserve the surrounding guide. Record omissions and the reason for each intentional difference. Technical checks alone cannot close this review.

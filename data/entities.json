@@ -15,7 +15,16 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=6291/raw-brilliant-smallfish",
     "game_id": 6291,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 5",
+        "Use: Restores 29 health over 15 sec. Must remain seated while eating.",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 1
+    }
   },
   "nat-pagle-angler-extreme": {
     "name": "Nat Pagle, Angler Extreme",
@@ -116,7 +125,16 @@
         "status": "live",
         "source": "cooking"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 30",
+        "Requires Cooking (125)",
+        "Use: Teaches you how to be an Expert Cook, allowing a maximum of 225 cooking skill."
+      ],
+      "sell_copper": 2500
+    }
   },
   "expert-fishing-the-bass-and-you": {
     "name": "Expert Fishing - The Bass and You",
@@ -126,7 +144,17 @@
     "url": "https://www.wowhead.com/forever/item=16083/expert-fishing-the-bass-and-you",
     "game_id": 16083,
     "kind": "item",
-    "binding": "Tradeable"
+    "binding": "Tradeable",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 30",
+        "Requires Level 20",
+        "Requires Fishing (125)",
+        "Use: Teaches you how to be an Expert Fisherman, allowing a maximum of 225 fishing skill."
+      ],
+      "sell_copper": 2500
+    }
   },
   "fishing-pole": {
     "name": "Fishing Pole",
@@ -143,7 +171,18 @@
         "status": "live",
         "source": "fishing"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 1",
+        "Two-Hand | Fishing Pole",
+        "2 - 4 Damage | Speed 3.00",
+        "(1.00 damage per second)",
+        "Durability 16 / 16"
+      ],
+      "sell_copper": 4
+    }
   },
   "shiny-bauble": {
     "name": "Shiny Bauble",
@@ -152,7 +191,15 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=6529/shiny-bauble",
     "game_id": 6529,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 10",
+        "Use: When applied to your fishing pole, increases Fishing by 25 for 10 min."
+      ],
+      "sell_copper": 12
+    }
   },
   "strong-fishing-pole": {
     "name": "Strong Fishing Pole",
@@ -161,7 +208,21 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=6365/strong-fishing-pole",
     "game_id": 6365,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 10",
+        "Two-Hand | Fishing Pole",
+        "13 - 21 Damage | Speed 3.00",
+        "(5.67 damage per second)",
+        "Durability 25 / 25",
+        "Requires Level 5",
+        "Requires Fishing (10)",
+        "Equip: Increased Fishing +5."
+      ],
+      "sell_copper": 180
+    }
   },
   "bright-baubles": {
     "name": "Bright Baubles",
@@ -170,7 +231,16 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=6532/bright-baubles",
     "game_id": 6532,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 30",
+        "Requires Fishing (100)",
+        "Use: When applied to your fishing pole, increases Fishing by 75 for 10 minutes."
+      ],
+      "sell_copper": 62
+    }
   },
   "alterac-swiss": {
     "name": "Alterac Swiss",
@@ -179,7 +249,16 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=8932/alterac-swiss",
     "game_id": 8932,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 55",
+        "Requires Level 45",
+        "Use: Restores 2065 health over 30 sec. Must remain seated while eating."
+      ],
+      "sell_copper": 200
+    }
   },
   "giant-egg": {
     "name": "Giant Egg",
@@ -188,7 +267,15 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=12207/giant-egg",
     "game_id": 12207,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 45",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 150
+    }
   },
   "zesty-clam-meat": {
     "name": "Zesty Clam Meat",
@@ -197,7 +284,15 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=7974/zesty-clam-meat",
     "game_id": 7974,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 45",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 50
+    }
   },
   "mining-pick": {
     "name": "Mining Pick",
@@ -214,7 +309,18 @@
         "status": "live",
         "source": "mining"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 4",
+        "Main Hand",
+        "2 - 4 Damage | Speed 2.00",
+        "(1.50 damage per second)",
+        "\"Miners need a mining pick for digging.\""
+      ],
+      "sell_copper": 2
+    }
   },
   "gelman-stonehand": {
     "name": "Gelman Stonehand",
@@ -268,7 +374,20 @@
         "status": "live",
         "source": "cooking"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 5",
+        "Requires Cooking (1)",
+        "Use: Teaches you how to cook Slitherskin Mackerel.",
+        "Slitherskin Mackerel",
+        "Item Level 10",
+        "Use: Restores 234 health over 21 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 6 Attack Power for 15 min. Additionally, experience gained from kills is increased by 5%.",
+        "Requires Raw Slitherskin Mackerel"
+      ],
+      "sell_copper": 10
+    }
   },
   "raw-slitherskin-mackerel": {
     "name": "Raw Slitherskin Mackerel",
@@ -277,7 +396,16 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=6303/raw-slitherskin-mackerel",
     "game_id": 6303,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 5",
+        "Use: Restores 29 health over 15 sec. Must remain seated while eating.",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 1
+    }
   },
   "longjaw-mud-snapper": {
     "name": "Longjaw Mud Snapper",
@@ -304,7 +432,21 @@
         "status": "live",
         "source": "cooking"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 15",
+        "Requires Cooking (50)",
+        "Use: Teaches you how to cook Longjaw Mud Snapper.",
+        "Longjaw Mud Snapper",
+        "Item Level 15",
+        "Requires Level 5",
+        "Use: Restores 531 health over 24 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 10 Attack Power for 15 min. Additionally, experience gained from kills is increased by 5%.",
+        "Requires Raw Longjaw Mud Snapper"
+      ],
+      "sell_copper": 100
+    }
   },
   "raw-longjaw-mud-snapper": {
     "name": "Raw Longjaw Mud Snapper",
@@ -313,7 +455,17 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=6289/raw-longjaw-mud-snapper",
     "game_id": 6289,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 15",
+        "Requires Level 5",
+        "Use: Restores 59 health over 18 sec. Must remain seated while eating.",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 1
+    }
   },
   "bristle-whisker-catfish": {
     "name": "Bristle Whisker Catfish",
@@ -360,7 +512,21 @@
         "status": "live",
         "source": "cooking"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 25",
+        "Requires Cooking (100)",
+        "Use: Teaches you how to cook Bristle Whisker Catfish.",
+        "Bristle Whisker Catfish",
+        "Item Level 25",
+        "Requires Level 15",
+        "Use: Restores 531 health over 24 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 8 Fishing Skill for 15 min. Additionally, experience gained from kills is increased by 5%.",
+        "Requires Raw Bristle Whisker Catfish"
+      ],
+      "sell_copper": 300
+    }
   },
   "raw-bristle-whisker-catfish": {
     "name": "Raw Bristle Whisker Catfish",
@@ -369,7 +535,17 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=6308/raw-bristle-whisker-catfish",
     "game_id": 6308,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 25",
+        "Requires Level 15",
+        "Use: Restores 234 health over 21 sec. Must remain seated while eating.",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 2
+    }
   },
   "mithril-headed-trout": {
     "name": "Mithril Headed Trout",
@@ -396,7 +572,21 @@
         "status": "live",
         "source": "cooking"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 30",
+        "Requires Cooking (175)",
+        "Use: Teaches you how to cook Mithril Head Trout.",
+        "Mithril Head Trout",
+        "Item Level 35",
+        "Requires Level 25",
+        "Use: Restores 841 health over 27 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 20 Attack Power for 15 min. Additionally, experience gained from kills is increased by 5%.",
+        "Requires Raw Mithril Head Trout"
+      ],
+      "sell_copper": 550
+    }
   },
   "raw-mithril-head-trout": {
     "name": "Raw Mithril Head Trout",
@@ -405,7 +595,17 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=8365/raw-mithril-head-trout",
     "game_id": 8365,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 35",
+        "Requires Level 25",
+        "Use: Restores 531 health over 24 sec. Must remain seated while eating.",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 4
+    }
   },
   "spotted-yellowtail": {
     "name": "Spotted Yellowtail",
@@ -452,7 +652,21 @@
         "status": "live",
         "source": "cooking"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 45",
+        "Requires Cooking (225)",
+        "Use: Teaches you how to cook Spotted Yellowtail.",
+        "Spotted Yellowtail",
+        "Item Level 45",
+        "Requires Level 35",
+        "Use: Restores 1338 health over 30 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 22 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%.",
+        "Requires Raw Spotted Yellowtail"
+      ],
+      "sell_copper": 4000
+    }
   },
   "raw-spotted-yellowtail": {
     "name": "Raw Spotted Yellowtail",
@@ -461,7 +675,17 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=4603/raw-spotted-yellowtail",
     "game_id": 4603,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 45",
+        "Requires Level 35",
+        "Use: Restores 841 health over 27 sec. Must remain seated while eating.",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 4
+    }
   },
   "apprentice-mining": {
     "name": "Apprentice Mining",
@@ -611,7 +835,15 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=2770/copper-ore",
     "game_id": 2770,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 10",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 5
+    }
   },
   "tin-ore": {
     "name": "Tin Ore",
@@ -620,7 +852,15 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=2771/tin-ore",
     "game_id": 2771,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 20",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 25
+    }
   },
   "silver-ore": {
     "name": "Silver Ore",
@@ -629,7 +869,15 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=2775/silver-ore",
     "game_id": 2775,
-    "kind": "item"
+    "kind": "item",
+    "quality": 2,
+    "tooltip": {
+      "lines": [
+        "Item Level 10",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 75
+    }
   },
   "iron-ore": {
     "name": "Iron Ore",
@@ -638,7 +886,15 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=2772/iron-ore",
     "game_id": 2772,
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 30",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 150
+    }
   },
   "gold-ore": {
     "name": "Gold Ore",
@@ -647,7 +903,15 @@
     "status": "live",
     "url": "https://www.wowhead.com/forever/item=2776/gold-ore",
     "game_id": 2776,
-    "kind": "item"
+    "kind": "item",
+    "quality": 2,
+    "tooltip": {
+      "lines": [
+        "Item Level 25",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 500
+    }
   },
   "apprentice-cooking": {
     "name": "Apprentice Cooking",
@@ -701,7 +965,21 @@
         "status": "live",
         "source": "fish-market"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 15",
+        "Requires Cooking (50)",
+        "Use: Teaches you how to cook Rainbow Fin Albacore.",
+        "Rainbow Fin Albacore",
+        "Item Level 15",
+        "Requires Level 5",
+        "Use: Restores 59 health over 18 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 1 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%.",
+        "Requires Raw Rainbow Fin Albacore"
+      ],
+      "sell_copper": 100
+    }
   },
   "recipe-smoked-sagefish": {
     "name": "Recipe: Smoked Sagefish",
@@ -719,7 +997,21 @@
         "status": "live",
         "source": "fish-market"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 15",
+        "Requires Cooking (80)",
+        "Use: Teaches you how to cook Smoked Sagefish.",
+        "Smoked Sagefish",
+        "Item Level 20",
+        "Requires Level 10",
+        "Use: Restores 234 health over 21 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 4 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%.",
+        "Requires Raw Sagefish, Mild Spices"
+      ],
+      "sell_copper": 125
+    }
   },
   "recipe-sagefish-delight": {
     "name": "Recipe: Sagefish Delight",
@@ -737,7 +1029,21 @@
         "status": "live",
         "source": "fish-market"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 35",
+        "Requires Cooking (175)",
+        "Use: Teaches you how to cook Sagefish Delight.",
+        "Sagefish Delight",
+        "Item Level 55",
+        "Requires Level 30",
+        "Use: Restores 531 health over 24 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 7 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%.",
+        "Requires Raw Greater Sagefish, Hot Spices"
+      ],
+      "sell_copper": 1250
+    }
   },
   "recipe-filet-of-redgill": {
     "name": "Recipe: Filet of Redgill",
@@ -755,7 +1061,21 @@
         "status": "live",
         "source": "fish-market"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 45",
+        "Requires Cooking (225)",
+        "Use: Teaches you how to cook Filet of Redgill.",
+        "Filet of Redgill",
+        "Item Level 45",
+        "Requires Level 35",
+        "Use: Restores 1338 health over 30 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 18 Fishing Skill for 15 min. Additionally, experience gained from kills is increased by 5%.",
+        "Requires Raw Redgill"
+      ],
+      "sell_copper": 4000
+    }
   },
   "recipe-nightfin-soup": {
     "name": "Recipe: Nightfin Soup",
@@ -773,7 +1093,21 @@
         "status": "live",
         "source": "fish-market"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 50",
+        "Requires Cooking (250)",
+        "Use: Teaches you how to cook Nightfin Soup.",
+        "Nightfin Soup",
+        "Item Level 45",
+        "Requires Level 35",
+        "Use: Restores 1338 health over 30 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 22 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%.",
+        "Requires Raw Nightfin Snapper, Refreshing Spring Water"
+      ],
+      "sell_copper": 5000
+    }
   },
   "recipe-baked-salmon": {
     "name": "Recipe: Baked Salmon",
@@ -791,7 +1125,21 @@
         "status": "live",
         "source": "fish-market"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 55",
+        "Requires Cooking (275)",
+        "Use: Teaches you how to cook Baked Salmon.",
+        "Baked Salmon",
+        "Item Level 55",
+        "Requires Level 45",
+        "Use: Restores 2065 health over 30 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 28 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%.",
+        "Requires Raw Whitescale Salmon, Soothing Spices"
+      ],
+      "sell_copper": 5000
+    }
   },
   "recipe-lobster-stew": {
     "name": "Recipe: Lobster Stew",
@@ -809,7 +1157,21 @@
         "status": "live",
         "source": "fish-market"
       }
-    ]
+    ],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 55",
+        "Requires Cooking (275)",
+        "Use: Teaches you how to cook Lobster Stew.",
+        "Lobster Stew",
+        "Item Level 55",
+        "Requires Level 45",
+        "Use: Restores 2065 health over 30 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 28 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%.",
+        "Requires Darkclaw Lobster, Refreshing Spring Water"
+      ],
+      "sell_copper": 5000
+    }
   },
   "rainbow-fin-albacore": {
     "name": "Rainbow Fin Albacore",
@@ -896,7 +1258,22 @@
     "status": "live",
     "kind": "item",
     "binding": "BoP • binds on pickup",
-    "fields": []
+    "fields": [],
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 1",
+        "Binds when picked up",
+        "Requires Cooking (275)",
+        "Use: Teaches you how to cook Bat Hachee.",
+        "Bat Hachee",
+        "Item Level 55",
+        "Requires Level 45",
+        "Use: Restores 2065 health over 30 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 20 Intellect for 15 min. Additionally, experience gained from kills is increased by 5%.",
+        "Requires Meaty Bat Wing (3), Soothing Spices (2)"
+      ],
+      "sell_copper": null
+    }
   },
   "empty-vial": {
     "name": "Empty Vial",
@@ -905,7 +1282,15 @@
     "description": "Use one vial per Fish Bowl.",
     "source": "vials",
     "status": "live",
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 1",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 1
+    }
   },
   "food-slitherskin-mackerel": {
     "name": "Slitherskin Mackerel",
@@ -914,7 +1299,20 @@
     "description": "Prepared food made by Slitherskin Mackerel.",
     "source": "cooking",
     "status": "live",
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 10",
+        "Use: Restores 234 health over 21 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 6 Attack Power for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 1
+    },
+    "food_bonus": {
+      "stat": "Attack Power",
+      "value": 6,
+      "minutes": 15
+    }
   },
   "food-longjaw-mud-snapper": {
     "name": "Longjaw Mud Snapper",
@@ -923,7 +1321,21 @@
     "description": "Prepared food made by Longjaw Mud Snapper.",
     "source": "cooking",
     "status": "live",
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 15",
+        "Requires Level 5",
+        "Use: Restores 531 health over 24 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 10 Attack Power for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 1
+    },
+    "food_bonus": {
+      "stat": "Attack Power",
+      "value": 10,
+      "minutes": 15
+    }
   },
   "food-bristle-whisker-catfish": {
     "name": "Bristle Whisker Catfish",
@@ -932,7 +1344,21 @@
     "description": "Prepared food made by Bristle Whisker Catfish.",
     "source": "cooking",
     "status": "live",
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 25",
+        "Requires Level 15",
+        "Use: Restores 531 health over 24 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 8 Fishing Skill for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 4
+    },
+    "food_bonus": {
+      "stat": "Fishing Skill",
+      "value": 8,
+      "minutes": 15
+    }
   },
   "food-mithril-head-trout": {
     "name": "Mithril Head Trout",
@@ -941,7 +1367,21 @@
     "description": "Prepared food made by Mithril Headed Trout.",
     "source": "cooking",
     "status": "live",
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 35",
+        "Requires Level 25",
+        "Use: Restores 841 health over 27 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 20 Attack Power for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 6
+    },
+    "food_bonus": {
+      "stat": "Attack Power",
+      "value": 20,
+      "minutes": 15
+    }
   },
   "food-spotted-yellowtail": {
     "name": "Spotted Yellowtail",
@@ -950,6 +1390,447 @@
     "description": "Prepared food made by Spotted Yellowtail.",
     "source": "cooking",
     "status": "live",
-    "kind": "item"
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 45",
+        "Requires Level 35",
+        "Use: Restores 1338 health over 30 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 22 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 5
+    },
+    "food_bonus": {
+      "stat": "Spell Damage",
+      "value": 22,
+      "minutes": 15
+    }
+  },
+  "food-rainbow-fin-albacore": {
+    "name": "Rainbow Fin Albacore",
+    "description": "Rainbow Fin Albacore",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=5095/rainbow-fin-albacore",
+    "game_id": 5095,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 15",
+        "Requires Level 5",
+        "Use: Restores 59 health over 18 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 1 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 3
+    },
+    "food_bonus": {
+      "stat": "Spell Damage",
+      "value": 1,
+      "minutes": 15
+    }
+  },
+  "raw-rainbow-fin-albacore": {
+    "name": "Raw Rainbow Fin Albacore",
+    "description": "Raw Rainbow Fin Albacore",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=6361/raw-rainbow-fin-albacore",
+    "game_id": 6361,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 15",
+        "Requires Level 5",
+        "Use: Restores 59 health over 18 sec. Must remain seated while eating.",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 2
+    }
+  },
+  "food-smoked-sagefish": {
+    "name": "Smoked Sagefish",
+    "description": "Smoked Sagefish",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=21072/smoked-sagefish",
+    "game_id": 21072,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 20",
+        "Requires Level 10",
+        "Use: Restores 234 health over 21 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 4 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 40
+    },
+    "food_bonus": {
+      "stat": "Spell Damage",
+      "value": 4,
+      "minutes": 15
+    }
+  },
+  "raw-sagefish": {
+    "name": "Raw Sagefish",
+    "description": "Raw Sagefish",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=21071/raw-sagefish",
+    "game_id": 21071,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 20",
+        "Requires Level 10",
+        "Use: Restores 149 health and 303 mana over 21 sec. Must remain seated while eating.",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 25
+    }
+  },
+  "mild-spices": {
+    "name": "Mild Spices",
+    "description": "Mild Spices",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=2678/mild-spices",
+    "game_id": 2678,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 5",
+        "Crafting Reagent",
+        "\"Used to somewhat enhance the flavor in cooking recipes.\""
+      ],
+      "sell_copper": 1
+    }
+  },
+  "food-sagefish-delight": {
+    "name": "Sagefish Delight",
+    "description": "Sagefish Delight",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=21217/sagefish-delight",
+    "game_id": 21217,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 55",
+        "Requires Level 30",
+        "Use: Restores 531 health over 24 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 7 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 125
+    },
+    "food_bonus": {
+      "stat": "Spell Damage",
+      "value": 7,
+      "minutes": 15
+    }
+  },
+  "raw-greater-sagefish": {
+    "name": "Raw Greater Sagefish",
+    "description": "Raw Greater Sagefish",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=21153/raw-greater-sagefish",
+    "game_id": 21153,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 40",
+        "Requires Level 30",
+        "Use: Restores 545 health and 848 mana over 21 sec. Must remain seated while eating.",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 125
+    }
+  },
+  "hot-spices": {
+    "name": "Hot Spices",
+    "description": "Hot Spices",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=2692/hot-spices",
+    "game_id": 2692,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 20",
+        "Crafting Reagent",
+        "\"Used to dangerously enhance the flavor in cooking recipes.\""
+      ],
+      "sell_copper": 10
+    }
+  },
+  "food-filet-of-redgill": {
+    "name": "Filet of Redgill",
+    "description": "Filet of Redgill",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=13930/filet-of-redgill",
+    "game_id": 13930,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 45",
+        "Requires Level 35",
+        "Use: Restores 1338 health over 30 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 18 Fishing Skill for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 5
+    },
+    "food_bonus": {
+      "stat": "Fishing Skill",
+      "value": 18,
+      "minutes": 15
+    }
+  },
+  "raw-redgill": {
+    "name": "Raw Redgill",
+    "description": "Raw Redgill",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=13758/raw-redgill",
+    "game_id": 13758,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 45",
+        "Requires Level 35",
+        "Use: Restores 841 health over 27 sec. Must remain seated while eating.",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 4
+    }
+  },
+  "food-nightfin-soup": {
+    "name": "Nightfin Soup",
+    "description": "Nightfin Soup",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=13931/nightfin-soup",
+    "game_id": 13931,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 45",
+        "Requires Level 35",
+        "Use: Restores 1338 health over 30 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 22 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 12
+    },
+    "food_bonus": {
+      "stat": "Spell Damage",
+      "value": 22,
+      "minutes": 15
+    }
+  },
+  "raw-nightfin-snapper": {
+    "name": "Raw Nightfin Snapper",
+    "description": "Raw Nightfin Snapper",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=13759/raw-nightfin-snapper",
+    "game_id": 13759,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 45",
+        "Requires Level 35",
+        "Use: Restores 841 health over 27 sec. Must remain seated while eating.",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 10
+    }
+  },
+  "refreshing-spring-water": {
+    "name": "Refreshing Spring Water",
+    "description": "Refreshing Spring Water",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=159/refreshing-spring-water",
+    "game_id": 159,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 5",
+        "Use: Restores 151 mana over 18 sec. Must remain seated while drinking."
+      ],
+      "sell_copper": 1
+    }
+  },
+  "food-baked-salmon": {
+    "name": "Baked Salmon",
+    "description": "Baked Salmon",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=13935/baked-salmon",
+    "game_id": 13935,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 55",
+        "Requires Level 45",
+        "Use: Restores 2065 health over 30 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 28 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 10
+    },
+    "food_bonus": {
+      "stat": "Spell Damage",
+      "value": 28,
+      "minutes": 15
+    }
+  },
+  "raw-whitescale-salmon": {
+    "name": "Raw Whitescale Salmon",
+    "description": "Raw Whitescale Salmon",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=13889/raw-whitescale-salmon",
+    "game_id": 13889,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 55",
+        "Requires Level 45",
+        "Use: Restores 1338 health over 30 sec. Must remain seated while eating.",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 5
+    }
+  },
+  "soothing-spices": {
+    "name": "Soothing Spices",
+    "description": "Soothing Spices",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=3713/soothing-spices",
+    "game_id": 3713,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 30",
+        "Crafting Reagent",
+        "\"Used to effortlessly enhance the flavor in cooking recipes.\""
+      ],
+      "sell_copper": 40
+    }
+  },
+  "food-lobster-stew": {
+    "name": "Lobster Stew",
+    "description": "Lobster Stew",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=13933/lobster-stew",
+    "game_id": 13933,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 55",
+        "Requires Level 45",
+        "Use: Restores 2065 health over 30 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 28 Spell Damage for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 14
+    },
+    "food_bonus": {
+      "stat": "Spell Damage",
+      "value": 28,
+      "minutes": 15
+    }
+  },
+  "darkclaw-lobster": {
+    "name": "Darkclaw Lobster",
+    "description": "Darkclaw Lobster",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=13888/darkclaw-lobster",
+    "game_id": 13888,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 55",
+        "Requires Level 45",
+        "Use: Restores 1338 health over 30 sec. Must remain seated while eating.",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 12
+    }
+  },
+  "food-bat-hachee": {
+    "name": "Bat Hachee",
+    "description": "Bat Hachee",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=250067/bat-hachee",
+    "game_id": 250067,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 55",
+        "Requires Level 45",
+        "Use: Restores 2065 health over 30 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 20 Intellect for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 10
+    },
+    "food_bonus": {
+      "stat": "Intellect",
+      "value": 20,
+      "minutes": 15
+    }
+  },
+  "meaty-bat-wing": {
+    "name": "Meaty Bat Wing",
+    "description": "Meaty Bat Wing",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=12223/meaty-bat-wing",
+    "game_id": 12223,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 5",
+        "Crafting Reagent"
+      ],
+      "sell_copper": 4
+    }
+  },
+  "food-crispy-bat-wing": {
+    "name": "Crispy Bat Wing",
+    "description": "Crispy Bat Wing",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=12224/crispy-bat-wing",
+    "game_id": 12224,
+    "kind": "item",
+    "quality": 1,
+    "tooltip": {
+      "lines": [
+        "Item Level 10",
+        "Use: Restores 59 health over 18 sec. Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 1 Intellect for 15 min. Additionally, experience gained from kills is increased by 5%."
+      ],
+      "sell_copper": 10
+    },
+    "food_bonus": {
+      "stat": "Intellect",
+      "value": 1,
+      "minutes": 15
+    }
   }
 }

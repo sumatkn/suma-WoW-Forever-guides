@@ -84,7 +84,7 @@
     });
     details
       .querySelector(".close")
-      .addEventListener("click", () => dismiss(true));
+      ?.addEventListener("click", () => dismiss(true));
   });
   document.addEventListener("pointerdown", (e) => {
     if (active && !active.contains(e.target)) dismiss();
@@ -186,3 +186,11 @@
     update();
   });
 })();
+
+document.querySelectorAll("[data-quest]").forEach(box => {
+  const key = ["suma", "quest", document.body.dataset.guide, box.dataset.quest].join("/");
+  try { box.checked = localStorage.getItem(key) === "1"; } catch {}
+  box.addEventListener("change", () => {
+    try { localStorage.setItem(key, box.checked ? "1" : "0"); } catch {}
+  });
+});

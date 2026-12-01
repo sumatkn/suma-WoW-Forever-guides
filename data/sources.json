@@ -194,5 +194,110 @@
     "checked": "2026-12-01",
     "edition": "Forever",
     "status": "live"
+  },
+  "npc-zansoa": {
+    "title": "Zansoa · Darkspear Trolls",
+    "url": "https://www.wowhead.com/forever/npc=5942/zansoa",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-naal-mistrunner": {
+    "title": "Naal Mistrunner · Thunder Bluff",
+    "url": "https://www.wowhead.com/forever/npc=3027/naal-mistrunner",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-shankys": {
+    "title": "Shankys · Orgrimmar",
+    "url": "https://www.wowhead.com/forever/npc=3333/shankys",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-gikkix": {
+    "title": "Gikkix · Gadgetzan",
+    "url": "https://www.wowhead.com/forever/npc=8137/gikkix",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-wulan": {
+    "title": "Wulan · Darkspear Trolls",
+    "url": "https://www.wowhead.com/forever/npc=12033/wulan",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-old-man-heming": {
+    "title": "Old Man Heming · Booty Bay",
+    "url": "https://www.wowhead.com/forever/npc=2626/old-man-heming",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-innkeeper-pala": {
+    "title": "Innkeeper Pala · Thunder Bluff",
+    "url": "https://www.wowhead.com/forever/npc=6746/innkeeper-pala",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-tharynn-bouden": {
+    "title": "Tharynn Bouden · Stormwind",
+    "url": "https://www.wowhead.com/forever/npc=66/tharynn-bouden",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-kelsey-yance": {
+    "title": "Kelsey Yance · Booty Bay",
+    "url": "https://www.wowhead.com/forever/npc=2664/kelsey-yance",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-sheendra-tallgrass": {
+    "title": "Sheendra Tallgrass · Thunder Bluff",
+    "url": "https://www.wowhead.com/forever/npc=8145/sheendra-tallgrass",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-shadi-mistrunner": {
+    "title": "Shadi Mistrunner · Thunder Bluff",
+    "url": "https://www.wowhead.com/forever/npc=8363/shadi-mistrunner",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-aska-mistrunner": {
+    "title": "Aska Mistrunner · Thunder Bluff",
+    "url": "https://www.wowhead.com/forever/npc=3026/aska-mistrunner",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-kah-mistrunner": {
+    "title": "Kah Mistrunner · Thunder Bluff",
+    "url": "https://www.wowhead.com/forever/npc=3028/kah-mistrunner",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "npc-gelman-stonehand": {
+    "title": "Gelman Stonehand · Stormwind",
+    "url": "https://www.wowhead.com/forever/npc=5513/gelman-stonehand",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "honored-vendors": {
+    "title": "Forever faction reputation and vendor discount thresholds",
+    "url": "https://firstpullacademy.com/guides/forever-reputation",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "edition": "WoW: Forever",
   "checked": "2026-12-01",
   "status": "review candidate",
@@ -7,7 +7,7 @@
     1,
     300
   ],
-  "revision": "Shopping now follows the paired Fishing and Cooking route, with separate Mage food choices and a checked-value summary.",
+  "revision": "Restored the Mage’s Grimoire palette and casting seal. Item links open offline game-style tooltips. Vendor coins identify the reputation faction and supported standing prices.",
   "id": "mage-fishing-cooking",
   "request": "Rebuild the Horde Mage Fishing & Cooking guide from 1 to 300, keeping smallfish for Fish Bowls.",
   "title": "Fishing & Cooking for Mages",
@@ -59,7 +59,8 @@
     "camp-quest",
     "vendor-rep",
     "wulan-faction",
-    "vials"
+    "vials",
+    "honored-vendors"
   ],
   "sections": [
     {
@@ -526,49 +527,29 @@
       "rows": [
         [
           "Mana pool",
-          "[[crispy-bat-wing]]",
+          "[[food-crispy-bat-wing]]",
           "Buy the recipe in Brill if you already hunt bats there. +1 Intellect is a starter alternative."
         ],
         [
           "Starter coast",
-          "[[rainbow-fin-albacore]]",
+          "[[food-rainbow-fin-albacore]]",
           "At Cooking 50, use raw albacore from the coast for +1 Spell Damage. Choose this if still fishing by Sen’jin; the inland route consolidates two recipe purchases in Thunder Bluff."
         ],
         [
           "Early spell damage",
-          "[[smoked-sagefish]] • [[sagefish-delight]]",
+          "[[food-smoked-sagefish]] • [[food-sagefish-delight]]",
           "Buy the recipes from Naal while in Thunder Bluff. The skill-80 dish gives +4 Spell Damage; the skill-175 dish gives +7. Choose these when you find the appropriate schools."
         ],
         [
           "Level 35 • spell damage",
-          "[[spotted-yellowtail]]",
+          "[[food-spotted-yellowtail]]",
           "Eat for 10 seconds for +22 Spell Damage for 15 minutes. This is already your final leveling dish."
         ],
         [
           "Level 45 • spell damage",
-          "[[baked-salmon]]",
-          "Buy the recipe from Sheendra Tallgrass at Camp Mojache, Feralas. At Cooking 275 combine a Raw Whitescale Salmon and Soothing Spices at a placed [[iron-oven]]. The extra 6 Spell Damage is a reason to cook it when an oven is available."
-        ],
-        [
-          "Level 45 • mana pool",
-          "[[recipe-bat-hachee]]",
-          "BoP scroll: your cook must loot it from a Monstrous Plaguebat in Eastern Plaguelands. At Cooking 275 use 3 Meaty Bat Wings and 2 Soothing Spices at an Iron Oven for +20 Intellect."
-        ],
-        [
-          "Camp • stats",
-          "[[fish-bowl]]",
-          "At character level 6 and Fishing 20 speak to Lau’Tiki near Sen’jin for Camping 101: Fishing. Each bowl takes one Raw Brilliant Smallfish and one Empty Vial. Place it by a campfire and sit nearby for +8% stats, exclusive with Blessing of Kings."
+          "[[food-baked-salmon]]",
+          "Buy the recipe from Sheendra Tallgrass at Camp Mojache, Feralas. At Cooking 275 combine a [[raw-whitescale-salmon]] and [[soothing-spices]] at a placed [[iron-oven]]. The extra 6 Spell Damage is a reason to cook it when an oven is available."
         ]
-      ],
-      "notes": [
-        {
-          "field": "Bat Hachee drop rate",
-          "target": "recipe-bat-hachee",
-          "body": "Monstrous Plaguebats drop the recipe. Player samples vary, so allow for repeated kills if you pursue it.",
-          "source": "bats",
-          "status": "reviewed",
-          "impact": "non-blocking"
-        }
       ]
     },
     {
@@ -584,28 +565,211 @@
       "rows": [
         [
           "Sen’jin or Ratchet coast",
-          "Raw Rainbow Fin Albacore",
-          "[[rainbow-fin-albacore]] · one raw fish per craft."
+          "[[raw-rainbow-fin-albacore]]",
+          "[[food-rainbow-fin-albacore]] · one raw fish per craft."
         ],
         [
           "Schools near Tarren Mill; Greater Sagefish schools in higher-level water",
-          "Raw Sagefish or Raw Greater Sagefish",
-          "[[smoked-sagefish]] takes one Raw Sagefish and one Mild Spices. [[sagefish-delight]] takes one Raw Greater Sagefish and one Hot Spices."
+          "[[raw-sagefish]] or [[raw-greater-sagefish]]",
+          "[[food-smoked-sagefish]] takes one [[raw-sagefish]] and one [[mild-spices]]. [[food-sagefish-delight]] takes one [[raw-greater-sagefish]] and one [[hot-spices]]."
         ],
         [
           "Feralas inland open water",
-          "Raw Redgill; Raw Nightfin Snapper in the evening or at night",
-          "[[filet-of-redgill]] for +18 Fishing; [[nightfin-soup]] for +22 Spell Damage. Soup also takes one Refreshing Spring Water."
+          "[[raw-redgill]]; [[raw-nightfin-snapper]] in the evening or at night",
+          "[[food-filet-of-redgill]] for +18 Fishing; [[food-nightfin-soup]] for +22 Spell Damage. Soup also takes one [[refreshing-spring-water]]."
         ],
         [
           "High-skill inland waters such as Winterspring",
-          "Raw Whitescale Salmon",
-          "[[baked-salmon]] · one fish and one Soothing Spices, Iron Oven. Aim for 425 effective Fishing in Winterspring to avoid escapes."
+          "[[raw-whitescale-salmon]]",
+          "[[food-baked-salmon]] · one fish and one [[soothing-spices]], Iron Oven. Aim for 425 effective Fishing in Winterspring to avoid escapes."
         ],
         [
           "Bay of Storms, Azshara · coast",
-          "Darkclaw Lobster",
-          "[[lobster-stew]] · one lobster and one Refreshing Spring Water, Iron Oven. Matches Baked Salmon for spell damage; choose according to your catch."
+          "[[darkclaw-lobster]]",
+          "[[food-lobster-stew]] · one lobster and one [[refreshing-spring-water]], Iron Oven. Matches Baked Salmon for spell damage; choose according to your catch."
+        ]
+      ]
+    },
+    {
+      "id": "targets",
+      "title": "Mage buff foods",
+      "type": "cards",
+      "source": "buffs",
+      "rows": [
+        [
+          "Endgame",
+          "[[food-baked-salmon]]",
+          "Cooking 275 · Level 45 · Iron Oven"
+        ],
+        [
+          "Endgame",
+          "[[food-lobster-stew]]",
+          "Cooking 275 · Level 45 · Iron Oven"
+        ],
+        [
+          "Everyday caster food",
+          "[[food-spotted-yellowtail]]",
+          "Cooking 225 · Level 35 · One raw fish"
+        ]
+      ]
+    },
+    {
+      "id": "spell-damage",
+      "title": "Spell Damage progression",
+      "type": "buff-chart",
+      "source": "buffs",
+      "items": [
+        "food-rainbow-fin-albacore",
+        "food-smoked-sagefish",
+        "food-sagefish-delight",
+        "food-spotted-yellowtail",
+        "food-nightfin-soup",
+        "food-baked-salmon",
+        "food-lobster-stew"
+      ]
+    },
+    {
+      "id": "artisan",
+      "title": "Artisan quest checklists",
+      "type": "quest-checklist",
+      "source": "fishing",
+      "lists": [
+        [
+          "Nat Pagle, Angler Extreme",
+          "Accept Nat’s quest before fishing.",
+          [
+            [
+              "feralas-ahi",
+              "Feralas Ahi",
+              "Verdantis River, southeast of Dire Maul"
+            ],
+            [
+              "sartheris-striker",
+              "Sar’theris Striker",
+              "Sar’theris Strand, Desolace"
+            ],
+            [
+              "savage-coast",
+              "Savage Coast Blue Sailfin",
+              "Western Stranglethorn coast"
+            ],
+            [
+              "misty-reed",
+              "Misty Reed Mahi Mahi",
+              "Eastern Swamp of Sorrows coast"
+            ]
+          ]
+        ],
+        [
+          "Clamlette Surprise",
+          "Bring these to Dirge in Gadgetzan.",
+          [
+            [
+              "giant-egg",
+              "12 × Giant Egg",
+              "Gather from large birds in Tanaris"
+            ],
+            [
+              "clam-meat",
+              "10 × Zesty Clam Meat",
+              "Open Big-mouth Clams"
+            ],
+            [
+              "swiss",
+              "20 × Alterac Swiss",
+              "Four vendor packs of five"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "rare",
+      "title": "Additional Mage recipes",
+      "type": "table",
+      "source": "buffs",
+      "headers": [
+        "Use",
+        "Food",
+        "When it earns a bag slot"
+      ],
+      "rows": [
+        [
+          "Level 45 • mana pool",
+          "[[food-bat-hachee]]",
+          "[[recipe-bat-hachee]] binds on pickup: your cook must loot it from a Monstrous Plaguebat in Eastern Plaguelands. At Cooking 275 use 3 [[meaty-bat-wing]] and 2 [[soothing-spices]] at an Iron Oven for +20 Intellect."
+        ]
+      ],
+      "notes": [
+        {
+          "field": "Bat Hachee drop rate",
+          "target": "recipe-bat-hachee",
+          "body": "Monstrous Plaguebats drop the recipe. Player samples vary, so allow for repeated kills if you pursue it.",
+          "source": "bats",
+          "status": "reviewed",
+          "impact": "non-blocking"
+        }
+      ]
+    },
+    {
+      "id": "camping",
+      "title": "Fish Bowls & retained materials",
+      "type": "table",
+      "source": "fishing",
+      "intro": "At character level 6 and Fishing 20 speak to Lau’Tiki near Sen’jin for Camping 101: Fishing. Each bowl takes one Raw Brilliant Smallfish and one Empty Vial. Place it by a campfire and sit nearby for +8% stats, exclusive with Blessing of Kings.",
+      "headers": [
+        "Keep",
+        "Quantity per bowl",
+        "Use"
+      ],
+      "rows": [
+        [
+          "[[raw-brilliant-smallfish]]",
+          "1",
+          "Reserve raw before cooking."
+        ],
+        [
+          "[[empty-vial]]",
+          "1",
+          "Buy from a trade goods supplier."
+        ]
+      ]
+    },
+    {
+      "id": "reference",
+      "title": "Mage quick reference",
+      "type": "cards",
+      "source": "buffs",
+      "rows": [
+        [
+          "Early leveling",
+          "[[food-smoked-sagefish]]",
+          "Cooking 80"
+        ],
+        [
+          "Mid-leveling",
+          "[[food-sagefish-delight]]",
+          "Cooking 175"
+        ],
+        [
+          "Everyday caster food",
+          "[[food-spotted-yellowtail]]",
+          "Cooking 225"
+        ],
+        [
+          "Endgame",
+          "[[food-baked-salmon]]",
+          "Cooking 275 · Iron Oven"
+        ],
+        [
+          "Mana pool",
+          "[[food-bat-hachee]]",
+          "Cooking 275 · Iron Oven"
+        ],
+        [
+          "Fishing",
+          "[[food-filet-of-redgill]]",
+          "Cooking 225"
         ]
       ]
     }
@@ -614,13 +778,12 @@
   "components": [
     "shopping",
     "route",
-    "route",
     "table",
     "thresholds",
-    "table",
     "calculator",
-    "table",
-    "table"
+    "cards",
+    "buff-chart",
+    "quest-checklist"
   ],
   "required_sections": [
     "pack",
@@ -632,5 +795,76 @@
     "food",
     "catches",
     "tackle"
+  ],
+  "chapters": [
+    [
+      "Buff foods",
+      "Mage buff foods",
+      [
+        "targets",
+        "spell-damage",
+        "food"
+      ]
+    ],
+    [
+      "Shopping",
+      "Budget & shopping checklist",
+      [
+        "pack"
+      ]
+    ],
+    [
+      "Cooking",
+      "Cooking 1–300",
+      [
+        "cook",
+        "skill"
+      ]
+    ],
+    [
+      "Fishing",
+      "Fishing 1–300",
+      [
+        "fish",
+        "ranks",
+        "artisan"
+      ]
+    ],
+    [
+      "Equipment",
+      "Fishing equipment & consumables",
+      [
+        "tackle",
+        "calculator"
+      ]
+    ],
+    [
+      "Farming",
+      "Mage fish farming reference",
+      [
+        "catches"
+      ]
+    ],
+    [
+      "Rare recipes",
+      "Additional Mage recipes",
+      [
+        "rare"
+      ]
+    ],
+    [
+      "Fish Bowls",
+      "Fish Bowls & retained materials",
+      [
+        "camping"
+      ]
+    ],
+    [
+      "Reference",
+      "Mage quick reference",
+      [
+        "reference"
+      ]
+    ]
   ]
 }

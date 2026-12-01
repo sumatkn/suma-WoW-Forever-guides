@@ -64,7 +64,8 @@
     },
     "mage": {
       "tokens": {
-        "accent": "#ace2f6"
+        "accent": "#8cd9ff",
+        "casting-seal": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20240%20240%22%20aria-hidden%3D%22true%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%239ed8ff%22%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22120%22%20r%3D%22104%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%223%207%22%2F%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22120%22%20r%3D%2291%22%20stroke-width%3D%221.5%22%2F%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22120%22%20r%3D%2276%22%20stroke%3D%22%23c6a5ff%22%2F%3E%3Cpath%20d%3D%22M120%2029%20199%20166%2041%20166Z%20M120%20211%2041%2074%20199%2074Z%22%20stroke-width%3D%221.4%22%2F%3E%3Cpath%20d%3D%22M120%2055%20158%20120%20120%20185%2082%20120Z%22%20fill%3D%22%239bd3ff%22%20fill-opacity%3D%22.09%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M120%2078V162M84%2099l72%2042M84%20141l72-42M120%2078l-9%2016m9-16%209%2016m-9%2068-9-16m9%2016%209-16M84%2099l18%201m-18-1%208%2016m64%2026-18-1m18%201-8-16M84%20141l18-1m-18%201%208-16m64-26-18%201m18-1-8%2016%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22120%22%20r%3D%229%22%20fill%3D%22%23bfeaff%22%20fill-opacity%3D%22.5%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23d5b778%22%3E%3Cpath%20d%3D%22M120%209l4%208-4%208-4-8zM120%20215l4%208-4%208-4-8zM9%20120l8-4%208%204-8%204zM215%20120l8-4%208%204-8%204z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\")"
       }
     },
     "rogue": {

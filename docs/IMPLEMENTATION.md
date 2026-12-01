@@ -30,3 +30,7 @@ The browser suite exercises local file URLs with the network offline, three view
 ### Grouped shopping
 
 The Mage manifest uses ordered shopping groups and budget labels. Each row has one purpose group, one required/optional designation and, for priced rows, one budget category. Keep required and optional budget categories distinct. A dual-purpose recipe appears once with its additional use in the description. The compiler derives the budget and live checklist values from the same quantities, pack sizes and base prices. Gathered rows count toward completion with no purchase value. Preserve item and section identifiers when regrouping to retain saved checkmarks.
+
+## Mage chapters and item facts
+
+The manifest groups individual components into ordered chapters. Food cards and bars read the same item bonus. Quest checks have a separate saved-state key from purchases. Seller scope and reputation faction are independent. Each vendor offer selects the shared documented discount rule; the compiler applies it to its base pack price.

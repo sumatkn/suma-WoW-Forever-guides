@@ -35,3 +35,7 @@ Evidence note: stable note ID, target entity/field, concise title/body, optional
 - No unsupported data, source claims or unlicensed assets introduced.
 
 See templates/tooltip-demo.html for a synthetic offline interaction concept, not a final reusable component or gameplay guide.
+
+## Item references
+
+Use the bracketed item name itself as the hover, focus and tap target. Apply the verified quality to both brackets and title. Source ordered item lines and sell value from that exact Forever item record. Render the panel locally with only one external action, Open in Wowhead. Keep buying prices, route advice, drop estimates and evidence notes outside the item panel.
