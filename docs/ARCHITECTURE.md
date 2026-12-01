@@ -35,6 +35,7 @@ Recipes reference item IDs, reagent quantities, output quantity, profession, thr
 Default branch holds accepted changes. Use feature branches and reviewable PRs. Keep research updates separate from rendering changes where practical. Use concise commits; record data corrections and design decisions. No credentials, tokens, personal data or unlicensed media. The repository is public.
 
 ## Validation
+The build/release process must support the mandatory final rendered-artifact quality review in [QUALITY-REVIEW.md](QUALITY-REVIEW.md), retaining review evidence and identifying the exact output revision reviewed. Automated tests are necessary where applicable but cannot by themselves establish editorial or visual quality. A changed release candidate must be reverified and reassessed; a failed or incomplete quality review blocks publication-ready status.
 Check references, duplicate IDs, valid status/source combinations, nonnegative integer prices/quantities, sorted skill thresholds, rank gates, aggregate totals, guide route gaps, source coverage and generated HTML. Verify accessible table headers and labels, keyboard, no network dependencies, mobile width, print, storage/copy/reset fallbacks, chart and table consistency. Test neutral, Horde, Alliance, race-specific and mixed-faction variants for contrast, semantic color preservation, clear route labels and offline rendering.
 
 ## Delivery

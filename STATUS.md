@@ -22,6 +22,7 @@ Build a repeatable WoW: Forever guide production system. A short request such as
 - In-game-style entity hover/focus/tap tooltips and exact Wowhead links. Compact amber evidence notes only for specific non-blocking uncertainties on otherwise supported entries; no speculative routes or hidden critical prerequisites.
 - Small gold coin tooltip with applicable reputation standings and their corresponding vendor purchase prices only. No percentage column, pricing dashboards, reputation selectors or default AH price estimates. Verify actual Forever discount rules internally.
 - Centralized, source-traceable structured game data, reusable components and deterministic standalone HTML output. A research-capable agent performs research and route selection; the renderer alone does not.
+- Mandatory critical quality review after rendered-guide verification: assess scope, practical usefulness, accuracy, consistency, presentation and functionality; correct, regenerate, reverify and reassess until acceptable for publication. Unresolved material defects block release readiness. See docs/QUALITY-REVIEW.md.
 - Potential GitHub Pages hosting plus offline downloads is approved as a direction, not an instruction to deploy.
 
 The governing details and proposed defaults reside in docs/ and AGENTS.md. Do not reopen approved requirements without a concrete reason.
@@ -33,6 +34,7 @@ The governing details and proposed defaults reside in docs/ and AGENTS.md. Do no
 | Foundation requirements | Defined; owner considers ready to commit | docs/PROJECT.md, docs/PRODUCTION.md |
 | AI onboarding and workflow | Documented | AGENTS.md, STATUS.md |
 | Research and publication standards | Defined | docs/RESEARCH.md |
+| Final critical quality review | Mandatory process specified; not yet exercised on a production guide | docs/QUALITY-REVIEW.md |
 | Guide content/layout standards | Defined | docs/GUIDE-STANDARD.md, templates/guide.md |
 | Theme system | Design specified; basic faction styling in HTML shell only | docs/THEMES.md, templates/guide.html |
 | Entity and evidence-note tooltips | Design specified; synthetic interaction prototype | docs/TOOLTIPS.md, templates/tooltip-demo.html |
@@ -71,7 +73,7 @@ None of these requires additional routine requirements gathering before beginnin
 2. Recover and archive the original Mage HTML and Rogue guide if available. Read the existing template and tooltip prototype; inventory reusable features.
 3. Audit Mage Fishing & Cooking against current Forever evidence, using Wowhead first. Record canonical data and sources; resolve required progression gaps.
 4. Establish minimal build/data validation structure and implement the reusable components and layered themes needed for the Mage reference guide, including offline entity/evidence/coin tooltips.
-5. Render Mage guide, run documented validation and deliver an HTML preview/download for owner review. Iterate visual design using real guide content.
+5. Render Mage guide, run documented validation, then execute the mandatory critical quality review and correction/reverification loop on the actual HTML. Deliver the reviewed HTML preview/download for owner review; iterate visual design using real guide content. Record any unresolved blockers rather than marking an incomplete guide publication-ready.
 6. Run the independent Alliance Mining acceptance scenario from the one-sentence request. Demonstrate appropriate research, optimized routes, component selection and theming without fishing-specific code or unnecessary follow-up.
 7. Migrate Rogue and expand guide coverage; propose release and hosting when validated.
 

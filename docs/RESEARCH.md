@@ -43,4 +43,5 @@ Use direct, clear prose. Genuine estimates (craft counts, variable prices, drop 
 9. Publish with version, last checked date, sources and changelog. Re-audit affected records after confirmed patches.
 
 ## Release gate
+After data and rendered-artifact verification, perform the mandatory critical evaluation and correction loop in [QUALITY-REVIEW.md](QUALITY-REVIEW.md). Reverify any corrections before reassessing the final candidate; do not publish unresolved material defects or claim unperformed checks.
 No unsupported facts, recommendations, best-in-slot assertions or mandatory steps. No speculative optional entries; allow narrowly scoped evidence notes on supported optional or non-blocking details. Validate note relevance, source and impact. Require sufficient route completeness and clear, supported conditions. A working HTML prototype is not proof of gameplay accuracy. Separate design review from data review.

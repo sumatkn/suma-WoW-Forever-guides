@@ -15,6 +15,7 @@ Example: "Make the most efficient Mining leveling guide for the Alliance." A gui
 - [Project charter and inventory](docs/PROJECT.md)
 - [Research and verification workflow](docs/RESEARCH.md)
 - [Guide production workflow and acceptance tests](docs/PRODUCTION.md)
+- [Mandatory final quality review and correction loop](docs/QUALITY-REVIEW.md)
 - [Guide format and visual standard](docs/GUIDE-STANDARD.md)
 - [Architecture and delivery](docs/ARCHITECTURE.md)
 - [Entity tooltips and evidence notes](docs/TOOLTIPS.md)

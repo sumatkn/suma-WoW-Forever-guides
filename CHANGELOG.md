@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — mandatory final quality review (2026-12-01)
+- Owner required critical evaluation of the verified rendered guide against the original request before completion/publication readiness.
+- Added objective review rubric, evidence-based pass criteria, iterative correction/rebuild/reverification workflow and review record requirements. Unresolved material defects block publication-ready status.
+- Updated agent instructions, production/research/design/architecture specifications, project status and index. No actual production guide or test execution added.
+
 ## Unreleased — foundation handoff (2026-12-01)
 - Added root STATUS.md as a living catch-up, implementation status, blocker and next-action reference.
 - Updated AGENTS.md and documentation index with explicit onboarding and status-maintenance procedures.

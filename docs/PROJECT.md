@@ -26,6 +26,8 @@ Production objective: a short natural-language request (e.g. most efficient Alli
 
 Approval of direction does not authorize merging PR #1. Detailed implementation choices, final visual assets, licensing and actual hosting deployment remain open.
 
+Quality direction (owner requirement): after verifying a rendered guide, conduct a critical, objective evaluation of its actual quality and fit to the original request. Correct deficiencies, regenerate, reverify and reassess until acceptable for publication. A passing technical check is not enough; unresolved material issues block publication. See [QUALITY-REVIEW.md](QUALITY-REVIEW.md).
+
 ## Current inventory
 | Asset | State | Notes |
 |---|---|---|
@@ -53,7 +55,7 @@ Prototype data is inherited, not independently verified. Its listed twelve recip
 2. Recover original Mage HTML and full Rogue content; archive drafts unchanged.
 3. Audit shared Fishing/Cooking data against current Forever evidence; record discrepancies.
 4. Build data model, renderer and common components. Produce Mage guide as reference implementation.
-5. Validate offline, mobile, accessibility, arithmetic and state behavior; release only verified content.
+5. Validate offline, mobile, accessibility, arithmetic and state behavior; apply mandatory final quality evaluation and iterative corrections before publication readiness.
 6. Validate generalization with an Alliance Mining guide from a one-line request; migrate Rogue and add more classes and guide types as requested. Mage remains the first reference implementation.
 
 ## Non-goals for initial release
