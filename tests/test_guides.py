@@ -75,7 +75,7 @@ class GuideContracts(unittest.TestCase):
 
     def test_coin_tiers_units_and_currency(self):
         html = Renderer(self.mining, self.db).render()
-        self.assertIn("Honored <b>" + money_markup(9), html)
+        self.assertIn("Honored / Revered / Exalted <b>" + money_markup(9), html)
         self.assertIn(money_markup(55510), html)
         self.assertEqual(money(0), "0c")
         self.mage["sections"][0].pop("groups")
@@ -87,7 +87,7 @@ class GuideContracts(unittest.TestCase):
         self.assertIn("80s", fragment)
         self.assertIn("Pack of 5", fragment)
         self.assertEqual(fragment.count('class="preview coin"'), 1)
-        self.assertIn("Honored <b>" + money_markup(3600), fragment)
+        self.assertIn("Honored / Revered / Exalted <b>" + money_markup(3600), fragment)
         self.db["offers"]["mining-pick"]["pack"] = 0
         with self.assertRaises(ValueError):
             validate(self.mining, self.db)
@@ -171,3 +171,22 @@ class GuideContracts(unittest.TestCase):
         self.assertIn('class="currency-gold"', html)
         self.assertIn('class="currency-silver"', html)
         self.assertIn('class="currency-copper"', html)
+
+    def test_seller_specific_reputation_coverage(self):
+        for guide in (self.mage, self.mining):
+            validate(guide, self.db)
+            shopping = next(s for s in guide["sections"] if s["type"] == "shopping")
+            html = Renderer(guide, self.db).shopping(shopping)
+            for row in shopping["rows"]:
+                offer = self.db["offers"].get(row.get("offer", row["item"]))
+                if not offer:
+                    continue
+                self.assertTrue(offer["policy"], row["item"])
+                policy = self.db["policies"][offer["policy"]]
+                heading = "Training fee" if offer["kind"] == "trainer" else "Vendor Price"
+                self.assertIn(heading + " · " + offer["reputation_faction"], html)
+                self.assertIn(policy["standing"] + " <b>", html)
+            self.assertIn("Neutral / Friendly", html)
+            self.assertIn("Honored / Revered / Exalted", html)
+            self.assertIn("Honored <b>≈ ", html)
+            self.assertIn("Evidence note: profession training discount", html)

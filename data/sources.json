@@ -299,5 +299,19 @@
     "checked": "2026-12-01",
     "edition": "Forever",
     "status": "live"
+  },
+  "profession-training-rep": {
+    "title": "ForeverDB · observed reputation discounts on profession trainer recipe prices",
+    "url": "https://foreverdb.net/whats-new",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
+  },
+  "training-honored": {
+    "title": "WoW Forever · Honored training discount, November 17",
+    "url": "https://wowforever.be/news/reputation-makes-your-class-training-cheaper/",
+    "checked": "2026-12-01",
+    "edition": "Forever",
+    "status": "live"
   }
 }

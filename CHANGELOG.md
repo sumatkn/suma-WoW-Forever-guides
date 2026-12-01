@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — seller reputation price coverage (2026-12-01)
+- Restore seller reputation faction heading; group verified vendor standing prices; show provisional Honored rank-training estimates with separate evidence notes.
+- Add Forever-specific source records and coverage tests; preserve base totals, leave rank verification and prior browser focus issue open.
+
 ## Unreleased — owner approval and preview focus correction (2026-12-01)
 - Owner approved lateral tooltip placement and currency color design. Browser regression on next-trigger focus identified in CI, corrected focus handling and strengthened test; verification pending.
 

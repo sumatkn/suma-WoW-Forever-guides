@@ -105,3 +105,5 @@ Previously approved project policies remain in effect while component reviews pr
 
 ## Cross-component owner corrections (2026-12-01)
 All shared tooltips prefer right-side placement, then left-side placement, rather than covering subsequent item rows. Narrow-screen vertical fallback must not intercept links during transient hover; pinning permits interaction. See TOOLTIPS.md. All gold/silver/copper monetary amounts use fixed semantic denomination colors and explicit units across static and dynamic presentations, per PRICING.md.
+
+Owner pricing correction: display relevant reputation faction in coin heading and all supported standing-specific price rows; group equal-price standings. Do not silently show base-only prices when a discount policy applies. Follow PRICING.md, including separately marked provisional profession-rank fee projections pending actual verification.

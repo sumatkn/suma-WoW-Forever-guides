@@ -288,7 +288,9 @@ def validate(g, db):
                         check_source(db, policy["source"])
                         check_source(db, policy["corroboration"])
                         check_source(db, offer["faction_source"])
-                        require(offer["kind"] == "vendor" and offer["reputation_faction"]
+                        require(offer["kind"] == policy["kind"] and offer["reputation_faction"]
+                                and policy.get("base_standings") and policy.get("standing")
+                                and type(policy["basis_points"]) is int
                                 and 0 < policy["basis_points"] < 10000,
                                 "Invalid standing price")
         elif kind == "table":
@@ -536,17 +538,26 @@ class Renderer:
                 label = row.get("budget", default_label)
                 budget[group][label] = budget[group].get(label, 0) + subtotal
                 location = self.offer_location(offer, named=True)
-                prices = f'<li>Base <b>{money_markup(base)}</b></li>'
-                if offer["policy"]:
-                    policy = self.db["policies"][offer["policy"]]
+                policy = self.db["policies"][offer["policy"]] if offer["policy"] else None
+                base_label = policy["base_standings"] if policy else "Base"
+                prices = f'<li>{escape(base_label)} <b>{money_markup(base)}</b></li>'
+                if policy:
                     numerator = base * (10000 - policy["basis_points"])
                     price, fraction = divmod(numerator, 10000)
-                    value = ("≈" if fraction else "") + money_markup(price + int(fraction >= 5000))
+                    value = ("≈ " if fraction or policy.get("approximate") else "") + money_markup(price + int(fraction >= 5000))
                     prices += f'<li>{escape(policy["standing"])} <b>{value}</b></li>'
                 heading = "Training fee" if offer["kind"] == "trainer" else "Vendor Price"
-                cost = self.preview("●", heading + ": " + name,
-                                    heading,
+                faction = offer["reputation_faction"]
+                if faction:
+                    heading += " · " + faction
+                cost = self.preview("●", heading + ": " + name, heading,
                                     "<ul>" + prices + "</ul>", "coin")
+                if policy and policy.get("approximate"):
+                    source = self.db["sources"][policy["source"]]["url"]
+                    cost += self.preview("!", "Evidence note: profession training discount",
+                                         "Profession rank fee",
+                                         '<p>Honored price is projected from the reported Forever training discount; exact rank purchase not confirmed.</p>'
+                                         f'<a href="{url(source)}">Source ↗</a>', "note")
             tracking = f' data-value="{subtotal if subtotal is not None else ""}" data-required="{int(group == "Required")}"'
             check = (f'<input type="checkbox" data-key="{s["id"]}/{key}" data-copy="{qty} × {escape(name)}" '
                      f'aria-label="Collected {escape(name)}"{tracking}>')

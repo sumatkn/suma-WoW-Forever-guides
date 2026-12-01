@@ -36,7 +36,7 @@
     "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
-      51.0,
+      51,
       52.8
     ],
     "faction_source": "npc-naal-mistrunner"
@@ -57,7 +57,7 @@
     "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
-      51.0,
+      51,
       52.8
     ],
     "faction_source": "npc-naal-mistrunner"
@@ -78,7 +78,7 @@
     "reputation_faction": "Orgrimmar",
     "stock": null,
     "coordinates": [
-      70.0,
+      70,
       30.6
     ],
     "faction_source": "npc-shankys"
@@ -100,7 +100,7 @@
     "stock": null,
     "coordinates": [
       66.6,
-      22.0
+      22
     ],
     "faction_source": "npc-gikkix"
   },
@@ -184,7 +184,7 @@
     "stock": null,
     "coordinates": [
       27.4,
-      77.0
+      77
     ],
     "faction_source": "npc-old-man-heming"
   },
@@ -237,7 +237,7 @@
     "pack": 1,
     "base_copper": 10,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-profession-trainer",
     "kind": "trainer",
     "source": "mining-ranks",
     "status": "live",
@@ -246,7 +246,7 @@
     "reputation_faction": "Stormwind",
     "stock": null,
     "coordinates": [
-      59.0,
+      59,
       37.6
     ],
     "faction_source": "npc-gelman-stonehand"
@@ -258,7 +258,7 @@
     "pack": 1,
     "base_copper": 500,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-profession-trainer",
     "kind": "trainer",
     "source": "mining-ranks",
     "status": "live",
@@ -267,7 +267,7 @@
     "reputation_faction": "Stormwind",
     "stock": null,
     "coordinates": [
-      59.0,
+      59,
       37.6
     ],
     "faction_source": "npc-gelman-stonehand"
@@ -279,7 +279,7 @@
     "pack": 1,
     "base_copper": 5000,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-profession-trainer",
     "kind": "trainer",
     "source": "mining-ranks",
     "status": "live",
@@ -288,7 +288,7 @@
     "reputation_faction": "Stormwind",
     "stock": null,
     "coordinates": [
-      59.0,
+      59,
       37.6
     ],
     "faction_source": "npc-gelman-stonehand"
@@ -300,7 +300,7 @@
     "pack": 1,
     "base_copper": 50000,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-profession-trainer",
     "kind": "trainer",
     "source": "mining-ranks",
     "status": "live",
@@ -309,7 +309,7 @@
     "reputation_faction": "Stormwind",
     "stock": null,
     "coordinates": [
-      59.0,
+      59,
       37.6
     ],
     "faction_source": "npc-gelman-stonehand"
@@ -321,7 +321,7 @@
     "pack": 1,
     "base_copper": 100,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-profession-trainer",
     "kind": "trainer",
     "source": "cook-ranks",
     "status": "live",
@@ -330,7 +330,7 @@
     "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
-      51.0,
+      51,
       52.8
     ],
     "faction_source": "npc-aska-mistrunner"
@@ -342,7 +342,7 @@
     "pack": 1,
     "base_copper": 500,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-profession-trainer",
     "kind": "trainer",
     "source": "cook-ranks",
     "status": "live",
@@ -351,7 +351,7 @@
     "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
-      51.0,
+      51,
       52.8
     ],
     "faction_source": "npc-aska-mistrunner"
@@ -363,7 +363,7 @@
     "pack": 1,
     "base_copper": 100,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-profession-trainer",
     "kind": "trainer",
     "source": "fishing-ranks",
     "status": "live",
@@ -372,7 +372,7 @@
     "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
-      56.0,
+      56,
       46.8
     ],
     "faction_source": "npc-kah-mistrunner"
@@ -384,7 +384,7 @@
     "pack": 1,
     "base_copper": 500,
     "currency": "copper",
-    "policy": null,
+    "policy": "faction-profession-trainer",
     "kind": "trainer",
     "source": "fishing-ranks",
     "status": "live",
@@ -393,7 +393,7 @@
     "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
-      56.0,
+      56,
       46.8
     ],
     "faction_source": "npc-kah-mistrunner"
@@ -435,7 +435,7 @@
     "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
-      51.0,
+      51,
       52.8
     ],
     "faction_source": "npc-naal-mistrunner"
@@ -456,7 +456,7 @@
     "reputation_faction": "Thunder Bluff",
     "stock": null,
     "coordinates": [
-      51.0,
+      51,
       52.8
     ],
     "faction_source": "npc-naal-mistrunner"
@@ -499,7 +499,7 @@
     "stock": null,
     "coordinates": [
       66.6,
-      22.0
+      22
     ],
     "faction_source": "npc-gikkix"
   },

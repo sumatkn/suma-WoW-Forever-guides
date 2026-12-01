@@ -671,3 +671,5 @@ header:before {
   .currency-copper{color:#d69a72}
   :is(.currency-gold,.currency-silver,.currency-copper){font-variant-numeric:tabular-nums;white-space:nowrap}
 }
+
+.coin .bubble li{align-items:baseline;gap:.7rem}.coin .bubble li b{flex:none;white-space:nowrap;text-align:right}.coin .bubble ul{margin:.45rem 0}
