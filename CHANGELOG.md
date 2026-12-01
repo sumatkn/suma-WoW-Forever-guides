@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — strict Forever edition authority (2026-12-01)
+- Owner restricted gameplay authority to Forever-applicable evidence; credible Classic-only references allowed solely for missing Forever fields with adjacent amber ! note, exact Classic source and explained nuance.
+- Added explicit fallback evidence classification, edition-aware projection and release checks; retained protection against unsupported mandatory steps and definitive calculations. No production data, renderer or tests changed.
+
 ## Unreleased — thematic hierarchy and source authorities (2026-12-01)
 - Owner specified faction, class, race, content in that order, including objective/location lore and heritage.
 - Added Warcraft Wiki and Petopia Forever as designated thematic authorities alongside Wowhead; Petopia and Wowhead co-primary for Hunter pet research. Preserved live verification requirements and separate semantic colors.

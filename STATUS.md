@@ -38,3 +38,6 @@ Rebuilt the original nine-chapter layout with the archived casting seal, class p
 
 ## Theme authority refinement
 Owner defined four thematic layers in order: faction, class, race, content (activity, objective, location and its lore/heritage). Designated Wowhead, Warcraft Wiki and Petopia Forever as authoritative thematic references; Petopia and Wowhead co-primary for Hunter pets. Recorded in THEMES.md and RESEARCH.md; palette review and implementation conformance pending. No new guide or asset generated.
+
+## Edition authority clarification
+Owner required only WoW: Forever data to be authoritative; Classic only when no Forever information is found, with the established amber ! icon, source and explained nuance. Updated binding research, rendering and review standards. Existing game-data audit and production enforcement remain pending; no guide data was changed in this commit.

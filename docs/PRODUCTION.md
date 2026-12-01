@@ -8,7 +8,7 @@ A request as short as "Make the most efficient Mining leveling guide for the All
 Record request text, guide type, scope, objective, constraints, selected components, assumptions, live data version/check date, guide ID and revision in a manifest (exact schema pending implementation). Respect explicit overrides and relevant existing guide preferences; do not apply unrelated character preferences globally.
 
 Proposed defaults:
-- Edition: current confirmed live WoW: Forever. Verify cap and rules rather than assume Classic 1–300.
+- Edition: current confirmed live WoW: Forever. Only Forever-applicable data is authoritative. Verify cap and rules rather than assume Classic 1–300. Use Classic only for genuinely missing Forever fields as a clearly marked non-authoritative fallback with an amber ! evidence note, source and nuance. Follow RESEARCH.md; no silently imported values or definitive calculations/mandatory guarantees from unconfirmed fallback.
 - Range: minimum starting skill/level through applicable current cap for leveling requests, unless specified. Clearly state range.
 - Audience: both factions if unspecified; neutral shell and separately labeled faction-specific routes where needed. No class/race restriction unless requested or intrinsically required by the subject.
 - Character access: do not assume maximum character level, epic mount, flight paths, high-level assistance, large bankroll or existing materials. State actual level/rank/zone/mob/travel gates; offer accessible alternatives or defer high-risk stages until feasible. Primary routes can have stated access requirements.

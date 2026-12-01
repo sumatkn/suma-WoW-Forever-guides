@@ -60,3 +60,6 @@ For revisions of `mage-fishing-cooking` only, follow [MAGE-DESIGN-REFERENCE.md](
 For roaming/distributed targets, verify that the reader has a practical supported area or representative coordinate to begin searching, and that any approximate search-start coordinate is not presented as an exact spawn or guaranteed encounter.
 
 For theme review, check the four owner-defined layers (faction, class, race, content), their role isolation, the guide's actual objective or location heritage, reference evidence from the designated thematic authorities, and unchanged semantic game colors. Hunter pet claims must use Wowhead/Petopia co-primary research with live applicability assessed. Do not claim source-derived RGB for invented decorative shades.
+
+## Edition authority check
+Verify every material gameplay claim is supported by Forever-applicable evidence, or is a permitted, separately marked Classic-only reference after no Forever information was found. Check amber marker, source edition/link, nuance, and propagation across all components, including tooltips and charts. Reject silent substitutions, fallback overriding Forever data, fake Forever links, or definitive calculations/mandatory guarantees based on unconfirmed fallback. Review underlying evidence, not just publisher names.

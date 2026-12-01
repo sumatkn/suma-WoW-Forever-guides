@@ -62,3 +62,5 @@ Prototype data is inherited, not independently verified. Its listed twelve recip
 
 ## Non-goals for initial release
 No accounts/backend, live scraping, automated gameplay, addon development, mandatory dependencies for readers or speculative game database claims. No deployment, licensing choice or public release until approved.
+
+Owner edition authority clarification: only WoW: Forever-applicable data is authoritative for gameplay. Classic may fill missing Forever information only as a visibly marked, non-authoritative fallback with the established amber evidence icon, actual source link and nuance; see RESEARCH.md.

@@ -78,3 +78,5 @@ Apply [the tooltip specification](TOOLTIPS.md) throughout guide types. All item 
 
 ## Binding Mage reference
 For revisions of `mage-fishing-cooking` only, follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). Its archived original governs that guide's visual fidelity; the generic template and rejected implementation are not authority for that correction. Other guides use their own composed visual identity and appropriate content structure under [THEMES.md](THEMES.md) and [PRODUCTION.md](PRODUCTION.md). Owner rejection reopens the affected guide's review. Targeted corrections and rendered comparison, including tooltip-content audit, must precede renewed acceptance.
+
+Edition authority: only Forever-applicable gameplay data is authoritative. A credible Classic-only fallback for an unavailable Forever field is visibly marked by the adjacent amber ! evidence note explaining the source edition, absence of confirmation and practical nuance; see RESEARCH.md and COMPONENTS.md. Do not silently merge editions.
