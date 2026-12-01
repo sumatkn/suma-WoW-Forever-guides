@@ -105,7 +105,8 @@ def check(context, path, width):
     boxes.first.check()
     page.reload()
     assert page.locator(".check-progress [data-remaining] .currency-gold").count() > 0
-    assert page.locator(".check-progress [data-checked] .currency-copper").count() > 0
+    checked_unit = "silver" if path.stem == "mage-fishing-cooking" else "copper"
+    assert page.locator(f".check-progress [data-checked] .currency-{checked_unit}").count() > 0
     assert page.locator(".currency-gold").first.evaluate("e=>getComputedStyle(e).color") == "rgb(232, 196, 106)"
     assert page.locator(".currency-silver").first.evaluate("e=>getComputedStyle(e).color") == "rgb(196, 205, 215)"
     assert page.locator(".currency-copper").first.evaluate("e=>getComputedStyle(e).color") == "rgb(214, 154, 114)"
