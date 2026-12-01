@@ -101,3 +101,35 @@ class GuideContracts(unittest.TestCase):
         self.mage["sections"][0]["rows"].append(self.mage["sections"][0]["rows"][0])
         with self.assertRaises(ValueError):
             validate(self.mage, self.db)
+
+    def test_mage_reference_design_isolation(self):
+        other = copy.deepcopy(self.mage)
+        other["id"] = "other-mage-fixture"
+        other["title"] = "Different Mage Guide"
+        other.pop("chapters")
+        validate(other, self.db)
+        html = Renderer(other, self.db).render()
+        self.assertNotIn("The Mage’s Grimoire", html)
+        self.assertNotIn("class=\"chapter\"", html)
+        self.assertIn("The Mage’s Grimoire", Renderer(self.mage, self.db).render())
+        self.assertEqual(Renderer(self.mining, self.db).prose("+10 Strength"), '<b class="stat-str">+10 Strength</b>')
+
+    def test_shopping_required_and_optional_sections(self):
+        section = next(s for s in self.mage["sections"] if s["type"] == "shopping")
+        validate(self.mage, self.db)
+        html = Renderer(self.mage, self.db).shopping(section)
+        self.assertLess(html.index("Budget at base prices"), html.index('data-shopping-scope="required"'))
+        required, optional = html.split('data-shopping-scope="optional"', 1)
+        self.assertIn("Recipe: Spotted Yellowtail", required)
+        self.assertNotIn("Recipe: Spotted Yellowtail", optional)
+        self.assertIn("Recipe: Nightfin Soup", optional)
+        self.assertNotIn("Recipe: Nightfin Soup", required)
+        self.assertIn('class="class-relevant"', required)
+        self.assertIn("Optional subtotal", html)
+        self.assertEqual(html.count('data-key="pack/recipe-spotted-yellowtail"'), 1)
+        self.assertIn("Steamwheedle Port, Tanaris (66.6, 22)", required)
+
+    def test_item_name_and_source_are_distinct(self):
+        fragment = Renderer(self.mage, self.db).entity("recipe-spotted-yellowtail")
+        self.assertIn("[Recipe: Spotted Yellowtail]</summary>", fragment)
+        self.assertIn('class="item-source" href="https://www.wowhead.com/forever/item=13939/recipe-spotted-yellowtail">Wowhead</a>', fragment)

@@ -14,7 +14,7 @@
 The sequence is a starting point, not a mandatory chapter count or fixed page layout. Sections and their order are conditional by guide type and user objective; omit irrelevant sections rather than fill them with boilerplate. The Mage Fishing & Cooking chapter structure is specific to that combined profession/class guide, not a global rule. Select appropriate comparison charts, shopping checklists, route tables, equipment, maps or other components according to [production workflow](PRODUCTION.md). Never invent measurements, coordinates or shopping requirements merely to populate a template. A concise quick reference may appear ahead of detailed data; a more comprehensive end reference may be useful instead or additionally. Avoid redundant summaries and use the approved digital-first quick-reference component in COMPONENTS.md section 10.
 
 ## Approved component conventions
-[COMPONENTS.md](COMPONENTS.md) records the completed thirteen-category component design review and approved reusable requirements. Newer approved rules take precedence over older sample layouts.
+[COMPONENTS.md](COMPONENTS.md) records owner-approved reusable component requirements and the remaining review queue. Newer approved rules take precedence over older sample layouts.
 
 ## Table conventions
 | Table | Required columns when relevant |
@@ -55,7 +55,6 @@ Mage motif: arcane sigil, restrained frost/arcane highlights. Rogue motif propos
 Follow COMPONENTS.md section 9 throughout every guide. Research and attach precise location/subarea, NPC/source and coordinates or actual routes/ranges wherever applicable. General zones are acceptable only when genuinely representative, not for research or space convenience. Prefer compact interactive previews on names/location controls for detailed contextual data; retain mandatory instructions and the approved per-row shopping acquisition fields inline. Optimize the interactive reading experience first; print is a fallback rather than the design model.
 
 ## Layout and interaction
-Follow COMPONENTS.md section 13: compact themed persistent section navigation with stable anchors, unobtrusive return-to-top, responsive continuous content, internal cross-references and accessible disclosures. Preserve guide-scoped local checklist/calculator state and explicit reset; handle unavailable storage gracefully. Keep offline and no-JS content usable. Select layout and chapter order by guide objective rather than a fixed Mage template.
 Single column reading flow; limited multi-column summaries when space permits. Table wrappers scroll horizontally without overflowing the entire page. Use readable sizing, visible keyboard focus, labeled controls, semantic headings and table headers, contrast checks, responsive and print styling. No autoplay or distracting motion.
 
 Shopping lists use compact gold coin price controls listing only applicable reputation standings and corresponding verified purchase prices, not per-row inline prices or default Auction House estimates. Keep quantities, source and required/optional status visible; provide labeled vendor-only totals and explicitly distinguish unpriced materials. See [PRICING.md](PRICING.md).

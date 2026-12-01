@@ -38,7 +38,7 @@
   td { border-color: #35465a80; }
   tbody tr:nth-child(even) { background: #ffffff04; }
   tbody tr:hover { background: #87bde90a; }
-  .bubble:not(.item .bubble) { background: #101827; border-color: #796747; }
+  .bubble:not(.item .bubble) { background: #080910; border-color: #796747; }
   .stat-spell { color: #8cd9ff; }
   .stat-int { color: #c9a6ff; }
   .stat-fish { color: #89dec6; }

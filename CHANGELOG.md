@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — targeted implementation tranche 1 (2026-12-01)
+- Isolate Mage reference CSS/title by guide ID; compose explicit theme roles; share stat formatting across classes.
+- Render required/optional shopping groups, budget summary and class relevance; retain per-row seller/location and existing base-price arithmetic. Remove item hover underline and shorten Wowhead footer.
+- Add regression coverage; local checkout unavailable (DNS), so generated artifacts remain stale and tests unrun. No publication claim.
+
 ## Unreleased — component review complete (2026-12-01)
 - Owner approved layout/navigation (13): compact themed persistent section navigation, internal anchors, continuous responsive content, scoped local state and accessible offline disclosure.
 - Closed the thirteen-category design review; location-control ornament remains a flexible implementation detail. Updated handoff and acceptance criteria. No production code, game data, assets or browser tests changed; no merge or deployment.

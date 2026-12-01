@@ -10,6 +10,11 @@ ROOT = Path(__file__).resolve().parents[1]
 TOKEN = re.compile(r"\[\[([a-z0-9-]+)\]\]")
 KEY = re.compile(r"[a-z][a-z0-9-]*")
 DIFFICULTY = ["Orange", "Yellow", "Green", "Grey"]
+THEME_ROLES = ("faction", "class", "race", "subject")
+STAT_STYLES = {"Spell Damage": "spell", "Intellect": "int", "Attack Power": "ap",
+               "Strength": "str", "Agility": "agi", "Stamina": "sta", "Spirit": "spi",
+               "Fishing": "fish", "Fishing Skill": "fish", "Critical Strike": "crit",
+               "Hit Chance": "hit", "Armor": "def", "Defense": "def", "Healing": "heal"}
 
 
 def require(condition, reason):
@@ -100,8 +105,9 @@ def validate(g, db):
         g["status"] in ("review draft", "review candidate"), "Invalid editorial state"
     )
     theme = g["theme"]
-    for role, choices in db["themes"].items():
-        require(theme[role] in choices, f"Unknown {role} theme")
+    require(set(theme) == set(THEME_ROLES), "Invalid theme roles")
+    for role in THEME_ROLES:
+        require(theme[role] in db["themes"][role], f"Unknown {role} theme")
     for role in ("class", "race"):
         eligible = g["scope"][role]
         require(
@@ -201,6 +207,9 @@ def validate(g, db):
                 require(
                     "offer" not in row or offer is not None, "Missing selected offer"
                 )
+                if row.get("class_relevant"):
+                    require(g["scope"].get("class") and row["class_relevant"].lower() == g["scope"]["class"].lower(),
+                            "Invalid class relevance")
                 if groups:
                     require(row.get("purpose") in purposes, "Unknown shopping group")
                     require(not offer or row.get("budget") in section["budget_labels"], "Unknown budget category")
@@ -353,7 +362,7 @@ class Renderer:
             lines.append(f'<div class="item-sell">Sell Price: {coins}</div>')
         return (f'<details class="preview item quality-{rec["quality"]}"><summary aria-controls="{ident}">[{name}]</summary>'
                 f'<div class="bubble" id="{ident}"><strong>{name}</strong>{"".join(lines)}'
-                f'<a class="item-source" href="{url(rec["url"])}">Open in Wowhead</a></div></details>')
+                f'<a class="item-source" href="{url(rec["url"])}">Wowhead</a></div></details>')
 
     def entity(self, key):
         rec = self.db["entities"][key]
@@ -399,41 +408,33 @@ class Renderer:
             return markup
 
         text = escape(value)
-        if self.g["theme"]["class"] == "mage":
-            for stat, style in [("Spell Damage", "spell"), ("Intellect", "int"), ("Fishing", "fish"), ("Attack Power", "ap")]:
-                text = re.sub(r"\+\d+ " + stat + r"\b", lambda m: f'<b class="stat-{style}">{m[0]}</b>', text)
+        # Semantic stat colors apply to every guide, independently of class.
+        stat_pattern = r"\+\d+(?:\.\d+)?%? (?:" + "|".join(
+            re.escape(stat) for stat in sorted(STAT_STYLES, key=len, reverse=True)
+        ) + r")\b"
+        text = re.sub(stat_pattern, lambda m: f'<b class="stat-{STAT_STYLES[m[0].split(" ", 1)[1]]}">{m[0]}</b>', text)
         return TOKEN.sub(expand, text)
 
     def shopping(self, s):
-        rows, totals = [], {}
-
-        def shop_order(row):
-            offer = self.db["offers"].get(row.get("offer", row["item"]), {})
-            return (
-                row["group"] != "Required",
-                offer.get("kind", "wild"),
-                offer.get("location", ""),
-                offer.get("vendor", ""),
-            )
-
         groups = s.get("groups", [])
-        grouped_rows = {g["id"]: [] for g in groups}
-        budget = dict.fromkeys(s.get("budget_labels", []), 0)
-        for row in s["rows"] if groups else sorted(s["rows"], key=shop_order):
-            subtotal = None
+        group_specs = {group["id"]: group for group in groups}
+        order = [group["id"] for group in groups] or [""]
+        by_scope = {"Required": {}, "Optional": {}}
+        budget = {"Required": {}, "Optional": {}}
+        for row in s["rows"]:
             key, qty, group = row["item"], row["quantity"], row["group"]
-            name = self.db["entities"][key]["name"]
+            rec = self.db["entities"][key]
+            name = rec["name"]
             offer = self.db["offers"].get(row.get("offer", key))
-            location = escape(self.db["entities"][key]["description"])
+            subtotal = None
+            location = escape(rec["description"])
             cost = "Self-gather"
             if offer:
                 pack, base = offer["pack"], offer["base_copper"]
                 subtotal = ((qty + pack - 1) // pack) * base
-                kind = (
-                    "trainer fees" if offer["kind"] == "trainer" else "vendor purchases"
-                )
-                label = group + " " + kind
-                totals[label] = totals.get(label, 0) + subtotal
+                default_label = "Training fees" if offer["kind"] == "trainer" else "Vendor purchases"
+                label = row.get("budget", default_label)
+                budget[group][label] = budget[group].get(label, 0) + subtotal
                 location = escape(offer["vendor"] + " · " + offer["location"])
                 if offer["coordinates"]:
                     x, y = offer["coordinates"]
@@ -445,75 +446,69 @@ class Renderer:
                     policy = self.db["policies"][offer["policy"]]
                     numerator = base * (10000 - policy["basis_points"])
                     price, fraction = divmod(numerator, 10000)
-                    # Show the nearest copper as approximate until the vendor's rounding is verified.
                     value = ("≈" if fraction else "") + money(price + int(fraction >= 5000))
                     prices += f'<li>{escape(policy["standing"])} <b>{value}</b></li>'
-                heading = (
-                    "Training fee" if offer["kind"] == "trainer" else "Vendor Price"
-                )
-                cost = self.preview(
-                    "●",
-                    heading + ": " + name,
-                    heading + " · " + offer["reputation_faction"],
-                    "<ul>" + prices + "</ul>",
-                    "coin",
-                )
-            tracking = ""
-            if groups:
-                if subtotal is not None:
-                    budget[row["budget"]] += subtotal
-                tracking = f' data-value="{subtotal if subtotal is not None else ""}" data-required="{int(group == "Required")}"'
-            check = (
-                f'<input type="checkbox" data-key="{s["id"]}/{key}" data-copy="{qty} × {escape(name)}" '
-                f'aria-label="Collected {escape(name)}"{tracking}>'
+                heading = "Training fee" if offer["kind"] == "trainer" else "Vendor Price"
+                cost = self.preview("●", heading + ": " + name,
+                                    heading + " · " + offer["reputation_faction"],
+                                    "<ul>" + prices + "</ul>", "coin")
+            tracking = f' data-value="{subtotal if subtotal is not None else ""}" data-required="{int(group == "Required")}"'
+            check = (f'<input type="checkbox" data-key="{s["id"]}/{key}" data-copy="{qty} × {escape(name)}" '
+                     f'aria-label="Collected {escape(name)}"{tracking}>')
+            details = []
+            if rec.get("binding"):
+                details.append(rec["binding"])
+            # Reuse established requirements; do not infer unverified training gates.
+            if rec.get("rank") and rec["rank"].get("skill") is not None:
+                details.append("Skill " + str(rec["rank"]["skill"]))
+            else:
+                details.extend(line for line in rec.get("tooltip", {}).get("lines", [])
+                               if re.match(r"Requires (?:Cooking|Fishing|Mining) \\(\\d+\\)$", line))
+            binding = "".join(f'<div class="sub">{escape(value)}</div>' for value in dict.fromkeys(details))
+            label = self.entity(key) + binding
+            if row.get("class_relevant"):
+                label = (f'<div class="class-relevant">{label}<small>{escape(row["class_relevant"])} appropriate</small></div>')
+            purpose = row.get("purpose", "") if groups else ""
+            by_scope[group].setdefault(purpose, []).append(
+                [check, label, str(qty), location, escape(row.get("use", group)), cost]
             )
-            binding = self.db["entities"][key].get("binding")
-            binding_text = (
-                f'<div class="sub">{escape(binding)}</div>' if binding else ""
-            )
-            destination = grouped_rows[row["purpose"]] if groups else rows
-            destination.append(
-                [
-                    check,
-                    self.entity(key) + binding_text,
-                    str(qty),
-                    location,
-                    escape(row.get("use",group)),
-                    cost,
-                ]
-            )
-        summary = "".join(
-            f"<li>{escape(k)} at base price <b>{money(v)}</b></li>"
-            for k, v in totals.items()
-        )
+        required = sum(budget["Required"].values())
+        optional = sum(budget["Optional"].values())
+        full = required + optional
+        overview = []
+        for scope, heading, total in [("Required", "Required subtotal", required),
+                                      ("Optional", "Optional subtotal", optional)]:
+            overview.extend([escape(label), money(value)] for label, value in budget[scope].items())
+            overview.append([f"<strong>{heading}</strong>", money(total)])
+        overview.append(["<strong>Full vendor cost</strong>", money(full)])
+        parts = ['<h3>Budget at base prices</h3>', table(["Purchase category", "Base cost"], overview)]
+        headers = ["Have", "Supply", "Qty", "Where to get it", "Use", "Price"]
+        for scope, title in [("Required", "Required for efficient progression"),
+                             ("Optional", "Optional & class-specific")]:
+            if not by_scope[scope]:
+                continue
+            parts.append(f'<div class="shopping-scope" data-shopping-scope="{scope.lower()}"><h3>{escape(title)}</h3>')
+            for purpose in order:
+                rows = by_scope[scope].get(purpose)
+                if not rows:
+                    continue
+                spec = group_specs.get(purpose)
+                if spec:
+                    heading = spec["title"] + (" — " + spec["subtitle"] if spec["subtitle"] else "")
+                    parts.append("<h4>" + escape(heading) + "</h4>")
+                    if spec["intro"]:
+                        parts.append("<p>" + escape(spec["intro"]) + "</p>")
+                parts.extend(['<div data-component="shopping">', table(headers, rows), "</div>"])
+            parts.append("</div>")
+        progress = [[label, '<span data-count></span>', '<span data-checked></span>',
+                     '<span data-remaining></span>', money(total)]
+                    for label, total in [("Required route", required), ("Full checklist", full)]]
         controls = ('<div class="tools only-js"><button data-action="copy">Copy remaining</button>'
                     '<button data-action="reset">Reset checklist</button><output aria-live="polite"></output></div>')
-        headers = ["Have","Supply","Qty","Where to get it","Use","Price"]
-        if not groups:
-            return table(headers, rows) + f'<ul class="totals">{summary}</ul>' + controls
-        required = sum(v for k,v in totals.items() if k.startswith("Required "))
-        full = sum(budget.values())
-        required_labels = {row.get("budget") for row in s["rows"] if row["group"] == "Required"}
-        overview = [[escape(label), money(budget[label])] for label in budget if label in required_labels]
-        overview.append(["<strong>Required route</strong>", money(required)])
-        overview.extend([escape(label), money(budget[label])] for label in budget if label not in required_labels)
-        overview.append(["<strong>Full checklist</strong>", money(full)])
-        parts = ['<h3>Budget at base prices</h3>', table(["Purchase category","Base cost"],overview)]
-        last = None
-        for group in groups:
-            if group["title"] != last:
-                parts.append("<h3>"+escape(group["title"])+"</h3>")
-                last = group["title"]
-            if group["subtitle"]:
-                parts.append("<h4>"+escape(group["subtitle"])+"</h4>")
-            parts.extend(["<p>"+escape(group["intro"])+"</p>", '<div data-component="shopping">',
-                          table(headers,grouped_rows[group["id"]]), "</div>"])
-        progress = [[label, '<span data-count></span>', '<span data-checked></span>',
-                     '<span data-remaining></span>',money(total)]
-                    for label,total in [("Required route",required),("Full checklist",full)]]
         parts.extend(['<div class="check-progress" hidden><h3>Checklist progress</h3>',
-                      '<p>Checked value uses base prices for items you have and training you know. Gathered supplies count toward completion.</p>',
-                      table(["Scope","Have","Checked value","Remaining value","Full value"],progress), '</div>',controls])
+                      '<p>Checked value uses base prices for items you have and training you know. Gathered supplies count toward completion; unpriced supplies are excluded from vendor totals.</p>',
+                      table(["Scope", "Have", "Checked value", "Remaining value", "Full value"], progress),
+                      '</div>', controls])
         return "".join(parts)
 
     def component(self, s):
@@ -633,7 +628,7 @@ class Renderer:
                 if s.get("intro")
                 else ""
             )
-            component_style = "grouped-shopping" if s.get("groups") else s["type"]
+            component_style = "grouped-shopping" if s["type"] == "shopping" else s["type"]
             sections.append(
                 f'<section id="{s["id"]}" data-component="{component_style}"><h2>{escape(s["title"])}</h2>{intro}{content}</section>'
             )
@@ -646,17 +641,19 @@ class Renderer:
         )
         css = (ROOT / "src/themes/guide.css").read_text()
         js = (ROOT / "src/components/guide.js").read_text()
-        if any(s.get("groups") for s in g["sections"]):
+        if any(s["type"] == "shopping" for s in g["sections"]):
             js += (ROOT/"src/components/check-progress.js").read_text()
             css += "\n[data-component=grouped-shopping] h3{font:600 1.5rem Georgia,serif;color:var(--accent);margin:2rem 0 .5rem}[data-component=grouped-shopping] h4{font-size:1.1rem;margin:1rem 0 .3rem}[data-component=grouped-shopping]>.scroll table,.check-progress table{min-width:0}.check-progress th,.check-progress td{padding:.45rem .28rem}"
         title = escape(g["title"])
-        if g["theme"]["class"] == "mage":
+        if g["id"] == "mage-fishing-cooking":
             css += (ROOT / "src/themes/mage.css").read_text()
             title = "<span>The Mage’s Grimoire</span>" + title
         theme = self.db["themes"]
         tokens = {}
-        for role, key in g["theme"].items():
-            tokens.update(theme[role][key]["tokens"])
+        for role in THEME_ROLES:
+            layer = theme[role][g["theme"][role]]["tokens"]
+            require(not (tokens.keys() & layer.keys()), f"Overlapping theme token roles: {role}")
+            tokens.update(layer)
         css += "\n:root{" + "".join(f"--{k}:{v};" for k, v in tokens.items()) + "}"
         if "chapters" in g:
             by_id = dict(zip((s["id"] for s in g["sections"]), sections))

@@ -595,7 +595,7 @@ header:before {
   text-align: left;
   font: inherit;
 }
-.item summary:hover, .item summary:focus-visible { text-decoration: underline; }
+.item summary, .item summary:hover, .item summary:focus-visible { text-decoration: none; }
 .item .bubble {
   width: max-content;
   max-width: min(21rem, calc(100vw - 14px));
@@ -631,4 +631,24 @@ header:before {
 @media print {
   .item summary { display: inline; color: #111; }
   .preview.item .bubble { display: none; }
+}
+
+/* Approved shared semantic palette; independent of decorative layers. */
+.d0{color:#e99a4c}.d1{color:#e2c75b}.d2{color:#68b77d}.d3{color:#7e8998}
+.stat-spell{color:#8cd9ff}.stat-int{color:#c9a6ff}.stat-ap{color:#ffb681}
+.stat-str{color:#e6a65d}.stat-agi{color:#a3d97c}.stat-sta{color:#d89494}
+.stat-spi{color:#e1debc}.stat-fish{color:#89dec6}.stat-crit{color:#e7ce83}
+.stat-hit{color:#77b9d8}.stat-def{color:#b5bfc9}.stat-heal{color:#75cb91}
+.class-relevant{border-inline-start:2px solid var(--accent);padding-inline-start:.5rem}
+.class-relevant>small{display:block;color:var(--accent)}
+.item-source{display:block;border-top:1px solid #363743;padding-top:6px;color:#aebfd1}
+.shopping-scope{margin-top:1.25rem}.shopping-scope h4{margin:.8rem 0 .25rem}
+.shopping-scope p{margin:.3rem 0}
+@media screen{
+ body{font-size:15px}h1{font-size:clamp(1.875rem,4vw,2.25rem)}h2{font-size:clamp(1.375rem,3vw,1.625rem)}
+ h3,h4{font-family:Georgia,serif;font-weight:500}table{font-size:14px}
+ .bubble:not(.item .bubble){background:#080910}
+ .info summary{color:#8cd9ff}.note summary{color:#e2c75b}
+ tr:has(input[data-key]:checked) td:nth-child(2) .item>summary{opacity:.65;text-decoration:line-through}
+ tr:has(input[data-key]:checked) td:nth-child(2)>.sub{opacity:.65}
 }

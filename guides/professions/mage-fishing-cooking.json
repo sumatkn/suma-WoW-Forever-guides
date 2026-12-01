@@ -2,12 +2,12 @@
   "version": "0.3",
   "edition": "WoW: Forever",
   "checked": "2026-12-01",
-  "status": "review candidate",
+  "status": "review draft",
   "range": [
     1,
     300
   ],
-  "revision": "Restored the Mage’s Grimoire palette and casting seal. Item links open offline game-style tooltips. Vendor coins identify the reputation faction and supported standing prices.",
+  "revision": "Component conformance work in progress; gameplay evidence and rendered review pending.",
   "id": "mage-fishing-cooking",
   "request": "Rebuild the Horde Mage Fishing & Cooking guide from 1 to 300, keeping smallfish for Fish Bowls.",
   "title": "Fishing & Cooking for Mages",
@@ -94,21 +94,21 @@
           "item": "giant-egg",
           "quantity": 12,
           "group": "Required",
-          "purpose": "cook-train",
+          "purpose": "quest-supplies",
           "budget": "Required gear & quest supplies"
         },
         {
           "item": "zesty-clam-meat",
           "quantity": 10,
           "group": "Required",
-          "purpose": "cook-train",
+          "purpose": "quest-supplies",
           "budget": "Required gear & quest supplies"
         },
         {
           "item": "alterac-swiss",
           "quantity": 20,
           "group": "Required",
-          "purpose": "cook-train",
+          "purpose": "quest-supplies",
           "budget": "Required gear & quest supplies"
         },
         {
@@ -170,49 +170,56 @@
           "group": "Required",
           "purpose": "level",
           "budget": "Cooking leveling recipes",
-          "use": "Cooking 225–300"
+          "use": "Cooking 225–300",
+          "class_relevant": "Mage"
         },
         {
           "item": "recipe-rainbow-fin-albacore",
           "quantity": 1,
           "group": "Optional",
           "purpose": "mage",
-          "budget": "Optional purchases"
+          "budget": "Optional purchases",
+          "class_relevant": "Mage"
         },
         {
           "item": "recipe-smoked-sagefish",
           "quantity": 1,
           "group": "Optional",
           "purpose": "mage",
-          "budget": "Optional purchases"
+          "budget": "Optional purchases",
+          "class_relevant": "Mage"
         },
         {
           "item": "recipe-sagefish-delight",
           "quantity": 1,
           "group": "Optional",
           "purpose": "mage",
-          "budget": "Optional purchases"
+          "budget": "Optional purchases",
+          "class_relevant": "Mage"
         },
         {
           "item": "recipe-nightfin-soup",
           "quantity": 1,
           "group": "Optional",
           "purpose": "mage",
-          "budget": "Optional purchases"
+          "budget": "Optional purchases",
+          "class_relevant": "Mage"
         },
         {
           "item": "recipe-baked-salmon",
           "quantity": 1,
           "group": "Optional",
           "purpose": "mage",
-          "budget": "Optional purchases"
+          "budget": "Optional purchases",
+          "class_relevant": "Mage"
         },
         {
           "item": "recipe-lobster-stew",
           "quantity": 1,
           "group": "Optional",
           "purpose": "mage",
-          "budget": "Optional purchases"
+          "budget": "Optional purchases",
+          "class_relevant": "Mage"
         },
         {
           "item": "fishing-pole",
@@ -239,7 +246,7 @@
           "item": "recipe-filet-of-redgill",
           "quantity": 1,
           "group": "Optional",
-          "purpose": "gear",
+          "purpose": "additional-profession",
           "budget": "Optional purchases"
         },
         {
@@ -263,7 +270,7 @@
           "id": "cook-train",
           "title": "Training & rank unlocks",
           "subtitle": "Cooking",
-          "intro": "Learn the first two ranks, then read the Expert Cookbook. For Artisan, bring the three quest supplies below to Dirge in Gadgetzan at character level 35 and Cooking 225."
+          "intro": "Learn the first two ranks, then read the Expert Cookbook."
         },
         {
           "id": "fish-train",
@@ -278,16 +285,28 @@
           "intro": "Buy these five scrolls in skill order. Spotted Yellowtail also gives your Mage spell damage."
         },
         {
+          "id": "quest-supplies",
+          "title": "Artisan Cooking quest supplies",
+          "subtitle": "",
+          "intro": "Bring these supplies to Dirge in Gadgetzan at character level 35 and Cooking 225."
+        },
+        {
+          "id": "gear",
+          "title": "Fishing gear & supplies",
+          "subtitle": "",
+          "intro": ""
+        },
+        {
           "id": "mage",
           "title": "Additional Mage recipes",
           "subtitle": "",
           "intro": "Choose these for spell damage as suitable fish, character level and cooking stations become available. The primary route reaches 300 with the five scrolls above."
         },
         {
-          "id": "gear",
-          "title": "Fishing gear & supplies",
+          "id": "additional-profession",
+          "title": "Additional profession recipes",
           "subtitle": "",
-          "intro": "The basic pole is required. Lures and Filet of Redgill boost Fishing; an Empty Vial goes with the Raw Brilliant Smallfish you save for each Fish Bowl."
+          "intro": "Filet of Redgill boosts Fishing."
         }
       ]
     },
