@@ -16,7 +16,7 @@ guides/
   classes/             future class-specific guides
 src/
   components/          reusable markup and interactions
-  themes/              shared tokens and class overrides
+  themes/              shared, faction, race, class and subject tokens
 scripts/               validation and build
 tests/                 data and behavior checks
 dist/                  generated self-contained HTML
@@ -27,13 +27,13 @@ Only docs and templates are introduced at this stage; the remaining directories 
 ## Data contracts
 Stable internal ID separate from game ID; game ID may be null. Use structured fields, not formatted prose, for numerical facts. Store currency as integer copper, duration in seconds, quantities in units, coordinates as numeric x/y plus zone, profession thresholds as explicit orange/yellow/green/grey skill boundaries. Preserve source references and status per field as internal metadata. Use null for unknowns. Build a publication projection that excludes unsupported claims, unapproved provisional records, internal research notes and planned-as-live facts. Allow explicitly reviewed evidence-note objects for non-blocking uncertainties on supported entries; the uncertain fields must not contribute to required steps or numeric calculations. Generate local tooltip previews from canonical data. Optional online Wowhead integration is an enhancement, not a dependency; see [TOOLTIPS.md](TOOLTIPS.md). Validate that filtering leaves complete routes, consistent totals and no dangling references; fail the build for incomplete required content. Distinguish live, planned and historical versions.
 
-Recipes reference item IDs, reagent quantities, output quantity, profession, thresholds, acquisition IDs, level/skill requirements and station. Acquisition records include type, faction, NPC/quest/zone, coordinates, binding and price (if vendor). Guide records reference canonical IDs, define routes, class priorities, required/optional selections, route assumptions and estimated craft quantities. Do not duplicate shared item data by class. Use stable checklist IDs including guide/route context where necessary; version persisted state and handle unavailable storage gracefully.
+Recipes reference item IDs, reagent quantities, output quantity, profession, thresholds, acquisition IDs, level/skill requirements and station. Acquisition records include type, faction, NPC/quest/zone, coordinates, binding and price (if vendor). Guide records reference canonical IDs, define routes, class priorities, required/optional selections, route assumptions and estimated craft quantities. Do not duplicate shared item data by class, race or faction. Guide scope (eligible faction/race/class and route variants) is distinct from presentation metadata (faction, race, class, subject theme IDs). Resolve CSS tokens by explicit role rather than arbitrary last-writer wins; validate compatible combinations and use neutral defaults for broad scope. See [THEMES.md](THEMES.md). Use stable checklist IDs including guide/route context where necessary; version persisted state and handle unavailable storage gracefully.
 
 ## Git workflow
 Default branch holds accepted changes. Use feature branches and reviewable PRs. Keep research updates separate from rendering changes where practical. Use concise commits; record data corrections and design decisions. No credentials, tokens, personal data or unlicensed media. The repository is public.
 
 ## Validation
-Check references, duplicate IDs, valid status/source combinations, nonnegative integer prices/quantities, sorted skill thresholds, rank gates, aggregate totals, guide route gaps, source coverage and generated HTML. Verify accessible table headers and labels, keyboard, no network dependencies, mobile width, print, storage/copy/reset fallbacks, chart and table consistency.
+Check references, duplicate IDs, valid status/source combinations, nonnegative integer prices/quantities, sorted skill thresholds, rank gates, aggregate totals, guide route gaps, source coverage and generated HTML. Verify accessible table headers and labels, keyboard, no network dependencies, mobile width, print, storage/copy/reset fallbacks, chart and table consistency. Test neutral, Horde, Alliance, race-specific and mixed-faction variants for contrast, semantic color preservation, clear route labels and offline rendering.
 
 ## Delivery
 Distribute each guide as standalone HTML (no server required); optionally build a browsable index and GitHub Pages later, after approval. Version guides and data separately when appropriate. Preserve previous releases and changelogs. Potential GitHub Pages hosting with offline downloads is approved as a direction; actual deployment, exact build stack, licensing and release authorization remain open. Do not merge the foundation PR without explicit approval.

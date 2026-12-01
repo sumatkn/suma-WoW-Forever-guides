@@ -7,7 +7,7 @@ Create practical WoW: Forever guides that players can consult while playing, dow
 ## Owner decisions (2026-12-01)
 All seven foundation decisions approved:
 - Scope: all WoW: Forever guides, not limited to professions.
-- Visual identity: common Warcraft-inspired shell with class-specific themes.
+- Visual identity: common Warcraft-inspired shell with class-specific themes; owner refinement adds Horde, Alliance, neutral/cross-faction and relevant race/subject identity as composable layers.
 - Delivery: standalone interactive HTML.
 - Data architecture: centralized structured game data.
 - Research: Forever-specific, traceable and version-aware, with Wowhead as primary research authority.
@@ -17,6 +17,8 @@ All seven foundation decisions approved:
 Editorial policy (refined by owner): publish information trusted to a reasonable degree. Add a compact amber exclamation-point marker with a short, optionally linked popover for narrowly scoped uncertainty on an otherwise supported entry. Do not use warnings to rescue speculation or incomplete mandatory routes. Maintain full evidence, conflicts, rejected claims and research gaps in development records. Honest estimates, actual gameplay conditions and material limitations still belong in guides. Material restrictions must remain visible rather than hidden in hover-only text.
 
 Interaction direction: in-game-style hover/tap tooltips for game entities with Wowhead Forever links, plus evidence-note popovers. Support standalone offline viewing using locally generated tooltip data, with optional Wowhead live enhancement subject to validation. See [TOOLTIPS.md](TOOLTIPS.md).
+
+Theme direction: faction establishes heraldry and structural materials; race establishes cultural texture and ornament; class establishes character accents; subject adds relevant motifs. Use explicit scope and preserve semantic colors, readability and correct faction access. See [THEMES.md](THEMES.md).
 
 Approval of direction does not authorize merging PR #1. Detailed implementation choices, final visual assets, licensing and actual hosting deployment remain open.
 

@@ -1,7 +1,7 @@
 # Guide format and visual standard (approved direction v0.2; detailed visual tokens proposed)
 
 ## Universal content order
-1. Header: project identity, descriptive title, game edition, class/spec/faction where applicable, level/skill span, version, verified date and status.
+1. Header: project identity, descriptive title, game edition, class/spec/faction/race where applicable, level/skill span, version, verified date and status.
 2. Quick reference: primary targets, key choices and prerequisites.
 3. Local section navigation.
 4. Shopping/preparation: grouped by vendor/zone, required vs optional, individual costs, total, binding and acquisition details.
@@ -42,6 +42,8 @@ Proposed theme tokens (not a finalized palette):
 | warning | #ffb49e | binding, caution |
 
 Preserve semantic skill colors across themes: orange #e99a4c, yellow #e2c75b, green #68b77d, grey #7e8998, with explicit labels/legend. Do not use color alone for meaning. Keep spell damage, intellect, fishing and attack power distinguishable with labels.
+
+Use the composable [theme specification](THEMES.md) for faction, race, class and subject layers. Faction-specific paths must be explicitly labeled in mixed-faction guides, regardless of theme. Race is optional and never inferred from class; a visual preference must not silently change guide eligibility or routes. Semantic colors override all decorative palettes.
 
 Mage motif: arcane sigil, restrained frost/arcane highlights. Rogue motif proposal: leather/iron, shadows, muted amber; Warrior proposal: forged metal, battle-worn red/brown. These are draft directions, not approved individual palettes.
 

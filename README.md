@@ -1,6 +1,6 @@
 # Suma's WoW: Forever Guides
 
-Unofficial, player-focused guides for WoW: Forever, with class-specific themes, practical reference tables and offline interactive HTML.
+Unofficial, player-focused guides for WoW: Forever, with composable faction, race, class and subject themes, practical reference tables and offline interactive HTML.
 
 **Status:** foundation direction approved by project owner; draft pull request remains unmerged. Not a verified gameplay release.
 
@@ -12,6 +12,7 @@ Research starts with Wowhead (database entries, editorial guides and relevant co
 - [Guide format and visual standard](docs/GUIDE-STANDARD.md)
 - [Architecture and delivery](docs/ARCHITECTURE.md)
 - [Entity tooltips and evidence notes](docs/TOOLTIPS.md)
+- [Layered visual themes](docs/THEMES.md)
 - [Interactive tooltip design prototype](templates/tooltip-demo.html)
 - [Content authoring template](templates/guide.md)
 - [HTML layout template](templates/guide.html)

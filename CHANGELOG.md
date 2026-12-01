@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — layered visual identity (2026-12-01)
+- Recorded owner-requested faction and race theming in addition to class identity.
+- Added theme composition specification, draft palettes, cultural motif directions and mixed-faction guidance.
+- Updated guide metadata, architecture and HTML shell with illustrative faction tokens. Full themes and artwork are not yet implemented or tested.
+
 ## Unreleased — tooltip design refinement (2026-12-01)
 - Added entity tooltip and compact evidence-note requirements; refined publication policy for supported entries with non-blocking uncertainty.
 - Documented Wowhead's Forever tooltip integration and offline-first fallback; runtime integration remains to be tested.

@@ -2,7 +2,9 @@
 
 Edition: WoW: Forever  
 Class/spec: [or general]  
-Faction: [Horde/Alliance/both]  
+Faction: [Horde / Alliance / both / neutral subject]  
+Race: [specific race only if relevant; otherwise general]  
+Subject theme: [profession / zone / dungeon / raid / other]  
 Level/skill span: [range]  
 Version: [version] | Data checked: [date or unknown] | Build: [or unknown]  
 [Draft label only in development previews; published guides contain reasonably substantiated information.]
