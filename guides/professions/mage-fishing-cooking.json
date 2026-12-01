@@ -1,0 +1,542 @@
+{
+  "version": "0.1",
+  "edition": "WoW: Forever",
+  "checked": "2026-12-01",
+  "status": "review candidate",
+  "range": [
+    1,
+    300
+  ],
+  "revision": "First structured edition. Routes, shopping lists and rank gates rebuilt from Forever sources.",
+  "id": "mage-fishing-cooking",
+  "request": "Rebuild the Horde Mage Fishing & Cooking guide from 1 to 300, keeping smallfish for Fish Bowls.",
+  "title": "Fishing & Cooking",
+  "scope": {
+    "faction": "horde",
+    "class": "mage",
+    "race": null,
+    "skills": {
+      "Cooking": [
+        1,
+        300
+      ],
+      "Fishing": [
+        1,
+        300
+      ]
+    }
+  },
+  "theme": {
+    "faction": "horde",
+    "class": "mage",
+    "race": "general",
+    "subject": "angling"
+  },
+  "subtitle": "A Horde Mage’s route from the Sen’jin coast to spell-damage food in Tanaris.",
+  "objective": "Raise both skills with self-caught ingredients and keep Raw Brilliant Smallfish for camp.",
+  "assumptions": "Start with empty bags. Travel as your character can survive each zone. Bring a pole and cook near a fire.",
+  "quick": [
+    "Start at Sen’jin. Catch saltwater mackerel for Cooking 1–50. Keep any [[raw-brilliant-smallfish]] you catch inland.",
+    "Move your next fishing session to Thunder Bluff. Learn both Journeyman ranks before 75 and buy both inland fish recipes from Naal.",
+    "At character level 35, plan two separate Artisan quests. Each requires 225 in its own skill."
+  ],
+  "sources": [
+    "cooking",
+    "fishing",
+    "cook-route",
+    "fish-market",
+    "zansoa",
+    "swiss",
+    "wulan",
+    "heming",
+    "buffs",
+    "bowl",
+    "fish-ranks",
+    "fishing-ranks",
+    "cook-ranks",
+    "fish-spots",
+    "bats",
+    "camp-quest",
+    "vendor-rep",
+    "wulan-faction",
+    "vials"
+  ],
+  "sections": [
+    {
+      "type": "shopping",
+      "id": "pack",
+      "title": "Shopping & quest supplies",
+      "intro": "Buy the required scrolls once. Optional scrolls let you cook for spell damage or Fishing; buy only those you plan to use. Recipe scrolls in this list and both Expert books are tradeable. Pack prices cover whole purchases. Subtotals exclude extra batches and incidental travel. Click the coin for the price per purchase.",
+      "rows": [
+        {
+          "item": "fishing-pole",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "recipe-slitherskin-mackerel",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "recipe-longjaw-mud-snapper",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "recipe-bristle-whisker-catfish",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "alterac-swiss",
+          "quantity": 20,
+          "group": "Required"
+        },
+        {
+          "item": "recipe-mithril-head-trout",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "expert-cookbook",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "expert-fishing-the-bass-and-you",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "recipe-spotted-yellowtail",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "giant-egg",
+          "quantity": 12,
+          "group": "Required"
+        },
+        {
+          "item": "zesty-clam-meat",
+          "quantity": 10,
+          "group": "Required"
+        },
+        {
+          "item": "shiny-bauble",
+          "quantity": 1,
+          "group": "Optional"
+        },
+        {
+          "item": "apprentice-cooking",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "journeyman-cooking",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "apprentice-fishing",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "journeyman-fishing",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "recipe-rainbow-fin-albacore",
+          "quantity": 1,
+          "group": "Optional"
+        },
+        {
+          "item": "recipe-smoked-sagefish",
+          "quantity": 1,
+          "group": "Optional"
+        },
+        {
+          "item": "recipe-sagefish-delight",
+          "quantity": 1,
+          "group": "Optional"
+        },
+        {
+          "item": "recipe-filet-of-redgill",
+          "quantity": 1,
+          "group": "Optional"
+        },
+        {
+          "item": "recipe-nightfin-soup",
+          "quantity": 1,
+          "group": "Optional"
+        },
+        {
+          "item": "recipe-baked-salmon",
+          "quantity": 1,
+          "group": "Optional"
+        },
+        {
+          "item": "recipe-lobster-stew",
+          "quantity": 1,
+          "group": "Optional"
+        },
+        {
+          "item": "empty-vial",
+          "quantity": 1,
+          "group": "Optional"
+        },
+        {
+          "item": "bright-baubles",
+          "quantity": 1,
+          "group": "Optional"
+        }
+      ],
+      "source": "cooking"
+    },
+    {
+      "type": "route",
+      "id": "cook",
+      "title": "Cooking progression",
+      "skill": "Cooking",
+      "intro": "Each craft takes one raw fish. Fish in batches and stop at the next skill gate. The estimates allow for missed skill-ups, especially on catfish after 160 and yellowtail after 285.",
+      "source": "cook-route",
+      "rows": [
+        {
+          "start": 1,
+          "end": 50,
+          "entity": "slitherskin-mackerel",
+          "estimate": 55,
+          "action": "Fish open coastal water by Sen’jin. Train Fishing with Lau’Tiki (53.2, 81.6) and buy the scroll nearby. Learn Cooking from Zamja in Orgrimmar (57.6, 53.6).",
+          "requires": [
+            "recipe-slitherskin-mackerel"
+          ]
+        },
+        {
+          "start": 50,
+          "end": 100,
+          "entity": "longjaw-mud-snapper",
+          "estimate": 55,
+          "action": "Fish inland in Thunder Bluff. Visit Aska Mistrunner (51.0, 52.8) and Kah Mistrunner (56.0, 46.8) for Cooking and Fishing training.",
+          "requires": [
+            "recipe-longjaw-mud-snapper"
+          ]
+        },
+        {
+          "start": 100,
+          "end": 175,
+          "entity": "bristle-whisker-catfish",
+          "estimate": 120,
+          "action": "Stay at the city pond. At Cooking 125, arrange your Expert Cookbook before the 150 cap. Use some cooked catfish as fishing food.",
+          "requires": [
+            "recipe-bristle-whisker-catfish",
+            "expert-cookbook"
+          ]
+        },
+        {
+          "start": 175,
+          "end": 225,
+          "entity": "mithril-headed-trout",
+          "estimate": 55,
+          "action": "Work inland water in Dustwallow Marsh. Coastal casts have a different catch table. Save the Artisan quest materials before moving to Tanaris.",
+          "requires": [
+            "recipe-mithril-head-trout",
+            "expert-cookbook"
+          ]
+        },
+        {
+          "start": 225,
+          "end": 300,
+          "entity": "spotted-yellowtail",
+          "estimate": 130,
+          "action": "Finish Clamlette Surprise, buy the scroll at Steamwheedle Port, then fish the Tanaris coast. An ordinary cooking fire works through 300.",
+          "requires": [
+            "recipe-spotted-yellowtail",
+            "expert-cookbook",
+            "giant-egg",
+            "alterac-swiss",
+            "zesty-clam-meat"
+          ]
+        }
+      ],
+      "estimateSource": "cooking"
+    },
+    {
+      "type": "route",
+      "id": "fish",
+      "title": "Fishing progression",
+      "skill": "Fishing",
+      "intro": "Base skill controls rank unlocks. Effective skill includes bonuses and determines which waters you can use. Move for the fish you need; successful catches also raise skill in easier water.",
+      "source": "fishing",
+      "rows": [
+        {
+          "start": 1,
+          "end": 75,
+          "label": "Sen’jin coast",
+          "action": "Durotar needs 1 effective skill to cast and 25 to eliminate escapes. A [[shiny-bauble]] covers that first stretch."
+        },
+        {
+          "start": 75,
+          "end": 150,
+          "label": "Thunder Bluff pond",
+          "action": "Buy both recipes from Naal and catch your snapper and catfish. The no-escape threshold here is 75. Buy the Expert Fishing book before you hit the cap."
+        },
+        {
+          "start": 150,
+          "end": 225,
+          "label": "Dustwallow inland",
+          "action": "Aim for 225 effective Fishing for reliable catches. With base 150, [[bright-baubles]] closes the gap. Stay at the city pond for skill if travel would be unsafe.",
+          "requires": [
+            "expert-fishing-the-bass-and-you"
+          ]
+        },
+        {
+          "start": 225,
+          "end": 300,
+          "label": "Dustwallow → Tanaris",
+          "action": "Finish Nat’s quest before grinding. Tanaris coastal water needs 205 effective skill to cast, 300 for reliable catches. Stay here while building your yellowtail supply."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "id": "ranks",
+      "title": "Rank unlocks & Artisan quests",
+      "source": "fishing",
+      "headers": [
+        "When",
+        "Where to go",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "Before 75",
+          "Thunder Bluff · Aska (Cooking), Kah (Fishing)",
+          "Train Journeyman at base skill 50. Fishing also requires character level 10. The new cap is 150."
+        ],
+        [
+          "Before 150",
+          "[[expert-cookbook]] · [[expert-fishing-the-bass-and-you]]",
+          "The books are tradeable. Read each at skill 125; the Fishing book also requires character level 20."
+        ],
+        [
+          "Cooking 225 · character 35",
+          "[[clamlette-surprise]] · Dirge Quikcleave, Gadgetzan (52.6, 28.0)",
+          "Turn in the cheese, eggs and clam meat listed above. You can gather all three before accepting."
+        ],
+        [
+          "Fishing 225 · character 35",
+          "[[nat-pagle-angler-extreme]] · Dustwallow Marsh (58.6, 60.0)",
+          "Accept first. Catch Feralas Ahi southeast of Dire Maul (63.5, 53.6), Sar’theris Striker at Sar’theris Strand in Desolace, Savage Coast Blue Sailfin along western Stranglethorn, and Misty Reed Mahi Mahi along the eastern Swamp of Sorrows coast. Return to Nat."
+        ]
+      ]
+    },
+    {
+      "type": "thresholds",
+      "id": "skill",
+      "title": "Cooking skill-up chart",
+      "source": "skills",
+      "items": [
+        "slitherskin-mackerel",
+        "longjaw-mud-snapper",
+        "bristle-whisker-catfish",
+        "mithril-headed-trout",
+        "spotted-yellowtail"
+      ]
+    },
+    {
+      "type": "table",
+      "id": "tackle",
+      "title": "Fishing tackle",
+      "source": "fishing",
+      "headers": [
+        "Base Fishing",
+        "Equipment or lure",
+        "When to use it"
+      ],
+      "rows": [
+        [
+          "1",
+          "[[fishing-pole]] + [[shiny-bauble]]",
+          "A +25 lure makes the starting coast reliable immediately. Keep your basic pole until a permanent upgrade is convenient."
+        ],
+        [
+          "10",
+          "[[strong-fishing-pole]]",
+          "+5 from fishing suppliers. This is a convenience upgrade; the route works with the basic pole."
+        ],
+        [
+          "100",
+          "[[bright-baubles]]",
+          "+75 while active. Buy from Zansoa before traveling. Apply again when the lure expires."
+        ],
+        [
+          "100 · character 25",
+          "Big Iron Fishing Pole",
+          "+20 while equipped. Open Shellfish Traps off Shadowprey Village in Desolace if already there for your cookbook. The pole is tradeable."
+        ],
+        [
+          "100",
+          "Aquadynamic Fish Attractor",
+          "+100 for 5 minutes. Zansoa carries limited stock. At base 300, the attractor plus a +20 pole and +8 catfish food reaches 428, enough for the 425 no-escape waters."
+        ]
+      ]
+    },
+    {
+      "type": "calculator",
+      "id": "calculator",
+      "title": "Effective Fishing skill",
+      "source": "fishing",
+      "inputs": [
+        [
+          "Base skill",
+          1,
+          300,
+          1
+        ],
+        [
+          "Equipped bonuses",
+          0,
+          100,
+          0
+        ],
+        [
+          "Active lure",
+          0,
+          100,
+          0
+        ],
+        [
+          "Active food",
+          0,
+          18,
+          0
+        ]
+      ],
+      "intro": "Enter the bonuses actually active on your character. For example, a Strong Fishing Pole gives +5 at Fishing 10. Bright Baubles give +75 at Fishing 100. Cooked catfish gives +8 at character level 15.",
+      "formula": "Effective skill = base skill + equipped bonuses + active lure + active food.",
+      "result_label": "Effective skill"
+    },
+    {
+      "type": "table",
+      "id": "food",
+      "title": "Food for a Mage",
+      "source": "buffs",
+      "headers": [
+        "Use",
+        "Food",
+        "When it earns a bag slot"
+      ],
+      "rows": [
+        [
+          "Mana pool",
+          "[[crispy-bat-wing]]",
+          "Buy the recipe in Brill if you already hunt bats there. +1 Intellect is a starter alternative."
+        ],
+        [
+          "Starter coast",
+          "[[rainbow-fin-albacore]]",
+          "At Cooking 50, use raw albacore from the coast for +1 Spell Damage. Choose this if still fishing by Sen’jin; the inland route consolidates two recipe purchases in Thunder Bluff."
+        ],
+        [
+          "Early spell damage",
+          "[[smoked-sagefish]] • [[sagefish-delight]]",
+          "Buy the recipes from Naal while in Thunder Bluff. The skill-80 dish gives +4 Spell Damage; the skill-175 dish gives +7. Choose these when you find the appropriate schools."
+        ],
+        [
+          "Level 35 • spell damage",
+          "[[spotted-yellowtail]]",
+          "Eat for 10 seconds for +22 Spell Damage for 15 minutes. This is already your final leveling dish."
+        ],
+        [
+          "Level 45 • spell damage",
+          "[[baked-salmon]]",
+          "Buy the recipe from Sheendra Tallgrass at Camp Mojache, Feralas. At Cooking 275 combine a Raw Whitescale Salmon and Soothing Spices at a placed [[iron-oven]]. The extra 6 Spell Damage is a reason to cook it when an oven is available."
+        ],
+        [
+          "Level 45 • mana pool",
+          "[[recipe-bat-hachee]]",
+          "BoP scroll: your cook must loot it from a Monstrous Plaguebat in Eastern Plaguelands. At Cooking 275 use 3 Meaty Bat Wings and 2 Soothing Spices at an Iron Oven for +20 Intellect."
+        ],
+        [
+          "Camp • stats",
+          "[[fish-bowl]]",
+          "At character level 6 and Fishing 20 speak to Lau’Tiki near Sen’jin for Camping 101: Fishing. Each bowl takes one Raw Brilliant Smallfish and one Empty Vial. Place it by a campfire and sit nearby for +8% stats, exclusive with Blessing of Kings."
+        ]
+      ],
+      "notes": [
+        {
+          "field": "Bat Hachee drop rate",
+          "target": "recipe-bat-hachee",
+          "body": "Monstrous Plaguebats drop the recipe. Player samples vary, so allow for repeated kills if you pursue it.",
+          "source": "bats",
+          "status": "reviewed",
+          "impact": "non-blocking"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "id": "catches",
+      "title": "Fish worth keeping",
+      "source": "fish-spots",
+      "headers": [
+        "Fishing stop",
+        "Keep",
+        "What to make"
+      ],
+      "rows": [
+        [
+          "Sen’jin or Ratchet coast",
+          "Raw Rainbow Fin Albacore",
+          "[[rainbow-fin-albacore]] · one raw fish per craft."
+        ],
+        [
+          "Schools near Tarren Mill; Greater Sagefish schools in higher-level water",
+          "Raw Sagefish or Raw Greater Sagefish",
+          "[[smoked-sagefish]] takes one Raw Sagefish and one Mild Spices. [[sagefish-delight]] takes one Raw Greater Sagefish and one Hot Spices."
+        ],
+        [
+          "Feralas inland open water",
+          "Raw Redgill; Raw Nightfin Snapper in the evening or at night",
+          "[[filet-of-redgill]] for +18 Fishing; [[nightfin-soup]] for +22 Spell Damage. Soup also takes one Refreshing Spring Water."
+        ],
+        [
+          "High-skill inland waters such as Winterspring",
+          "Raw Whitescale Salmon",
+          "[[baked-salmon]] · one fish and one Soothing Spices, Iron Oven. Aim for 425 effective Fishing in Winterspring to avoid escapes."
+        ],
+        [
+          "Bay of Storms, Azshara · coast",
+          "Darkclaw Lobster",
+          "[[lobster-stew]] · one lobster and one Refreshing Spring Water, Iron Oven. Matches Baked Salmon for spell damage; choose according to your catch."
+        ]
+      ]
+    }
+  ],
+  "data_version": "Forever 1.60.1 · 2026-12-01",
+  "components": [
+    "shopping",
+    "route",
+    "route",
+    "table",
+    "thresholds",
+    "table",
+    "calculator",
+    "table",
+    "table"
+  ],
+  "required_sections": [
+    "pack",
+    "cook",
+    "fish",
+    "ranks",
+    "skill",
+    "calculator",
+    "food",
+    "catches",
+    "tackle"
+  ]
+}

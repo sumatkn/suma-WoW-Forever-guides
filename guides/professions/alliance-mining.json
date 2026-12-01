@@ -1,0 +1,261 @@
+{
+  "version": "0.1",
+  "edition": "WoW: Forever",
+  "checked": "2026-12-01",
+  "status": "review draft",
+  "range": [
+    1,
+    300
+  ],
+  "revision": "First structured edition. Routes, shopping lists and rank gates rebuilt from Forever sources.",
+  "id": "alliance-mining",
+  "request": "Make the most efficient Mining leveling guide for the Alliance.",
+  "title": "Alliance Mining",
+  "scope": {
+    "faction": "alliance",
+    "class": null,
+    "race": null,
+    "skills": {
+      "Mining": [
+        1,
+        300
+      ]
+    }
+  },
+  "theme": {
+    "faction": "alliance",
+    "race": "general",
+    "class": "general",
+    "subject": "mining"
+  },
+  "subtitle": "Field circuits and forge stops from Copper to Rich Thorium.",
+  "objective": "Reach 300 with practical travel and minimal mandatory purchases.",
+  "assumptions": "No mount, ore stockpile or outside help assumed. Move on only when you can handle the mobs along the next circuit.",
+  "quick": [
+    "Buy one [[mining-pick]], carry it, then enable Find Minerals. Each vein can award at most one Mining point, even when it takes several taps to empty.",
+    "Gather as you level your character. Smelt ore already in your bags on a town visit. Buying an entire smelting list is optional.",
+    "Train at the next base-skill gate: 50, 125, then 200. [[gelman-stonehand]] and [[brock-stoneseeker]] teach all four ranks."
+  ],
+  "sources": [
+    "mining",
+    "loops",
+    "mining-ranks",
+    "fees",
+    "pick-shop",
+    "thorium",
+    "vendor-rep",
+    "pick-faction"
+  ],
+  "sections": [
+    {
+      "type": "shopping",
+      "id": "kit",
+      "title": "Tool & training budget",
+      "source": "fees",
+      "intro": "Base costs for a new miner paying for each rank. Apprentice-only trainers in starter areas cannot teach higher ranks. Optional smelting instruction and ore purchases are outside this budget. Click the coin for the price per purchase.",
+      "rows": [
+        {
+          "item": "mining-pick",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "apprentice-mining",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "journeyman-mining",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "expert-mining",
+          "quantity": 1,
+          "group": "Required"
+        },
+        {
+          "item": "artisan-mining",
+          "quantity": 1,
+          "group": "Required"
+        }
+      ]
+    },
+    {
+      "type": "route",
+      "id": "circuits",
+      "title": "Gathering circuits",
+      "skill": "Mining",
+      "source": "loops",
+      "intro": "Use these as repeatable loops. If another miner is clearing the same stretch, reverse direction or change circuits. Skip cave detours when fighting costs more time than finding an outdoor vein.",
+      "rows": [
+        {
+          "start": 1,
+          "end": 65,
+          "entity": "copper-vein",
+          "action": "From Goldshire, sweep Fargodeep Mine and the low hills east along the river. Return along the north side to the Goldshire forge. For a Dun Morogh start, work the shores of Iceflow Lake from Kharanos instead.",
+          "requires": [
+            "mining-pick",
+            "apprentice-mining"
+          ]
+        },
+        {
+          "start": 65,
+          "end": 125,
+          "entity": "tin-vein",
+          "action": "From Sentinel Hill in Westfall, head west to Gold Coast Quarry. Sweep the rim, then the tunnels if safe. Add [[silver-vein]] from 75. If the quarry is crowded, try Thelgen Rock north of Dun Algaz in Wetlands.",
+          "requires": [
+            "mining-pick",
+            "apprentice-mining",
+            "journeyman-mining"
+          ]
+        },
+        {
+          "start": 125,
+          "end": 175,
+          "entity": "iron-deposit",
+          "action": "Start at Refuge Pointe in Arathi Highlands. Sweep the slopes between Boulderfist Hall and Witherbark Village, then the northern ridge near Northfold Manor. Avoid Hammerfall guards. Take [[gold-vein]] from 155.",
+          "requires": [
+            "mining-pick",
+            "apprentice-mining",
+            "journeyman-mining",
+            "expert-mining"
+          ]
+        },
+        {
+          "start": 175,
+          "end": 245,
+          "entity": "mithril-deposit",
+          "action": "At Gadgetzan, loop west past Sandsorrow Watch, south along the mountain edge and back by Broken Pillar. At 200, visit Pikkle in Gadgetzan (51.0, 28.0) for Artisan before you cap at 225. Add [[truesilver-deposit]] at 230.",
+          "requires": [
+            "mining-pick",
+            "apprentice-mining",
+            "journeyman-mining",
+            "expert-mining",
+            "artisan-mining"
+          ]
+        },
+        {
+          "start": 245,
+          "end": 275,
+          "entity": "small-thorium-vein",
+          "action": "Head to Un’Goro once travel is safe. From Marshal’s Refuge follow the northern wall toward Fungal Rock, then return through the tar pits. Skip the cave if fighting slows you down.",
+          "requires": [
+            "mining-pick",
+            "apprentice-mining",
+            "journeyman-mining",
+            "expert-mining",
+            "artisan-mining"
+          ]
+        },
+        {
+          "start": 275,
+          "end": 300,
+          "entity": "rich-thorium-vein",
+          "action": "Stay in Un’Goro and mine both sizes of thorium. When occupied, try Winterspring: circle Lake Kel’Theril from Everlook and work the northern slopes toward Frostsaber Rock.",
+          "requires": [
+            "mining-pick",
+            "apprentice-mining",
+            "journeyman-mining",
+            "expert-mining",
+            "artisan-mining"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ranks",
+      "id": "ranks",
+      "title": "When to train",
+      "source": "loops",
+      "items": [
+        "apprentice-mining",
+        "journeyman-mining",
+        "expert-mining",
+        "artisan-mining"
+      ],
+      "intro": "Use Gelman in Stormwind (59.0, 37.6), Brock in Thelsamar (37.2, 46.8), or Geofram in Ironforge (50.4, 26.0). Ask at the listed base skill; if the trainer shows a character-level restriction, follow that requirement before returning to the circuit."
+    },
+    {
+      "type": "thresholds",
+      "id": "nodes",
+      "title": "Vein difficulty",
+      "source": "mining",
+      "items": [
+        "copper-vein",
+        "tin-vein",
+        "silver-vein",
+        "iron-deposit",
+        "gold-vein",
+        "mithril-deposit",
+        "truesilver-deposit",
+        "small-thorium-vein",
+        "rich-thorium-vein"
+      ]
+    },
+    {
+      "type": "table",
+      "id": "forge",
+      "title": "When smelting saves travel",
+      "source": "mining",
+      "intro": "Work beside a forge and learn each smelt from a Mining trainer. These are planning quantities for the optional forge route. Stop at the target skill and carry any surplus forward. Skip expensive batches and gather instead.",
+      "headers": [
+        "Skill",
+        "At the forge",
+        "Estimated materials"
+      ],
+      "rows": [
+        [
+          "1–65",
+          "Smelt Copper. Reserve 60 Copper Bars for Bronze.",
+          "130 × [[copper-ore]]"
+        ],
+        [
+          "65–75",
+          "Smelt Tin. Make enough Tin Bars for Bronze even after skill gains stop.",
+          "60 × [[tin-ore]]"
+        ],
+        [
+          "75–100",
+          "Smelt Bronze using the bars from the first two batches.",
+          "60 Copper Bars + 60 Tin Bars"
+        ],
+        [
+          "100–125",
+          "Smelt Silver; a useful shortcut if your bank already holds the ore.",
+          "70 × [[silver-ore]]"
+        ],
+        [
+          "125–140",
+          "Smelt Iron.",
+          "35 × [[iron-ore]]"
+        ],
+        [
+          "140–155",
+          "Leave the forge. Gather Iron Deposits in Arathi.",
+          "No ore purchases"
+        ],
+        [
+          "155–185",
+          "Smelt Gold. Beyond 185 return to the gathering circuit.",
+          "60 × [[gold-ore]]"
+        ]
+      ]
+    }
+  ],
+  "data_version": "Forever 1.60.1 · 2026-12-01",
+  "components": [
+    "shopping",
+    "route",
+    "ranks",
+    "thresholds",
+    "table"
+  ],
+  "required_sections": [
+    "kit",
+    "circuits",
+    "ranks",
+    "nodes",
+    "forge"
+  ]
+}

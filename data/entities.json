@@ -1,0 +1,955 @@
+{
+  "fish-bowl": {
+    "name": "Fish Bowl",
+    "description": "Fishing 20 · keep one Raw Brilliant Smallfish and one Empty Vial per camp feature.",
+    "source": "fishing",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/spell=1229745/fish-bowl",
+    "game_id": 1229745,
+    "kind": "spell"
+  },
+  "raw-brilliant-smallfish": {
+    "name": "Raw Brilliant Smallfish",
+    "description": "Keep raw for your Fish Bowl.",
+    "source": "fishing",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=6291/raw-brilliant-smallfish",
+    "game_id": 6291,
+    "kind": "item"
+  },
+  "nat-pagle-angler-extreme": {
+    "name": "Nat Pagle, Angler Extreme",
+    "description": "Accept at character level 35 and base Fishing 225. Catch the four quest fish after accepting.",
+    "source": "fishing",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/quest=6607/nat-pagle-angler-extreme",
+    "game_id": 6607,
+    "kind": "quest"
+  },
+  "clamlette-surprise": {
+    "name": "Clamlette Surprise",
+    "description": "At level 35 and Cooking 225, bring the ingredients to Dirge in Gadgetzan.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/quest=6610/clamlette-surprise",
+    "game_id": 6610,
+    "kind": "quest"
+  },
+  "iron-oven": {
+    "name": "Iron Oven",
+    "description": "Cooking 300 to place. The recipe drops from Quartermaster Zigris in Blackrock Spire.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/spell=1263067/iron-oven",
+    "game_id": 1263067,
+    "kind": "spell"
+  },
+  "baked-salmon": {
+    "name": "Baked Salmon",
+    "description": "Cooking 275 · Iron Oven. Eat at level 45 for 28 Spell Damage for 15 minutes.",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/spell=18247/baked-salmon",
+    "game_id": 18247,
+    "kind": "spell",
+    "fields": [
+      {
+        "label": "Spell Damage",
+        "value": 28,
+        "status": "live",
+        "source": "buffs"
+      },
+      {
+        "label": "Required character level",
+        "value": 45,
+        "status": "live",
+        "source": "buffs"
+      },
+      {
+        "label": "Duration (seconds)",
+        "value": 900,
+        "status": "live",
+        "source": "buffs"
+      }
+    ]
+  },
+  "sagefish-delight": {
+    "name": "Sagefish Delight",
+    "description": "Cooking 175 · 7 Spell Damage. Use a Greater Sagefish catch for caster food.",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/spell=25954/sagefish-delight",
+    "game_id": 25954,
+    "kind": "spell"
+  },
+  "smoked-sagefish": {
+    "name": "Smoked Sagefish",
+    "description": "Cooking 80 · 4 Spell Damage. Fish schools near Tarren Mill.",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/spell=25704/smoked-sagefish",
+    "game_id": 25704,
+    "kind": "spell"
+  },
+  "crispy-bat-wing": {
+    "name": "Crispy Bat Wing",
+    "description": "Cooking 1 · Intellect option from Abigail Shiel in Brill.",
+    "source": "buffs",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/spell=15935/crispy-bat-wing",
+    "game_id": 15935,
+    "kind": "spell"
+  },
+  "expert-cookbook": {
+    "name": "Expert Cookbook",
+    "description": "Tradeable book • Cooking 125 • raises cap to 225.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=16072/expert-cookbook",
+    "game_id": 16072,
+    "kind": "item",
+    "binding": "Tradeable",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "cooking"
+      }
+    ]
+  },
+  "expert-fishing-the-bass-and-you": {
+    "name": "Expert Fishing - The Bass and You",
+    "description": "Tradeable book • character level 20 and Fishing 125 • raises cap to 225.",
+    "source": "fish-ranks",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=16083/expert-fishing-the-bass-and-you",
+    "game_id": 16083,
+    "kind": "item",
+    "binding": "Tradeable"
+  },
+  "fishing-pole": {
+    "name": "Fishing Pole",
+    "description": "Equip to cast from the Professions tab.",
+    "source": "fishing",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=6256/fishing-pole",
+    "game_id": 6256,
+    "kind": "item",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "fishing"
+      }
+    ]
+  },
+  "shiny-bauble": {
+    "name": "Shiny Bauble",
+    "description": "Fishing 1 · temporary +25 Fishing.",
+    "source": "fishing",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=6529/shiny-bauble",
+    "game_id": 6529,
+    "kind": "item"
+  },
+  "strong-fishing-pole": {
+    "name": "Strong Fishing Pole",
+    "description": "Fishing 10 · +5 Fishing while equipped.",
+    "source": "fishing",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=6365/strong-fishing-pole",
+    "game_id": 6365,
+    "kind": "item"
+  },
+  "bright-baubles": {
+    "name": "Bright Baubles",
+    "description": "Fishing 100 · temporary +75 Fishing.",
+    "source": "fishing",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=6532/bright-baubles",
+    "game_id": 6532,
+    "kind": "item"
+  },
+  "alterac-swiss": {
+    "name": "Alterac Swiss",
+    "description": "Quest ingredient. Buy four packs of five for Dirge.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=8932/alterac-swiss",
+    "game_id": 8932,
+    "kind": "item"
+  },
+  "giant-egg": {
+    "name": "Giant Egg",
+    "description": "Loot rocs around Gadgetzan for Clamlette Surprise.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=12207/giant-egg",
+    "game_id": 12207,
+    "kind": "item"
+  },
+  "zesty-clam-meat": {
+    "name": "Zesty Clam Meat",
+    "description": "Open Big-mouth Clams from Steeljaw Snappers along the Tanaris coast.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=7974/zesty-clam-meat",
+    "game_id": 7974,
+    "kind": "item"
+  },
+  "mining-pick": {
+    "name": "Mining Pick",
+    "description": "Carry one in your bags to work a mineral vein.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=2901/mining-pick",
+    "game_id": 2901,
+    "kind": "item",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "mining"
+      }
+    ]
+  },
+  "gelman-stonehand": {
+    "name": "Gelman Stonehand",
+    "description": "All Mining ranks • Stormwind, Dwarven District (59.0, 37.6).",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/npc=5513/gelman-stonehand",
+    "game_id": 5513,
+    "kind": "npc"
+  },
+  "brock-stoneseeker": {
+    "name": "Brock Stoneseeker",
+    "description": "All Mining ranks • Loch Modan, Thelsamar (37.2, 46.8).",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/npc=1681/brock-stoneseeker",
+    "game_id": 1681,
+    "kind": "npc"
+  },
+  "geofram-bouldertoe": {
+    "name": "Geofram Bouldertoe",
+    "description": "All Mining ranks • Ironforge, Great Forge (50.4, 26.0).",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/npc=4254/geofram-bouldertoe",
+    "game_id": 4254,
+    "kind": "npc"
+  },
+  "slitherskin-mackerel": {
+    "name": "Slitherskin Mackerel",
+    "description": "Opening recipe; preserves smallfish.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/spell=7752/slitherskin-mackerel",
+    "game_id": 7752,
+    "kind": "spell"
+  },
+  "recipe-slitherskin-mackerel": {
+    "name": "Recipe: Slitherskin Mackerel",
+    "description": "Learn at Cooking 1. Tradeable recipe scroll.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=6326/recipe-slitherskin-mackerel",
+    "game_id": 6326,
+    "kind": "item",
+    "binding": "Tradeable",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "cooking"
+      }
+    ]
+  },
+  "raw-slitherskin-mackerel": {
+    "name": "Raw Slitherskin Mackerel",
+    "description": "Ingredient for Slitherskin Mackerel.",
+    "source": "cook-route",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=6303/raw-slitherskin-mackerel",
+    "game_id": 6303,
+    "kind": "item"
+  },
+  "longjaw-mud-snapper": {
+    "name": "Longjaw Mud Snapper",
+    "description": "Use inland catches to bridge to catfish.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/spell=7753/longjaw-mud-snapper",
+    "game_id": 7753,
+    "kind": "spell"
+  },
+  "recipe-longjaw-mud-snapper": {
+    "name": "Recipe: Longjaw Mud Snapper",
+    "description": "Learn at Cooking 50. Tradeable recipe scroll.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=6328/recipe-longjaw-mud-snapper",
+    "game_id": 6328,
+    "kind": "item",
+    "binding": "Tradeable",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "cooking"
+      }
+    ]
+  },
+  "raw-longjaw-mud-snapper": {
+    "name": "Raw Longjaw Mud Snapper",
+    "description": "Ingredient for Longjaw Mud Snapper.",
+    "source": "cook-route",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=6289/raw-longjaw-mud-snapper",
+    "game_id": 6289,
+    "kind": "item"
+  },
+  "bristle-whisker-catfish": {
+    "name": "Bristle Whisker Catfish",
+    "description": "At character level 15 this meal grants +8 Fishing.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/spell=7755/bristle-whisker-catfish",
+    "game_id": 7755,
+    "kind": "spell",
+    "fields": [
+      {
+        "label": "Fishing",
+        "value": 8,
+        "status": "live",
+        "source": "fishing"
+      },
+      {
+        "label": "Required character level",
+        "value": 15,
+        "status": "live",
+        "source": "fishing"
+      },
+      {
+        "label": "Duration (seconds)",
+        "value": 900,
+        "status": "live",
+        "source": "fishing"
+      }
+    ]
+  },
+  "recipe-bristle-whisker-catfish": {
+    "name": "Recipe: Bristle Whisker Catfish",
+    "description": "Learn at Cooking 100. Tradeable recipe scroll.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=6330/recipe-bristle-whisker-catfish",
+    "game_id": 6330,
+    "kind": "item",
+    "binding": "Tradeable",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "cooking"
+      }
+    ]
+  },
+  "raw-bristle-whisker-catfish": {
+    "name": "Raw Bristle Whisker Catfish",
+    "description": "Ingredient for Bristle Whisker Catfish.",
+    "source": "cook-route",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=6308/raw-bristle-whisker-catfish",
+    "game_id": 6308,
+    "kind": "item"
+  },
+  "mithril-headed-trout": {
+    "name": "Mithril Headed Trout",
+    "description": "Inland fish for the stretch up to Artisan.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/spell=20916/mithril-headed-trout",
+    "game_id": 20916,
+    "kind": "spell"
+  },
+  "recipe-mithril-head-trout": {
+    "name": "Recipe: Mithril Head Trout",
+    "description": "Learn at Cooking 175. Tradeable recipe scroll.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=17062/recipe-mithril-head-trout",
+    "game_id": 17062,
+    "kind": "item",
+    "binding": "Tradeable",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "cooking"
+      }
+    ]
+  },
+  "raw-mithril-head-trout": {
+    "name": "Raw Mithril Head Trout",
+    "description": "Ingredient for Mithril Headed Trout.",
+    "source": "cook-route",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=8365/raw-mithril-head-trout",
+    "game_id": 8365,
+    "kind": "item"
+  },
+  "spotted-yellowtail": {
+    "name": "Spotted Yellowtail",
+    "description": "Level 35 food • 22 Spell Damage for 15 minutes.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/spell=18238/spotted-yellowtail",
+    "game_id": 18238,
+    "kind": "spell",
+    "fields": [
+      {
+        "label": "Spell Damage",
+        "value": 22,
+        "status": "live",
+        "source": "cooking"
+      },
+      {
+        "label": "Required character level",
+        "value": 35,
+        "status": "live",
+        "source": "cooking"
+      },
+      {
+        "label": "Duration (seconds)",
+        "value": 900,
+        "status": "live",
+        "source": "cooking"
+      }
+    ]
+  },
+  "recipe-spotted-yellowtail": {
+    "name": "Recipe: Spotted Yellowtail",
+    "description": "Learn at Cooking 225. Tradeable recipe scroll.",
+    "source": "cooking",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=13939/recipe-spotted-yellowtail",
+    "game_id": 13939,
+    "kind": "item",
+    "binding": "Tradeable",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "cooking"
+      }
+    ]
+  },
+  "raw-spotted-yellowtail": {
+    "name": "Raw Spotted Yellowtail",
+    "description": "Ingredient for Spotted Yellowtail.",
+    "source": "cook-route",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=4603/raw-spotted-yellowtail",
+    "game_id": 4603,
+    "kind": "item"
+  },
+  "apprentice-mining": {
+    "name": "Apprentice Mining",
+    "description": "Raises your base skill cap to 75.",
+    "source": "fees",
+    "status": "live",
+    "url": null,
+    "game_id": null,
+    "rank": {
+      "skill": 0,
+      "level": null,
+      "cap": 75,
+      "source": "mining-ranks"
+    },
+    "kind": "training"
+  },
+  "journeyman-mining": {
+    "name": "Journeyman Mining",
+    "description": "Raises your base skill cap to 150.",
+    "source": "fees",
+    "status": "live",
+    "url": null,
+    "game_id": null,
+    "rank": {
+      "skill": 50,
+      "level": null,
+      "cap": 150,
+      "source": "mining-ranks"
+    },
+    "kind": "training"
+  },
+  "expert-mining": {
+    "name": "Expert Mining",
+    "description": "Raises your base skill cap to 225.",
+    "source": "fees",
+    "status": "live",
+    "url": null,
+    "game_id": null,
+    "rank": {
+      "skill": 125,
+      "level": null,
+      "cap": 225,
+      "source": "mining-ranks"
+    },
+    "kind": "training"
+  },
+  "artisan-mining": {
+    "name": "Artisan Mining",
+    "description": "Raises your base skill cap to 300.",
+    "source": "fees",
+    "status": "live",
+    "url": null,
+    "game_id": null,
+    "rank": {
+      "skill": 200,
+      "level": null,
+      "cap": 300,
+      "source": "mining-ranks"
+    },
+    "kind": "training"
+  },
+  "copper-vein": {
+    "name": "Copper Vein",
+    "description": "Gathering node • requires Mining 1.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/object=1731/copper-vein",
+    "game_id": 1731,
+    "kind": "object"
+  },
+  "tin-vein": {
+    "name": "Tin Vein",
+    "description": "Gathering node • requires Mining 65.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/object=1732/tin-vein",
+    "game_id": 1732,
+    "kind": "object"
+  },
+  "silver-vein": {
+    "name": "Silver Vein",
+    "description": "Gathering node • requires Mining 75.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/object=1733/silver-vein",
+    "game_id": 1733,
+    "kind": "object"
+  },
+  "iron-deposit": {
+    "name": "Iron Deposit",
+    "description": "Gathering node • requires Mining 125.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/object=1735/iron-deposit",
+    "game_id": 1735,
+    "kind": "object"
+  },
+  "gold-vein": {
+    "name": "Gold Vein",
+    "description": "Gathering node • requires Mining 155.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/object=1734/gold-vein",
+    "game_id": 1734,
+    "kind": "object"
+  },
+  "mithril-deposit": {
+    "name": "Mithril Deposit",
+    "description": "Gathering node • requires Mining 175.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/object=2040/mithril-deposit",
+    "game_id": 2040,
+    "kind": "object"
+  },
+  "truesilver-deposit": {
+    "name": "Truesilver Deposit",
+    "description": "Gathering node • requires Mining 230.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/object=2047/truesilver-deposit",
+    "game_id": 2047,
+    "kind": "object"
+  },
+  "small-thorium-vein": {
+    "name": "Small Thorium Vein",
+    "description": "Gathering node • requires Mining 245.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/object=324/small-thorium-vein",
+    "game_id": 324,
+    "kind": "object"
+  },
+  "rich-thorium-vein": {
+    "name": "Rich Thorium Vein",
+    "description": "Gathering node • requires Mining 275.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/object=175404/rich-thorium-vein",
+    "game_id": 175404,
+    "kind": "object"
+  },
+  "copper-ore": {
+    "name": "Copper Ore",
+    "description": "Optional forge material. Gather or use ore already in your bank.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=2770/copper-ore",
+    "game_id": 2770,
+    "kind": "item"
+  },
+  "tin-ore": {
+    "name": "Tin Ore",
+    "description": "Optional forge material. Gather or use ore already in your bank.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=2771/tin-ore",
+    "game_id": 2771,
+    "kind": "item"
+  },
+  "silver-ore": {
+    "name": "Silver Ore",
+    "description": "Optional forge material. Gather or use ore already in your bank.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=2775/silver-ore",
+    "game_id": 2775,
+    "kind": "item"
+  },
+  "iron-ore": {
+    "name": "Iron Ore",
+    "description": "Optional forge material. Gather or use ore already in your bank.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=2772/iron-ore",
+    "game_id": 2772,
+    "kind": "item"
+  },
+  "gold-ore": {
+    "name": "Gold Ore",
+    "description": "Optional forge material. Gather or use ore already in your bank.",
+    "source": "mining",
+    "status": "live",
+    "url": "https://www.wowhead.com/forever/item=2776/gold-ore",
+    "game_id": 2776,
+    "kind": "item"
+  },
+  "apprentice-cooking": {
+    "name": "Apprentice Cooking",
+    "game_id": null,
+    "url": null,
+    "description": "Train with Aska Mistrunner in Thunder Bluff (51.0, 52.8).",
+    "source": "cook-ranks",
+    "status": "live",
+    "kind": "training"
+  },
+  "journeyman-cooking": {
+    "name": "Journeyman Cooking",
+    "game_id": null,
+    "url": null,
+    "description": "Train with Aska Mistrunner in Thunder Bluff (51.0, 52.8).",
+    "source": "cook-ranks",
+    "status": "live",
+    "kind": "training"
+  },
+  "apprentice-fishing": {
+    "name": "Apprentice Fishing",
+    "game_id": null,
+    "url": null,
+    "description": "Train with Kah Mistrunner in Thunder Bluff (56.0, 46.8).",
+    "source": "fishing-ranks",
+    "status": "live",
+    "kind": "training"
+  },
+  "journeyman-fishing": {
+    "name": "Journeyman Fishing",
+    "game_id": null,
+    "url": null,
+    "description": "Train with Kah Mistrunner in Thunder Bluff (56.0, 46.8).",
+    "source": "fishing-ranks",
+    "status": "live",
+    "kind": "training"
+  },
+  "recipe-rainbow-fin-albacore": {
+    "name": "Recipe: Rainbow Fin Albacore",
+    "game_id": 6368,
+    "url": "https://www.wowhead.com/forever/item=6368/recipe-rainbow-fin-albacore",
+    "description": "Optional tradeable scroll. Learn on the character who will cook the meal.",
+    "source": "fish-market",
+    "status": "live",
+    "kind": "item",
+    "binding": "Tradeable",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "fish-market"
+      }
+    ]
+  },
+  "recipe-smoked-sagefish": {
+    "name": "Recipe: Smoked Sagefish",
+    "game_id": 21099,
+    "url": "https://www.wowhead.com/forever/item=21099/recipe-smoked-sagefish",
+    "description": "Optional tradeable scroll. Learn on the character who will cook the meal.",
+    "source": "fish-market",
+    "status": "live",
+    "kind": "item",
+    "binding": "Tradeable",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "fish-market"
+      }
+    ]
+  },
+  "recipe-sagefish-delight": {
+    "name": "Recipe: Sagefish Delight",
+    "game_id": 21219,
+    "url": "https://www.wowhead.com/forever/item=21219/recipe-sagefish-delight",
+    "description": "Optional tradeable scroll. Learn on the character who will cook the meal.",
+    "source": "fish-market",
+    "status": "live",
+    "kind": "item",
+    "binding": "Tradeable",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "fish-market"
+      }
+    ]
+  },
+  "recipe-filet-of-redgill": {
+    "name": "Recipe: Filet of Redgill",
+    "game_id": 13941,
+    "url": "https://www.wowhead.com/forever/item=13941/recipe-filet-of-redgill",
+    "description": "Optional tradeable scroll. Learn on the character who will cook the meal.",
+    "source": "fish-market",
+    "status": "live",
+    "kind": "item",
+    "binding": "Tradeable",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "fish-market"
+      }
+    ]
+  },
+  "recipe-nightfin-soup": {
+    "name": "Recipe: Nightfin Soup",
+    "game_id": 13945,
+    "url": "https://www.wowhead.com/forever/item=13945/recipe-nightfin-soup",
+    "description": "Optional tradeable scroll. Learn on the character who will cook the meal.",
+    "source": "fish-market",
+    "status": "live",
+    "kind": "item",
+    "binding": "Tradeable",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "fish-market"
+      }
+    ]
+  },
+  "recipe-baked-salmon": {
+    "name": "Recipe: Baked Salmon",
+    "game_id": 13949,
+    "url": "https://www.wowhead.com/forever/item=13949/recipe-baked-salmon",
+    "description": "Optional tradeable scroll. Learn on the character who will cook the meal.",
+    "source": "fish-market",
+    "status": "live",
+    "kind": "item",
+    "binding": "Tradeable",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "fish-market"
+      }
+    ]
+  },
+  "recipe-lobster-stew": {
+    "name": "Recipe: Lobster Stew",
+    "game_id": 13947,
+    "url": "https://www.wowhead.com/forever/item=13947/recipe-lobster-stew",
+    "description": "Optional tradeable scroll. Learn on the character who will cook the meal.",
+    "source": "fish-market",
+    "status": "live",
+    "kind": "item",
+    "binding": "Tradeable",
+    "fields": [
+      {
+        "label": "Quality",
+        "value": "Common",
+        "status": "live",
+        "source": "fish-market"
+      }
+    ]
+  },
+  "rainbow-fin-albacore": {
+    "name": "Rainbow Fin Albacore",
+    "game_id": 7827,
+    "url": "https://www.wowhead.com/forever/spell=7827/rainbow-fin-albacore",
+    "description": "Cooking 50 · +1 Spell Damage.",
+    "source": "buffs",
+    "status": "live",
+    "kind": "spell"
+  },
+  "nightfin-soup": {
+    "name": "Nightfin Soup",
+    "game_id": 18243,
+    "url": "https://www.wowhead.com/forever/spell=18243/nightfin-soup",
+    "description": "Cooking 250 · +22 Spell Damage.",
+    "source": "buffs",
+    "status": "live",
+    "kind": "spell"
+  },
+  "lobster-stew": {
+    "name": "Lobster Stew",
+    "game_id": 18245,
+    "url": "https://www.wowhead.com/forever/spell=18245/lobster-stew",
+    "description": "Cooking 275 · Iron Oven · +28 Spell Damage for 15 minutes.",
+    "source": "buffs",
+    "status": "live",
+    "kind": "spell",
+    "fields": [
+      {
+        "label": "Spell Damage",
+        "value": 28,
+        "status": "live",
+        "source": "buffs"
+      },
+      {
+        "label": "Required character level",
+        "value": 45,
+        "status": "live",
+        "source": "buffs"
+      },
+      {
+        "label": "Duration (seconds)",
+        "value": 900,
+        "status": "live",
+        "source": "buffs"
+      }
+    ]
+  },
+  "filet-of-redgill": {
+    "name": "Filet of Redgill",
+    "game_id": 18241,
+    "url": "https://www.wowhead.com/forever/spell=18241/filet-of-redgill",
+    "description": "Cooking 225 · +18 Fishing at character level 35.",
+    "source": "fishing",
+    "status": "live",
+    "kind": "spell",
+    "fields": [
+      {
+        "label": "Fishing",
+        "value": 18,
+        "status": "live",
+        "source": "fishing"
+      },
+      {
+        "label": "Required character level",
+        "value": 35,
+        "status": "live",
+        "source": "fishing"
+      },
+      {
+        "label": "Duration (seconds)",
+        "value": 900,
+        "status": "live",
+        "source": "fishing"
+      }
+    ]
+  },
+  "recipe-bat-hachee": {
+    "name": "Recipe: Bat Hachee",
+    "game_id": 250175,
+    "url": "https://www.wowhead.com/forever/item=250175/recipe-bat-hachee",
+    "description": "Binds on pickup · Monstrous Plaguebat in Eastern Plaguelands.",
+    "source": "bats",
+    "status": "live",
+    "kind": "item",
+    "binding": "BoP • binds on pickup",
+    "fields": []
+  },
+  "empty-vial": {
+    "name": "Empty Vial",
+    "game_id": 3371,
+    "url": "https://www.wowhead.com/forever/item=3371/empty-vial",
+    "description": "Use one vial per Fish Bowl.",
+    "source": "vials",
+    "status": "live",
+    "kind": "item"
+  },
+  "food-slitherskin-mackerel": {
+    "name": "Slitherskin Mackerel",
+    "url": "https://www.wowhead.com/forever/item=787/slitherskin-mackerel",
+    "game_id": 787,
+    "description": "Prepared food made by Slitherskin Mackerel.",
+    "source": "cooking",
+    "status": "live",
+    "kind": "item"
+  },
+  "food-longjaw-mud-snapper": {
+    "name": "Longjaw Mud Snapper",
+    "url": "https://www.wowhead.com/forever/item=4592/longjaw-mud-snapper",
+    "game_id": 4592,
+    "description": "Prepared food made by Longjaw Mud Snapper.",
+    "source": "cooking",
+    "status": "live",
+    "kind": "item"
+  },
+  "food-bristle-whisker-catfish": {
+    "name": "Bristle Whisker Catfish",
+    "url": "https://www.wowhead.com/forever/item=4593/bristle-whisker-catfish",
+    "game_id": 4593,
+    "description": "Prepared food made by Bristle Whisker Catfish.",
+    "source": "cooking",
+    "status": "live",
+    "kind": "item"
+  },
+  "food-mithril-head-trout": {
+    "name": "Mithril Head Trout",
+    "url": "https://www.wowhead.com/forever/item=8364/mithril-head-trout",
+    "game_id": 8364,
+    "description": "Prepared food made by Mithril Headed Trout.",
+    "source": "cooking",
+    "status": "live",
+    "kind": "item"
+  },
+  "food-spotted-yellowtail": {
+    "name": "Spotted Yellowtail",
+    "url": "https://www.wowhead.com/forever/item=6887/spotted-yellowtail",
+    "game_id": 6887,
+    "description": "Prepared food made by Spotted Yellowtail.",
+    "source": "cooking",
+    "status": "live",
+    "kind": "item"
+  }
+}

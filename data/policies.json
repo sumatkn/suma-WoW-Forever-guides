@@ -1,0 +1,26 @@
+{
+  "mining-pick-honored": {
+    "offer": "mining-pick",
+    "reputation_faction": "Stormwind",
+    "source": "vendor-rep",
+    "corroboration": "pick-faction",
+    "basis_points": 1000,
+    "rounding": "exact integer for this purchase unit",
+    "eligibility": "Honored with vendor faction; no other reductions",
+    "tiers": {
+      "Honored": 9
+    }
+  },
+  "expert-cookbook-honored": {
+    "offer": "expert-cookbook",
+    "reputation_faction": "Darkspear Trolls",
+    "source": "vendor-rep",
+    "corroboration": "wulan-faction",
+    "basis_points": 1000,
+    "rounding": "exact integer for this purchase unit",
+    "eligibility": "Honored with vendor faction; no other reductions",
+    "tiers": {
+      "Honored": 9000
+    }
+  }
+}

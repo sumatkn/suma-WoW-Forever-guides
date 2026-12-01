@@ -1,0 +1,123 @@
+"""Optional author-side Playwright verification. Files open directly with networking disabled."""
+
+import os
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def check(context, path, width):
+    page = context.new_page()
+    page.set_viewport_size({"width": width, "height": 820})
+    errors, remote = [], []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.on(
+        "request",
+        lambda req: (
+            remote.append(req.url) if req.url.startswith(("https:", "http:")) else None
+        ),
+    )
+    page.goto(path.as_uri())
+    assert page.title().endswith("Suma’s WoW: Forever Guides")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    assert page.evaluate(
+        "[...document.querySelectorAll('nav a')].every(a => document.getElementById(a.hash.slice(1)))"
+    )
+    assert page.evaluate(
+        "new Set([...document.querySelectorAll('[id]')].map(e=>e.id)).size === document.querySelectorAll('[id]').length"
+    )
+    coin = page.locator(".coin").first
+    trigger = coin.locator("summary")
+    trigger.scroll_into_view_if_needed()
+    trigger.focus()
+    assert (
+        coin.evaluate("e=>e.open") and trigger.get_attribute("aria-expanded") == "true"
+    )
+    page.keyboard.press("Escape")
+    assert not coin.evaluate("e=>e.open")
+    if width < 500:
+        trigger.tap()
+    else:
+        trigger.hover()
+        assert coin.evaluate("e=>e.open")
+        trigger.click()
+    box = coin.locator(".bubble").bounding_box()
+    assert box and box["x"] >= 0 and box["x"] + box["width"] <= width + 1
+    coin.locator(".close").click()
+    assert not coin.evaluate("e=>e.open")
+    preview = page.locator(".info summary").first
+    preview.click()
+    assert (
+        page.locator(".info[open] .bubble a")
+        .first.get_attribute("href")
+        .startswith("https://")
+    )
+    page.locator("h1").click()
+    assert page.locator(".preview[open]").count() == 0
+    boxes = page.locator("[data-key]")
+    boxes.first.check()
+    page.reload()
+    assert boxes.first.is_checked()
+    page.evaluate(
+        "Object.defineProperty(navigator,'clipboard',{value:undefined,configurable:true})"
+    )
+    page.locator('[data-action="copy"]').click()
+    remaining = page.locator(".tools textarea").input_value()
+    assert boxes.first.get_attribute("data-copy") not in remaining.splitlines()
+    assert boxes.nth(1).get_attribute("data-copy") in remaining.splitlines()
+    page.once("dialog", lambda dialog: dialog.accept())
+    page.locator('[data-action="reset"]').click()
+    assert not boxes.first.is_checked()
+    if page.locator(".note").count():
+        page.locator(".note summary").first.click()
+        assert page.locator(".note[open] a").first.is_visible()
+        page.keyboard.press("Escape")
+    if page.locator(".calc").count():
+        fields = page.locator(".calc input")
+        for i, v in enumerate(["150", "5", "75", "8"]):
+            fields.nth(i).fill(v)
+        assert page.locator(".calc output").inner_text().endswith("238")
+        fields.first.fill("301")
+        assert "whole number" in page.locator(".calc output").inner_text()
+    page.emulate_media(media="print")
+    pdf = page.pdf(format="A4")
+    assert pdf.startswith(b"%PDF")
+    assert not errors and not remote, (errors, remote)
+    page.close()
+
+
+def main():
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(
+            executable_path=os.getenv("CHROMIUM_PATH"),
+            args=["--disable-gpu", "--no-sandbox"],
+        )
+        for path in sorted((ROOT / "dist").glob("*.html")):
+            for width in [360, 390, 1280]:
+                with browser.new_context(offline=True, has_touch=width < 500) as ctx:
+                    check(ctx, path, width)
+            with browser.new_context(offline=True, java_script_enabled=False) as ctx:
+                page = ctx.new_page()
+                page.goto(path.as_uri())
+                page.locator(".coin summary").first.click()
+                assert page.locator(".coin[open] li").first.is_visible()
+                assert page.locator("tbody tr").count() > 10
+                assert not page.locator(".tools").is_visible()
+            with browser.new_context(offline=True) as ctx:
+                ctx.add_init_script(
+                    "Object.defineProperty(window,'localStorage',{get(){throw Error('denied')}})"
+                )
+                page = ctx.new_page()
+                page.goto(path.as_uri())
+                page.locator("[data-key]").first.check()
+                assert "this visit" in page.locator(".tools output").inner_text()
+            print(
+                path.name,
+                "passed • desktop, touch, keyboard, file offline, print, persistence, clipboard and storage fallback",
+            )
+        browser.close()
+
+
+if __name__ == "__main__":
+    main()

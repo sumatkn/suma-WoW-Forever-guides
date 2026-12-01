@@ -1,0 +1,769 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fishing &amp; Cooking | Suma’s WoW: Forever Guides</title><style>* {
+  box-sizing: border-box;
+}
+html {
+  scroll-padding: 1rem;
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  background: #151815;
+  color: #f0ecdf;
+  font:
+    16px/1.55 system-ui,
+    sans-serif;
+}
+header {
+  background: linear-gradient(100deg, #111712, var(--banner));
+  border-bottom: 3px double var(--trim);
+  box-shadow: inset 0 3px var(--race-trim);
+}
+.mast,
+.hero,
+main {
+  max-width: 68rem;
+  margin: auto;
+  padding-inline: clamp(1rem, 5vw, 4rem);
+}
+.mast {
+  padding-block: 1rem;
+  color: var(--trim);
+  font:
+    small-caps 600 1.05rem Georgia,
+    serif;
+  letter-spacing: 0.07em;
+}
+.hero {
+  position: relative;
+  isolation: isolate;
+  padding-block: 2rem 2.6rem;
+}
+.hero:after {
+  content: "";
+  position: absolute;
+  inset: 0 2rem 0 55%;
+  background: var(--motif) center right/contain no-repeat;
+  z-index: -1;
+  pointer-events: none;
+}
+.eyebrow,
+.sub,
+small {
+  color: #c4c8ba;
+  font-size: 0.86rem;
+}
+.eyebrow {
+  color: var(--trim);
+  font-weight: 650;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+h1,
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  line-height: 1.09;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  letter-spacing: -0.045em;
+  margin: 0.55rem 0;
+  color: var(--accent);
+}
+.hero p {
+  max-width: 58%;
+  margin: 0.8rem 0 1.25rem;
+}
+.hero small {
+  display: block;
+}
+main {
+  padding-bottom: 4rem;
+}
+section {
+  padding-block: 1.8rem;
+  border-bottom: 1px solid #545348;
+}
+section > p {
+  max-width: 78ch;
+}
+h2 {
+  font-size: clamp(1.65rem, 3vw, 2.2rem);
+  color: #ead6a6;
+  margin: 0 0 0.85rem;
+}
+.start ul {
+  padding-left: 1.3rem;
+}
+.start li {
+  margin: 0.45rem 0;
+}
+.start li::marker {
+  color: var(--trim);
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1.15rem;
+  border-block: 1px solid var(--trim);
+  padding-block: 0.7rem;
+}
+nav a {
+  padding-block: 0.25rem;
+}
+a {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+  text-decoration-color: #85897d;
+}
+a:hover {
+  text-decoration-color: currentColor;
+}
+.scroll {
+  overflow: auto;
+  border: 1px solid #515849;
+  border-radius: 2px;
+  margin: 0.8rem 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+th {
+  text-align: left;
+  background: #2d342e;
+  color: #e3d2a7;
+  font-size: 0.8rem;
+}
+th,
+td {
+  padding: 0.68rem 0.72rem;
+  vertical-align: top;
+}
+td {
+  border-top: 1px solid #40453b;
+}
+tbody tr:nth-child(even) {
+  background: #1c201b;
+}
+tbody tr:hover {
+  background: #242b23;
+}
+tr td:first-child {
+  font-variant-numeric: tabular-nums;
+}
+td:last-child {
+  max-width: 46rem;
+}
+button,
+input,
+summary {
+  font: inherit;
+}
+button {
+  background: #282f26;
+  color: #f5ecd6;
+  border: 1px solid #76765d;
+  padding: 0.45rem 0.8rem;
+  border-radius: 3px;
+  cursor: pointer;
+}
+input[type="checkbox"] {
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: #c7af75;
+}
+label {
+  display: block;
+}
+.calc,
+.tools,
+.totals {
+  display: flex;
+  align-items: end;
+  gap: 0.6rem 1rem;
+  flex-wrap: wrap;
+}
+.calc input {
+  display: block;
+  width: 7rem;
+  color: #faf4e4;
+  background: #21271f;
+  border: 1px solid #7b806f;
+  padding: 0.45rem;
+}
+.calc output {
+  font-weight: bold;
+  color: var(--accent);
+}
+.totals {
+  padding: 0;
+  list-style: none;
+}
+.totals li {
+  border-left: 2px solid var(--trim);
+  padding-left: 0.7rem;
+}
+.totals b {
+  display: block;
+  color: var(--trim);
+}
+.refs {
+  columns: 2;
+  padding-left: 1.3rem;
+}
+.refs li {
+  break-inside: avoid;
+  margin: 0.3rem 0;
+}
+.d0 {
+  color: #ffb770;
+}
+.d1 {
+  color: #f2d75c;
+}
+.d2 {
+  color: #98d6a0;
+}
+.d3 {
+  color: #b8c0bc;
+}
+.preview {
+  display: inline;
+}
+.preview summary {
+  display: inline-block;
+  list-style: none;
+  padding: 0 0.3rem;
+  min-width: 1.55rem;
+  min-height: 1.55rem;
+  text-align: center;
+  cursor: pointer;
+  color: var(--accent);
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+.coin summary {
+  color: #f6ca65;
+  text-shadow: 0 0 2px #eb993a;
+}
+.note summary {
+  color: #ffce72;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+}
+.bubble {
+  background: #11170f;
+  border: 1px solid var(--trim);
+  box-shadow: 0 5px 25px #0009;
+  padding: 0.8rem 1rem;
+  width: min(19rem, calc(100vw - 1rem));
+  z-index: 12;
+  max-height: 75vh;
+  overflow: auto;
+}
+.enhanced .bubble {
+  position: fixed;
+}
+.bubble strong {
+  color: #f1dfb2;
+}
+.bubble p {
+  margin: 0.45rem 0;
+}
+.bubble li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.bubble ul {
+  padding: 0;
+  list-style: none;
+}
+.close {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: 0.8rem;
+}
+.only-js {
+  display: none;
+}
+.enhanced .tools,
+.enhanced .calc {
+  display: flex;
+}
+.enhanced .close {
+  display: block;
+}
+:focus-visible {
+  outline: 3px solid #ffde88;
+  outline-offset: 2px;
+}
+.tools textarea {
+  width: 100%;
+}
+@media (max-width: 680px) {
+  .hero {
+    padding-block: 1.4rem;
+  }
+  .hero:after {
+    opacity: 0.24;
+    inset: 0 0 0 44%;
+  }
+  .hero p {
+    max-width: 90%;
+  }
+  section {
+    padding-block: 1.35rem;
+  }
+  .refs {
+    columns: 1;
+  }
+  th,
+  td {
+    padding: 0.55rem;
+  }
+  .scroll table {
+    min-width: 34rem;
+  }
+  .preview summary {
+    min-width: 1.75rem;
+    min-height: 1.75rem;
+  }
+}
+@media print {
+  html {
+    color-scheme: light;
+  }
+  body,
+  header,
+  section,
+  table,
+  thead,
+  tbody,
+  tr,
+  th,
+  td {
+    color: #151515 !important;
+    background: white !important;
+  }
+  h1,
+  h2,
+  a,
+  b,
+  small,
+  .eyebrow,
+  .sub,
+  .totals b,
+  span,
+  .mast {
+    color: #222 !important;
+  }
+  .hero:after,
+  nav,
+  .only-js,
+  .tools,
+  .calc,
+  .close,
+  .preview.info {
+    display: none !important;
+  }
+  .scroll {
+    overflow: visible;
+    border: 0;
+  }
+  .scroll table {
+    min-width: 0;
+    font-size: 9pt;
+  }
+  .preview.coin,
+  .preview.note,
+  .preview .bubble,
+  .preview:not([open]) > .bubble {
+    display: block;
+    position: static;
+    width: auto;
+    max-height: none;
+    overflow: visible;
+    box-shadow: none;
+    color: #111;
+    background: white;
+    border: 0;
+    padding: 0;
+  }
+  .bubble strong {
+    color: #111;
+  }
+  .bubble ul {
+    margin: 0;
+  }
+  .preview summary {
+    display: none;
+  }
+  .totals li,
+  tr {
+    break-inside: avoid;
+  }
+  h2 {
+    break-after: avoid;
+  }
+  main,
+  .hero,
+  .mast {
+    padding-inline: 0;
+  }
+}
+.preview {
+  display: inline-block;
+  vertical-align: baseline;
+}
+.intro {
+  margin: 0.75rem 0;
+  max-width: 80ch;
+}
+.bands {
+  width: min(13rem, 100%);
+  height: 0.35rem;
+  background: #32372f;
+  position: relative;
+  margin: 0.35rem 0;
+}
+.band {
+  position: absolute;
+  inset-block: 0;
+}
+.band0 {
+  background: #e99a4c;
+}
+.band1 {
+  background: #e2c75b;
+}
+.band2 {
+  background: #68b77d;
+}
+.band3 {
+  background: #7e8998;
+}
+@media (max-width: 680px) {
+  .hero:after {
+    opacity: 0.12;
+  }
+  .hero p {
+    max-width: 100%;
+  }
+}
+
+header:before {
+  content: "";
+  display: block;
+  height: 4px;
+  background-image: var(--race-pattern);
+}
+.coin summary {
+  font-size: 0;
+  vertical-align: middle;
+}
+.coin summary:before {
+  content: "";
+  display: inline-block;
+  width: 0.85rem;
+  height: 0.85rem;
+  border: 1px solid #e2b14b;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffe49a, #c09131 60%, #71551d);
+  box-shadow:
+    inset 0 0 0 2px #8a6729,
+    inset 0 0 0 3px #e1bd64;
+  vertical-align: middle;
+}
+.coin summary:after {
+  content: "";
+  height: 1.6rem;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+@media screen and (max-width: 680px) {
+  [data-component="route"] table,
+  [data-component="shopping"] table,
+  [data-component="table"] table {
+    display: block;
+    min-width: 0;
+  }
+  [data-component="route"] thead,
+  [data-component="shopping"] thead,
+  [data-component="table"] thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  [data-component="route"] tbody,
+  [data-component="shopping"] tbody,
+  [data-component="table"] tbody {
+    display: block;
+  }
+  [data-component="route"] tr,
+  [data-component="table"] tr {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.3rem 0.65rem;
+    border-top: 1px solid #505548;
+    padding: 0.7rem;
+  }
+  [data-component="route"] td,
+  [data-component="shopping"] td,
+  [data-component="table"] td {
+    border: 0;
+    padding: 0;
+  }
+  [data-component="route"] td:first-child,
+  [data-component="table"] td:first-child {
+    font-weight: 650;
+    color: var(--trim);
+  }
+  [data-component="route"] td:last-child,
+  [data-component="table"] td:last-child {
+    grid-column: 1/-1;
+  }
+  [data-component="shopping"] tr {
+    display: grid;
+    grid-template-columns: 1.2rem 1fr auto auto;
+    gap: 0.2rem 0.5rem;
+    align-items: baseline;
+    padding: 0.7rem;
+    border-top: 1px solid #505548;
+  }
+  [data-component="shopping"] td:nth-child(1) {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  [data-component="shopping"] td:nth-child(2) {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  [data-component="shopping"] td:nth-child(3) {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  [data-component="shopping"] td:nth-child(3):before {
+    content: "×";
+  }
+  [data-component="shopping"] td:nth-child(4) {
+    grid-column: 2/-1;
+    grid-row: 2;
+    color: #cbd0c2;
+  }
+  [data-component="shopping"] td:nth-child(5) {
+    grid-column: 2/-1;
+    grid-row: 3;
+    font-size: 0.8rem;
+  }
+  [data-component="shopping"] td:last-child {
+    grid-column: 4;
+    grid-row: 1;
+  }
+  [data-component="ranks"] table,
+  [data-component="thresholds"] table {
+    min-width: 0;
+  }
+  [data-component="thresholds"] th,
+  [data-component="thresholds"] td {
+    padding: 0.4rem 0.28rem;
+    font-size: 0.8rem;
+  }
+}
+
+:root{--banner:#522722;--trim:#ca9d73;--accent:#ace2f6;--race-trim:transparent;--race-pattern:none;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%20200%22%20fill%3D%22none%22%20stroke%3D%22%23dcc39a%22%20stroke-width%3D%221.5%22%3E%3Cg%20opacity%3D%22.7%22%3E%3Ccircle%20cx%3D%22204%22%20cy%3D%2283%22%20r%3D%2249%22%2F%3E%3Ccircle%20cx%3D%22204%22%20cy%3D%2283%22%20r%3D%2242%22%20stroke-dasharray%3D%229%206%22%2F%3E%3Cpath%20d%3D%22M204%2031%20l40%2075h-80z%20M204%20135%20l40-75h-80z%22%2F%3E%3Cpath%20d%3D%22M70%20123%20q33-37%2075-8%20l20-20%20-2%2037%20-20-10%20q-35%2026-73%201Z%20M92%20111q7%2011%200%2021%20M108%20110l12-11%2013%2012%22%2F%3E%3Ccircle%20cx%3D%2283%22%20cy%3D%22119%22%20r%3D%221.8%22%2F%3E%3Cpath%20d%3D%22M48%20154q32-12%2064%200t64%200%2064%200%2064%200%20M62%20163q32-12%2064%200t64%200%2064%200%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");}</style><body data-guide="mage-fishing-cooking"><header><div class="mast">Suma’s WoW: Forever Guides</div><div class="hero"><div class="eyebrow">Horde · Mage · Skill 1–300</div><h1>Fishing &amp; Cooking</h1><p>A Horde Mage’s route from the Sen’jin coast to spell-damage food in Tanaris.</p><small>Review Candidate · v0.1 · Sources checked 2026-12-01</small></div></header><main><section class="start"><h2>Before you start</h2><p>Start with empty bags. Travel as your character can survive each zone. Bring a pole and cook near a fire.</p><ul><li>Start at Sen’jin. Catch saltwater mackerel for Cooking 1–50. Keep any <a href="https://www.wowhead.com/forever/item=6291/raw-brilliant-smallfish">Raw Brilliant Smallfish</a><details class="preview info"><summary aria-label="Preview Raw Brilliant Smallfish" aria-controls="preview-91">ⓘ</summary><div class="bubble" id="preview-91"><strong>Raw Brilliant Smallfish</strong><p>Keep raw for your Fish Bowl.</p><a href="https://www.wowhead.com/forever/item=6291/raw-brilliant-smallfish">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> you catch inland.</li><li>Move your next fishing session to Thunder Bluff. Learn both Journeyman ranks before 75 and buy both inland fish recipes from Naal.</li><li>At character level 35, plan two separate Artisan quests. Each requires 225 in its own skill.</li></ul></section><nav aria-label="Guide sections"><a href="#pack">Shopping &amp; quest supplies</a><a href="#cook">Cooking progression</a><a href="#fish">Fishing progression</a><a href="#ranks">Rank unlocks &amp; Artisan quests</a><a href="#skill">Cooking skill-up chart</a><a href="#tackle">Fishing tackle</a><a href="#calculator">Effective Fishing skill</a><a href="#food">Food for a Mage</a><a href="#catches">Fish worth keeping</a><a href="#sources">Sources & revision</a></nav><section id="pack" data-component="shopping"><h2>Shopping &amp; quest supplies</h2><div class="intro">Buy the required scrolls once. Optional scrolls let you cook for spell damage or Fishing; buy only those you plan to use. Recipe scrolls in this list and both Expert books are tradeable. Pack prices cover whole purchases. Subtotals exclude extra batches and incidental travel. Click the coin for the price per purchase.</div><div class="scroll"><table><thead><tr><th scope="col">Have</th><th scope="col">Supply</th><th scope="col">Qty</th><th scope="col">Where to get it</th><th scope="col">Use</th><th scope="col">Price</th></tr></thead><tbody><tr><td><input type="checkbox" data-key="pack/apprentice-cooking" data-copy="1 × Apprentice Cooking" aria-label="Collected Apprentice Cooking"></td><td>Apprentice Cooking<details class="preview info"><summary aria-label="Preview Apprentice Cooking" aria-controls="preview-2">ⓘ</summary><div class="bubble" id="preview-2"><strong>Apprentice Cooking</strong><p>Train with Aska Mistrunner in Thunder Bluff (51.0, 52.8).</p><a href="https://www.wow-professions.com/forever/cooking-trainers">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>1</td><td>Aska Mistrunner · Thunder Bluff (51, 52.8)</td><td>Required</td><td><details class="preview coin"><summary aria-label="Training fee: Apprentice Cooking" aria-controls="preview-1">●</summary><div class="bubble" id="preview-1"><strong>Training fee</strong><ul><li>Base <b>1s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/journeyman-cooking" data-copy="1 × Journeyman Cooking" aria-label="Collected Journeyman Cooking"></td><td>Journeyman Cooking<details class="preview info"><summary aria-label="Preview Journeyman Cooking" aria-controls="preview-4">ⓘ</summary><div class="bubble" id="preview-4"><strong>Journeyman Cooking</strong><p>Train with Aska Mistrunner in Thunder Bluff (51.0, 52.8).</p><a href="https://www.wow-professions.com/forever/cooking-trainers">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>1</td><td>Aska Mistrunner · Thunder Bluff (51, 52.8)</td><td>Required</td><td><details class="preview coin"><summary aria-label="Training fee: Journeyman Cooking" aria-controls="preview-3">●</summary><div class="bubble" id="preview-3"><strong>Training fee</strong><ul><li>Base <b>5s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/apprentice-fishing" data-copy="1 × Apprentice Fishing" aria-label="Collected Apprentice Fishing"></td><td>Apprentice Fishing<details class="preview info"><summary aria-label="Preview Apprentice Fishing" aria-controls="preview-6">ⓘ</summary><div class="bubble" id="preview-6"><strong>Apprentice Fishing</strong><p>Train with Kah Mistrunner in Thunder Bluff (56.0, 46.8).</p><a href="https://www.wow-professions.com/forever/fishing-trainers">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>1</td><td>Kah Mistrunner · Thunder Bluff (56, 46.8)</td><td>Required</td><td><details class="preview coin"><summary aria-label="Training fee: Apprentice Fishing" aria-controls="preview-5">●</summary><div class="bubble" id="preview-5"><strong>Training fee</strong><ul><li>Base <b>1s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/journeyman-fishing" data-copy="1 × Journeyman Fishing" aria-label="Collected Journeyman Fishing"></td><td>Journeyman Fishing<details class="preview info"><summary aria-label="Preview Journeyman Fishing" aria-controls="preview-8">ⓘ</summary><div class="bubble" id="preview-8"><strong>Journeyman Fishing</strong><p>Train with Kah Mistrunner in Thunder Bluff (56.0, 46.8).</p><a href="https://www.wow-professions.com/forever/fishing-trainers">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>1</td><td>Kah Mistrunner · Thunder Bluff (56, 46.8)</td><td>Required</td><td><details class="preview coin"><summary aria-label="Training fee: Journeyman Fishing" aria-controls="preview-7">●</summary><div class="bubble" id="preview-7"><strong>Training fee</strong><ul><li>Base <b>5s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/expert-fishing-the-bass-and-you" data-copy="1 × Expert Fishing - The Bass and You" aria-label="Collected Expert Fishing - The Bass and You"></td><td><a href="https://www.wowhead.com/forever/item=16083/expert-fishing-the-bass-and-you">Expert Fishing - The Bass and You</a><details class="preview info"><summary aria-label="Preview Expert Fishing - The Bass and You" aria-controls="preview-10">ⓘ</summary><div class="bubble" id="preview-10"><strong>Expert Fishing - The Bass and You</strong><p>Tradeable book • character level 20 and Fishing 125 • raises cap to 225.</p><a href="https://www.wowhead.com/forever/item=16083/expert-fishing-the-bass-and-you">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Old Man Heming · Booty Bay (27.4, 77)</td><td>Required</td><td><details class="preview coin"><summary aria-label="Vendor Price: Expert Fishing - The Bass and You" aria-controls="preview-9">●</summary><div class="bubble" id="preview-9"><strong>Vendor Price</strong><ul><li>Base <b>1g</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/recipe-mithril-head-trout" data-copy="1 × Recipe: Mithril Head Trout" aria-label="Collected Recipe: Mithril Head Trout"></td><td><a href="https://www.wowhead.com/forever/item=17062/recipe-mithril-head-trout">Recipe: Mithril Head Trout</a><details class="preview info"><summary aria-label="Preview Recipe: Mithril Head Trout" aria-controls="preview-12">ⓘ</summary><div class="bubble" id="preview-12"><strong>Recipe: Mithril Head Trout</strong><ul><li>Quality <b>Common</b></li></ul><p>Learn at Cooking 175. Tradeable recipe scroll.</p><a href="https://www.wowhead.com/forever/item=17062/recipe-mithril-head-trout">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Shankys · Orgrimmar (70, 30.6)</td><td>Required</td><td><details class="preview coin"><summary aria-label="Vendor Price: Recipe: Mithril Head Trout" aria-controls="preview-11">●</summary><div class="bubble" id="preview-11"><strong>Vendor Price</strong><ul><li>Base <b>22s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/fishing-pole" data-copy="1 × Fishing Pole" aria-label="Collected Fishing Pole"></td><td><a href="https://www.wowhead.com/forever/item=6256/fishing-pole">Fishing Pole</a><details class="preview info"><summary aria-label="Preview Fishing Pole" aria-controls="preview-14">ⓘ</summary><div class="bubble" id="preview-14"><strong>Fishing Pole</strong><ul><li>Quality <b>Common</b></li></ul><p>Equip to cast from the Professions tab.</p><a href="https://www.wowhead.com/forever/item=6256/fishing-pole">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>1</td><td>Zansoa · Sen’jin Village, Durotar (56.1, 73.4)</td><td>Required</td><td><details class="preview coin"><summary aria-label="Vendor Price: Fishing Pole" aria-controls="preview-13">●</summary><div class="bubble" id="preview-13"><strong>Vendor Price</strong><ul><li>Base <b>23c</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/recipe-slitherskin-mackerel" data-copy="1 × Recipe: Slitherskin Mackerel" aria-label="Collected Recipe: Slitherskin Mackerel"></td><td><a href="https://www.wowhead.com/forever/item=6326/recipe-slitherskin-mackerel">Recipe: Slitherskin Mackerel</a><details class="preview info"><summary aria-label="Preview Recipe: Slitherskin Mackerel" aria-controls="preview-16">ⓘ</summary><div class="bubble" id="preview-16"><strong>Recipe: Slitherskin Mackerel</strong><ul><li>Quality <b>Common</b></li></ul><p>Learn at Cooking 1. Tradeable recipe scroll.</p><a href="https://www.wowhead.com/forever/item=6326/recipe-slitherskin-mackerel">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Zansoa · Sen’jin Village, Durotar (56.1, 73.4)</td><td>Required</td><td><details class="preview coin"><summary aria-label="Vendor Price: Recipe: Slitherskin Mackerel" aria-controls="preview-15">●</summary><div class="bubble" id="preview-15"><strong>Vendor Price</strong><ul><li>Base <b>40c</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/expert-cookbook" data-copy="1 × Expert Cookbook" aria-label="Collected Expert Cookbook"></td><td><a href="https://www.wowhead.com/forever/item=16072/expert-cookbook">Expert Cookbook</a><details class="preview info"><summary aria-label="Preview Expert Cookbook" aria-controls="preview-18">ⓘ</summary><div class="bubble" id="preview-18"><strong>Expert Cookbook</strong><ul><li>Quality <b>Common</b></li></ul><p>Tradeable book • Cooking 125 • raises cap to 225.</p><a href="https://www.wowhead.com/forever/item=16072/expert-cookbook">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Wulan · Shadowprey Village, Desolace (26.2, 69.8)</td><td>Required</td><td><details class="preview coin"><summary aria-label="Vendor Price: Expert Cookbook" aria-controls="preview-17">●</summary><div class="bubble" id="preview-17"><strong>Vendor Price</strong><ul><li>Base <b>1g</b></li><li>Honored <b>90s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/recipe-spotted-yellowtail" data-copy="1 × Recipe: Spotted Yellowtail" aria-label="Collected Recipe: Spotted Yellowtail"></td><td><a href="https://www.wowhead.com/forever/item=13939/recipe-spotted-yellowtail">Recipe: Spotted Yellowtail</a><details class="preview info"><summary aria-label="Preview Recipe: Spotted Yellowtail" aria-controls="preview-20">ⓘ</summary><div class="bubble" id="preview-20"><strong>Recipe: Spotted Yellowtail</strong><ul><li>Quality <b>Common</b></li></ul><p>Learn at Cooking 225. Tradeable recipe scroll.</p><a href="https://www.wowhead.com/forever/item=13939/recipe-spotted-yellowtail">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Gikkix · Steamwheedle Port, Tanaris (66.6, 22)</td><td>Required</td><td><details class="preview coin"><summary aria-label="Vendor Price: Recipe: Spotted Yellowtail" aria-controls="preview-19">●</summary><div class="bubble" id="preview-19"><strong>Vendor Price</strong><ul><li>Base <b>1g 60s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/alterac-swiss" data-copy="20 × Alterac Swiss" aria-label="Collected Alterac Swiss"></td><td><a href="https://www.wowhead.com/forever/item=8932/alterac-swiss">Alterac Swiss</a><details class="preview info"><summary aria-label="Preview Alterac Swiss" aria-controls="preview-22">ⓘ</summary><div class="bubble" id="preview-22"><strong>Alterac Swiss</strong><p>Quest ingredient. Buy four packs of five for Dirge.</p><a href="https://www.wowhead.com/forever/item=8932/alterac-swiss">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>20</td><td>Innkeeper Pala · Thunder Bluff (45.9, 64.8) · Pack of 5</td><td>Required</td><td><details class="preview coin"><summary aria-label="Vendor Price: Alterac Swiss" aria-controls="preview-21">●</summary><div class="bubble" id="preview-21"><strong>Vendor Price</strong><ul><li>Base <b>40s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/recipe-longjaw-mud-snapper" data-copy="1 × Recipe: Longjaw Mud Snapper" aria-label="Collected Recipe: Longjaw Mud Snapper"></td><td><a href="https://www.wowhead.com/forever/item=6328/recipe-longjaw-mud-snapper">Recipe: Longjaw Mud Snapper</a><details class="preview info"><summary aria-label="Preview Recipe: Longjaw Mud Snapper" aria-controls="preview-24">ⓘ</summary><div class="bubble" id="preview-24"><strong>Recipe: Longjaw Mud Snapper</strong><ul><li>Quality <b>Common</b></li></ul><p>Learn at Cooking 50. Tradeable recipe scroll.</p><a href="https://www.wowhead.com/forever/item=6328/recipe-longjaw-mud-snapper">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Naal Mistrunner · Thunder Bluff (51, 52.8)</td><td>Required</td><td><details class="preview coin"><summary aria-label="Vendor Price: Recipe: Longjaw Mud Snapper" aria-controls="preview-23">●</summary><div class="bubble" id="preview-23"><strong>Vendor Price</strong><ul><li>Base <b>4s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/recipe-bristle-whisker-catfish" data-copy="1 × Recipe: Bristle Whisker Catfish" aria-label="Collected Recipe: Bristle Whisker Catfish"></td><td><a href="https://www.wowhead.com/forever/item=6330/recipe-bristle-whisker-catfish">Recipe: Bristle Whisker Catfish</a><details class="preview info"><summary aria-label="Preview Recipe: Bristle Whisker Catfish" aria-controls="preview-26">ⓘ</summary><div class="bubble" id="preview-26"><strong>Recipe: Bristle Whisker Catfish</strong><ul><li>Quality <b>Common</b></li></ul><p>Learn at Cooking 100. Tradeable recipe scroll.</p><a href="https://www.wowhead.com/forever/item=6330/recipe-bristle-whisker-catfish">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Naal Mistrunner · Thunder Bluff (51, 52.8)</td><td>Required</td><td><details class="preview coin"><summary aria-label="Vendor Price: Recipe: Bristle Whisker Catfish" aria-controls="preview-25">●</summary><div class="bubble" id="preview-25"><strong>Vendor Price</strong><ul><li>Base <b>12s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/giant-egg" data-copy="12 × Giant Egg" aria-label="Collected Giant Egg"></td><td><a href="https://www.wowhead.com/forever/item=12207/giant-egg">Giant Egg</a><details class="preview info"><summary aria-label="Preview Giant Egg" aria-controls="preview-27">ⓘ</summary><div class="bubble" id="preview-27"><strong>Giant Egg</strong><p>Loot rocs around Gadgetzan for Clamlette Surprise.</p><a href="https://www.wowhead.com/forever/item=12207/giant-egg">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>12</td><td>Loot rocs around Gadgetzan for Clamlette Surprise.</td><td>Required</td><td>Self-gather</td></tr><tr><td><input type="checkbox" data-key="pack/zesty-clam-meat" data-copy="10 × Zesty Clam Meat" aria-label="Collected Zesty Clam Meat"></td><td><a href="https://www.wowhead.com/forever/item=7974/zesty-clam-meat">Zesty Clam Meat</a><details class="preview info"><summary aria-label="Preview Zesty Clam Meat" aria-controls="preview-28">ⓘ</summary><div class="bubble" id="preview-28"><strong>Zesty Clam Meat</strong><p>Open Big-mouth Clams from Steeljaw Snappers along the Tanaris coast.</p><a href="https://www.wowhead.com/forever/item=7974/zesty-clam-meat">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>10</td><td>Open Big-mouth Clams from Steeljaw Snappers along the Tanaris coast.</td><td>Required</td><td>Self-gather</td></tr><tr><td><input type="checkbox" data-key="pack/recipe-filet-of-redgill" data-copy="1 × Recipe: Filet of Redgill" aria-label="Collected Recipe: Filet of Redgill"></td><td><a href="https://www.wowhead.com/forever/item=13941/recipe-filet-of-redgill">Recipe: Filet of Redgill</a><details class="preview info"><summary aria-label="Preview Recipe: Filet of Redgill" aria-controls="preview-30">ⓘ</summary><div class="bubble" id="preview-30"><strong>Recipe: Filet of Redgill</strong><ul><li>Quality <b>Common</b></li></ul><p>Optional tradeable scroll. Learn on the character who will cook the meal.</p><a href="https://www.wowhead.com/forever/item=13941/recipe-filet-of-redgill">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Kelsey Yance · Booty Bay (28.2, 74.3)</td><td>Optional</td><td><details class="preview coin"><summary aria-label="Vendor Price: Recipe: Filet of Redgill" aria-controls="preview-29">●</summary><div class="bubble" id="preview-29"><strong>Vendor Price</strong><ul><li>Base <b>1g 60s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/recipe-baked-salmon" data-copy="1 × Recipe: Baked Salmon" aria-label="Collected Recipe: Baked Salmon"></td><td><a href="https://www.wowhead.com/forever/item=13949/recipe-baked-salmon">Recipe: Baked Salmon</a><details class="preview info"><summary aria-label="Preview Recipe: Baked Salmon" aria-controls="preview-32">ⓘ</summary><div class="bubble" id="preview-32"><strong>Recipe: Baked Salmon</strong><ul><li>Quality <b>Common</b></li></ul><p>Optional tradeable scroll. Learn on the character who will cook the meal.</p><a href="https://www.wowhead.com/forever/item=13949/recipe-baked-salmon">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Sheendra Tallgrass · Camp Mojache, Feralas (74.4, 42.8)</td><td>Optional</td><td><details class="preview coin"><summary aria-label="Vendor Price: Recipe: Baked Salmon" aria-controls="preview-31">●</summary><div class="bubble" id="preview-31"><strong>Vendor Price</strong><ul><li>Base <b>2g</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/recipe-lobster-stew" data-copy="1 × Recipe: Lobster Stew" aria-label="Collected Recipe: Lobster Stew"></td><td><a href="https://www.wowhead.com/forever/item=13947/recipe-lobster-stew">Recipe: Lobster Stew</a><details class="preview info"><summary aria-label="Preview Recipe: Lobster Stew" aria-controls="preview-34">ⓘ</summary><div class="bubble" id="preview-34"><strong>Recipe: Lobster Stew</strong><ul><li>Quality <b>Common</b></li></ul><p>Optional tradeable scroll. Learn on the character who will cook the meal.</p><a href="https://www.wowhead.com/forever/item=13947/recipe-lobster-stew">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Sheendra Tallgrass · Camp Mojache, Feralas (74.4, 42.8)</td><td>Optional</td><td><details class="preview coin"><summary aria-label="Vendor Price: Recipe: Lobster Stew" aria-controls="preview-33">●</summary><div class="bubble" id="preview-33"><strong>Vendor Price</strong><ul><li>Base <b>2g</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/recipe-rainbow-fin-albacore" data-copy="1 × Recipe: Rainbow Fin Albacore" aria-label="Collected Recipe: Rainbow Fin Albacore"></td><td><a href="https://www.wowhead.com/forever/item=6368/recipe-rainbow-fin-albacore">Recipe: Rainbow Fin Albacore</a><details class="preview info"><summary aria-label="Preview Recipe: Rainbow Fin Albacore" aria-controls="preview-36">ⓘ</summary><div class="bubble" id="preview-36"><strong>Recipe: Rainbow Fin Albacore</strong><ul><li>Quality <b>Common</b></li></ul><p>Optional tradeable scroll. Learn on the character who will cook the meal.</p><a href="https://www.wowhead.com/forever/item=6368/recipe-rainbow-fin-albacore">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Zansoa · Sen’jin Village (56.1, 73.4)</td><td>Optional</td><td><details class="preview coin"><summary aria-label="Vendor Price: Recipe: Rainbow Fin Albacore" aria-controls="preview-35">●</summary><div class="bubble" id="preview-35"><strong>Vendor Price</strong><ul><li>Base <b>4s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/bright-baubles" data-copy="1 × Bright Baubles" aria-label="Collected Bright Baubles"></td><td><a href="https://www.wowhead.com/forever/item=6532/bright-baubles">Bright Baubles</a><details class="preview info"><summary aria-label="Preview Bright Baubles" aria-controls="preview-38">ⓘ</summary><div class="bubble" id="preview-38"><strong>Bright Baubles</strong><p>Fishing 100 · temporary +75 Fishing.</p><a href="https://www.wowhead.com/forever/item=6532/bright-baubles">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>1</td><td>Zansoa · Sen’jin Village (56.1, 73.4)</td><td>Optional</td><td><details class="preview coin"><summary aria-label="Vendor Price: Bright Baubles" aria-controls="preview-37">●</summary><div class="bubble" id="preview-37"><strong>Vendor Price</strong><ul><li>Base <b>2s 50c</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/shiny-bauble" data-copy="1 × Shiny Bauble" aria-label="Collected Shiny Bauble"></td><td><a href="https://www.wowhead.com/forever/item=6529/shiny-bauble">Shiny Bauble</a><details class="preview info"><summary aria-label="Preview Shiny Bauble" aria-controls="preview-40">ⓘ</summary><div class="bubble" id="preview-40"><strong>Shiny Bauble</strong><p>Fishing 1 · temporary +25 Fishing.</p><a href="https://www.wowhead.com/forever/item=6529/shiny-bauble">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>1</td><td>Zansoa · Sen’jin Village, Durotar (56.1, 73.4)</td><td>Optional</td><td><details class="preview coin"><summary aria-label="Vendor Price: Shiny Bauble" aria-controls="preview-39">●</summary><div class="bubble" id="preview-39"><strong>Vendor Price</strong><ul><li>Base <b>50c</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/recipe-nightfin-soup" data-copy="1 × Recipe: Nightfin Soup" aria-label="Collected Recipe: Nightfin Soup"></td><td><a href="https://www.wowhead.com/forever/item=13945/recipe-nightfin-soup">Recipe: Nightfin Soup</a><details class="preview info"><summary aria-label="Preview Recipe: Nightfin Soup" aria-controls="preview-42">ⓘ</summary><div class="bubble" id="preview-42"><strong>Recipe: Nightfin Soup</strong><ul><li>Quality <b>Common</b></li></ul><p>Optional tradeable scroll. Learn on the character who will cook the meal.</p><a href="https://www.wowhead.com/forever/item=13945/recipe-nightfin-soup">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Gikkix · Steamwheedle Port (66.6, 22)</td><td>Optional</td><td><details class="preview coin"><summary aria-label="Vendor Price: Recipe: Nightfin Soup" aria-controls="preview-41">●</summary><div class="bubble" id="preview-41"><strong>Vendor Price</strong><ul><li>Base <b>2g</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/recipe-smoked-sagefish" data-copy="1 × Recipe: Smoked Sagefish" aria-label="Collected Recipe: Smoked Sagefish"></td><td><a href="https://www.wowhead.com/forever/item=21099/recipe-smoked-sagefish">Recipe: Smoked Sagefish</a><details class="preview info"><summary aria-label="Preview Recipe: Smoked Sagefish" aria-controls="preview-44">ⓘ</summary><div class="bubble" id="preview-44"><strong>Recipe: Smoked Sagefish</strong><ul><li>Quality <b>Common</b></li></ul><p>Optional tradeable scroll. Learn on the character who will cook the meal.</p><a href="https://www.wowhead.com/forever/item=21099/recipe-smoked-sagefish">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Naal Mistrunner · Thunder Bluff (51, 52.8)</td><td>Optional</td><td><details class="preview coin"><summary aria-label="Vendor Price: Recipe: Smoked Sagefish" aria-controls="preview-43">●</summary><div class="bubble" id="preview-43"><strong>Vendor Price</strong><ul><li>Base <b>5s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/recipe-sagefish-delight" data-copy="1 × Recipe: Sagefish Delight" aria-label="Collected Recipe: Sagefish Delight"></td><td><a href="https://www.wowhead.com/forever/item=21219/recipe-sagefish-delight">Recipe: Sagefish Delight</a><details class="preview info"><summary aria-label="Preview Recipe: Sagefish Delight" aria-controls="preview-46">ⓘ</summary><div class="bubble" id="preview-46"><strong>Recipe: Sagefish Delight</strong><ul><li>Quality <b>Common</b></li></ul><p>Optional tradeable scroll. Learn on the character who will cook the meal.</p><a href="https://www.wowhead.com/forever/item=21219/recipe-sagefish-delight">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Tradeable</div></td><td>1</td><td>Naal Mistrunner · Thunder Bluff (51, 52.8)</td><td>Optional</td><td><details class="preview coin"><summary aria-label="Vendor Price: Recipe: Sagefish Delight" aria-controls="preview-45">●</summary><div class="bubble" id="preview-45"><strong>Vendor Price</strong><ul><li>Base <b>50s</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr><tr><td><input type="checkbox" data-key="pack/empty-vial" data-copy="1 × Empty Vial" aria-label="Collected Empty Vial"></td><td><a href="https://www.wowhead.com/forever/item=3371/empty-vial">Empty Vial</a><details class="preview info"><summary aria-label="Preview Empty Vial" aria-controls="preview-48">ⓘ</summary><div class="bubble" id="preview-48"><strong>Empty Vial</strong><p>Use one vial per Fish Bowl.</p><a href="https://www.wowhead.com/forever/item=3371/empty-vial">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>1</td><td>Shadi Mistrunner · Thunder Bluff · Pack of 5</td><td>Optional</td><td><details class="preview coin"><summary aria-label="Vendor Price: Empty Vial" aria-controls="preview-47">●</summary><div class="bubble" id="preview-47"><strong>Vendor Price</strong><ul><li>Base <b>20c</b></li></ul><button class="close only-js" type="button">Close</button></div></details></td></tr></tbody></table></div><ul class="totals"><li>Required trainer fees at base price <b>12s</b></li><li>Required vendor purchases at base price <b>5g 58s 63c</b></li><li>Optional vendor purchases at base price <b>8g 22s 20c</b></li></ul><div class="tools only-js"><button data-action="copy">Copy remaining</button><button data-action="reset">Reset checklist</button><output aria-live="polite"></output></div></section><section id="cook" data-component="route"><h2>Cooking progression</h2><div class="intro">Each craft takes one raw fish. Fish in batches and stop at the next skill gate. The estimates allow for missed skill-ups, especially on catfish after 160 and yellowtail after 285.</div><div class="scroll"><table><thead><tr><th scope="col">Cooking</th><th scope="col">Target</th><th scope="col">Field instructions</th></tr></thead><tbody><tr><td>1–50</td><td><a href="https://www.wowhead.com/forever/spell=7752/slitherskin-mackerel">Slitherskin Mackerel</a><details class="preview info"><summary aria-label="Preview Slitherskin Mackerel" aria-controls="preview-49">ⓘ</summary><div class="bubble" id="preview-49"><strong>Slitherskin Mackerel</strong><p>Opening recipe; preserves smallfish.</p><a href="https://www.wowhead.com/forever/spell=7752/slitherskin-mackerel">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Plan ~55 × <a href="https://www.wowhead.com/forever/item=6303/raw-slitherskin-mackerel">Raw Slitherskin Mackerel</a><details class="preview info"><summary aria-label="Preview Raw Slitherskin Mackerel" aria-controls="preview-50">ⓘ</summary><div class="bubble" id="preview-50"><strong>Raw Slitherskin Mackerel</strong><p>Ingredient for Slitherskin Mackerel.</p><a href="https://www.wowhead.com/forever/item=6303/raw-slitherskin-mackerel">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></div></td><td>Fish open coastal water by Sen’jin. Train Fishing with Lau’Tiki (53.2, 81.6) and buy the scroll nearby. Learn Cooking from Zamja in Orgrimmar (57.6, 53.6).</td></tr><tr><td>50–100</td><td><a href="https://www.wowhead.com/forever/spell=7753/longjaw-mud-snapper">Longjaw Mud Snapper</a><details class="preview info"><summary aria-label="Preview Longjaw Mud Snapper" aria-controls="preview-51">ⓘ</summary><div class="bubble" id="preview-51"><strong>Longjaw Mud Snapper</strong><p>Use inland catches to bridge to catfish.</p><a href="https://www.wowhead.com/forever/spell=7753/longjaw-mud-snapper">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Plan ~55 × <a href="https://www.wowhead.com/forever/item=6289/raw-longjaw-mud-snapper">Raw Longjaw Mud Snapper</a><details class="preview info"><summary aria-label="Preview Raw Longjaw Mud Snapper" aria-controls="preview-52">ⓘ</summary><div class="bubble" id="preview-52"><strong>Raw Longjaw Mud Snapper</strong><p>Ingredient for Longjaw Mud Snapper.</p><a href="https://www.wowhead.com/forever/item=6289/raw-longjaw-mud-snapper">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></div></td><td>Fish inland in Thunder Bluff. Visit Aska Mistrunner (51.0, 52.8) and Kah Mistrunner (56.0, 46.8) for Cooking and Fishing training.</td></tr><tr><td>100–175</td><td><a href="https://www.wowhead.com/forever/spell=7755/bristle-whisker-catfish">Bristle Whisker Catfish</a><details class="preview info"><summary aria-label="Preview Bristle Whisker Catfish" aria-controls="preview-53">ⓘ</summary><div class="bubble" id="preview-53"><strong>Bristle Whisker Catfish</strong><ul><li>Fishing <b>8</b></li><li>Required character level <b>15</b></li><li>Duration (seconds) <b>900</b></li></ul><p>At character level 15 this meal grants +8 Fishing.</p><a href="https://www.wowhead.com/forever/spell=7755/bristle-whisker-catfish">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Plan ~120 × <a href="https://www.wowhead.com/forever/item=6308/raw-bristle-whisker-catfish">Raw Bristle Whisker Catfish</a><details class="preview info"><summary aria-label="Preview Raw Bristle Whisker Catfish" aria-controls="preview-54">ⓘ</summary><div class="bubble" id="preview-54"><strong>Raw Bristle Whisker Catfish</strong><p>Ingredient for Bristle Whisker Catfish.</p><a href="https://www.wowhead.com/forever/item=6308/raw-bristle-whisker-catfish">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></div></td><td>Stay at the city pond. At Cooking 125, arrange your Expert Cookbook before the 150 cap. Use some cooked catfish as fishing food.</td></tr><tr><td>175–225</td><td><a href="https://www.wowhead.com/forever/spell=20916/mithril-headed-trout">Mithril Headed Trout</a><details class="preview info"><summary aria-label="Preview Mithril Headed Trout" aria-controls="preview-55">ⓘ</summary><div class="bubble" id="preview-55"><strong>Mithril Headed Trout</strong><p>Inland fish for the stretch up to Artisan.</p><a href="https://www.wowhead.com/forever/spell=20916/mithril-headed-trout">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Plan ~55 × <a href="https://www.wowhead.com/forever/item=8365/raw-mithril-head-trout">Raw Mithril Head Trout</a><details class="preview info"><summary aria-label="Preview Raw Mithril Head Trout" aria-controls="preview-56">ⓘ</summary><div class="bubble" id="preview-56"><strong>Raw Mithril Head Trout</strong><p>Ingredient for Mithril Headed Trout.</p><a href="https://www.wowhead.com/forever/item=8365/raw-mithril-head-trout">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></div></td><td>Work inland water in Dustwallow Marsh. Coastal casts have a different catch table. Save the Artisan quest materials before moving to Tanaris.</td></tr><tr><td>225–300</td><td><a href="https://www.wowhead.com/forever/spell=18238/spotted-yellowtail">Spotted Yellowtail</a><details class="preview info"><summary aria-label="Preview Spotted Yellowtail" aria-controls="preview-57">ⓘ</summary><div class="bubble" id="preview-57"><strong>Spotted Yellowtail</strong><ul><li>Spell Damage <b>22</b></li><li>Required character level <b>35</b></li><li>Duration (seconds) <b>900</b></li></ul><p>Level 35 food • 22 Spell Damage for 15 minutes.</p><a href="https://www.wowhead.com/forever/spell=18238/spotted-yellowtail">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="sub">Plan ~130 × <a href="https://www.wowhead.com/forever/item=4603/raw-spotted-yellowtail">Raw Spotted Yellowtail</a><details class="preview info"><summary aria-label="Preview Raw Spotted Yellowtail" aria-controls="preview-58">ⓘ</summary><div class="bubble" id="preview-58"><strong>Raw Spotted Yellowtail</strong><p>Ingredient for Spotted Yellowtail.</p><a href="https://www.wowhead.com/forever/item=4603/raw-spotted-yellowtail">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></div></td><td>Finish Clamlette Surprise, buy the scroll at Steamwheedle Port, then fish the Tanaris coast. An ordinary cooking fire works through 300.</td></tr></tbody></table></div></section><section id="fish" data-component="route"><h2>Fishing progression</h2><div class="intro">Base skill controls rank unlocks. Effective skill includes bonuses and determines which waters you can use. Move for the fish you need; successful catches also raise skill in easier water.</div><div class="scroll"><table><thead><tr><th scope="col">Fishing</th><th scope="col">Target</th><th scope="col">Field instructions</th></tr></thead><tbody><tr><td>1–75</td><td>Sen’jin coast</td><td>Durotar needs 1 effective skill to cast and 25 to eliminate escapes. A <a href="https://www.wowhead.com/forever/item=6529/shiny-bauble">Shiny Bauble</a><details class="preview info"><summary aria-label="Preview Shiny Bauble" aria-controls="preview-59">ⓘ</summary><div class="bubble" id="preview-59"><strong>Shiny Bauble</strong><p>Fishing 1 · temporary +25 Fishing.</p><a href="https://www.wowhead.com/forever/item=6529/shiny-bauble">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> covers that first stretch.</td></tr><tr><td>75–150</td><td>Thunder Bluff pond</td><td>Buy both recipes from Naal and catch your snapper and catfish. The no-escape threshold here is 75. Buy the Expert Fishing book before you hit the cap.</td></tr><tr><td>150–225</td><td>Dustwallow inland</td><td>Aim for 225 effective Fishing for reliable catches. With base 150, <a href="https://www.wowhead.com/forever/item=6532/bright-baubles">Bright Baubles</a><details class="preview info"><summary aria-label="Preview Bright Baubles" aria-controls="preview-60">ⓘ</summary><div class="bubble" id="preview-60"><strong>Bright Baubles</strong><p>Fishing 100 · temporary +75 Fishing.</p><a href="https://www.wowhead.com/forever/item=6532/bright-baubles">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> closes the gap. Stay at the city pond for skill if travel would be unsafe.</td></tr><tr><td>225–300</td><td>Dustwallow → Tanaris</td><td>Finish Nat’s quest before grinding. Tanaris coastal water needs 205 effective skill to cast, 300 for reliable catches. Stay here while building your yellowtail supply.</td></tr></tbody></table></div></section><section id="ranks" data-component="table"><h2>Rank unlocks &amp; Artisan quests</h2><div class="scroll"><table><thead><tr><th scope="col">When</th><th scope="col">Where to go</th><th scope="col">What to do</th></tr></thead><tbody><tr><td>Before 75</td><td>Thunder Bluff · Aska (Cooking), Kah (Fishing)</td><td>Train Journeyman at base skill 50. Fishing also requires character level 10. The new cap is 150.</td></tr><tr><td>Before 150</td><td><a href="https://www.wowhead.com/forever/item=16072/expert-cookbook">Expert Cookbook</a><details class="preview info"><summary aria-label="Preview Expert Cookbook" aria-controls="preview-61">ⓘ</summary><div class="bubble" id="preview-61"><strong>Expert Cookbook</strong><ul><li>Quality <b>Common</b></li></ul><p>Tradeable book • Cooking 125 • raises cap to 225.</p><a href="https://www.wowhead.com/forever/item=16072/expert-cookbook">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> · <a href="https://www.wowhead.com/forever/item=16083/expert-fishing-the-bass-and-you">Expert Fishing - The Bass and You</a><details class="preview info"><summary aria-label="Preview Expert Fishing - The Bass and You" aria-controls="preview-62">ⓘ</summary><div class="bubble" id="preview-62"><strong>Expert Fishing - The Bass and You</strong><p>Tradeable book • character level 20 and Fishing 125 • raises cap to 225.</p><a href="https://www.wowhead.com/forever/item=16083/expert-fishing-the-bass-and-you">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>The books are tradeable. Read each at skill 125; the Fishing book also requires character level 20.</td></tr><tr><td>Cooking 225 · character 35</td><td><a href="https://www.wowhead.com/forever/quest=6610/clamlette-surprise">Clamlette Surprise</a><details class="preview info"><summary aria-label="Preview Clamlette Surprise" aria-controls="preview-63">ⓘ</summary><div class="bubble" id="preview-63"><strong>Clamlette Surprise</strong><p>At level 35 and Cooking 225, bring the ingredients to Dirge in Gadgetzan.</p><a href="https://www.wowhead.com/forever/quest=6610/clamlette-surprise">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> · Dirge Quikcleave, Gadgetzan (52.6, 28.0)</td><td>Turn in the cheese, eggs and clam meat listed above. You can gather all three before accepting.</td></tr><tr><td>Fishing 225 · character 35</td><td><a href="https://www.wowhead.com/forever/quest=6607/nat-pagle-angler-extreme">Nat Pagle, Angler Extreme</a><details class="preview info"><summary aria-label="Preview Nat Pagle, Angler Extreme" aria-controls="preview-64">ⓘ</summary><div class="bubble" id="preview-64"><strong>Nat Pagle, Angler Extreme</strong><p>Accept at character level 35 and base Fishing 225. Catch the four quest fish after accepting.</p><a href="https://www.wowhead.com/forever/quest=6607/nat-pagle-angler-extreme">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> · Dustwallow Marsh (58.6, 60.0)</td><td>Accept first. Catch Feralas Ahi southeast of Dire Maul (63.5, 53.6), Sar’theris Striker at Sar’theris Strand in Desolace, Savage Coast Blue Sailfin along western Stranglethorn, and Misty Reed Mahi Mahi along the eastern Swamp of Sorrows coast. Return to Nat.</td></tr></tbody></table></div></section><section id="skill" data-component="thresholds"><h2>Cooking skill-up chart</h2><p>Numbers mark the skill where each difficulty begins. Grey gives no skill-ups. A dash means the boundary is unlisted.</p><div class="scroll"><table><thead><tr><th scope="col">Target</th><th scope="col">Orange</th><th scope="col">Yellow</th><th scope="col">Green</th><th scope="col">Grey</th></tr></thead><tbody><tr><td><a href="https://www.wowhead.com/forever/spell=7752/slitherskin-mackerel">Slitherskin Mackerel</a><details class="preview info"><summary aria-label="Preview Slitherskin Mackerel" aria-controls="preview-65">ⓘ</summary><div class="bubble" id="preview-65"><strong>Slitherskin Mackerel</strong><p>Opening recipe; preserves smallfish.</p><a href="https://www.wowhead.com/forever/spell=7752/slitherskin-mackerel">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="bands" aria-hidden="true"><i class="band band0" style="left:0.33%;width:14.62%"></i><i class="band band1" style="left:14.95%;width:6.64%"></i><i class="band band2" style="left:21.59%;width:6.64%"></i><i class="band band3" style="left:28.24%;width:71.76%"></i></div></td><td><span class="d0">1</span></td><td><span class="d1">45</span></td><td><span class="d2">65</span></td><td><span class="d3">85</span></td></tr><tr><td><a href="https://www.wowhead.com/forever/spell=7753/longjaw-mud-snapper">Longjaw Mud Snapper</a><details class="preview info"><summary aria-label="Preview Longjaw Mud Snapper" aria-controls="preview-66">ⓘ</summary><div class="bubble" id="preview-66"><strong>Longjaw Mud Snapper</strong><p>Use inland catches to bridge to catfish.</p><a href="https://www.wowhead.com/forever/spell=7753/longjaw-mud-snapper">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="bands" aria-hidden="true"><i class="band band0" style="left:16.61%;width:13.29%"></i><i class="band band1" style="left:29.90%;width:6.64%"></i><i class="band band2" style="left:36.54%;width:6.64%"></i><i class="band band3" style="left:43.19%;width:56.81%"></i></div></td><td><span class="d0">50</span></td><td><span class="d1">90</span></td><td><span class="d2">110</span></td><td><span class="d3">130</span></td></tr><tr><td><a href="https://www.wowhead.com/forever/spell=7755/bristle-whisker-catfish">Bristle Whisker Catfish</a><details class="preview info"><summary aria-label="Preview Bristle Whisker Catfish" aria-controls="preview-67">ⓘ</summary><div class="bubble" id="preview-67"><strong>Bristle Whisker Catfish</strong><ul><li>Fishing <b>8</b></li><li>Required character level <b>15</b></li><li>Duration (seconds) <b>900</b></li></ul><p>At character level 15 this meal grants +8 Fishing.</p><a href="https://www.wowhead.com/forever/spell=7755/bristle-whisker-catfish">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="bands" aria-hidden="true"><i class="band band0" style="left:33.22%;width:13.29%"></i><i class="band band1" style="left:46.51%;width:6.64%"></i><i class="band band2" style="left:53.16%;width:6.64%"></i><i class="band band3" style="left:59.80%;width:40.20%"></i></div></td><td><span class="d0">100</span></td><td><span class="d1">140</span></td><td><span class="d2">160</span></td><td><span class="d3">180</span></td></tr><tr><td><a href="https://www.wowhead.com/forever/spell=20916/mithril-headed-trout">Mithril Headed Trout</a><details class="preview info"><summary aria-label="Preview Mithril Headed Trout" aria-controls="preview-68">ⓘ</summary><div class="bubble" id="preview-68"><strong>Mithril Headed Trout</strong><p>Inland fish for the stretch up to Artisan.</p><a href="https://www.wowhead.com/forever/spell=20916/mithril-headed-trout">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="bands" aria-hidden="true"><i class="band band0" style="left:58.14%;width:13.29%"></i><i class="band band1" style="left:71.43%;width:6.64%"></i><i class="band band2" style="left:78.07%;width:6.64%"></i><i class="band band3" style="left:84.72%;width:15.28%"></i></div></td><td><span class="d0">175</span></td><td><span class="d1">215</span></td><td><span class="d2">235</span></td><td><span class="d3">255</span></td></tr><tr><td><a href="https://www.wowhead.com/forever/spell=18238/spotted-yellowtail">Spotted Yellowtail</a><details class="preview info"><summary aria-label="Preview Spotted Yellowtail" aria-controls="preview-69">ⓘ</summary><div class="bubble" id="preview-69"><strong>Spotted Yellowtail</strong><ul><li>Spell Damage <b>22</b></li><li>Required character level <b>35</b></li><li>Duration (seconds) <b>900</b></li></ul><p>Level 35 food • 22 Spell Damage for 15 minutes.</p><a href="https://www.wowhead.com/forever/spell=18238/spotted-yellowtail">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><div class="bands" aria-hidden="true"><i class="band band0" style="left:74.75%;width:13.29%"></i><i class="band band1" style="left:88.04%;width:6.64%"></i><i class="band band2" style="left:94.68%;width:5.32%"></i><i class="band band3" style="left:100.00%;width:0.00%"></i></div></td><td><span class="d0">225</span></td><td><span class="d1">265</span></td><td><span class="d2">285</span></td><td><span class="d3">305</span></td></tr></tbody></table></div></section><section id="tackle" data-component="table"><h2>Fishing tackle</h2><div class="scroll"><table><thead><tr><th scope="col">Base Fishing</th><th scope="col">Equipment or lure</th><th scope="col">When to use it</th></tr></thead><tbody><tr><td>1</td><td><a href="https://www.wowhead.com/forever/item=6256/fishing-pole">Fishing Pole</a><details class="preview info"><summary aria-label="Preview Fishing Pole" aria-controls="preview-70">ⓘ</summary><div class="bubble" id="preview-70"><strong>Fishing Pole</strong><ul><li>Quality <b>Common</b></li></ul><p>Equip to cast from the Professions tab.</p><a href="https://www.wowhead.com/forever/item=6256/fishing-pole">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> + <a href="https://www.wowhead.com/forever/item=6529/shiny-bauble">Shiny Bauble</a><details class="preview info"><summary aria-label="Preview Shiny Bauble" aria-controls="preview-71">ⓘ</summary><div class="bubble" id="preview-71"><strong>Shiny Bauble</strong><p>Fishing 1 · temporary +25 Fishing.</p><a href="https://www.wowhead.com/forever/item=6529/shiny-bauble">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>A +25 lure makes the starting coast reliable immediately. Keep your basic pole until a permanent upgrade is convenient.</td></tr><tr><td>10</td><td><a href="https://www.wowhead.com/forever/item=6365/strong-fishing-pole">Strong Fishing Pole</a><details class="preview info"><summary aria-label="Preview Strong Fishing Pole" aria-controls="preview-72">ⓘ</summary><div class="bubble" id="preview-72"><strong>Strong Fishing Pole</strong><p>Fishing 10 · +5 Fishing while equipped.</p><a href="https://www.wowhead.com/forever/item=6365/strong-fishing-pole">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>+5 from fishing suppliers. This is a convenience upgrade; the route works with the basic pole.</td></tr><tr><td>100</td><td><a href="https://www.wowhead.com/forever/item=6532/bright-baubles">Bright Baubles</a><details class="preview info"><summary aria-label="Preview Bright Baubles" aria-controls="preview-73">ⓘ</summary><div class="bubble" id="preview-73"><strong>Bright Baubles</strong><p>Fishing 100 · temporary +75 Fishing.</p><a href="https://www.wowhead.com/forever/item=6532/bright-baubles">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>+75 while active. Buy from Zansoa before traveling. Apply again when the lure expires.</td></tr><tr><td>100 · character 25</td><td>Big Iron Fishing Pole</td><td>+20 while equipped. Open Shellfish Traps off Shadowprey Village in Desolace if already there for your cookbook. The pole is tradeable.</td></tr><tr><td>100</td><td>Aquadynamic Fish Attractor</td><td>+100 for 5 minutes. Zansoa carries limited stock. At base 300, the attractor plus a +20 pole and +8 catfish food reaches 428, enough for the 425 no-escape waters.</td></tr></tbody></table></div></section><section id="calculator" data-component="calculator"><h2>Effective Fishing skill</h2><div class="intro">Enter the bonuses actually active on your character. For example, a Strong Fishing Pole gives +5 at Fishing 10. Bright Baubles give +75 at Fishing 100. Cooked catfish gives +8 at character level 15.</div><p>Effective skill = base skill + equipped bonuses + active lure + active food.</p><div class="calc only-js" data-result="Effective skill"><label>Base skill<input type="number" min="1" max="300" value="1" required></label><label>Equipped bonuses<input type="number" min="0" max="100" value="0" required></label><label>Active lure<input type="number" min="0" max="100" value="0" required></label><label>Active food<input type="number" min="0" max="18" value="0" required></label><output aria-live="polite"></output></div></section><section id="food" data-component="table"><h2>Food for a Mage</h2><div class="scroll"><table><thead><tr><th scope="col">Use</th><th scope="col">Food</th><th scope="col">When it earns a bag slot</th></tr></thead><tbody><tr><td>Mana pool</td><td><a href="https://www.wowhead.com/forever/spell=15935/crispy-bat-wing">Crispy Bat Wing</a><details class="preview info"><summary aria-label="Preview Crispy Bat Wing" aria-controls="preview-74">ⓘ</summary><div class="bubble" id="preview-74"><strong>Crispy Bat Wing</strong><p>Cooking 1 · Intellect option from Abigail Shiel in Brill.</p><a href="https://www.wowhead.com/forever/spell=15935/crispy-bat-wing">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>Buy the recipe in Brill if you already hunt bats there. +1 Intellect is a starter alternative.</td></tr><tr><td>Starter coast</td><td><a href="https://www.wowhead.com/forever/spell=7827/rainbow-fin-albacore">Rainbow Fin Albacore</a><details class="preview info"><summary aria-label="Preview Rainbow Fin Albacore" aria-controls="preview-75">ⓘ</summary><div class="bubble" id="preview-75"><strong>Rainbow Fin Albacore</strong><p>Cooking 50 · +1 Spell Damage.</p><a href="https://www.wowhead.com/forever/spell=7827/rainbow-fin-albacore">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>At Cooking 50, use raw albacore from the coast for +1 Spell Damage. Choose this if still fishing by Sen’jin; the inland route consolidates two recipe purchases in Thunder Bluff.</td></tr><tr><td>Early spell damage</td><td><a href="https://www.wowhead.com/forever/spell=25704/smoked-sagefish">Smoked Sagefish</a><details class="preview info"><summary aria-label="Preview Smoked Sagefish" aria-controls="preview-76">ⓘ</summary><div class="bubble" id="preview-76"><strong>Smoked Sagefish</strong><p>Cooking 80 · 4 Spell Damage. Fish schools near Tarren Mill.</p><a href="https://www.wowhead.com/forever/spell=25704/smoked-sagefish">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> • <a href="https://www.wowhead.com/forever/spell=25954/sagefish-delight">Sagefish Delight</a><details class="preview info"><summary aria-label="Preview Sagefish Delight" aria-controls="preview-77">ⓘ</summary><div class="bubble" id="preview-77"><strong>Sagefish Delight</strong><p>Cooking 175 · 7 Spell Damage. Use a Greater Sagefish catch for caster food.</p><a href="https://www.wowhead.com/forever/spell=25954/sagefish-delight">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>Buy the recipes from Naal while in Thunder Bluff. The skill-80 dish gives +4 Spell Damage; the skill-175 dish gives +7. Choose these when you find the appropriate schools.</td></tr><tr><td>Level 35 • spell damage</td><td><a href="https://www.wowhead.com/forever/spell=18238/spotted-yellowtail">Spotted Yellowtail</a><details class="preview info"><summary aria-label="Preview Spotted Yellowtail" aria-controls="preview-78">ⓘ</summary><div class="bubble" id="preview-78"><strong>Spotted Yellowtail</strong><ul><li>Spell Damage <b>22</b></li><li>Required character level <b>35</b></li><li>Duration (seconds) <b>900</b></li></ul><p>Level 35 food • 22 Spell Damage for 15 minutes.</p><a href="https://www.wowhead.com/forever/spell=18238/spotted-yellowtail">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>Eat for 10 seconds for +22 Spell Damage for 15 minutes. This is already your final leveling dish.</td></tr><tr><td>Level 45 • spell damage</td><td><a href="https://www.wowhead.com/forever/spell=18247/baked-salmon">Baked Salmon</a><details class="preview info"><summary aria-label="Preview Baked Salmon" aria-controls="preview-79">ⓘ</summary><div class="bubble" id="preview-79"><strong>Baked Salmon</strong><ul><li>Spell Damage <b>28</b></li><li>Required character level <b>45</b></li><li>Duration (seconds) <b>900</b></li></ul><p>Cooking 275 · Iron Oven. Eat at level 45 for 28 Spell Damage for 15 minutes.</p><a href="https://www.wowhead.com/forever/spell=18247/baked-salmon">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>Buy the recipe from Sheendra Tallgrass at Camp Mojache, Feralas. At Cooking 275 combine a Raw Whitescale Salmon and Soothing Spices at a placed <a href="https://www.wowhead.com/forever/spell=1263067/iron-oven">Iron Oven</a><details class="preview info"><summary aria-label="Preview Iron Oven" aria-controls="preview-80">ⓘ</summary><div class="bubble" id="preview-80"><strong>Iron Oven</strong><p>Cooking 300 to place. The recipe drops from Quartermaster Zigris in Blackrock Spire.</p><a href="https://www.wowhead.com/forever/spell=1263067/iron-oven">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details>. The extra 6 Spell Damage is a reason to cook it when an oven is available.</td></tr><tr><td>Level 45 • mana pool</td><td><a href="https://www.wowhead.com/forever/item=250175/recipe-bat-hachee">Recipe: Bat Hachee</a><details class="preview info"><summary aria-label="Preview Recipe: Bat Hachee" aria-controls="preview-81">ⓘ</summary><div class="bubble" id="preview-81"><strong>Recipe: Bat Hachee</strong><p>Binds on pickup · Monstrous Plaguebat in Eastern Plaguelands.</p><a href="https://www.wowhead.com/forever/item=250175/recipe-bat-hachee">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details><details class="preview note"><summary aria-label="Evidence note: Bat Hachee drop rate" aria-controls="preview-82">!</summary><div class="bubble" id="preview-82"><strong>Bat Hachee drop rate</strong><p>Monstrous Plaguebats drop the recipe. Player samples vary, so allow for repeated kills if you pursue it.</p><a href="https://www.wowhead.com/forever/item=250175/recipe-bat-hachee">Source ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>BoP scroll: your cook must loot it from a Monstrous Plaguebat in Eastern Plaguelands. At Cooking 275 use 3 Meaty Bat Wings and 2 Soothing Spices at an Iron Oven for +20 Intellect.</td></tr><tr><td>Camp • stats</td><td><a href="https://www.wowhead.com/forever/spell=1229745/fish-bowl">Fish Bowl</a><details class="preview info"><summary aria-label="Preview Fish Bowl" aria-controls="preview-83">ⓘ</summary><div class="bubble" id="preview-83"><strong>Fish Bowl</strong><p>Fishing 20 · keep one Raw Brilliant Smallfish and one Empty Vial per camp feature.</p><a href="https://www.wowhead.com/forever/spell=1229745/fish-bowl">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details></td><td>At character level 6 and Fishing 20 speak to Lau’Tiki near Sen’jin for Camping 101: Fishing. Each bowl takes one Raw Brilliant Smallfish and one Empty Vial. Place it by a campfire and sit nearby for +8% stats, exclusive with Blessing of Kings.</td></tr></tbody></table></div></section><section id="catches" data-component="table"><h2>Fish worth keeping</h2><div class="scroll"><table><thead><tr><th scope="col">Fishing stop</th><th scope="col">Keep</th><th scope="col">What to make</th></tr></thead><tbody><tr><td>Sen’jin or Ratchet coast</td><td>Raw Rainbow Fin Albacore</td><td><a href="https://www.wowhead.com/forever/spell=7827/rainbow-fin-albacore">Rainbow Fin Albacore</a><details class="preview info"><summary aria-label="Preview Rainbow Fin Albacore" aria-controls="preview-84">ⓘ</summary><div class="bubble" id="preview-84"><strong>Rainbow Fin Albacore</strong><p>Cooking 50 · +1 Spell Damage.</p><a href="https://www.wowhead.com/forever/spell=7827/rainbow-fin-albacore">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> · one raw fish per craft.</td></tr><tr><td>Schools near Tarren Mill; Greater Sagefish schools in higher-level water</td><td>Raw Sagefish or Raw Greater Sagefish</td><td><a href="https://www.wowhead.com/forever/spell=25704/smoked-sagefish">Smoked Sagefish</a><details class="preview info"><summary aria-label="Preview Smoked Sagefish" aria-controls="preview-85">ⓘ</summary><div class="bubble" id="preview-85"><strong>Smoked Sagefish</strong><p>Cooking 80 · 4 Spell Damage. Fish schools near Tarren Mill.</p><a href="https://www.wowhead.com/forever/spell=25704/smoked-sagefish">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> takes one Raw Sagefish and one Mild Spices. <a href="https://www.wowhead.com/forever/spell=25954/sagefish-delight">Sagefish Delight</a><details class="preview info"><summary aria-label="Preview Sagefish Delight" aria-controls="preview-86">ⓘ</summary><div class="bubble" id="preview-86"><strong>Sagefish Delight</strong><p>Cooking 175 · 7 Spell Damage. Use a Greater Sagefish catch for caster food.</p><a href="https://www.wowhead.com/forever/spell=25954/sagefish-delight">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> takes one Raw Greater Sagefish and one Hot Spices.</td></tr><tr><td>Feralas inland open water</td><td>Raw Redgill; Raw Nightfin Snapper in the evening or at night</td><td><a href="https://www.wowhead.com/forever/spell=18241/filet-of-redgill">Filet of Redgill</a><details class="preview info"><summary aria-label="Preview Filet of Redgill" aria-controls="preview-87">ⓘ</summary><div class="bubble" id="preview-87"><strong>Filet of Redgill</strong><ul><li>Fishing <b>18</b></li><li>Required character level <b>35</b></li><li>Duration (seconds) <b>900</b></li></ul><p>Cooking 225 · +18 Fishing at character level 35.</p><a href="https://www.wowhead.com/forever/spell=18241/filet-of-redgill">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> for +18 Fishing; <a href="https://www.wowhead.com/forever/spell=18243/nightfin-soup">Nightfin Soup</a><details class="preview info"><summary aria-label="Preview Nightfin Soup" aria-controls="preview-88">ⓘ</summary><div class="bubble" id="preview-88"><strong>Nightfin Soup</strong><p>Cooking 250 · +22 Spell Damage.</p><a href="https://www.wowhead.com/forever/spell=18243/nightfin-soup">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> for +22 Spell Damage. Soup also takes one Refreshing Spring Water.</td></tr><tr><td>High-skill inland waters such as Winterspring</td><td>Raw Whitescale Salmon</td><td><a href="https://www.wowhead.com/forever/spell=18247/baked-salmon">Baked Salmon</a><details class="preview info"><summary aria-label="Preview Baked Salmon" aria-controls="preview-89">ⓘ</summary><div class="bubble" id="preview-89"><strong>Baked Salmon</strong><ul><li>Spell Damage <b>28</b></li><li>Required character level <b>45</b></li><li>Duration (seconds) <b>900</b></li></ul><p>Cooking 275 · Iron Oven. Eat at level 45 for 28 Spell Damage for 15 minutes.</p><a href="https://www.wowhead.com/forever/spell=18247/baked-salmon">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> · one fish and one Soothing Spices, Iron Oven. Aim for 425 effective Fishing in Winterspring to avoid escapes.</td></tr><tr><td>Bay of Storms, Azshara · coast</td><td>Darkclaw Lobster</td><td><a href="https://www.wowhead.com/forever/spell=18245/lobster-stew">Lobster Stew</a><details class="preview info"><summary aria-label="Preview Lobster Stew" aria-controls="preview-90">ⓘ</summary><div class="bubble" id="preview-90"><strong>Lobster Stew</strong><ul><li>Spell Damage <b>28</b></li><li>Required character level <b>45</b></li><li>Duration (seconds) <b>900</b></li></ul><p>Cooking 275 · Iron Oven · +28 Spell Damage for 15 minutes.</p><a href="https://www.wowhead.com/forever/spell=18245/lobster-stew">Open reference ↗</a><button class="close only-js" type="button">Close</button></div></details> · one lobster and one Refreshing Spring Water, Iron Oven. Matches Baked Salmon for spell damage; choose according to your catch.</td></tr></tbody></table></div></section><section id="sources"><h2>Sources & revision</h2><ul class="refs"><li><a href="https://www.wowhead.com/forever/guide/professions/cooking/overview-leveling">Wowhead · Cooking overview</a></li><li><a href="https://www.wowhead.com/forever/guide/professions/fishing/overview-leveling">Wowhead · Fishing overview</a></li><li><a href="https://www.warcrafttavern.com/forever/guides/cooking-leveling/">Warcraft Tavern · fish ingredients and leveling</a></li><li><a href="https://thesaltybobber.com/forever/professions/cooking/">The Salty Bobber · recipe vendors</a></li><li><a href="https://guide.wow4ever.se/en/npc/5942">Zansoa · live inventory</a></li><li><a href="https://gamemargins.com/wow-forever/item/8932-alterac-swiss?market=us-rp-neutral">Innkeeper Pala · purchase unit</a></li><li><a href="https://everlookdb.com/item/16072/expert-cookbook">Wulan · cookbook offer</a></li><li><a href="https://wowforever.gg/en/professions/fishing/">Old Man Heming · book and base price</a></li><li><a href="https://www.wowhead.com/news/all-cooking-food-that-currently-gives-xp-buffs-in-wow-forever-382928">Wowhead · food effects</a></li><li><a href="https://worldofwarcraft.blizzard.com/en-us/news/24301516/versammelt-euch-in-world-of-warcraft-forever-um-das-lagerfeuer">Blizzard · camp features</a></li><li><a href="https://www.wofwforever.com/en/guides/wow-forever-fishing-guide/">Fishing · rank requirements</a></li><li><a href="https://www.wow-professions.com/forever/fishing-trainers">WoW-Professions · Fishing ranks</a></li><li><a href="https://www.wow-professions.com/forever/cooking-trainers">WoW-Professions · Cooking ranks</a></li><li><a href="https://thewowdb.com/wow-forever/guides/professions/fishing-and-cooking/">TheWoWDB · inland and coastal catches</a></li><li><a href="https://www.wowhead.com/forever/item=250175/recipe-bat-hachee">Wowhead · recipe and reported drops</a></li><li><a href="https://www.wowhead.com/forever/quest=97904/camping-101-fishing">Wowhead · Sen’jin camping instruction</a></li><li><a href="https://www.reddit.com/r/wowforever/comments/1xv8cvu/vendor_discount/">Forever field report · same-faction Honored discount</a></li><li><a href="https://www.wowhead.com/forever/npc=12033/wulan">Wowhead · Wulan’s faction and observed price</a></li><li><a href="https://gamemargins.com/wow-forever/item/3371-empty-vial?market=us-normal-neutral">Thunder Bluff · vial pack</a></li></ul><p>v0.1 · First structured edition. Routes, shopping lists and rank gates rebuilt from Forever sources.</p></section></main><script>(() => {
+  "use strict";
+  document.documentElement.classList.add("enhanced");
+  let active = null,
+    pinned = false,
+    closing = false,
+    timer;
+  function position() {
+    if (!active) return;
+    const anchor = active.querySelector("summary").getBoundingClientRect();
+    const panel = active.querySelector(".bubble");
+    const width = panel.offsetWidth,
+      height = panel.offsetHeight;
+    panel.style.left =
+      Math.max(6, Math.min(innerWidth - width - 6, anchor.left)) + "px";
+    const below = anchor.bottom + 3;
+    panel.style.top =
+      Math.max(
+        6,
+        Math.min(
+          innerHeight - height - 6,
+          below + height < innerHeight ? below : anchor.top - height - 3,
+        ),
+      ) + "px";
+  }
+  function dismiss(restore = false) {
+    clearTimeout(timer);
+    if (!active) return;
+    const summary = active.querySelector("summary");
+    active.open = false;
+    summary.setAttribute("aria-expanded", "false");
+    active = null;
+    pinned = false;
+    if (restore) {
+      closing = true;
+      summary.focus({ preventScroll: true });
+      closing = false;
+    }
+  }
+  function show(details, pin) {
+    clearTimeout(timer);
+    if (closing || (pinned && !pin && active !== details)) return;
+    if (active !== details) dismiss();
+    active = details;
+    pinned ||= pin;
+    details.open = true;
+    details.querySelector("summary").setAttribute("aria-expanded", "true");
+    position();
+  }
+  function leave(details) {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      if (
+        active === details &&
+        !pinned &&
+        !details.matches(":hover") &&
+        !details.contains(document.activeElement)
+      )
+        dismiss();
+    }, 160);
+  }
+  document.querySelectorAll(".preview").forEach((details) => {
+    const summary = details.querySelector("summary");
+    summary.setAttribute("aria-expanded", "false");
+    const link = details.previousElementSibling;
+    if (details.classList.contains("info") && link?.tagName === "A") {
+      link.addEventListener("pointerenter", (e) => {
+        if (e.pointerType !== "touch") show(details, false);
+      });
+      link.addEventListener("pointerleave", () => leave(details));
+      link.addEventListener("focus", () => show(details, false));
+      link.addEventListener("blur", () => leave(details));
+    }
+    details.addEventListener("pointerenter", (e) => {
+      if (e.pointerType !== "touch") show(details, false);
+    });
+    details.addEventListener("pointerleave", () => leave(details));
+    summary.addEventListener("focus", () => show(details, false));
+    details.addEventListener("focusout", () => leave(details));
+    summary.addEventListener("click", (e) => {
+      e.preventDefault();
+      if (pinned && active === details) dismiss();
+      else show(details, true);
+    });
+    details
+      .querySelector(".close")
+      .addEventListener("click", () => dismiss(true));
+  });
+  document.addEventListener("pointerdown", (e) => {
+    if (active && !active.contains(e.target)) dismiss();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && active)
+      dismiss(active.contains(document.activeElement));
+  });
+  window.addEventListener("scroll", position, true);
+  window.addEventListener("resize", position);
+  let printOpen = [];
+  window.addEventListener("beforeprint", () => {
+    dismiss();
+    printOpen = [...document.querySelectorAll(".coin,.note")];
+    printOpen.forEach((d) => (d.open = true));
+  });
+  window.addEventListener("afterprint", () =>
+    printOpen.forEach((d) => (d.open = false)),
+  );
+
+  document.querySelectorAll(".tools").forEach((tools) => {
+    const section = tools.closest("section");
+    const boxes = [...section.querySelectorAll("[data-key]")];
+    const key = ["suma", "v1", document.body.dataset.guide, section.id].join(
+      "/",
+    );
+    const status = tools.querySelector("output");
+    try {
+      const saved = JSON.parse(localStorage.getItem(key));
+      if (Array.isArray(saved))
+        boxes.forEach((b) => (b.checked = saved.includes(b.dataset.key)));
+    } catch {
+      /* Browser may deny file storage; controls still work in memory. */
+    }
+    function save() {
+      tools.querySelector("textarea")?.remove();
+      try {
+        localStorage.setItem(
+          key,
+          JSON.stringify(
+            boxes.filter((b) => b.checked).map((b) => b.dataset.key),
+          ),
+        );
+      } catch {
+        status.textContent = "Progress applies to this visit.";
+      }
+    }
+    boxes.forEach((b) => b.addEventListener("change", save));
+    tools
+      .querySelector('[data-action="reset"]')
+      .addEventListener("click", () => {
+        if (
+          !boxes.some((b) => b.checked) ||
+          !confirm("Clear the checks in this list?")
+        )
+          return;
+        boxes.forEach((b) => (b.checked = false));
+        status.textContent = "Checklist cleared.";
+        save();
+      });
+    tools
+      .querySelector('[data-action="copy"]')
+      .addEventListener("click", async () => {
+        tools.querySelector("textarea")?.remove();
+        const remaining = boxes
+          .filter((b) => !b.checked)
+          .map((b) => b.dataset.copy)
+          .join("\n");
+        if (!remaining) {
+          status.textContent = "Everything is checked.";
+          return;
+        }
+        try {
+          await navigator.clipboard.writeText(remaining);
+          status.textContent = "Remaining supplies copied.";
+        } catch {
+          const field = document.createElement("textarea");
+          field.value = remaining;
+          field.readOnly = true;
+          field.setAttribute("aria-label", "Remaining supplies to copy");
+          tools.append(field);
+          field.select();
+          status.textContent = "Copy the selected list.";
+        }
+      });
+  });
+  document.querySelectorAll(".calc").forEach((calc) => {
+    const fields = [...calc.querySelectorAll("input")];
+    function update() {
+      calc.querySelector("output").textContent = fields.every((f) =>
+        f.checkValidity(),
+      )
+        ? calc.dataset.result +
+          ": " +
+          fields.reduce((n, f) => n + f.valueAsNumber, 0)
+        : "Enter a whole number within each field’s range.";
+    }
+    calc.addEventListener("input", update);
+    update();
+  });
+})();
+</script></body></html>

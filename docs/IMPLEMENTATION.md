@@ -1,0 +1,28 @@
+# Building and reviewing guides
+
+Python 3.10+ with the standard library builds the artifacts. Readers open a file in dist directly. JavaScript, CSS and original theme ornaments are inline. No host, account, remote script or dependency installation is required for reading.
+
+```sh
+python scripts/build.py
+python scripts/build.py --check
+python -m unittest discover -s tests
+python tests/browser.py
+python scripts/build.py --release-check --guide mage-fishing-cooking
+```
+
+Browser verification uses the Python Playwright package and its Chromium installation. Set CHROMIUM_PATH to use an installed compatible Chromium executable. The release check reads the review for the selected guide. Omitting --guide checks both, including blocked drafts. It does not publish. A different artifact hash or authoring-data digest reopens review.
+
+## Author a guide
+
+1. Resolve the request into a manifest under guides/. Capture the original wording, practical objective, eligibility, theme, edition, range, assumptions, required sections and selected components. Choose switches in actual content when the goal or eligible faction changes.
+2. Add edition-specific references in data/sources.json. Research Wowhead editorial coverage, entity records and applicable comments. Distinguish historical comments, preview material and current live information. Put discrepancies in research/. The renderer does no research.
+3. Reuse stable internal keys in data/entities.json. Each entity has a type, optional game ID and exact Forever URL, source, publication status and offline description. Structured preview fields have their own source and status. Unknown values may be null. Render only live fields. A mandatory reference to an unsupported entity, offer or source is an error. Keep contested facts out of prose.
+4. Use data/recipes.json for the learning scroll, skill, station, reagent IDs/quantities, output item and difficulty boundaries. Null output quantity means the number of dishes per craft is unverified and unavailable for yield calculations. Route estimates count crafts and inputs. Nodes use the same ordered numeric difficulty boundaries. Unlisted late-game thresholds stay null.
+5. Vendor offers carry an item or service reference, named seller, scope, location, coordinates when available, pack quantity, currency, purchase basis, status and evidence. The default offer ID matches the entity key. A shopping row may select a different offer ID for the same item. Define an offer-specific reputation policy only for documented standings and prices. Calculate undiscounted subtotals with integer copper and whole packs. Keep optional supplies, trainer fees and gathered ingredients distinct.
+6. Select sections by type. A route validates contiguous bands against its scoped skill range, entity thresholds and declared required shopping dependencies. Shopping rows use stable section/item keys. A table is for authored comparisons or instructions. Threshold tables generate labeled values and scaled difficulty bands from the same record. Ranks use canonical records. The calculator sums bounded input values and documents the formula. In prose, double brackets around an entity key insert its normal source link and local preview. A reviewed, non-blocking note specifies a target entity in its section. Multi-faction sections may specify their faction explicitly. Decorative layers never grant access.
+7. Edit the shared compiler, JavaScript or theme roles for new presentation needs. Themes assign independent faction, race, class and subject tokens. Existing guides exercise Horde/Mage/angling and Alliance/mining. Race overlays are opt-in. The semantic difficulty palette remains fixed.
+8. Generate, run checks, open the actual files and follow docs/QUALITY-REVIEW.md. For each guide retain the exact artifact SHA-256 and source_revision (SHA-256 of UTF-8 Python json.dumps([manifest, database], sort_keys=True, ensure_ascii=False)). Record all rubric results and corrective iterations under reviews/. A changed shared dataset conservatively reopens both reviews even when the HTML is unchanged. Passing tests alone cannot create a passing review.
+
+## Boundaries tested
+
+The browser suite exercises local file URLs with the network offline, three viewport widths, local source previews, coins, evidence notes when present, focus/touch/hover, dismissal, check/reload/reset, unavailable clipboard and storage, numeric validation, PDF generation and reading with JavaScript disabled. Unit tests exercise failed route coverage, missing supplies, incompatible themes and offers, invalid thresholds, exact-edition URLs and pack arithmetic. Live Wowhead scripts, game-client automation and hosting are outside the build.

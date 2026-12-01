@@ -26,5 +26,6 @@ Reuse canonical data and shared components. Preserve source provenance, original
 ## Living handoff
 Update STATUS.md with meaningful changes in the same reviewable commit or pull request as the work where practicable, and before ending a development phase or transferring to another agent. Record completed tasks, actual validation performed and results, relevant paths, outstanding issues and a prioritized next action. Do not mark work complete based solely on a proposal, an attempted command, or an untested prototype. Record durable policy changes in the appropriate specification and historical changes in CHANGELOG.md rather than accumulating all detail in STATUS.md. Verify branch and PR state instead of trusting stale commit IDs. Do not include secrets, private conversation content or personal data in any repository file.
 
-## Initial implementation
-Mage Fishing & Cooking is the reference implementation; archive historical drafts and audit them first. Alliance Mining from a single-sentence request is a generalization/acceptance test, not yet a researched guide. Do not assume the generator, final themes or live tooltip integration exist until verified.
+## Current implementation
+
+Use [docs/IMPLEMENTATION.md](docs/IMPLEMENTATION.md) for the compiler, component contracts and test commands. Update canonical facts and manifests before regenerating dist/. Read the audit and per-guide review records before promoting a draft. Build, stale-output check, contract tests, browser verification and the separate quality review are distinct steps. A new review must match the exact artifact and authoring-data digest. Consult STATUS.md for which guide is blocked and why.

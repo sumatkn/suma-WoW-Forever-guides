@@ -2,12 +2,12 @@
 
 Unofficial, player-focused guides for WoW: Forever, with composable faction, race, class and subject themes, practical reference tables and offline interactive HTML.
 
-**Status:** foundation specification ready for implementation handoff; draft pull request remains unmerged. Not a verified gameplay release. See [STATUS.md](STATUS.md) for the living development state.
+**Implementation for review.** Download [Mage Fishing & Cooking](dist/mage-fishing-cooking.html) or the [Alliance Mining draft](dist/alliance-mining.html) and open the HTML locally. [STATUS.md](STATUS.md) tracks the quality gate for each edition.
 
 Research starts with Wowhead (database entries, editorial guides and relevant comments). Publish reasonably substantiated, Forever-applicable guidance. Use discreet linked evidence-note popovers for narrowly scoped uncertainty on otherwise useful, supported content; keep unsupported claims and unresolved mandatory steps out of published routes.
 
 ## Request a guide
-Example: "Make the most efficient Mining leveling guide for the Alliance." A guide-producing agent should resolve ordinary defaults, research current Forever mechanics, compare practical routes, select relevant components and theme, validate the result, and deliver a standalone HTML guide. See [guide production workflow](docs/PRODUCTION.md) and [agent instructions](AGENTS.md). This is a target capability, not an implemented generator yet.
+Example: "Make the most efficient Mining leveling guide for the Alliance." A guide-producing agent should resolve ordinary defaults, research current Forever mechanics, compare practical routes, select relevant components and theme, validate the result, and deliver a standalone HTML guide. See [guide production workflow](docs/PRODUCTION.md) and [agent instructions](AGENTS.md). Production combines agent-led research with the [offline compiler](docs/IMPLEMENTATION.md).
 
 ## Start here
 - [AI agent entry point](AGENTS.md)
@@ -26,6 +26,6 @@ Example: "Make the most efficient Mining leveling guide for the Alliance." A gui
 - [HTML layout template](templates/guide.html)
 - [Changelog](CHANGELOG.md)
 
-First milestone: verify and rebuild the Mage Fishing & Cooking guide, then migrate the Rogue guide using the same source data.
+Each material revision needs a fresh [artifact review](reviews/).
 
 No affiliation with Blizzard Entertainment is implied. Game names and related intellectual property belong to their respective owners. Do not distribute extracted game assets without appropriate permission. Licensing and hosting decisions remain pending owner approval.

@@ -28,7 +28,9 @@ Approval of direction does not authorize merging PR #1. Detailed implementation 
 
 Quality direction (owner requirement): after verifying a rendered guide, conduct a critical, objective evaluation of its actual quality and fit to the original request. Correct deficiencies, regenerate, reverify and reassess until acceptable for publication. A passing technical check is not enough; unresolved material issues block publication. See [QUALITY-REVIEW.md](QUALITY-REVIEW.md).
 
-## Current inventory
+## Foundation inventory (historical)
+
+For the implemented system, use [the current handoff](../STATUS.md) and [compiler documentation](IMPLEMENTATION.md).
 | Asset | State | Notes |
 |---|---|---|
 | Rogue Fishing & Cooking | Historical conversation draft | Horde 1–300, coordinated skills, shopping by vendor, costs, BoP, melee food, smallfish reservation. Full original text still needs recovery. |

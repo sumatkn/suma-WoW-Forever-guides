@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — standalone guide production (2026-12-01)
+
+- Preserved the original Mage HTML and audited its recipes, costs, stations, buffs and progression.
+- Implemented a deterministic Python compiler, central evidence/recipe/offer/node records, composable themes, responsive offline components, semantic skill charts and a digest-bound editorial release check.
+- Built and reviewed the Horde Mage reference and Alliance Mining acceptance scenario. Mage passes. Mining remains a draft pending the low-level trainer gate check documented in research/.
+- Corrected mobile table readability, tooltip line breaks, a shopping-list pack price, a spice reagent, a camping quest prerequisite and the initial Alliance tool/circuit pairing during review.
+
 ## Unreleased — mandatory final quality review (2026-12-01)
 - Owner required critical evaluation of the verified rendered guide against the original request before completion/publication readiness.
 - Added objective review rubric, evidence-based pass criteria, iterative correction/rebuild/reverification workflow and review record requirements. Unresolved material defects block publication-ready status.

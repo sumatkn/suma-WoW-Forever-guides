@@ -1,0 +1,98 @@
+{
+  "faction": {
+    "neutral": {
+      "tokens": {
+        "banner": "#443b29",
+        "trim": "#cfb98a"
+      }
+    },
+    "horde": {
+      "tokens": {
+        "banner": "#522722",
+        "trim": "#ca9d73"
+      }
+    },
+    "alliance": {
+      "tokens": {
+        "banner": "#213959",
+        "trim": "#d8b466"
+      }
+    }
+  },
+  "race": {
+    "general": {
+      "faction": null,
+      "tokens": {
+        "race-trim": "transparent",
+        "race-pattern": "none"
+      }
+    },
+    "dwarf": {
+      "faction": "alliance",
+      "tokens": {
+        "race-trim": "#a6a2a0",
+        "race-pattern": "repeating-linear-gradient(135deg,transparent 0 6px,#a6a2a0 6px 8px,transparent 8px 14px)"
+      }
+    },
+    "gnome": {
+      "faction": "alliance",
+      "tokens": {
+        "race-trim": "#ccab70",
+        "race-pattern": "repeating-linear-gradient(90deg,transparent 0 6px,#ccab70 6px 8px,transparent 8px 14px)"
+      }
+    },
+    "forsaken": {
+      "faction": "horde",
+      "tokens": {
+        "race-trim": "#9e84ab",
+        "race-pattern": "repeating-linear-gradient(45deg,transparent 0 6px,#9e84ab 6px 8px,transparent 8px 14px)"
+      }
+    },
+    "troll": {
+      "faction": "horde",
+      "tokens": {
+        "race-trim": "#af825b",
+        "race-pattern": "repeating-linear-gradient(60deg,transparent 0 6px,#af825b 6px 8px,transparent 8px 14px)"
+      }
+    }
+  },
+  "class": {
+    "general": {
+      "tokens": {
+        "accent": "#f1dfb2"
+      }
+    },
+    "mage": {
+      "tokens": {
+        "accent": "#ace2f6"
+      }
+    },
+    "rogue": {
+      "tokens": {
+        "accent": "#ffd195"
+      }
+    },
+    "warrior": {
+      "tokens": {
+        "accent": "#e5b199"
+      }
+    }
+  },
+  "subject": {
+    "mining": {
+      "tokens": {
+        "motif": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%20200%22%20fill%3D%22none%22%20stroke%3D%22%23dcc39a%22%20stroke-width%3D%221.5%22%3E%3Cg%20opacity%3D%22.6%22%3E%3Cpath%20d%3D%22M8%20181%20L68%20107%2091%20127%20136%2064%20190%20145%20214%20101%20310%20181Z%20M68%20107%20l-4%2036%2013-16%2014%200%20M136%2064%20l-10%2054%2015-14%2021%2020%20M214%20101%20l-3%2030%2011-8%22%2F%3E%3Cpath%20d%3D%22M156%2048%20Q194%2022%20242%2055%20Q215%2044%20196%2047%20L193%2058%20185%2056%20184%2049%20Q169%2047%20156%2048Z%20M187%2056%20l-33%2073%206%203%2033-75Z%22%2F%3E%3Cpath%20d%3D%22M36%20183h249%20M54%20189h216%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\")"
+      }
+    },
+    "angling": {
+      "tokens": {
+        "motif": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%20200%22%20fill%3D%22none%22%20stroke%3D%22%23dcc39a%22%20stroke-width%3D%221.5%22%3E%3Cg%20opacity%3D%22.7%22%3E%3Ccircle%20cx%3D%22204%22%20cy%3D%2283%22%20r%3D%2249%22%2F%3E%3Ccircle%20cx%3D%22204%22%20cy%3D%2283%22%20r%3D%2242%22%20stroke-dasharray%3D%229%206%22%2F%3E%3Cpath%20d%3D%22M204%2031%20l40%2075h-80z%20M204%20135%20l40-75h-80z%22%2F%3E%3Cpath%20d%3D%22M70%20123%20q33-37%2075-8%20l20-20%20-2%2037%20-20-10%20q-35%2026-73%201Z%20M92%20111q7%2011%200%2021%20M108%20110l12-11%2013%2012%22%2F%3E%3Ccircle%20cx%3D%2283%22%20cy%3D%22119%22%20r%3D%221.8%22%2F%3E%3Cpath%20d%3D%22M48%20154q32-12%2064%200t64%200%2064%200%2064%200%20M62%20163q32-12%2064%200t64%200%2064%200%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\")"
+      }
+    },
+    "general": {
+      "tokens": {
+        "motif": "none"
+      }
+    }
+  }
+}

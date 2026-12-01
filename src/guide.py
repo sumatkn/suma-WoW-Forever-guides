@@ -1,0 +1,570 @@
+"""Offline guide compiler. Authoring and editorial sign-off happen outside this module."""
+
+from html import escape
+from pathlib import Path
+import json
+import re
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+TOKEN = re.compile(r"\[\[([a-z0-9-]+)\]\]")
+KEY = re.compile(r"[a-z][a-z0-9-]*")
+DIFFICULTY = ["Orange", "Yellow", "Green", "Grey"]
+
+
+def require(condition, reason):
+    if not condition:
+        raise ValueError(reason)
+
+
+def unique_fields(pairs):
+    result = {}
+    for key, value in pairs:
+        require(key not in result, f"Duplicate key: {key}")
+        result[key] = value
+    return result
+
+
+def read(path):
+    return json.loads(path.read_text(), object_pairs_hook=unique_fields)
+
+
+def data():
+    return {path.stem: read(path) for path in sorted((ROOT / "data").glob("*.json"))}
+
+
+def positive(value, minimum=1):
+    return type(value) is int and value >= minimum
+
+
+def url(value):
+    parsed = urlsplit(value)
+    require(
+        parsed.scheme == "https" and parsed.hostname and not parsed.username,
+        "Invalid source URL",
+    )
+    return escape(value, quote=True)
+
+
+def money(copper):
+    gold, remainder = divmod(copper, 10000)
+    silver, copper = divmod(remainder, 100)
+    return (
+        " ".join(
+            f"{n}{unit}" for n, unit in [(gold, "g"), (silver, "s"), (copper, "c")] if n
+        )
+        or "0c"
+    )
+
+
+def check_source(db, key):
+    source = db["sources"][key]
+    require(
+        source["edition"] == "Forever" and source["status"] == "live",
+        f"Ineligible evidence: {key}",
+    )
+    url(source["url"])
+
+
+def validate(g, db):
+    def entity(key):
+        rec = db["entities"][key]
+        require(rec["status"] == "live", f"Unsupported entity: {key}")
+        check_source(db, rec["source"])
+        for field in rec.get("fields", []):
+            if field["status"] == "live":
+                check_source(db, field["source"])
+        if rec["url"]:
+            require(
+                re.fullmatch(
+                    r"https://www\.wowhead\.com/forever/(item|spell|npc|quest|object)="
+                    + str(rec["game_id"])
+                    + r"/[a-z0-9-]+",
+                    rec["url"],
+                ),
+                f"Entity URL: {key}",
+            )
+        return rec
+
+    require(
+        KEY.fullmatch(g["id"]) and g["edition"] == "WoW: Forever",
+        "Invalid guide identity",
+    )
+    require(
+        g["status"] in ("review draft", "review candidate"), "Invalid editorial state"
+    )
+    theme = g["theme"]
+    for role, choices in db["themes"].items():
+        require(theme[role] in choices, f"Unknown {role} theme")
+    for role in ("class", "race"):
+        eligible = g["scope"][role]
+        require(
+            not eligible or theme[role] in (eligible, "general"),
+            f"Incompatible {role} theme",
+        )
+    faction = g["scope"]["faction"]
+    require(faction in ("alliance", "horde", "both", "neutral"), "Invalid audience")
+    require(theme["faction"] in ("neutral", faction), "Incompatible faction frame")
+    race_faction = db["themes"]["race"][theme["race"]].get("faction")
+    require(
+        not race_faction or faction in (race_faction, "both"),
+        "Incompatible race ornament",
+    )
+    require(len(g["quick"]) > 0 and len(g["sections"]) > 0, "Empty guide")
+    for reference in TOKEN.findall(json.dumps(g)):
+        entity(reference)
+    for source in g["sources"]:
+        check_source(db, source)
+    sections = set()
+    shopping = {
+        (s.get("faction", faction), r["item"])
+        for s in g["sections"]
+        if s["type"] == "shopping"
+        for r in s["rows"]
+        if r["group"] == "Required"
+    }
+    routes = {s["skill"] for s in g["sections"] if s["type"] == "route"}
+    require(routes == set(g["scope"].get("skills", {})), "Missing scoped progression")
+    require(
+        set(g["required_sections"]) <= {s["id"] for s in g["sections"]},
+        "Missing required section",
+    )
+    for section in g["sections"]:
+        sid = section["id"]
+        require(
+            KEY.fullmatch(sid) and sid not in sections | {"sources"},
+            f"Invalid or duplicate section: {sid}",
+        )
+        sections.add(sid)
+        check_source(db, section["source"])
+        kind = section["type"]
+        route_faction = section.get("faction", faction)
+        require(
+            route_faction == faction or faction in ("neutral", "both"),
+            "Ineligible faction route",
+        )
+        if kind == "route":
+            route_start, route_end = g["scope"]["skills"][section["skill"]]
+            current = route_start
+            for row in section["rows"]:
+                require(
+                    row["start"] == current
+                    and positive(row["end"])
+                    and row["end"] > current,
+                    f"Route gap: {sid}",
+                )
+                current = row["end"]
+                require(
+                    all(
+                        (route_faction, key) in shopping or ("both", key) in shopping
+                        for key in row.get("requires", [])
+                    ),
+                    f"Missing mandatory supply: {sid}",
+                )
+                if "entity" in row:
+                    key = row["entity"]
+                    entity(key)
+                    facts = db["recipes"].get(key) or db["nodes"].get(key)
+                    if facts:
+                        low, _, _, grey = facts["thresholds"]
+                        require(
+                            row["start"] >= low and (grey is None or current <= grey),
+                            f"Unusable route: {key}",
+                        )
+                if "estimate" in row:
+                    require(positive(row["estimate"]), "Invalid craft estimate")
+                    check_source(db, section["estimateSource"])
+            require(current == route_end, f"Incomplete route: {sid}")
+        elif kind == "shopping":
+            checked = set()
+            for row in section["rows"]:
+                key = row["item"]
+                entity(key)
+                require(
+                    key not in checked
+                    and positive(row["quantity"])
+                    and row["group"] in ("Required", "Optional"),
+                    "Invalid checklist row",
+                )
+                checked.add(key)
+                offer_id = row.get("offer", key)
+                offer = db["offers"].get(offer_id)
+                require(
+                    "offer" not in row or offer is not None, "Missing selected offer"
+                )
+                if offer:
+                    check_source(db, offer["source"])
+                    require(
+                        offer["entity"] == key
+                        and offer["status"] == "live"
+                        and offer["currency"] == "copper"
+                        and positive(offer["base_copper"], 0)
+                        and positive(offer["pack"])
+                        and offer["faction"] in ("both", route_faction),
+                        f"Invalid offer: {key}",
+                    )
+                    coords = offer["coordinates"]
+                    require(
+                        coords is None
+                        or (
+                            len(coords) == 2
+                            and all(
+                                type(v) in (int, float) and 0 <= v <= 100
+                                for v in coords
+                            )
+                        ),
+                        "Invalid coordinates",
+                    )
+                    if offer["policy"]:
+                        policy = db["policies"][offer["policy"]]
+                        check_source(db, policy["source"])
+                        check_source(db, policy["corroboration"])
+                        require(
+                            policy["offer"] == offer_id
+                            and policy["tiers"]
+                            and all(
+                                positive(v, 0) and v <= offer["base_copper"]
+                                for v in policy["tiers"].values()
+                            ),
+                            "Invalid standing price",
+                        )
+        elif kind == "table":
+            require(
+                section["rows"]
+                and all(len(r) == len(section["headers"]) for r in section["rows"]),
+                "Ragged table",
+            )
+        elif kind in ("thresholds", "ranks"):
+            for key in section["items"]:
+                rec = entity(key)
+                if kind == "ranks":
+                    rank = rec["rank"]
+                    check_source(db, rank["source"])
+                    require(
+                        positive(rank["skill"], 0) and rank["cap"] > rank["skill"],
+                        "Invalid rank",
+                    )
+                else:
+                    facts = (db["recipes"] | db["nodes"])[key]
+                    check_source(db, facts["source"])
+                    thresholds = facts["thresholds"]
+                    known = [v for v in thresholds if v is not None]
+                    require(
+                        len(thresholds) == 4
+                        and known
+                        and all(positive(v) for v in known)
+                        and thresholds == sorted(known) + [None] * (4 - len(known)),
+                        "Invalid skill thresholds",
+                    )
+                    if key in db["recipes"]:
+                        entity(facts["learn"])
+                        entity(facts["output"])
+                        require(
+                            facts["output_quantity"] is None
+                            or positive(facts["output_quantity"]),
+                            "Invalid output quantity",
+                        )
+                        for ingredient, qty in facts["ingredients"].items():
+                            entity(ingredient)
+                            require(positive(qty), "Invalid reagent quantity")
+        elif kind == "calculator":
+            require(
+                section["inputs"]
+                and all(
+                    0 <= low <= initial <= high
+                    for _, low, high, initial in section["inputs"]
+                ),
+                "Invalid calculator range",
+            )
+        else:
+            raise ValueError(f"Unknown component: {kind}")
+        for note in section.get("notes", []):
+            require(
+                "[[" + note["target"] + "]]" in json.dumps(section.get("rows", [])),
+                "Dangling evidence note",
+            )
+            require(
+                note["field"]
+                and note["status"] == "reviewed"
+                and note["impact"] == "non-blocking",
+                "Unreviewed note",
+            )
+            check_source(db, note["source"])
+
+
+def table(headers, rows):
+    head = "".join(f'<th scope="col">{escape(h)}</th>' for h in headers)
+    body = "".join(
+        "<tr>" + "".join(f"<td>{value}</td>" for value in row) + "</tr>" for row in rows
+    )
+    return f'<div class="scroll"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+
+
+class Renderer:
+    def __init__(self, guide, database):
+        self.g = guide
+        self.db = database
+        self.counter = 0
+        self.notes = {}
+
+    def preview(self, symbol, label, title, body, style):
+        self.counter += 1
+        ident = f"preview-{self.counter}"
+        return (
+            f'<details class="preview {style}"><summary aria-label="{escape(label)}" aria-controls="{ident}">'
+            f'{symbol}</summary><div class="bubble" id="{ident}"><strong>{escape(title)}</strong>{body}'
+            '<button class="close only-js" type="button">Close</button></div></details>'
+        )
+
+    def entity(self, key):
+        rec = self.db["entities"][key]
+        name = escape(rec["name"])
+        link = f'<a href="{url(rec["url"])}">{name}</a>' if rec["url"] else name
+        source = rec["url"] or self.db["sources"][rec["source"]]["url"]
+        body = f'<p>{escape(rec["description"])}</p><a href="{url(source)}">Open reference ↗</a>'
+        facts = "".join(
+            "<li>"
+            + escape(field["label"])
+            + " <b>"
+            + escape(str(field["value"]))
+            + "</b></li>"
+            for field in rec.get("fields", [])
+            if field["status"] == "live"
+        )
+        if facts:
+            body = "<ul>" + facts + "</ul>" + body
+        return link + self.preview(
+            "ⓘ", "Preview " + rec["name"], rec["name"], body, "info"
+        )
+
+    def prose(self, value):
+        def expand(match):
+            key = match[1]
+            markup = self.entity(key)
+            note = self.notes.get(key)
+            if note:
+                link = url(self.db["sources"][note["source"]]["url"])
+                markup += self.preview(
+                    "!",
+                    "Evidence note: " + note["field"],
+                    note["field"],
+                    "<p>"
+                    + escape(note["body"])
+                    + '</p><a href="'
+                    + link
+                    + '">Source ↗</a>',
+                    "note",
+                )
+            return markup
+
+        return TOKEN.sub(expand, escape(value))
+
+    def shopping(self, s):
+        rows, totals = [], {}
+
+        def shop_order(row):
+            offer = self.db["offers"].get(row.get("offer", row["item"]), {})
+            return (
+                row["group"] != "Required",
+                offer.get("kind", "wild"),
+                offer.get("location", ""),
+                offer.get("vendor", ""),
+            )
+
+        for row in sorted(s["rows"], key=shop_order):
+            key, qty, group = row["item"], row["quantity"], row["group"]
+            name = self.db["entities"][key]["name"]
+            offer = self.db["offers"].get(row.get("offer", key))
+            location = escape(self.db["entities"][key]["description"])
+            cost = "Self-gather"
+            if offer:
+                pack, base = offer["pack"], offer["base_copper"]
+                subtotal = ((qty + pack - 1) // pack) * base
+                kind = (
+                    "trainer fees" if offer["kind"] == "trainer" else "vendor purchases"
+                )
+                label = group + " " + kind
+                totals[label] = totals.get(label, 0) + subtotal
+                location = escape(offer["vendor"] + " · " + offer["location"])
+                if offer["coordinates"]:
+                    x, y = offer["coordinates"]
+                    location += f" ({x:g}, {y:g})"
+                if pack != 1:
+                    location += f" · Pack of {pack}"
+                tiers = (
+                    self.db["policies"][offer["policy"]]["tiers"]
+                    if offer["policy"]
+                    else {}
+                )
+                prices = "".join(
+                    f"<li>{escape(k)} <b>{money(v)}</b></li>"
+                    for k, v in {"Base": base, **tiers}.items()
+                )
+                heading = (
+                    "Training fee" if offer["kind"] == "trainer" else "Vendor Price"
+                )
+                cost = self.preview(
+                    "●",
+                    heading + ": " + name,
+                    heading,
+                    "<ul>" + prices + "</ul>",
+                    "coin",
+                )
+            check = (
+                f'<input type="checkbox" data-key="{s["id"]}/{key}" data-copy="{qty} × {escape(name)}" '
+                f'aria-label="Collected {escape(name)}">'
+            )
+            binding = self.db["entities"][key].get("binding")
+            binding_text = (
+                f'<div class="sub">{escape(binding)}</div>' if binding else ""
+            )
+            rows.append(
+                [
+                    check,
+                    self.entity(key) + binding_text,
+                    str(qty),
+                    location,
+                    escape(group),
+                    cost,
+                ]
+            )
+        summary = "".join(
+            f"<li>{escape(k)} at base price <b>{money(v)}</b></li>"
+            for k, v in totals.items()
+        )
+        return (
+            table(["Have", "Supply", "Qty", "Where to get it", "Use", "Price"], rows)
+            + f'<ul class="totals">{summary}</ul>'
+            '<div class="tools only-js"><button data-action="copy">Copy remaining</button>'
+            '<button data-action="reset">Reset checklist</button><output aria-live="polite"></output></div>'
+        )
+
+    def component(self, s):
+        kind = s["type"]
+        if kind == "shopping":
+            return self.shopping(s)
+        if kind == "table":
+            return table(
+                s["headers"], [[self.prose(cell) for cell in row] for row in s["rows"]]
+            )
+        if kind == "route":
+            rows = []
+            for row in s["rows"]:
+                target = (
+                    self.entity(row["entity"])
+                    if "entity" in row
+                    else escape(row["label"])
+                )
+                if "estimate" in row:
+                    recipe = self.db["recipes"][row["entity"]]
+                    materials = ", ".join(
+                        f"{qty * row['estimate']} × {self.entity(key)}"
+                        for key, qty in recipe["ingredients"].items()
+                    )
+                    target += f'<div class="sub">Plan ~{materials}</div>'
+                rows.append(
+                    [f"{row['start']}–{row['end']}", target, self.prose(row["action"])]
+                )
+            return table([s["skill"], "Target", "Field instructions"], rows)
+        if kind == "ranks":
+            rows = []
+            for key in s["items"]:
+                rank = self.db["entities"][key]["rank"]
+                rows.append(
+                    [
+                        self.entity(key),
+                        str(rank["skill"]) if rank["skill"] else "Start",
+                        str(rank["cap"]),
+                    ]
+                )
+            return table(["Rank", "Base skill", "New cap"], rows)
+        if kind == "thresholds":
+            rows = []
+            for key in s["items"]:
+                values = (self.db["recipes"] | self.db["nodes"])[key]["thresholds"]
+                chart = ""
+                if all(v is not None for v in values):
+                    cap = self.g["range"][1]
+                    ends = values[1:] + [cap + 1]
+                    bars = "".join(
+                        f'<i class="band band{i}" style="left:{100 * min(start, cap + 1) / (cap + 1):.2f}%;width:{100 * max(0, min(end, cap + 1) - start) / (cap + 1):.2f}%"></i>'
+                        for i, (start, end) in enumerate(zip(values, ends))
+                    )
+                    chart = f'<div class="bands" aria-hidden="true">{bars}</div>'
+                rows.append(
+                    [self.entity(key) + chart]
+                    + [
+                        f'<span class="d{i}">{v if v is not None else "—"}</span>'
+                        for i, v in enumerate(values)
+                    ]
+                )
+            return (
+                "<p>Numbers mark the skill where each difficulty begins. Grey gives no skill-ups. A dash means the boundary is unlisted.</p>"
+                + table(["Target", *DIFFICULTY], rows)
+            )
+        fields = "".join(
+            f'<label>{escape(label)}<input type="number" min="{lo}" max="{hi}" value="{v}" required></label>'
+            for label, lo, hi, v in s["inputs"]
+        )
+        return (
+            "<p>"
+            + escape(s["formula"])
+            + '</p><div class="calc only-js" data-result="'
+            + escape(s["result_label"])
+            + '">'
+            + fields
+            + '<output aria-live="polite"></output></div>'
+        )
+
+    def render(self):
+        g = self.g
+        sections = []
+        for s in g["sections"]:
+            self.notes = {n["target"]: n for n in s.get("notes", [])}
+            content = self.component(s)
+            if "faction" in s:
+                content = (
+                    '<p class="eyebrow">'
+                    + escape(s["faction"].title())
+                    + " route</p>"
+                    + content
+                )
+            intro = (
+                '<div class="intro">' + self.prose(s["intro"]) + "</div>"
+                if s.get("intro")
+                else ""
+            )
+            sections.append(
+                f'<section id="{s["id"]}" data-component="{s["type"]}"><h2>{escape(s["title"])}</h2>{intro}{content}</section>'
+            )
+        sources = "".join(
+            f'<li><a href="{url(self.db["sources"][k]["url"])}">{escape(self.db["sources"][k]["title"])}</a></li>'
+            for k in g["sources"]
+        )
+        nav = "".join(
+            f'<a href="#{s["id"]}">{escape(s["title"])}</a>' for s in g["sections"]
+        )
+        css = (ROOT / "src/themes/guide.css").read_text()
+        js = (ROOT / "src/components/guide.js").read_text()
+        theme = self.db["themes"]
+        tokens = {}
+        for role, key in g["theme"].items():
+            tokens.update(theme[role][key]["tokens"])
+        css += "\n:root{" + "".join(f"--{k}:{v};" for k, v in tokens.items()) + "}"
+        scope = " · ".join(
+            g["scope"][k].title()
+            for k in ("faction", "race", "class")
+            if g["scope"].get(k)
+        )
+        quick = "".join("<li>" + self.prose(v) + "</li>" for v in g["quick"])
+        return (
+            f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+            f"<title>{escape(g['title'])} | Suma’s WoW: Forever Guides</title><style>{css}</style>"
+            f'<body data-guide="{g["id"]}"><header><div class="mast">Suma’s WoW: Forever Guides</div><div class="hero">'
+            f'<div class="eyebrow">{scope} · Skill {g["range"][0]}–{g["range"][1]}</div><h1>{escape(g["title"])}</h1>'
+            f"<p>{escape(g['subtitle'])}</p><small>{escape(g['status'].title())} · v{g['version']} · Sources checked {g['checked']}</small>"
+            f'</div></header><main><section class="start"><h2>Before you start</h2><p>{escape(g["assumptions"])}</p><ul>{quick}</ul></section>'
+            f'<nav aria-label="Guide sections">{nav}<a href="#sources">Sources & revision</a></nav>{"".join(sections)}'
+            f'<section id="sources"><h2>Sources & revision</h2><ul class="refs">{sources}</ul><p>v{g["version"]} · {escape(g["revision"])}</p></section>'
+            f"</main><script>{js}</script></body></html>\n"
+        )

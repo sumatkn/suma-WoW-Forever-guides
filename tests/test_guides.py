@@ -1,0 +1,102 @@
+import copy
+from pathlib import Path
+import sys
+import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from guide import ROOT, Renderer, data, money, read, validate
+
+
+class GuideContracts(unittest.TestCase):
+    def setUp(self):
+        self.db = data()
+        self.mage = read(ROOT / "guides/professions/mage-fishing-cooking.json")
+        self.mining = read(ROOT / "guides/professions/alliance-mining.json")
+
+    def test_routes_share_the_compiler(self):
+        for guide in (self.mage, self.mining):
+            validate(guide, self.db)
+            html = Renderer(guide, self.db).render()
+            self.assertEqual(
+                html, (ROOT / "dist" / (guide["id"] + ".html")).read_text()
+            )
+        self.assertNotIn("Fish Bowl", Renderer(self.mining, self.db).render())
+
+    def test_gaps_caps_and_unavailable_supplies(self):
+        for mutate in (
+            lambda g: g["sections"][1]["rows"].pop(1),
+            lambda g: g["sections"][1]["rows"][-1].update(end=299),
+            lambda g: g["sections"].pop(1),
+            lambda g: g["sections"][0]["rows"].pop(0),
+        ):
+            g = copy.deepcopy(self.mining)
+            mutate(g)
+            with self.assertRaises(ValueError):
+                validate(g, self.db)
+
+    def test_evidence_projection(self):
+        self.db["entities"]["mining-pick"]["fields"].append(
+            {
+                "label": "unreleased",
+                "value": "never-publish-this",
+                "status": "planned",
+                "source": "missing",
+            }
+        )
+        validate(self.mining, self.db)
+        self.assertNotIn("never-publish-this", Renderer(self.mining, self.db).render())
+        self.db["offers"]["mining-pick"]["status"] = "planned"
+        with self.assertRaises(ValueError):
+            validate(self.mining, self.db)
+
+    def test_out_of_order_thresholds(self):
+        self.db["nodes"]["copper-vein"]["thresholds"] = [1, 65, 25, 100]
+        with self.assertRaises(ValueError):
+            validate(self.mining, self.db)
+
+    def test_mixed_scope_and_decorative_layers(self):
+        mixed = copy.deepcopy(self.mining)
+        mixed["scope"]["faction"] = "both"
+        for sec in mixed["sections"]:
+            sec["faction"] = "alliance"
+        mixed["theme"].update(faction="neutral", race="dwarf")
+        validate(mixed, self.db)
+        html = Renderer(mixed, self.db).render()
+        self.assertIn("Alliance route", html)
+        self.assertIn("Goldshire", html)
+        mixed["sections"][0]["faction"] = "horde"
+        with self.assertRaises(ValueError):
+            validate(mixed, self.db)
+        self.mage["theme"]["race"] = "forsaken"
+        validate(self.mage, self.db)
+        self.mage["theme"]["race"] = "dwarf"
+        with self.assertRaises(ValueError):
+            validate(self.mage, self.db)
+
+    def test_coin_tiers_units_and_currency(self):
+        html = Renderer(self.mining, self.db).render()
+        self.assertIn("Honored <b>9c", html)
+        self.assertIn("5g 55s 10c", html)
+        self.assertEqual(money(0), "0c")
+        self.mage["sections"][0]["rows"] = [
+            {"item": "alterac-swiss", "quantity": 6, "group": "Required"},
+            {"item": "giant-egg", "quantity": 12, "group": "Required"},
+        ]
+        fragment = Renderer(self.mage, self.db).shopping(self.mage["sections"][0])
+        self.assertIn("80s", fragment)
+        self.assertIn("Pack of 5", fragment)
+        self.assertEqual(fragment.count('class="preview coin"'), 1)
+        self.assertNotIn("Honored", fragment)
+        self.db["offers"]["mining-pick"]["pack"] = 0
+        with self.assertRaises(ValueError):
+            validate(self.mining, self.db)
+
+    def test_duplicate_keys_and_exact_entity_links(self):
+        self.db["entities"]["mining-pick"]["url"] = (
+            "https://www.wowhead.com/classic/item=2901"
+        )
+        with self.assertRaises(ValueError):
+            validate(self.mining, self.db)
+        self.mage["sections"][0]["rows"].append(self.mage["sections"][0]["rows"][0])
+        with self.assertRaises(ValueError):
+            validate(self.mage, self.db)

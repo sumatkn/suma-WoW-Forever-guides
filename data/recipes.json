@@ -1,0 +1,87 @@
+{
+  "slitherskin-mackerel": {
+    "skill": "Cooking",
+    "learn": "recipe-slitherskin-mackerel",
+    "station": "Cooking fire",
+    "ingredients": {
+      "raw-slitherskin-mackerel": 1
+    },
+    "thresholds": [
+      1,
+      45,
+      65,
+      85
+    ],
+    "source": "skills",
+    "output": "food-slitherskin-mackerel",
+    "output_quantity": null
+  },
+  "longjaw-mud-snapper": {
+    "skill": "Cooking",
+    "learn": "recipe-longjaw-mud-snapper",
+    "station": "Cooking fire",
+    "ingredients": {
+      "raw-longjaw-mud-snapper": 1
+    },
+    "thresholds": [
+      50,
+      90,
+      110,
+      130
+    ],
+    "source": "skills",
+    "output": "food-longjaw-mud-snapper",
+    "output_quantity": null
+  },
+  "bristle-whisker-catfish": {
+    "skill": "Cooking",
+    "learn": "recipe-bristle-whisker-catfish",
+    "station": "Cooking fire",
+    "ingredients": {
+      "raw-bristle-whisker-catfish": 1
+    },
+    "thresholds": [
+      100,
+      140,
+      160,
+      180
+    ],
+    "source": "skills",
+    "output": "food-bristle-whisker-catfish",
+    "output_quantity": null
+  },
+  "mithril-headed-trout": {
+    "skill": "Cooking",
+    "learn": "recipe-mithril-head-trout",
+    "station": "Cooking fire",
+    "ingredients": {
+      "raw-mithril-head-trout": 1
+    },
+    "thresholds": [
+      175,
+      215,
+      235,
+      255
+    ],
+    "source": "skills",
+    "output": "food-mithril-head-trout",
+    "output_quantity": null
+  },
+  "spotted-yellowtail": {
+    "skill": "Cooking",
+    "learn": "recipe-spotted-yellowtail",
+    "station": "Cooking fire",
+    "ingredients": {
+      "raw-spotted-yellowtail": 1
+    },
+    "thresholds": [
+      225,
+      265,
+      285,
+      305
+    ],
+    "source": "skills",
+    "output": "food-spotted-yellowtail",
+    "output_quantity": null
+  }
+}

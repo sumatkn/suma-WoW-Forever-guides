@@ -1,0 +1,66 @@
+{
+  "guide": "mage-fishing-cooking",
+  "request": "Rebuild the Horde Mage Fishing & Cooking guide from 1 to 300, keeping smallfish for Fish Bowls.",
+  "checked": "2026-12-01",
+  "artifact": "dist/mage-fishing-cooking.html",
+  "sha256": "1e2f2da28c134e2ab47c2e9df78d24e03ddf237a8a847c79d40e5728702ae443",
+  "source_revision": "c48edc8c5d6a4dfee9e9e5a2ba30951f2a575403e11db8749e358f969d61a2d1",
+  "review_method": "Separate editorial pass after browser verification. Followed route in the rendered file. Compared phone/desktop section screenshots and source evidence. No in-game run.",
+  "iterations": [
+    {
+      "candidate": "cffd7863f888eb3a15248c915d472e83da9ea5036bd7cbb65da496856684b1c2",
+      "finding": "Preview controls broke sentence flow. Initial pass also lacked optional caster recipes and the Fish Bowl quest gate."
+    },
+    {
+      "candidate": "9b6b7179cd0ce21668fea838beff021c2cabb5b14f0c9d7b3fc2d1d147b29e68",
+      "finding": "Phone view required lateral scrolling to read field instructions and reach prices. Reflowed purchase and narrative rows; retained compact numeric tables."
+    },
+    {
+      "candidate": "final hash above",
+      "finding": "Repeated rendered inspection, interaction checks, arithmetic and the full rubric."
+    }
+  ],
+  "criteria": {
+    "scope": {
+      "result": "pass",
+      "evidence": "Both skills span 1–300 with Horde/Mage access and the fish reservation."
+    },
+    "evidence": {
+      "result": "pass",
+      "evidence": "Cross-checked Forever spell, scroll and vendor records, rank quests and water thresholds. See research/2026-12-01.md."
+    },
+    "playability": {
+      "result": "pass",
+      "evidence": "Traced coastal mackerel, inland fish, rank books, both Artisan quests and open-water yellowtail. A placed oven is optional."
+    },
+    "optimization": {
+      "result": "pass",
+      "evidence": "Compare cheaper ordinary-fire skill-ups to oven food and pool detours. City pond avoids dangerous travel."
+    },
+    "consistency": {
+      "result": "pass",
+      "evidence": "Independent purchase arithmetic: 55863c required vendor, 1200c basic trainer, 82220c optional. Calculator 150+5+75+8=238. Ingredient counts are per craft."
+    },
+    "information": {
+      "result": "pass",
+      "evidence": "Read the quick reference, navigation, shopping and route in final desktop and phone screenshots. Route instructions and purchase controls stay visible in the narrow layout."
+    },
+    "theme": {
+      "result": "pass",
+      "evidence": "Reviewed Horde frame, frost accent and fish/arcane ornament."
+    },
+    "function": {
+      "result": "pass",
+      "evidence": "File URL offline tests at 360/390/1280; keyboard and touch, viewport clamping, JS-disabled disclosures, copy fallback, reset, print and unavailable storage. Axe at 390/1150 returned zero WCAG rule violations."
+    },
+    "value": {
+      "result": "pass",
+      "evidence": "Reader can shop, plan catches, train, obtain the rank rewards and choose food for damage, mana or fishing without an AH price feed."
+    }
+  },
+  "limits": [
+    "Chromium desktop and emulated touch; no physical Safari/VoiceOver run.",
+    "Only substantiated standing prices shown; base-only offers remain usable."
+  ],
+  "disposition": "pass"
+}
