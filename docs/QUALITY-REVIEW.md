@@ -52,4 +52,4 @@ Open the archived Mage HTML beside the generated candidate at desktop width and 
 
 
 ## Binding Mage reference
-For Mage Fishing & Cooking follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). The actual archived original governs visual fidelity; the generic template and rejected implementation are not authority. Owner rejection reopens the review. Targeted corrections and actual rendered comparison, including tooltip-content audit, must precede renewed acceptance.
+For revisions of `mage-fishing-cooking` only, follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). Its archived original governs that guide's visual fidelity; the generic template and rejected implementation are not authority for that correction. Other guides use their own composed visual identity and appropriate content structure under [THEMES.md](THEMES.md) and [PRODUCTION.md](PRODUCTION.md). Owner rejection reopens the affected guide's review. Targeted corrections and rendered comparison, including tooltip-content audit, must precede renewed acceptance.

@@ -1,6 +1,8 @@
 # Agent instructions — Suma's WoW: Forever Guides
 
-**Current priority: owner rejected Mage presentation. Read [MAGE-DESIGN-REFERENCE.md](docs/MAGE-DESIGN-REFERENCE.md), open the actual archived HTML and inspect the concrete specimen before modifying Mage or shared visuals. Use the original visual baseline, not the generic template or rejected candidate. Limit work to targeted corrections; preserve existing verified work and minimize redundant work. Do not start unrelated guide development until the corrected Mage preview is accepted.**
+**Current priority for the Mage correction task:** owner rejected the Mage Fishing & Cooking presentation. Read [MAGE-DESIGN-REFERENCE.md](docs/MAGE-DESIGN-REFERENCE.md), open its archived HTML and inspect the specimen before correcting that guide. Keep corrections targeted. This task priority does not impose Mage styling on other guides or override an explicit new owner request.
+
+**Design scope:** The archived Mage Fishing & Cooking HTML and its specimen are binding visual references only for revisions of the `mage-fishing-cooking` guide. They are not the global template, mandatory palette, chapter order or fixed composition for other guides, including other Mage guides. Shared component and usability standards apply project-wide; appearance and content structure are composed independently for the actual request using docs/THEMES.md and docs/PRODUCTION.md.
 
 ## Start here
 1. Read [STATUS.md](STATUS.md) first to determine the current phase, active branch, completed work, blockers and next tasks. Verify its claims against the actual repository and Git state; it may lag if a prior session was interrupted.
@@ -32,4 +34,4 @@ Update STATUS.md with meaningful changes in the same reviewable commit or pull r
 
 Use [docs/IMPLEMENTATION.md](docs/IMPLEMENTATION.md) for the compiler, component contracts and test commands. Update canonical facts and manifests before regenerating dist/. Read the audit and per-guide review records before promoting a draft. Build, stale-output check, contract tests, browser verification and the separate quality review are distinct steps. A new review must match the exact artifact and authoring-data digest. Consult STATUS.md for which guide is blocked and why.
 
-For Mage guide revisions, use archive/wow-forever-mage-fishing-cooking.html as the visual baseline. Apply the comparison procedure in docs/QUALITY-REVIEW.md before sign-off.
+For revisions of the specific Mage Fishing & Cooking reference guide, use archive/wow-forever-mage-fishing-cooking.html as its visual baseline. For other guides resolve their own faction/race/class/subject layers and content structure; do not inherit the Mage-specific layout or title. Apply the comparison procedure in docs/QUALITY-REVIEW.md before sign-off.

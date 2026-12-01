@@ -12,6 +12,9 @@ Implementation branch: `feat/standalone-guide-production`, based on `docs/projec
 | Alliance Mining | [Standalone draft](dist/alliance-mining.html). The same compiler renders its circuits, training, tools, costs and forge alternative. Low-level character gates at Expert/Artisan remain disputed; [review record](reviews/alliance-mining.json). |
 | Rogue historical text | Prior consolidated response identified, but a partial retrieval returned only a summary. No unchanged source available to archive. Rogue migration remains a later milestone. |
 
+## Owner clarification: design system scope
+The original Mage guide is binding only for its own revisions. The project's general layered faction/race/class/subject system remains authoritative for new guides; no Mage-wide default layout or visual palette. The current renderer's class-based CSS/title injection couples class identity with the reference-specific design; separate these in the targeted renderer correction. No implementation change or new runtime test in this clarification commit. Explicit new owner requests can supersede the current correction priority.
+
 ## Verification
 
 Mage v0.2 groups training by profession, separates route and additional Mage recipes, and shows checked and remaining base-price value. Offline Chromium regression tests cover a required purchase, optional purchase, gathered item, reload and reset.

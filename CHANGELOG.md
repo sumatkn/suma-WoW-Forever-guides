@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — guide-specific visual scope clarification (2026-12-01)
+- Explicitly limited binding Mage design reference to its own guide. Retained independent faction/race/class/subject composition and request-driven sections for all others.
+- Documented existing Mage class/layout/title coupling as a targeted renderer correction with isolation acceptance checks; no renderer changes or new runtime testing in this documentation commit.
+
 ## Unreleased — owner-rejected Mage presentation correction (2026-12-01)
 - Established archived Mage HTML as binding visual baseline, added exact design contract and synthetic specimen using original stylesheet and hero.
 - Reopened Mage review after owner rejection; prior pass no longer authorizes publication readiness.

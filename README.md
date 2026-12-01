@@ -31,3 +31,5 @@ Each material revision needs a fresh [artifact review](reviews/).
 No affiliation with Blizzard Entertainment is implied. Game names and related intellectual property belong to their respective owners. Do not distribute extracted game assets without appropriate permission. Licensing and hosting decisions remain pending owner approval.
 
 Current priority: [Mage design correction and binding reference](docs/MAGE-DESIGN-REFERENCE.md). The original [Mage HTML](archive/wow-forever-mage-fishing-cooking.html) and [design specimen](templates/mage-design-reference.html) are the visual reference, not the generic layout skeleton. Owner rejected the current candidate; publication readiness reopened.
+
+The Mage visual baseline is guide-specific, not the global template. New guides compose independent faction/race/class/subject themes and select relevant content structure under docs/THEMES.md and docs/PRODUCTION.md.

@@ -1,6 +1,6 @@
 # Guide format and visual standard (approved direction v0.2; detailed visual tokens proposed)
 
-## Universal content order
+## Default content organization (adapt to the request)
 1. Header: project identity, descriptive title, game edition, class/spec/faction/race where applicable, level/skill span, version, verified date and status.
 2. Quick reference: primary targets, key choices and prerequisites.
 3. Local section navigation.
@@ -11,7 +11,7 @@
 8. Farming/acquisition reference and class-specific recommendations.
 9. Supported exceptions and rare options, sources and changelog. Keep detailed unresolved research in development records; use compact evidence-note markers on supported entries when a specific non-blocking uncertainty is useful to the player.
 
-Sections are conditional by guide type; omit irrelevant sections rather than fill them with boilerplate. Select appropriate comparison charts, shopping checklists, route tables, equipment, maps or other components according to [production workflow](PRODUCTION.md). Never invent measurements, coordinates or shopping requirements merely to populate a template. The quick reference moves ahead of detailed data so a player can use it during gameplay.
+The sequence is a starting point, not a mandatory chapter count or fixed page layout. Sections and their order are conditional by guide type and user objective; omit irrelevant sections rather than fill them with boilerplate. The Mage Fishing & Cooking chapter structure is specific to that combined profession/class guide, not a global rule. Select appropriate comparison charts, shopping checklists, route tables, equipment, maps or other components according to [production workflow](PRODUCTION.md). Never invent measurements, coordinates or shopping requirements merely to populate a template. The quick reference moves ahead of detailed data so a player can use it during gameplay.
 
 ## Table conventions
 | Table | Required columns when relevant |
@@ -26,9 +26,9 @@ Sections are conditional by guide type; omit irrelevant sections rather than fil
 Use exact in-game names; distinguish raw ingredients, learned recipe and crafted output. Use en dash for ranges; gold/silver/copper units, clear coordinate order (x, y), explicit character vs profession level. Mark BoP, BoE or tradeable with text. Do not infer missing binding data; omit unsupported entries or withhold a route where binding matters. Show estimates and assumptions. Do not repeat identical large tables in prose.
 
 ## Visual language
-Common shell: charcoal/ink, subdued textured surfaces, antique-gold trim, restrained corner details, serif headings and system sans-serif body. Use CSS and original vector ornaments rather than game asset extraction. Lore-related motifs must fit the class or subject. Avoid decorative overload, glossy SaaS dashboards and generic skull/cathedral styling.
+Shared design language: subdued crafted surfaces, restrained ornamental details, readable serif headings and system sans-serif body. Charcoal/ink and antique gold are useful examples, not mandatory colors for every theme. Compose the palette, materials and motifs from the relevant faction, race, class and subject layers. Use CSS and original vector ornaments rather than game asset extraction. Lore-related motifs must fit the class or subject. Avoid decorative overload, glossy SaaS dashboards and generic skull/cathedral styling.
 
-Proposed theme tokens (not a finalized palette):
+Mage-specific example tokens (not global defaults):
 | Token | Mage prototype | Use |
 |---|---|---|
 | background | #0b101b | page |
@@ -65,4 +65,4 @@ Apply [the tooltip specification](TOOLTIPS.md) throughout guide types. Item, spe
 
 
 ## Binding Mage reference
-For Mage Fishing & Cooking follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). The actual archived original governs visual fidelity; the generic template and rejected implementation are not authority. Owner rejection reopens the review. Targeted corrections and actual rendered comparison, including tooltip-content audit, must precede renewed acceptance.
+For revisions of `mage-fishing-cooking` only, follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). Its archived original governs that guide's visual fidelity; the generic template and rejected implementation are not authority for that correction. Other guides use their own composed visual identity and appropriate content structure under [THEMES.md](THEMES.md) and [PRODUCTION.md](PRODUCTION.md). Owner rejection reopens the affected guide's review. Targeted corrections and rendered comparison, including tooltip-content audit, must precede renewed acceptance.

@@ -31,10 +31,13 @@ The browser suite exercises local file URLs with the network offline, three view
 
 The Mage manifest uses ordered shopping groups and budget labels. Each row has one purpose group, one required/optional designation and, for priced rows, one budget category. Keep required and optional budget categories distinct. A dual-purpose recipe appears once with its additional use in the description. The compiler derives the budget and live checklist values from the same quantities, pack sizes and base prices. Gathered rows count toward completion with no purchase value. Preserve item and section identifiers when regrouping to retain saved checkmarks.
 
+## Theme selection boundary
+Theme layer choices are independent of guide identity and chapter arrangement. The current Mage class branch in src/guide.py also loads guide-specific CSS and injects a fixed title. This coupling must be removed during targeted renderer correction: keep class tokens and ornaments reusable and select the reference-specific layout/style/title through the guide ID or explicit manifest presentation profile. Do not hardcode nine chapters or Mage colors for unrelated manifests. Test Alliance Mining and a different Mage guide manifest (synthetic layout fixture, not new gameplay research) for absence of reference-specific title and layout leakage; verify class accents and selected faction/race/subject remain correct. This is pending implementation, not a completed test.
+
 ## Mage chapters and item facts
 
 The manifest groups individual components into ordered chapters. Food cards and bars read the same item bonus. Quest checks have a separate saved-state key from purchases. Seller scope and reputation faction are independent. Each vendor offer selects the shared documented discount rule; the compiler applies it to its base pack price.
 
 
 ## Binding Mage reference
-For Mage Fishing & Cooking follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). The actual archived original governs visual fidelity; the generic template and rejected implementation are not authority. Owner rejection reopens the review. Targeted corrections and actual rendered comparison, including tooltip-content audit, must precede renewed acceptance.
+For revisions of `mage-fishing-cooking` only, follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). Its archived original governs that guide's visual fidelity; the generic template and rejected implementation are not authority for that correction. Other guides use their own composed visual identity and appropriate content structure under [THEMES.md](THEMES.md) and [PRODUCTION.md](PRODUCTION.md). Owner rejection reopens the affected guide's review. Targeted corrections and rendered comparison, including tooltip-content audit, must precede renewed acceptance.
