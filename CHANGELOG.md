@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — guide production contract (2026-12-01)
+- Specified short-request workflow, proposed defaults, category-specific optimization, component selection and acceptance criteria for autonomous guide authoring.
+- Added repository-root AGENTS.md for agent handoff; Mage remains first implementation, Alliance Mining is a cross-category acceptance scenario.
+- No new gameplay research, generator implementation, deployment or merge.
+
 ## Unreleased — layered visual identity (2026-12-01)
 - Recorded owner-requested faction and race theming in addition to class identity.
 - Added theme composition specification, draft palettes, cultural motif directions and mixed-faction guidance.

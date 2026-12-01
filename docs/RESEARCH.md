@@ -1,7 +1,7 @@
 # Research and verification workflow (approved policy v0.2)
 
 ## Intake
-Record game edition, live patch/build if available, faction, class/spec, level and skill ranges, goal, budget and user constraints. Distinguish required steps from optional improvements. Preserve decisions and alternatives.
+Record game edition, live patch/build if available, faction, class/spec, level and skill ranges, goal, budget and user constraints. Distinguish required steps from optional improvements. Preserve decisions and alternatives. Resolve unspecified parameters using [production defaults](PRODUCTION.md), and evaluate efficiency using the actual guide category rather than assuming a universal metric. Ask only when an essential decision cannot be handled with conditional routes or a reasonable default.
 
 ## Primary research authority: Wowhead
 Start with Wowhead for every relevant subject. Treat its database records, editorial guides and relevant player comments as the primary research resource. Prefer the Forever-specific edition or material explicitly shown to apply to the current Forever game. Record direct source URLs, guide sections, item/NPC/quest/spell IDs and comment permalinks or identifiers when available.

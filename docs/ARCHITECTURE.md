@@ -22,6 +22,8 @@ tests/                 data and behavior checks
 dist/                  generated self-contained HTML
 ```
 
+Natural-language guide intake resolves an explicit request manifest (scope, objective, assumptions, route constraints and required components). A research-capable authoring agent populates and validates structured data; a deterministic build renders it. A static renderer alone cannot research or interpret new prompts. See [PRODUCTION.md](PRODUCTION.md) and repository-root AGENTS.md.
+
 Only docs and templates are introduced at this stage; the remaining directories are proposed. Do not create empty scaffolding unnecessarily.
 
 ## Data contracts

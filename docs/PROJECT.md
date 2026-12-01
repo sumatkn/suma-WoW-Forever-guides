@@ -20,6 +20,8 @@ Interaction direction: in-game-style hover/tap tooltips for game entities with W
 
 Theme direction: faction establishes heraldry and structural materials; race establishes cultural texture and ornament; class establishes character accents; subject adds relevant motifs. Use explicit scope and preserve semantic colors, readability and correct faction access. See [THEMES.md](THEMES.md).
 
+Production objective: a short natural-language request (e.g. most efficient Alliance Mining leveling guide) is sufficient to initiate research, route optimization, appropriate component selection, thematic rendering, validation and HTML delivery. Ordinary defaults should not require repeated clarification. See [PRODUCTION.md](PRODUCTION.md). Proposed operational defaults are subject to owner override.
+
 Approval of direction does not authorize merging PR #1. Detailed implementation choices, final visual assets, licensing and actual hosting deployment remain open.
 
 ## Current inventory
@@ -47,7 +49,7 @@ Prototype data is inherited, not independently verified. Its listed twelve recip
 3. Audit shared Fishing/Cooking data against current Forever evidence; record discrepancies.
 4. Build data model, renderer and common components. Produce Mage guide as reference implementation.
 5. Validate offline, mobile, accessibility, arithmetic and state behavior; release only verified content.
-6. Migrate Rogue; then add more classes and guide types as requested.
+6. Validate generalization with an Alliance Mining guide from a one-line request; migrate Rogue and add more classes and guide types as requested. Mage remains the first reference implementation.
 
 ## Non-goals for initial release
 No accounts/backend, live scraping, automated gameplay, addon development, mandatory dependencies for readers or speculative game database claims. No deployment, licensing choice or public release until approved.

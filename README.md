@@ -6,9 +6,13 @@ Unofficial, player-focused guides for WoW: Forever, with composable faction, rac
 
 Research starts with Wowhead (database entries, editorial guides and relevant comments). Publish reasonably substantiated, Forever-applicable guidance. Use discreet linked evidence-note popovers for narrowly scoped uncertainty on otherwise useful, supported content; keep unsupported claims and unresolved mandatory steps out of published routes.
 
+## Request a guide
+Example: "Make the most efficient Mining leveling guide for the Alliance." A guide-producing agent should resolve ordinary defaults, research current Forever mechanics, compare practical routes, select relevant components and theme, validate the result, and deliver a standalone HTML guide. See [guide production workflow](docs/PRODUCTION.md) and [agent instructions](AGENTS.md). This is a target capability, not an implemented generator yet.
+
 ## Start here
 - [Project charter and inventory](docs/PROJECT.md)
 - [Research and verification workflow](docs/RESEARCH.md)
+- [Guide production workflow and acceptance tests](docs/PRODUCTION.md)
 - [Guide format and visual standard](docs/GUIDE-STANDARD.md)
 - [Architecture and delivery](docs/ARCHITECTURE.md)
 - [Entity tooltips and evidence notes](docs/TOOLTIPS.md)

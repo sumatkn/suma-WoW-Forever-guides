@@ -11,7 +11,7 @@
 8. Farming/acquisition reference and class-specific recommendations.
 9. Supported exceptions and rare options, sources and changelog. Keep detailed unresolved research in development records; use compact evidence-note markers on supported entries when a specific non-blocking uncertainty is useful to the player.
 
-Sections are conditional by guide type; omit irrelevant sections rather than fill them with boilerplate. The quick reference moves ahead of detailed data so a player can use it during gameplay.
+Sections are conditional by guide type; omit irrelevant sections rather than fill them with boilerplate. Select appropriate comparison charts, shopping checklists, route tables, equipment, maps or other components according to [production workflow](PRODUCTION.md). Never invent measurements, coordinates or shopping requirements merely to populate a template. The quick reference moves ahead of detailed data so a player can use it during gameplay.
 
 ## Table conventions
 | Table | Required columns when relevant |
