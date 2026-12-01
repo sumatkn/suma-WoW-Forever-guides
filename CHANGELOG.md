@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased — simplified price tooltip (2026-12-01)
+- Owner clarified coin tooltip is a minimal reputation-standing/price list, without percentages, selectors, market data or elaborate calculations. Keep pricing research and arithmetic internal; ordinary shopping totals remain separate.
+
 ## Unreleased — vendor pricing standard (2026-12-01)
 - Owner requested vendor purchase costs and reputation discounts in compact gold coin tooltips instead of default AH pricing.
 - Defined vendor-price provenance, package/discount handling, accessible coin interaction and vendor-only totals; updated production instructions and templates.
