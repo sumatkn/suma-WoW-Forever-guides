@@ -77,10 +77,12 @@ Prefer interactive disclosure: an NPC/location name or small recognizable map-pi
 
 Retain actionable core instructions, scope and material gates inline. In shopping lists retain each item's seller/trainer and zone/coordinates on its own row as previously approved; hover/click on that compact acquisition entry may reveal deeper detail without extra columns. In other components keep only the necessary orientation inline and place secondary detail in the associated tooltip. Essential details must be accessible through a no-JS disclosure/fallback; print need not dictate screen layout. Digital-first does not mean omitting research or hiding a mandatory requirement.
 
+## 12. Layered themes — owner approved
+Use faction → class → race → content as the four independent decorative layers; shared components and fixed gameplay-semantic colors remain separate. Follow THEMES.md and the accepted palette and material specimens in THEME-PALETTES.md, including the Skyborne race direction with either faction. Ground new cultural, color and lore choices in the designated references; use only Forever-applicable gameplay data as authoritative. These are flexible design references, not fixed skins, verified official client RGB, or exhaustive assets. Preserve the individual established guide identity on revision. The owner discontinued image generation for this reference exercise; do not require generated image drafts or treat them as accepted production assets. Palette/format implementation and actual render verification remain pending.
+
 ## Review queue (not yet newly approved)
 10. Quick reference
 11. Typography and formatting
-12. Layered themes — owner-defined order and sources approved; prior palette specimens accepted and preserved in THEME-PALETTES.md. Additional Skyborne race palette awaiting owner approval.
 13. Guide layout/navigation
 
 Previously approved project policies remain in effect while component reviews proceed. Do not mark queued proposals as newly approved. Update this document and reconcile older examples when owner approves refinements.

@@ -1,5 +1,5 @@
 # Layered visual identity (design specification)
-Date: 2026-12-01. Owner requested faction and race themes in addition to class themes. The owner accepted the previously presented layer samples as design references. See [THEME-PALETTES.md](THEME-PALETTES.md) for their exact preserved hex values and proposed Skyborne addition awaiting approval. These are design references, not final assets or verified client RGB.
+Date: 2026-12-01. Owner requested faction and race themes in addition to class themes. The owner accepted the previously presented layer samples as design references. See [THEME-PALETTES.md](THEME-PALETTES.md) for their exact preserved hex values and approved Skyborne addition. These are design references, not final assets or verified client RGB.
 
 ## Objective
 Maintain a recognizable Suma guide identity while expressing the relevant Warcraft faction, racial culture, class and guide subject. Aim for original-era Warcraft interface craftsmanship, rich but restrained materials and lore-appropriate symbolism. Avoid generic modern UI, excessive Gothic architecture and clutter.
@@ -43,7 +43,7 @@ Neutral: parchment, brass, weathered wood, cartographic and artisan motifs. Use 
 | Dwarf | Runic stone, engraved metal, mountain and forge motifs |
 | Night Elf | Silver, living wood, moon and kaldorei botanical motifs |
 | Gnome | Brass, mechanical engraving, precise gears and compact engineering detail |
-| Skyborne (proposed) | Highborne-derived ornament, pale stone, wind/feather motifs, cool celestial blue, aged gold and ivory; both faction variants; see THEME-PALETTES.md for source evidence and proposed swatches |
+| Skyborne | Highborne-derived ornament, pale stone, wind/feather motifs, cool celestial blue, aged gold and ivory; both faction variants; see THEME-PALETTES.md for source evidence and approved design swatches |
 
 Choose a culture appropriate to the specific guide; do not imply racial or class eligibility from examples. Validate lore context and exact game roster during implementation. Race decoration is optional, not mandatory for general faction or class guides. No blanket fantasy stereotypes or unsupported lore symbols. Other races and subcultures can be added as relevant to Forever.
 

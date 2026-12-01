@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — Skyborne palette approval (2026-12-01)
+- Owner approved Skyborne racial palette/direction, completing the four-layer theme design review. Preserve earlier accepted swatches and independent faction composition.
+- Owner discontinued reference image generation; image drafts are not required or binding assets. Resume remaining formatting/component review. No production renderer or assets changed.
+
 ## Unreleased — preserved palette specimens and proposed Skyborne layer (2026-12-01)
 - Owner accepted prior four-layer palette samples; saved their exact values and design directions in THEME-PALETTES.md.
 - Added proposed Skyborne race palette for owner approval, grounded in Forever race sources; accommodates both factions. No production assets or game-data changes.

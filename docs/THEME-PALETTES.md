@@ -1,5 +1,5 @@
 # Theme palette reference specimens
-Owner accepted the previously presented layer samples on 2026-12-01 and requested an additional Skyborne race specimen for approval. The hex values below preserve those exact samples. These are reusable approved decorative design directions, not mandatory skins, official game color measurements, final artwork or verified runtime assets. The class-color sample is a historical reference anchor; verify actual Forever values before claiming official game RGB, and follow RESEARCH.md for any Classic-only gameplay fallback. Use independent faction → class → race → content layers per THEMES.md; semantic colors in COMPONENTS.md remain fixed. Research new subjects as necessary rather than requiring an exhaustive palette catalog.
+Owner accepted the previously presented layer samples on 2026-12-01 and subsequently approved the Skyborne palette and design direction. The owner discontinued image reference generation; generated image drafts are not binding assets or required inputs. The hex values below preserve those exact samples. These are reusable approved decorative design directions, not mandatory skins, official game color measurements, final artwork or verified runtime assets. The class-color sample is a historical reference anchor; verify actual Forever values before claiming official game RGB, and follow RESEARCH.md for any Classic-only gameplay fallback. Use independent faction → class → race → content layers per THEMES.md; semantic colors in COMPONENTS.md remain fixed. Research new subjects as necessary rather than requiring an exhaustive palette catalog.
 
 ## Layer 1: Faction — approved samples
 | Faction | Ground | Deep material | Accent | Trim | Light detail | Direction |
@@ -35,7 +35,7 @@ Reference: https://warcraft.wiki.gg/wiki/Class_colors . Use supporting shades an
 | Night Elf | #29273E | #594E77 | #5C8272 | #C3C4D6 | Living wood, botanical ornament and lunar symbolism |
 | Gnome | #45403B | #9D7944 | #BC985B | #B5BFC4 | Machined brass, gears and mechanical engraving |
 
-### Skyborne (shen'dorei) — proposed, awaiting owner approval
+### Skyborne (shen'dorei) — owner approved design direction
 | Role | Color | Design direction |
 |---|---|---|
 | Deep storm slate | #293D50 | Dark structural background, storm shadows |

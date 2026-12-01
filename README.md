@@ -37,4 +37,4 @@ The Mage visual baseline is guide-specific, not the global template. New guides 
 
 Authoritative thematic and lore references: [Wowhead Forever](https://www.wowhead.com/forever), [Warcraft Wiki](https://warcraft.wiki.gg), [Petopia Forever](https://www.wow-petopia.com/forever/). Wowhead and Petopia are co-primary for Hunter pet information. Theme order: faction, class, race, content. See docs/THEMES.md and docs/RESEARCH.md.
 
-[Theme palette reference specimens](docs/THEME-PALETTES.md): accepted samples for faction, class, race and content; proposed Skyborne addition pending owner approval.
+[Theme palette reference specimens](docs/THEME-PALETTES.md): accepted samples for faction, class, race and content; approved Skyborne addition.
