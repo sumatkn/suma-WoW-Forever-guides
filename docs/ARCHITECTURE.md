@@ -1,0 +1,39 @@
+# Architecture and delivery (proposal)
+
+Keep the source maintainable and the reader's artifact simple. A static build can assemble standalone HTML files with embedded CSS, data and JS. Proposed implementation: plain HTML/CSS/JS with a small offline build script (language/tooling not finalized). No framework requirement.
+
+```
+docs/                  project standards and decisions
+templates/             content and HTML shells
+archive/               unchanged historical drafts
+data/
+  sources/             evidence records
+  items/               canonical IDs, names, effects
+  recipes/             inputs, outputs, requirements, thresholds
+  acquisition/         vendors, quests, drops, zones
+guides/
+  professions/         guide-specific route and recommendations
+  classes/             future class-specific guides
+src/
+  components/          reusable markup and interactions
+  themes/              shared tokens and class overrides
+scripts/               validation and build
+tests/                 data and behavior checks
+dist/                  generated self-contained HTML
+```
+
+Only docs and templates are introduced at this stage; the remaining directories are proposed. Do not create empty scaffolding unnecessarily.
+
+## Data contracts
+Stable internal ID separate from game ID; game ID may be null. Use structured fields, not formatted prose, for numerical facts. Store currency as integer copper, duration in seconds, quantities in units, coordinates as numeric x/y plus zone, profession thresholds as explicit orange/yellow/green/grey skill boundaries. Preserve source references and status per field. Use null for unknowns. Distinguish live, planned and historical versions.
+
+Recipes reference item IDs, reagent quantities, output quantity, profession, thresholds, acquisition IDs, level/skill requirements and station. Acquisition records include type, faction, NPC/quest/zone, coordinates, binding and price (if vendor). Guide records reference canonical IDs, define routes, class priorities, required/optional selections, route assumptions and estimated craft quantities. Do not duplicate shared item data by class. Use stable checklist IDs including guide/route context where necessary; version persisted state and handle unavailable storage gracefully.
+
+## Git workflow
+Default branch holds accepted changes. Use feature branches and reviewable PRs. Keep research updates separate from rendering changes where practical. Use concise commits; record data corrections and design decisions. No credentials, tokens, personal data or unlicensed media. The repository is public.
+
+## Validation
+Check references, duplicate IDs, valid status/source combinations, nonnegative integer prices/quantities, sorted skill thresholds, rank gates, aggregate totals, guide route gaps, source coverage and generated HTML. Verify accessible table headers and labels, keyboard, no network dependencies, mobile width, print, storage/copy/reset fallbacks, chart and table consistency.
+
+## Delivery
+Distribute each guide as standalone HTML (no server required); optionally build a browsable index and GitHub Pages later, after approval. Version guides and data separately when appropriate. Preserve previous releases and changelogs. Hosting, exact build stack, licensing and release policy need owner review.

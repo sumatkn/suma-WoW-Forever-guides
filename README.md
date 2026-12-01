@@ -1,2 +1,18 @@
-# suma-WoW-Forever-guides
-My personal guides for WoW: Forever 
+# Suma's WoW: Forever Guides
+
+Unofficial, player-focused guides for WoW: Forever, with class-specific themes, practical reference tables and offline interactive HTML.
+
+**Status:** foundation proposal, not a verified gameplay release.
+
+## Start here
+- [Project charter and inventory](docs/PROJECT.md)
+- [Research and verification workflow](docs/RESEARCH.md)
+- [Guide format and visual standard](docs/GUIDE-STANDARD.md)
+- [Architecture and delivery](docs/ARCHITECTURE.md)
+- [Content authoring template](templates/guide.md)
+- [HTML layout template](templates/guide.html)
+- [Changelog](CHANGELOG.md)
+
+First milestone: verify and rebuild the Mage Fishing & Cooking guide, then migrate the Rogue guide using the same source data.
+
+No affiliation with Blizzard Entertainment is implied. Game names and related intellectual property belong to their respective owners. Do not distribute extracted game assets without appropriate permission. Licensing and hosting decisions remain pending owner approval.

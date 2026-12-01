@@ -1,0 +1,54 @@
+# Guide format and visual standard (proposal v0.1)
+
+## Universal content order
+1. Header: project identity, descriptive title, game edition, class/spec/faction where applicable, level/skill span, version, verified date and status.
+2. Quick reference: primary targets, key choices and prerequisites.
+3. Local section navigation.
+4. Shopping/preparation: grouped by vendor/zone, required vs optional, individual costs, total, binding and acquisition details.
+5. Main progression: chronological, skill/level bands, actions, estimated quantities, alternatives and prerequisites.
+6. Mechanics and comparisons: only charts that improve decisions; include numeric table/text equivalents.
+7. Equipment, consumables, quests and unlocks.
+8. Farming/acquisition reference and class-specific recommendations.
+9. Exceptions, rare options, unresolved data, sources and changelog.
+
+Sections are conditional by guide type; omit irrelevant sections rather than fill them with boilerplate. The quick reference moves ahead of detailed data so a player can use it during gameplay.
+
+## Table conventions
+| Table | Required columns when relevant |
+|---|---|
+| Shopping | Item/recipe, requirement, cost, binding, acquisition/vendor/zone/coordinates, required/optional |
+| Progression | Skill/level range, action, materials or quantity estimate, location, prerequisites, alternative |
+| Buffs | Item, effect/value, duration, requirements, reagents, source |
+| Farming | Raw item, source, zone/subzone, pool/open water, effective skill/time, intended use |
+| Equipment | Item, benefit, requirements, source, binding |
+| Quests | Quest, NPC/location, requirements, objectives, reward |
+
+Use exact in-game names; distinguish raw ingredients, learned recipe and crafted output. Use en dash for ranges; gold/silver/copper units, clear coordinate order (x, y), explicit character vs profession level. Mark BoP, BoE or tradeable with text; unknown is not tradeable. Show estimates and assumptions. Do not repeat identical large tables in prose.
+
+## Visual language
+Common shell: charcoal/ink, subdued textured surfaces, antique-gold trim, restrained corner details, serif headings and system sans-serif body. Use CSS and original vector ornaments rather than game asset extraction. Lore-related motifs must fit the class or subject. Avoid decorative overload, glossy SaaS dashboards and generic skull/cathedral styling.
+
+Proposed theme tokens (not a finalized palette):
+| Token | Mage prototype | Use |
+|---|---|---|
+| background | #0b101b | page |
+| surface | #141e2d | sections |
+| border | #364b63 | structure |
+| text | #e2ebf5 | body |
+| muted | #aebfd1 | supporting information |
+| gold | #d5b778 | trim, headings, money |
+| class accent | #8cd9ff | mage/frost, links |
+| secondary accent | #c9a6ff | mage/arcane |
+| warning | #ffb49e | binding, caution |
+
+Preserve semantic skill colors across themes: orange #e99a4c, yellow #e2c75b, green #68b77d, grey #7e8998, with explicit labels/legend. Do not use color alone for meaning. Keep spell damage, intellect, fishing and attack power distinguishable with labels.
+
+Mage motif: arcane sigil, restrained frost/arcane highlights. Rogue motif proposal: leather/iron, shadows, muted amber; Warrior proposal: forged metal, battle-worn red/brown. These are draft directions, not approved individual palettes.
+
+## Layout and interaction
+Single column reading flow; limited multi-column summaries when space permits. Table wrappers scroll horizontally without overflowing the entire page. Use readable sizing, visible keyboard focus, labeled controls, semantic headings and table headers, contrast checks, responsive and print styling. No autoplay or distracting motion.
+
+Shopping lists use stable item IDs, derived totals and locally saved state, with copy remaining and explicit reset. No hidden state tracking or telemetry. Calculators show formula/units and valid ranges. Charts must be readable offline and without color alone; static data should remain usable without JS. Prefer HTML/CSS/SVG and native controls; no external CDNs.
+
+## Content voice
+Direct, concise and practical. Start with useful decisions, then evidence. Aesthetics may use thematic titles, but primary headings remain descriptive. Avoid unsupported superlatives. Source links and data confidence must be understandable to readers.
