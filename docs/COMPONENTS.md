@@ -102,3 +102,6 @@ Use faction → class → race → content as the four independent decorative la
 13. Guide layout/navigation
 
 Previously approved project policies remain in effect while component reviews proceed. Do not mark queued proposals as newly approved. Update this document and reconcile older examples when owner approves refinements.
+
+## Cross-component owner corrections (2026-12-01)
+All shared tooltips prefer right-side placement, then left-side placement, rather than covering subsequent item rows. Narrow-screen vertical fallback must not intercept links during transient hover; pinning permits interaction. See TOOLTIPS.md. All gold/silver/copper monetary amounts use fixed semantic denomination colors and explicit units across static and dynamic presentations, per PRICING.md.

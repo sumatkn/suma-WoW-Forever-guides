@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — owner tooltip/currency corrections (2026-12-01)
+- Prefer right-side preview placement, flip left, retain non-intercepting vertical fallback on narrow viewports and pinned links.
+- Apply consistent denomination colors to static and dynamic money amounts; add contract and browser tests. Tranche-2 CI passed; new verification pending.
+
 ## Unreleased — acquisition/location components (2026-12-01)
 - Add canonical location disclosures, named location tokens, eligible seller previews and explicit distributed search-start vs exact coordinate validation. Migrate selected existing route and catch locations without adding unsupported precision.
 - Add offline location interaction and data contract tests. Previous CI run passed; new tranche verification pending. No release or data audit claim.

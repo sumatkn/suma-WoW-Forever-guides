@@ -9,25 +9,38 @@
     if (!active) return;
     const anchor = active.querySelector("summary").getBoundingClientRect();
     const panel = active.querySelector(".bubble");
-    const width = panel.offsetWidth,
-      height = panel.offsetHeight;
-    panel.style.left =
-      Math.max(6, Math.min(innerWidth - width - 6, anchor.left)) + "px";
-    const below = anchor.bottom + 3;
-    panel.style.top =
-      Math.max(
-        6,
-        Math.min(
-          innerHeight - height - 6,
-          below + height < innerHeight ? below : anchor.top - height - 3,
-        ),
-      ) + "px";
+    const margin = 6, gap = 8;
+    const width = panel.offsetWidth, height = panel.offsetHeight;
+    const clamp = (n, lo, hi) => Math.max(lo, Math.min(n, Math.max(lo, hi)));
+    let left, top, placement;
+    // Prefer lateral placement to preserve access to the rows directly below.
+    if (anchor.right + gap + width <= innerWidth - margin) {
+      left = anchor.right + gap;
+      top = anchor.top;
+      placement = "right";
+    } else if (anchor.left - gap - width >= margin) {
+      left = anchor.left - gap - width;
+      top = anchor.top;
+      placement = "left";
+    } else {
+      // Narrow viewports: use the larger vertical space, without intercepting
+      // other links during a transient hover. Clicking/tapping pins the panel.
+      left = anchor.left;
+      const below = innerHeight - margin - anchor.bottom;
+      const above = anchor.top - margin;
+      placement = below >= height + gap || below >= above ? "below" : "above";
+      top = placement === "below" ? anchor.bottom + gap : anchor.top - height - gap;
+    }
+    panel.dataset.placement = placement;
+    panel.style.left = clamp(left, margin, innerWidth - width - margin) + "px";
+    panel.style.top = clamp(top, margin, innerHeight - height - margin) + "px";
   }
   function dismiss(restore = false) {
     clearTimeout(timer);
     if (!active) return;
     const summary = active.querySelector("summary");
     active.open = false;
+    delete active.dataset.pinned;
     summary.setAttribute("aria-expanded", "false");
     active = null;
     pinned = false;
@@ -43,6 +56,7 @@
     if (active !== details) dismiss();
     active = details;
     pinned ||= pin;
+    details.dataset.pinned = pinned ? "true" : "false";
     details.open = true;
     details.querySelector("summary").setAttribute("aria-expanded", "true");
     position();
@@ -57,7 +71,7 @@
         !details.contains(document.activeElement)
       )
         dismiss();
-    }, 160);
+    }, 250);
   }
   document.querySelectorAll(".preview").forEach((details) => {
     const summary = details.querySelector("summary");

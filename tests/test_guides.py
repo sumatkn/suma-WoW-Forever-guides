@@ -4,7 +4,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from guide import ROOT, Renderer, data, money, read, validate
+from guide import ROOT, Renderer, data, money, money_markup, read, validate
 
 
 class GuideContracts(unittest.TestCase):
@@ -75,8 +75,8 @@ class GuideContracts(unittest.TestCase):
 
     def test_coin_tiers_units_and_currency(self):
         html = Renderer(self.mining, self.db).render()
-        self.assertIn("Honored <b>9c", html)
-        self.assertIn("5g 55s 10c", html)
+        self.assertIn("Honored <b>" + money_markup(9), html)
+        self.assertIn(money_markup(55510), html)
         self.assertEqual(money(0), "0c")
         self.mage["sections"][0].pop("groups")
         self.mage["sections"][0]["rows"] = [
@@ -87,7 +87,7 @@ class GuideContracts(unittest.TestCase):
         self.assertIn("80s", fragment)
         self.assertIn("Pack of 5", fragment)
         self.assertEqual(fragment.count('class="preview coin"'), 1)
-        self.assertIn("Honored <b>36s", fragment)
+        self.assertIn("Honored <b>" + money_markup(3600), fragment)
         self.db["offers"]["mining-pick"]["pack"] = 0
         with self.assertRaises(ValueError):
             validate(self.mining, self.db)
@@ -162,3 +162,12 @@ class GuideContracts(unittest.TestCase):
         self.db["locations"]["goldshire-copper"]["coordinate_role"] = "exact"
         with self.assertRaises(ValueError):
             validate(self.mining, self.db)
+
+    def test_currency_denominations(self):
+        self.assertEqual(money_markup(0), '<span class="currency-copper">0c</span>')
+        self.assertEqual(money_markup(123456), '<span class="currency-gold">12g</span> <span class="currency-silver">34s</span> <span class="currency-copper">56c</span>')
+        html = Renderer(self.mage, self.db).render()
+        self.assertIn(money_markup(10000), html)
+        self.assertIn('class="currency-gold"', html)
+        self.assertIn('class="currency-silver"', html)
+        self.assertIn('class="currency-copper"', html)

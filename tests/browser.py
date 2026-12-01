@@ -27,6 +27,35 @@ def check(context, path, width):
     assert page.evaluate(
         "new Set([...document.querySelectorAll('[id]')].map(e=>e.id)).size === document.querySelectorAll('[id]').length"
     )
+    # Hover a real item and check that lateral placement leaves subsequent rows reachable.
+    item = page.locator(".item").first
+    item_trigger = item.locator("summary")
+    item_trigger.scroll_into_view_if_needed()
+    item_trigger.focus()
+    panel = item.locator(".bubble")
+    assert item.evaluate("e=>e.open")
+    placement = panel.get_attribute("data-placement")
+    anchor = item_trigger.bounding_box()
+    bounds = panel.bounding_box()
+    assert bounds and bounds["x"] >= 0 and bounds["x"] + bounds["width"] <= width + 1
+    if placement == "right":
+        assert bounds["x"] >= anchor["x"] + anchor["width"]
+    elif placement == "left":
+        assert bounds["x"] + bounds["width"] <= anchor["x"]
+    else:
+        assert placement in ("above", "below")
+        assert panel.evaluate("e=>getComputedStyle(e).pointerEvents") == "none"
+    if width >= 1000:
+        assert placement in ("right", "left")
+        second = page.locator(".item summary").nth(1)
+        second.hover()
+        assert second.evaluate("e=>e.parentElement.open")
+    page.keyboard.press("Escape")
+    item_trigger.click()
+    assert item.get_attribute("data-pinned") == "true"
+    assert panel.evaluate("e=>getComputedStyle(e).pointerEvents") == "auto"
+    assert item.locator(".item-source").is_visible()
+    page.keyboard.press("Escape")
     coin = page.locator(".coin").first
     trigger = coin.locator("summary")
     trigger.scroll_into_view_if_needed()
@@ -75,6 +104,11 @@ def check(context, path, width):
     boxes = page.locator("[data-key]")
     boxes.first.check()
     page.reload()
+    assert page.locator(".check-progress [data-remaining] .currency-gold").count() > 0
+    assert page.locator(".check-progress [data-checked] .currency-copper").count() > 0
+    assert page.locator(".currency-gold").first.evaluate("e=>getComputedStyle(e).color") == "rgb(232, 196, 106)"
+    assert page.locator(".currency-silver").first.evaluate("e=>getComputedStyle(e).color") == "rgb(196, 205, 215)"
+    assert page.locator(".currency-copper").first.evaluate("e=>getComputedStyle(e).color") == "rgb(214, 154, 114)"
     assert boxes.first.is_checked()
     page.evaluate(
         "Object.defineProperty(navigator,'clipboard',{value:undefined,configurable:true})"

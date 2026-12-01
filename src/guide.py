@@ -63,6 +63,14 @@ def money(copper):
     )
 
 
+def money_markup(copper):
+    gold, remainder = divmod(copper, 10000)
+    silver, copper = divmod(remainder, 100)
+    units = [(gold, "gold", "g"), (silver, "silver", "s"), (copper, "copper", "c")]
+    return " ".join(f'<span class="currency-{name}">{amount}{suffix}</span>'
+                    for amount, name, suffix in units if amount) or '<span class="currency-copper">0c</span>'
+
+
 def check_source(db, key):
     source = db["sources"][key]
     require(
@@ -528,12 +536,12 @@ class Renderer:
                 label = row.get("budget", default_label)
                 budget[group][label] = budget[group].get(label, 0) + subtotal
                 location = self.offer_location(offer, named=True)
-                prices = f'<li>Base <b>{money(base)}</b></li>'
+                prices = f'<li>Base <b>{money_markup(base)}</b></li>'
                 if offer["policy"]:
                     policy = self.db["policies"][offer["policy"]]
                     numerator = base * (10000 - policy["basis_points"])
                     price, fraction = divmod(numerator, 10000)
-                    value = ("≈" if fraction else "") + money(price + int(fraction >= 5000))
+                    value = ("≈" if fraction else "") + money_markup(price + int(fraction >= 5000))
                     prices += f'<li>{escape(policy["standing"])} <b>{value}</b></li>'
                 heading = "Training fee" if offer["kind"] == "trainer" else "Vendor Price"
                 cost = self.preview("●", heading + ": " + name,
@@ -565,9 +573,9 @@ class Renderer:
         overview = []
         for scope, heading, total in [("Required", "Required subtotal", required),
                                       ("Optional", "Optional subtotal", optional)]:
-            overview.extend([escape(label), money(value)] for label, value in budget[scope].items())
-            overview.append([f"<strong>{heading}</strong>", money(total)])
-        overview.append(["<strong>Full vendor cost</strong>", money(full)])
+            overview.extend([escape(label), money_markup(value)] for label, value in budget[scope].items())
+            overview.append([f"<strong>{heading}</strong>", money_markup(total)])
+        overview.append(["<strong>Full vendor cost</strong>", money_markup(full)])
         parts = ['<h3>Budget at base prices</h3>', table(["Purchase category", "Base cost"], overview)]
         headers = ["Have", "Supply", "Qty", "Where to get it", "Use", "Price"]
         for scope, title in [("Required", "Required for efficient progression"),
@@ -588,7 +596,7 @@ class Renderer:
                 parts.extend(['<div data-component="shopping">', table(headers, rows), "</div>"])
             parts.append("</div>")
         progress = [[label, '<span data-count></span>', '<span data-checked></span>',
-                     '<span data-remaining></span>', money(total)]
+                     '<span data-remaining></span>', money_markup(total)]
                     for label, total in [("Required route", required), ("Full checklist", full)]]
         controls = ('<div class="tools only-js"><button data-action="copy">Copy remaining</button>'
                     '<button data-action="reset">Reset checklist</button><output aria-live="polite"></output></div>')

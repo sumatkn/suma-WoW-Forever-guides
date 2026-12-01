@@ -50,3 +50,6 @@ Owner approved: every item reference is [Exact Item Name], brackets and name in 
 
 ## Binding Mage reference
 For revisions of `mage-fishing-cooking` only, follow [MAGE-DESIGN-REFERENCE.md](MAGE-DESIGN-REFERENCE.md). Its archived original governs that guide's visual fidelity; the generic template and rejected implementation are not authority for that correction. Other guides use their own composed visual identity and appropriate content structure under [THEMES.md](THEMES.md) and [PRODUCTION.md](PRODUCTION.md). Owner rejection reopens the affected guide's review. Targeted corrections and rendered comparison, including tooltip-content audit, must precede renewed acceptance.
+
+## Owner correction — lateral placement
+Prefer an item/control's right side aligned to its top; flip to the left when the complete popup fits there instead. Avoid covering the next item links directly below the trigger. Clamp to the viewport on scroll and resize. If neither side fits (typically narrow screens), permit an above/below fallback, non-intercepting for transient hover; click/tap pins the panel and enables its interactive links. Preserve keyboard focus, Escape/outside dismissal and pointer access to side-placed links. Apply to all shared preview types. Test placement geometry, successive item interactions, pinning and narrow-view fallback.

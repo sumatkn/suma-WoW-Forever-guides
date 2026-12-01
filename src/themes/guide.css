@@ -660,3 +660,14 @@ header:before {
 .location-area{color:#e2ebf5}
 .location .bubble p b{color:#e8c46a}
 .location .bubble a{display:block;margin-top:.45rem}
+
+/* Owner correction: lateral tooltips; denomination colors independent of theme. */
+@media screen {
+  .enhanced .preview[data-pinned="false"] .bubble:is([data-placement="above"],[data-placement="below"]){
+    pointer-events:none;
+  }
+  .currency-gold{color:#e8c46a}
+  .currency-silver{color:#c4cdd7}
+  .currency-copper{color:#d69a72}
+  :is(.currency-gold,.currency-silver,.currency-copper){font-variant-numeric:tabular-nums;white-space:nowrap}
+}

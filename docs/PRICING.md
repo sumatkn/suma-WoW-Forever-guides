@@ -21,3 +21,6 @@ Test base price, supported reputation standings and corresponding prices, no-dis
 ## Current Forever coverage
 
 Each listed seller has a checked Forever NPC faction record. Vendor coins identify that faction and show base and supported Honored prices per purchase unit. For the 23c pole, mark the nearest-copper result approximate until the seller’s transaction rounding is directly confirmed. Trainer coins disclose the base fee pending profession-specific discount evidence. Other standing-specific rates require Forever evidence.
+
+## Currency presentation — owner correction
+Color the complete amount and denomination independently: gold #E8C46A, silver #C4CDD7, copper #D69A72 (selected accessible design shades). Keep g/s/c text or the authentic coin unit with accessible label, not color alone. Use the same tokens for vendor and training prices, item sell prices, aggregate budget totals and dynamically calculated checked/remaining amounts; zero is 0c. Do not change integer-copper arithmetic or infer new discount tiers. Print may use neutral text with denomination labels.
