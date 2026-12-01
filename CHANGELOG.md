@@ -1,0 +1,46 @@
+# Changelog
+
+## Unreleased — mandatory final quality review (2026-12-01)
+- Owner required critical evaluation of the verified rendered guide against the original request before completion/publication readiness.
+- Added objective review rubric, evidence-based pass criteria, iterative correction/rebuild/reverification workflow and review record requirements. Unresolved material defects block publication-ready status.
+- Updated agent instructions, production/research/design/architecture specifications, project status and index. No actual production guide or test execution added.
+
+## Unreleased — foundation handoff (2026-12-01)
+- Added root STATUS.md as a living catch-up, implementation status, blocker and next-action reference.
+- Updated AGENTS.md and documentation index with explicit onboarding and status-maintenance procedures.
+- Foundation specification considered ready for implementation by the owner; commit authorized, merge and deployment not authorized. No production implementation or gameplay verification added.
+
+## Unreleased — simplified price tooltip (2026-12-01)
+- Owner clarified coin tooltip is a minimal reputation-standing/price list, without percentages, selectors, market data or elaborate calculations. Keep pricing research and arithmetic internal; ordinary shopping totals remain separate.
+
+## Unreleased — vendor pricing standard (2026-12-01)
+- Owner requested vendor purchase costs and reputation discounts in compact gold coin tooltips instead of default AH pricing.
+- Defined vendor-price provenance, package/discount handling, accessible coin interaction and vendor-only totals; updated production instructions and templates.
+- Actual Forever prices, discount tiers and component implementation remain pending verification and testing.
+
+## Unreleased — guide production contract (2026-12-01)
+- Specified short-request workflow, proposed defaults, category-specific optimization, component selection and acceptance criteria for autonomous guide authoring.
+- Added repository-root AGENTS.md for agent handoff; Mage remains first implementation, Alliance Mining is a cross-category acceptance scenario.
+- No new gameplay research, generator implementation, deployment or merge.
+
+## Unreleased — layered visual identity (2026-12-01)
+- Recorded owner-requested faction and race theming in addition to class identity.
+- Added theme composition specification, draft palettes, cultural motif directions and mixed-faction guidance.
+- Updated guide metadata, architecture and HTML shell with illustrative faction tokens. Full themes and artwork are not yet implemented or tested.
+
+## Unreleased — tooltip design refinement (2026-12-01)
+- Added entity tooltip and compact evidence-note requirements; refined publication policy for supported entries with non-blocking uncertainty.
+- Documented Wowhead's Forever tooltip integration and offline-first fallback; runtime integration remains to be tested.
+- Added standalone interactive design prototype with synthetic data; no gameplay claims verified.
+
+## Unreleased — owner-approved foundation direction (2026-12-01)
+- Recorded all seven owner approvals; draft PR remains unmerged.
+- Established Wowhead-first research across database entries, editorial guides and relevant comments.
+- Changed publication gate: exclude insufficiently supported information from all player-facing content; preserve uncertainty internally and retain meaningful supported estimates and conditions.
+- Updated templates and architecture to reflect the new editorial standard.
+
+## Unreleased — foundation proposal (2026-12-01)
+- Documented Mage and Rogue draft provenance and known verification debt.
+- Proposed guide format, visual tokens, research/release workflow and static architecture.
+- Added content template and standalone HTML layout template.
+- No gameplay data newly verified; historical prototype not imported; no production release.

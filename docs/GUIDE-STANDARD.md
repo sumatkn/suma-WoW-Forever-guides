@@ -1,0 +1,64 @@
+# Guide format and visual standard (approved direction v0.2; detailed visual tokens proposed)
+
+## Universal content order
+1. Header: project identity, descriptive title, game edition, class/spec/faction/race where applicable, level/skill span, version, verified date and status.
+2. Quick reference: primary targets, key choices and prerequisites.
+3. Local section navigation.
+4. Shopping/preparation: grouped by vendor/zone, required vs optional, individual costs, total, binding and acquisition details.
+5. Main progression: chronological, skill/level bands, actions, estimated quantities, alternatives and prerequisites.
+6. Mechanics and comparisons: only charts that improve decisions; include numeric table/text equivalents.
+7. Equipment, consumables, quests and unlocks.
+8. Farming/acquisition reference and class-specific recommendations.
+9. Supported exceptions and rare options, sources and changelog. Keep detailed unresolved research in development records; use compact evidence-note markers on supported entries when a specific non-blocking uncertainty is useful to the player.
+
+Sections are conditional by guide type; omit irrelevant sections rather than fill them with boilerplate. Select appropriate comparison charts, shopping checklists, route tables, equipment, maps or other components according to [production workflow](PRODUCTION.md). Never invent measurements, coordinates or shopping requirements merely to populate a template. The quick reference moves ahead of detailed data so a player can use it during gameplay.
+
+## Table conventions
+| Table | Required columns when relevant |
+|---|---|
+| Shopping | Item/recipe, quantity, requirement, gold coin price tooltip where verified, binding, acquisition/vendor/zone/coordinates, required/optional |
+| Progression | Skill/level range, action, materials or quantity estimate, location, prerequisites, alternative |
+| Buffs | Item, effect/value, duration, requirements, reagents, source |
+| Farming | Raw item, source, zone/subzone, pool/open water, effective skill/time, intended use |
+| Equipment | Item, benefit, requirements, source, binding |
+| Quests | Quest, NPC/location, requirements, objectives, reward |
+
+Use exact in-game names; distinguish raw ingredients, learned recipe and crafted output. Use en dash for ranges; gold/silver/copper units, clear coordinate order (x, y), explicit character vs profession level. Mark BoP, BoE or tradeable with text. Do not infer missing binding data; omit unsupported entries or withhold a route where binding matters. Show estimates and assumptions. Do not repeat identical large tables in prose.
+
+## Visual language
+Common shell: charcoal/ink, subdued textured surfaces, antique-gold trim, restrained corner details, serif headings and system sans-serif body. Use CSS and original vector ornaments rather than game asset extraction. Lore-related motifs must fit the class or subject. Avoid decorative overload, glossy SaaS dashboards and generic skull/cathedral styling.
+
+Proposed theme tokens (not a finalized palette):
+| Token | Mage prototype | Use |
+|---|---|---|
+| background | #0b101b | page |
+| surface | #141e2d | sections |
+| border | #364b63 | structure |
+| text | #e2ebf5 | body |
+| muted | #aebfd1 | supporting information |
+| gold | #d5b778 | trim, headings, money |
+| class accent | #8cd9ff | mage/frost, links |
+| secondary accent | #c9a6ff | mage/arcane |
+| warning | #ffb49e | binding, caution |
+
+Preserve semantic skill colors across themes: orange #e99a4c, yellow #e2c75b, green #68b77d, grey #7e8998, with explicit labels/legend. Do not use color alone for meaning. Keep spell damage, intellect, fishing and attack power distinguishable with labels.
+
+Use the composable [theme specification](THEMES.md) for faction, race, class and subject layers. Faction-specific paths must be explicitly labeled in mixed-faction guides, regardless of theme. Race is optional and never inferred from class; a visual preference must not silently change guide eligibility or routes. Semantic colors override all decorative palettes.
+
+Mage motif: arcane sigil, restrained frost/arcane highlights. Rogue motif proposal: leather/iron, shadows, muted amber; Warrior proposal: forged metal, battle-worn red/brown. These are draft directions, not approved individual palettes.
+
+## Layout and interaction
+Single column reading flow; limited multi-column summaries when space permits. Table wrappers scroll horizontally without overflowing the entire page. Use readable sizing, visible keyboard focus, labeled controls, semantic headings and table headers, contrast checks, responsive and print styling. No autoplay or distracting motion.
+
+Shopping lists use compact gold coin price controls listing only applicable reputation standings and corresponding verified purchase prices, not per-row inline prices or default Auction House estimates. Keep quantities, source and required/optional status visible; provide labeled vendor-only totals and explicitly distinguish unpriced materials. See [PRICING.md](PRICING.md).
+
+Shopping lists use stable item IDs, derived totals and locally saved state, with copy remaining and explicit reset. No hidden state tracking or telemetry. Calculators show formula/units and valid ranges. Charts must be readable offline and without color alone; static data should remain usable without JS. Prefer HTML/CSS/SVG and native controls; no external CDNs.
+
+## Content voice
+Direct, concise and practical. Start with useful decisions, then evidence. Aesthetics may use thematic titles, but primary headings remain descriptive. Avoid unsupported superlatives. Use concise source links and last-checked dates; do not display internal evidence classifications or speculative callouts. Omit weakly supported claims. For a supported entry with a specific non-blocking uncertainty, use an amber exclamation-point marker with a short hover/focus/tap note and optional source link, rather than cluttering the main table. Keep essential gameplay conditions inline. Retain genuine estimates, supported alternatives and material gameplay conditions. Wowhead is the primary reference; synthesize original guide text and credit sources.
+
+## Final guide quality
+Apply [QUALITY-REVIEW.md](QUALITY-REVIEW.md) after the generated guide is verified. Judge the actual reader experience against the original request, not just conformity to the template. Correct omissions, inconsistency, visual or functional defects, and unnecessary clutter before publication readiness.
+
+## Entity tooltips and evidence notes
+Apply [the tooltip specification](TOOLTIPS.md) throughout guide types. Item, spell, recipe, quest and NPC names link to exact Forever records when established; previews use the corresponding entity and quality colors. Provide keyboard and touch interaction, offline fallback and a clear route to the source. Distinguish evidence notes from game quest icons and do not use color alone.

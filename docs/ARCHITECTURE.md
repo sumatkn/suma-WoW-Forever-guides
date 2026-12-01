@@ -1,0 +1,42 @@
+# Architecture and delivery (approved direction; implementation proposal)
+
+Keep the source maintainable and the reader's artifact simple. A static build can assemble standalone HTML files with embedded CSS, data and JS. Proposed implementation: plain HTML/CSS/JS with a small offline build script (language/tooling not finalized). No framework requirement.
+
+```
+docs/                  project standards and decisions
+templates/             content and HTML shells
+archive/               unchanged historical drafts
+data/
+  sources/             evidence records
+  items/               canonical IDs, names, effects
+  recipes/             inputs, outputs, requirements, thresholds
+  acquisition/         vendors, quests, drops, zones
+guides/
+  professions/         guide-specific route and recommendations
+  classes/             future class-specific guides
+src/
+  components/          reusable markup and interactions
+  themes/              shared, faction, race, class and subject tokens
+scripts/               validation and build
+tests/                 data and behavior checks
+dist/                  generated self-contained HTML
+```
+
+Natural-language guide intake resolves an explicit request manifest (scope, objective, assumptions, route constraints and required components). A research-capable authoring agent populates and validates structured data; a deterministic build renders it. A static renderer alone cannot research or interpret new prompts. See [PRODUCTION.md](PRODUCTION.md) and repository-root AGENTS.md.
+
+Only docs and templates are introduced at this stage; the remaining directories are proposed. Do not create empty scaffolding unnecessarily.
+
+## Data contracts
+Stable internal ID separate from game ID; game ID may be null. Use structured fields, not formatted prose, for numerical facts. Store currency as integer copper, duration in seconds, quantities in units, coordinates as numeric x/y plus zone, profession thresholds as explicit orange/yellow/green/grey skill boundaries. Preserve source references and status per field as internal metadata. Use null for unknowns. Build a publication projection that excludes unsupported claims, unapproved provisional records, internal research notes and planned-as-live facts. Allow explicitly reviewed evidence-note objects for non-blocking uncertainties on supported entries; the uncertain fields must not contribute to required steps or numeric calculations. Generate local tooltip previews from canonical data. Optional online Wowhead integration is an enhancement, not a dependency; see [TOOLTIPS.md](TOOLTIPS.md). Validate that filtering leaves complete routes, consistent totals and no dangling references; fail the build for incomplete required content. Distinguish live, planned and historical versions.
+
+Recipes reference item IDs, reagent quantities, output quantity, profession, thresholds, acquisition IDs, level/skill requirements and station. Acquisition records include type, faction, NPC/quest/zone, coordinates, binding and price (if vendor). Guide records reference canonical IDs, define routes, class priorities, required/optional selections, route assumptions and estimated craft quantities. Do not duplicate shared item data by class, race or faction. Guide scope (eligible faction/race/class and route variants) is distinct from presentation metadata (faction, race, class, subject theme IDs). Resolve CSS tokens by explicit role rather than arbitrary last-writer wins; validate compatible combinations and use neutral defaults for broad scope. See [THEMES.md](THEMES.md). Vendor price records and faction-specific discount policies feed coin tooltips and vendor-only cost summaries. Store verified undiscounted purchase price and purchase unit, currency, source/vendor, reputation faction and policy ID; keep unpriced rows distinct from zero. See [PRICING.md](PRICING.md). Use stable checklist IDs including guide/route context where necessary; version persisted state and handle unavailable storage gracefully.
+
+## Git workflow
+Default branch holds accepted changes. Use feature branches and reviewable PRs. Keep research updates separate from rendering changes where practical. Use concise commits; record data corrections and design decisions. No credentials, tokens, personal data or unlicensed media. The repository is public.
+
+## Validation
+The build/release process must support the mandatory final rendered-artifact quality review in [QUALITY-REVIEW.md](QUALITY-REVIEW.md), retaining review evidence and identifying the exact output revision reviewed. Automated tests are necessary where applicable but cannot by themselves establish editorial or visual quality. A changed release candidate must be reverified and reassessed; a failed or incomplete quality review blocks publication-ready status.
+Check references, duplicate IDs, valid status/source combinations, nonnegative integer prices/quantities, sorted skill thresholds, rank gates, aggregate totals, guide route gaps, source coverage and generated HTML. Verify accessible table headers and labels, keyboard, no network dependencies, mobile width, print, storage/copy/reset fallbacks, chart and table consistency. Test neutral, Horde, Alliance, race-specific and mixed-faction variants for contrast, semantic color preservation, clear route labels and offline rendering.
+
+## Delivery
+Distribute each guide as standalone HTML (no server required); optionally build a browsable index and GitHub Pages later, after approval. Version guides and data separately when appropriate. Preserve previous releases and changelogs. Potential GitHub Pages hosting with offline downloads is approved as a direction; actual deployment, exact build stack, licensing and release authorization remain open. Do not merge the foundation PR without explicit approval.

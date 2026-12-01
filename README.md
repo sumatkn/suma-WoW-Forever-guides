@@ -1,2 +1,31 @@
-# suma-WoW-Forever-guides
-My personal guides for WoW: Forever 
+# Suma's WoW: Forever Guides
+
+Unofficial, player-focused guides for WoW: Forever, with composable faction, race, class and subject themes, practical reference tables and offline interactive HTML.
+
+**Status:** foundation specification ready for implementation handoff; draft pull request remains unmerged. Not a verified gameplay release. See [STATUS.md](STATUS.md) for the living development state.
+
+Research starts with Wowhead (database entries, editorial guides and relevant comments). Publish reasonably substantiated, Forever-applicable guidance. Use discreet linked evidence-note popovers for narrowly scoped uncertainty on otherwise useful, supported content; keep unsupported claims and unresolved mandatory steps out of published routes.
+
+## Request a guide
+Example: "Make the most efficient Mining leveling guide for the Alliance." A guide-producing agent should resolve ordinary defaults, research current Forever mechanics, compare practical routes, select relevant components and theme, validate the result, and deliver a standalone HTML guide. See [guide production workflow](docs/PRODUCTION.md) and [agent instructions](AGENTS.md). This is a target capability, not an implemented generator yet.
+
+## Start here
+- [AI agent entry point](AGENTS.md)
+- [Current project status and handoff](STATUS.md)
+- [Project charter and inventory](docs/PROJECT.md)
+- [Research and verification workflow](docs/RESEARCH.md)
+- [Guide production workflow and acceptance tests](docs/PRODUCTION.md)
+- [Mandatory final quality review and correction loop](docs/QUALITY-REVIEW.md)
+- [Guide format and visual standard](docs/GUIDE-STANDARD.md)
+- [Architecture and delivery](docs/ARCHITECTURE.md)
+- [Entity tooltips and evidence notes](docs/TOOLTIPS.md)
+- [Vendor price and reputation tooltips](docs/PRICING.md)
+- [Layered visual themes](docs/THEMES.md)
+- [Interactive tooltip design prototype](templates/tooltip-demo.html)
+- [Content authoring template](templates/guide.md)
+- [HTML layout template](templates/guide.html)
+- [Changelog](CHANGELOG.md)
+
+First milestone: verify and rebuild the Mage Fishing & Cooking guide, then migrate the Rogue guide using the same source data.
+
+No affiliation with Blizzard Entertainment is implied. Game names and related intellectual property belong to their respective owners. Do not distribute extracted game assets without appropriate permission. Licensing and hosting decisions remain pending owner approval.

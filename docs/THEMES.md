@@ -1,0 +1,57 @@
+# Layered visual identity (design specification)
+Date: 2026-12-01. Owner requested faction and race themes in addition to class themes. Detailed palettes, motifs and implementation below are proposals, not final assets.
+
+## Objective
+Maintain a recognizable Suma guide identity while expressing the relevant Warcraft faction, racial culture, class and guide subject. Aim for original-era Warcraft interface craftsmanship, rich but restrained materials and lore-appropriate symbolism. Avoid generic modern UI, excessive Gothic architecture and clutter.
+
+## Composition roles
+| Layer | Role | Examples |
+|---|---|---|
+| Suma/base | Stable layout, headings, body typography, spacing, navigation, table structure, reusable controls | Common shell, readable contrast, responsive layout |
+| Faction | Structural trim, heraldry, header materials, banner motifs | Horde, Alliance, neutral/cross-faction |
+| Race | Cultural ornament, materials, small details or regional patterns | Forsaken, Orc, Troll, Tauren, Human, Dwarf, Night Elf, Gnome; examples, not an exhaustive game roster |
+| Class | Title/accent, class sigil, interactive emphasis and thematic magical/martial motifs | Mage frost/arcane, Rogue shadows, Warrior forged steel |
+| Subject | Small supporting ornament relevant to guide type | Fishing/cooking, dungeon, zone, raid, reputation |
+| Semantic | Game information colors and accessible labels | Item rarity, skill difficulty, currency, requirements, evidence markers |
+
+Assign tokens by role. Do not recolor the entire document for each layer or allow a race/faction overlay to replace the class accent. Semantic colors and accessible contrast take precedence over decoration. Use one dominant decorative motif per area; subordinate details should be subtle. Keep decorative elements away from table cells and charts when they impede reading. Typography and interaction remain consistent.
+
+## Proposed faction palettes
+| Theme | Ground | Deep material | Accent | Trim | Light detail |
+|---|---|---|---|---|---|
+| Horde | #201315 | #652321 | #A43A35 | #B87551 | #D8B792 |
+| Alliance | #111C30 | #233C72 | #5275A7 | #D0AE66 | #E5D6B4 |
+| Neutral | #201E19 | #39342B | #746854 | #BAA881 | #DDD1B9 |
+
+Horde: forged iron, oxblood, worn bronze, angular geometry, clan-inspired ornament.
+Alliance: royal blue, gilded steel, carved stone, heraldic geometry.
+Neutral: parchment, brass, weathered wood, cartographic and artisan motifs. Use neutral for broad professions or both-faction guide shell; individual routes still carry explicit faction labels.
+
+## Illustrative race motif directions
+| Race | Materials and motifs |
+|---|---|
+| Orc | Hammered iron, hide, angular clan geometry |
+| Darkspear Troll | Carved wood, bone, woven cord, jungle-inspired geometric ornament |
+| Tauren | Hide, carved wood, stone, plains and ancestral motifs |
+| Forsaken | Tarnished iron, aged stone, dark violet, alchemical and Lordaeron remnants |
+| Human | Carved stone, heraldic steel, formal banners |
+| Dwarf | Runic stone, engraved metal, mountain and forge motifs |
+| Night Elf | Silver, living wood, moon and kaldorei botanical motifs |
+| Gnome | Brass, mechanical engraving, precise gears and compact engineering detail |
+
+Choose a culture appropriate to the specific guide; do not imply racial or class eligibility from examples. Validate lore context and exact game roster during implementation. Race decoration is optional, not mandatory for general faction or class guides. No blanket fantasy stereotypes or unsupported lore symbols. Other races and subcultures can be added as relevant to Forever.
+
+## Example compositions
+- Horde Mage, general race: Horde structural frame + blue/arcane Mage accent + subtle fishing/cooking motifs.
+- Forsaken Mage: Horde framework + weathered Lordaeron/alchemical detail + Mage accent.
+- Gnome Mage: Alliance framework + engraved brass and precision gear details + Mage accent.
+- Cross-faction Fishing & Cooking: neutral artisan shell; Horde and Alliance routes explicitly named and separately scoped.
+- Zone/dungeon guide: neutral or eligible faction frame; relevant zone/dungeon motif; no class/race layer unless pertinent.
+
+## Scope vs visual selection
+Store audience and guide eligibility separately from visual theme IDs. Proposed audience fields: faction (horde/alliance/both/neutral subject), race IDs if restricted, class/spec IDs if restricted, and route IDs with explicit eligibility. Proposed presentation fields: faction theme ID, optional race theme ID, optional class theme ID, optional subject theme ID. Use neutral/general defaults for unspecified layers. Validate incompatible combinations against supported game data. Never infer gameplay eligibility from decorative choices. A visual theme change must not silently switch routes, vendors, quests, requirements or totals. A faction route selector (if implemented) must update actual filtered content, cost, and checklist scope, not simply change colors. Race-specific restrictions and class requirements must remain visible in relevant content.
+
+## Assets, implementation and tests
+Proposed path src/themes/ with shared tokens and role-specific overlays; no requirement to implement every combination separately. Original CSS/SVG ornaments and permitted assets preferred; no extracted or redistributed assets without appropriate permission, and no online dependency in offline builds. Design drafts may use abstract placeholder heraldry, not represent it as official faction marks.
+
+Test neutral, Horde, Alliance, race-specific and mixed-faction designs at mobile and desktop widths, keyboard focus, contrast, color-independent labels, printing and offline. Verify tooltip rarity, skill difficulty, evidence notes and currency colors survive theme changes. Verify generated guide metadata and all faction/race/class routes remain correctly scoped. Final artwork, palettes and runtime testing pending.

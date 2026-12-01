@@ -1,0 +1,30 @@
+# Agent instructions — Suma's WoW: Forever Guides
+
+## Start here
+1. Read [STATUS.md](STATUS.md) first to determine the current phase, active branch, completed work, blockers and next tasks. Verify its claims against the actual repository and Git state; it may lag if a prior session was interrupted.
+2. Read [PROJECT.md](docs/PROJECT.md), [PRODUCTION.md](docs/PRODUCTION.md), [RESEARCH.md](docs/RESEARCH.md), [GUIDE-STANDARD.md](docs/GUIDE-STANDARD.md), [THEMES.md](docs/THEMES.md), [TOOLTIPS.md](docs/TOOLTIPS.md), [PRICING.md](docs/PRICING.md) and [ARCHITECTURE.md](docs/ARCHITECTURE.md) and [QUALITY-REVIEW.md](docs/QUALITY-REVIEW.md). Consult [CHANGELOG.md](CHANGELOG.md) for historical decisions and changes.
+3. Inspect the existing source, data, templates and tests relevant to the task. Reuse implemented components rather than recreating them. Do not treat historical drafts or synthetic prototypes as verified data.
+4. Resume the appropriate next task or act on the owner's explicit request. Routine defaults are documented; do not reopen settled requirements unless necessary. If documentation and implementation disagree, inspect the evidence, respect current owner instructions, and record the discrepancy.
+
+The repository must be sufficient to onboard an AI without access to prior conversations. If a required historical artifact is missing, recover it from an authorized available source or document the blocker; never reconstruct it and label it an unchanged original.
+
+## Guide requests
+A short request is sufficient, e.g. "Make the most efficient Mining leveling guide for the Alliance." Resolve the scope and ordinary defaults in docs/PRODUCTION.md; record assumptions in the guide manifest. Research Wowhead first (Forever-applicable database, editorial guides, and relevant comments), supplement where needed, evaluate source applicability and current live changes, and record evidence. Do not silently use Classic data as Forever data.
+
+Select a practical primary route for the stated objective; compare credible alternatives, including time/cost/accessibility tradeoffs. Use the relevant reusable tables, charts, checklists, source links, entity tooltips, and evidence-note popovers. Apply faction, race, class and subject theme layers without altering actual route eligibility. Generate standalone responsive offline HTML and deliver the file when available, not merely a prose plan.
+
+Use verified vendor purchase costs and applicable reputation discounts through gold coin tooltips, with labeled vendor-only shopping totals. Omit AH estimates by default; keep non-vendor quantities visible. Follow docs/PRICING.md.
+
+Keep unsupported claims out of routes and calculations. Evidence notes are for specific non-blocking uncertainties on supported entries. Never invent metrics, source URLs, coordinates, prices or availability. Keep essential requirements visible. If data or implementation blockers prevent a complete guide, disclose them and provide the supported portion as a draft rather than claiming release readiness.
+
+## Mandatory final quality review
+After generating and verifying the actual release-candidate HTML, critically evaluate it against the original user request, resolved scope and project standards using docs/QUALITY-REVIEW.md. Adopt a reviewer perspective, actively seek omissions, errors, incongruities, unjustified recommendations and usability defects; do not equate passing technical tests with a good guide. Inspect the rendered artifact and exercise relevant interactions, not only source code or data. Correct deficiencies in their appropriate source/data/component, regenerate, rerun affected verification and regression checks, and repeat the full quality assessment until the artifact meets publication criteria. Retain a concise review record tied to the exact artifact revision. If a material deficiency cannot be resolved with available evidence or tools, withhold publication and report the remaining blocker; deliver only a clearly identified draft when useful. Never claim a review or test was performed when it was not. This gate is mandatory for new and revised guides; it does not authorize merging or deployment.
+
+## Repository workflow
+Reuse canonical data and shared components. Preserve source provenance, original prose, permitted assets and build/test records. Use reviewable branches; never merge PR #1 or deploy/enable hosting without explicit owner authorization. Do not overwrite unreviewed work. Store guide source/data and generated HTML in the agreed structure once implemented; present a preview/download and PR/commit links as applicable. The repository is public; no secrets, personal information, or unlicensed asset redistribution.
+
+## Living handoff
+Update STATUS.md with meaningful changes in the same reviewable commit or pull request as the work where practicable, and before ending a development phase or transferring to another agent. Record completed tasks, actual validation performed and results, relevant paths, outstanding issues and a prioritized next action. Do not mark work complete based solely on a proposal, an attempted command, or an untested prototype. Record durable policy changes in the appropriate specification and historical changes in CHANGELOG.md rather than accumulating all detail in STATUS.md. Verify branch and PR state instead of trusting stale commit IDs. Do not include secrets, private conversation content or personal data in any repository file.
+
+## Initial implementation
+Mage Fishing & Cooking is the reference implementation; archive historical drafts and audit them first. Alliance Mining from a single-sentence request is a generalization/acceptance test, not yet a researched guide. Do not assume the generator, final themes or live tooltip integration exist until verified.

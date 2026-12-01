@@ -1,0 +1,37 @@
+# Entity tooltips and evidence notes (design specification)
+Date: 2026-12-01. Owner-requested interaction direction; implementation details proposed.
+
+## Purpose
+Thottbot-style progressive disclosure: show the name, comparison value and actionable data in the guide; expose full entity details without opening another page. Provide the exact database link for deeper research. Apply to items, recipe items, crafting spells, abilities, buffs, NPCs, quests and other supported game entities.
+
+## Wowhead integration
+Primary reference: https://www.wowhead.com/forever/tooltips (checked 2026-12-01). Wowhead documents its embeddable script at https://wow.zamimg.com/js/tooltips.js, configurable name/color/icon handling and hover/tap previews across entity types. Prefer exact verified https://www.wowhead.com/forever/... URLs and test the resulting version and entity. Do not assume the default domain is Forever. Keep recipe teaching items, crafting spells and crafted outputs distinct.
+
+Use local tooltips as the default for self-contained HTML; derive them from verified, permitted canonical facts, not wholesale copies of third-party tooltip HTML or asset caches. Optional online Wowhead-powered tooltips may be offered on the hosted edition after live tests and review of provider terms/privacy. Do not require the script for offline operation; no external script in the offline build by default. Preserve exact links whether enhancement works or not. Keep locally verified labels and prevent unwanted auto-renaming or duplicate icons. Only one preview provider active per trigger; avoid duplicate overlays. Never silently display a different WoW edition. Online mode is not yet tested; the documentation confirms capability, not end-to-end behavior.
+
+## Presentation
+Near-black navy panel, fine metal border, restrained shadow, left-aligned compact text, standard WoW rarity colors (poor #9d9d9d, common #ffffff, uncommon #1eff00, rare #0070dd, epic #a335ee, legendary #ff8000; check contrast on actual background), green beneficial effects, red unmet requirements only when known, gold flavor or source notes. Match the game hierarchy, do not invent absent fields. Use optional small icons only from permitted assets; no extracted or cached art without permission. Rarity independent of class color. Use title, binding, slot/type, stats, requirements, effect/duration and source where relevant and substantiated. Keep crucial comparison values and mandatory requirements in main tables. No simulated character state.
+
+## Evidence notes
+A small amber circled exclamation point adjacent to the specific affected field, not the whole guide. Accessible label: Evidence note (field name). Short title, one to three sentences explaining precisely what is established and what is not; link to relevant Wowhead page/comment or supplementary evidence if available. Use rarely and only when meaningful. Example: a known item has conflicting player-reported drop-rate estimates; omit the number from the table and explain the disagreement in the note. Do not use the icon to include fabricated or weakly supported items. If uncertainty affects a mandatory route, resolve it or choose a supported route; never hide a material prerequisite or a condition that changes the recommended action. Keep full research records separate. The repository is public; internal means not rendered to the player, not confidential.
+
+## Vendor price coin
+A small gold coin opens a compact "Vendor Price" tooltip containing only applicable reputation standings and corresponding verified purchase prices (or the fixed price when no discount applies). No separate discount percentages, vendor metadata, selectors, calculators, market information or elaborate price breakdowns. Keep relevant purchase unit and requirements in the guide itself. Use the same accessible hover/focus/tap interaction contract, independent of rarity and evidence-note markers. No coin for an unverified or AH-only price; see [PRICING.md](PRICING.md).
+
+## Interaction and accessibility
+Hover/focus reveals a preview after a short delay; move pointer into the preview without closing it. Tap or click the adjacent preview control to pin/open; click/tap outside, close control or Escape dismisses. Source link always navigates normally. Keep interactive links focusable inside a nonmodal popover (not role=tooltip if it contains interactive content); explicit control, aria-expanded and aria-controls; keyboard focus may enter links and returns appropriately on dismissal. Pure read-only previews may use tooltip semantics. Position within viewport, flip and clamp when needed, avoid overflow clipping in scrollable tables. Touch users must not need hover or a precision tap. Do not rely on title attributes or color alone. Without JS, maintain working links and readable essential data; print evidence notes if needed for meaning.
+
+## Proposed data contracts
+Entity preview: stable entity ID, type, game ID if known, verified Forever URL, display name, rarity if established, typed fields with evidence references and status. Field-level publication projection excludes unsupported values.
+Evidence note: stable note ID, target entity/field, concise title/body, optional source IDs/URLs, review status, impact (non-blocking only for publication). Validate note targets and source URLs. Never put arbitrary HTML from sources into tooltip markup; escape text and allowlist link schemes/hosts where appropriate.
+ 
+## Acceptance criteria
+- Desktop pointer, keyboard and touch reveal/dismiss; interactive source links work.
+- Correct Forever entity/type, not Retail/Classic fallback; spell rank and recipe ID tested where relevant.
+- Popover stays inside viewport and is not clipped by tables; no duplicate previews.
+- Offline artifact operates without network requests or external dependencies; normal links still available when online.
+- Optional live integration tested for blocked scripts, unavailable service, mobile, version mismatches, privacy and duplicate UI.
+- Evidence marker appears only where useful; notes short, source-linked where available, cannot hide required information or enter uncertain numbers into totals.
+- No unsupported data, source claims or unlicensed assets introduced.
+
+See templates/tooltip-demo.html for a synthetic offline interaction concept, not a final reusable component or gameplay guide.
