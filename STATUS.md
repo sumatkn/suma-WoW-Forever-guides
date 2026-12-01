@@ -12,7 +12,9 @@ Implementation branch: `feat/standalone-guide-production`, based on `docs/projec
 
 ## Verification
 
-Deterministic rebuild and checked-in artifact comparison; seven contract tests; Playwright Chromium offline at 360, 390 and 1280 pixels; JS-disabled reading, keyboard/touch, storage-denial and clipboard fallback, print PDF. Visual review at 390 and 1150 pixels. Axe WCAG 2 A/AA and 2.1 AA rules reported zero violations on both guides at those two review widths. Chromium emulation does not constitute a physical iOS/Safari or screen-reader test.
+Mage v0.2 groups training by profession, separates route and additional Mage recipes, and shows checked and remaining base-price value. Offline Chromium regression tests cover a required purchase, optional purchase, gathered item, reload and reset.
+
+Deterministic rebuild and checked-in artifact comparison; seven contract tests; Playwright Chromium offline at 360, 390 and 1280 pixels; JS-disabled reading, keyboard/touch, storage-denial and clipboard fallback, print PDF. Visual review at 390 and 1150 pixels. At the initial v0.1 review, axe WCAG 2 A/AA and 2.1 AA rules reported zero violations on both guides at those two review widths. Chromium emulation does not constitute a physical iOS/Safari or screen-reader test.
 
 ## Resume here
 

@@ -177,6 +177,9 @@ def validate(g, db):
             require(current == route_end, f"Incomplete route: {sid}")
         elif kind == "shopping":
             checked = set()
+            groups = section.get("groups", [])
+            purposes = {group["id"] for group in groups}
+            require(len(purposes) == len(groups), "Duplicate shopping group")
             for row in section["rows"]:
                 key = row["item"]
                 entity(key)
@@ -192,6 +195,9 @@ def validate(g, db):
                 require(
                     "offer" not in row or offer is not None, "Missing selected offer"
                 )
+                if groups:
+                    require(row.get("purpose") in purposes, "Unknown shopping group")
+                    require(not offer or row.get("budget") in section["budget_labels"], "Unknown budget category")
                 if offer:
                     check_source(db, offer["source"])
                     require(
@@ -371,7 +377,11 @@ class Renderer:
                 offer.get("vendor", ""),
             )
 
-        for row in sorted(s["rows"], key=shop_order):
+        groups = s.get("groups", [])
+        grouped_rows = {g["id"]: [] for g in groups}
+        budget = dict.fromkeys(s.get("budget_labels", []), 0)
+        for row in s["rows"] if groups else sorted(s["rows"], key=shop_order):
+            subtotal = None
             key, qty, group = row["item"], row["quantity"], row["group"]
             name = self.db["entities"][key]["name"]
             offer = self.db["offers"].get(row.get("offer", key))
@@ -410,21 +420,27 @@ class Renderer:
                     "<ul>" + prices + "</ul>",
                     "coin",
                 )
+            tracking = ""
+            if groups:
+                if subtotal is not None:
+                    budget[row["budget"]] += subtotal
+                tracking = f' data-value="{subtotal if subtotal is not None else ""}" data-required="{int(group == "Required")}"'
             check = (
                 f'<input type="checkbox" data-key="{s["id"]}/{key}" data-copy="{qty} × {escape(name)}" '
-                f'aria-label="Collected {escape(name)}">'
+                f'aria-label="Collected {escape(name)}"{tracking}>'
             )
             binding = self.db["entities"][key].get("binding")
             binding_text = (
                 f'<div class="sub">{escape(binding)}</div>' if binding else ""
             )
-            rows.append(
+            destination = grouped_rows[row["purpose"]] if groups else rows
+            destination.append(
                 [
                     check,
                     self.entity(key) + binding_text,
                     str(qty),
                     location,
-                    escape(group),
+                    escape(row.get("use",group)),
                     cost,
                 ]
             )
@@ -432,12 +448,35 @@ class Renderer:
             f"<li>{escape(k)} at base price <b>{money(v)}</b></li>"
             for k, v in totals.items()
         )
-        return (
-            table(["Have", "Supply", "Qty", "Where to get it", "Use", "Price"], rows)
-            + f'<ul class="totals">{summary}</ul>'
-            '<div class="tools only-js"><button data-action="copy">Copy remaining</button>'
-            '<button data-action="reset">Reset checklist</button><output aria-live="polite"></output></div>'
-        )
+        controls = ('<div class="tools only-js"><button data-action="copy">Copy remaining</button>'
+                    '<button data-action="reset">Reset checklist</button><output aria-live="polite"></output></div>')
+        headers = ["Have","Supply","Qty","Where to get it","Use","Price"]
+        if not groups:
+            return table(headers, rows) + f'<ul class="totals">{summary}</ul>' + controls
+        required = sum(v for k,v in totals.items() if k.startswith("Required "))
+        full = sum(budget.values())
+        required_labels = {row.get("budget") for row in s["rows"] if row["group"] == "Required"}
+        overview = [[escape(label), money(budget[label])] for label in budget if label in required_labels]
+        overview.append(["<strong>Required route</strong>", money(required)])
+        overview.extend([escape(label), money(budget[label])] for label in budget if label not in required_labels)
+        overview.append(["<strong>Full checklist</strong>", money(full)])
+        parts = ['<h3>Budget at base prices</h3>', table(["Purchase category","Base cost"],overview)]
+        last = None
+        for group in groups:
+            if group["title"] != last:
+                parts.append("<h3>"+escape(group["title"])+"</h3>")
+                last = group["title"]
+            if group["subtitle"]:
+                parts.append("<h4>"+escape(group["subtitle"])+"</h4>")
+            parts.extend(["<p>"+escape(group["intro"])+"</p>", '<div data-component="shopping">',
+                          table(headers,grouped_rows[group["id"]]), "</div>"])
+        progress = [[label, '<span data-count></span>', '<span data-checked></span>',
+                     '<span data-remaining></span>',money(total)]
+                    for label,total in [("Required route",required),("Full checklist",full)]]
+        parts.extend(['<div class="check-progress" hidden><h3>Checklist progress</h3>',
+                      '<p>Checked value uses base prices for items you have and training you know. Gathered supplies count toward completion.</p>',
+                      table(["Scope","Have","Checked value","Remaining value","Full value"],progress), '</div>',controls])
+        return "".join(parts)
 
     def component(self, s):
         kind = s["type"]
@@ -534,8 +573,9 @@ class Renderer:
                 if s.get("intro")
                 else ""
             )
+            component_style = "grouped-shopping" if s.get("groups") else s["type"]
             sections.append(
-                f'<section id="{s["id"]}" data-component="{s["type"]}"><h2>{escape(s["title"])}</h2>{intro}{content}</section>'
+                f'<section id="{s["id"]}" data-component="{component_style}"><h2>{escape(s["title"])}</h2>{intro}{content}</section>'
             )
         sources = "".join(
             f'<li><a href="{url(self.db["sources"][k]["url"])}">{escape(self.db["sources"][k]["title"])}</a></li>'
@@ -546,6 +586,9 @@ class Renderer:
         )
         css = (ROOT / "src/themes/guide.css").read_text()
         js = (ROOT / "src/components/guide.js").read_text()
+        if any(s.get("groups") for s in g["sections"]):
+            js += (ROOT/"src/components/check-progress.js").read_text()
+            css += "\n[data-component=grouped-shopping] h3{font:600 1.5rem Georgia,serif;color:var(--accent);margin:2rem 0 .5rem}[data-component=grouped-shopping] h4{font-size:1.1rem;margin:1rem 0 .3rem}[data-component=grouped-shopping]>.scroll table,.check-progress table{min-width:0}.check-progress th,.check-progress td{padding:.45rem .28rem}"
         theme = self.db["themes"]
         tokens = {}
         for role, key in g["theme"].items():

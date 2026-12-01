@@ -78,6 +78,7 @@ class GuideContracts(unittest.TestCase):
         self.assertIn("Honored <b>9c", html)
         self.assertIn("5g 55s 10c", html)
         self.assertEqual(money(0), "0c")
+        self.mage["sections"][0].pop("groups")
         self.mage["sections"][0]["rows"] = [
             {"item": "alterac-swiss", "quantity": 6, "group": "Required"},
             {"item": "giant-egg", "quantity": 12, "group": "Required"},

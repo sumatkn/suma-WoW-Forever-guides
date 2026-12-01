@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — Mage Fishing & Cooking v0.2
+
+- Added a combined route budget, separate Fishing and Cooking training lists, skill-ordered Cooking recipes and additional Mage recipes. Shared-purpose recipes count once.
+- Added live checked and remaining values for required purchases and the entire checklist, using base prices and whole vendor packs.
+
 ## Unreleased — standalone guide production (2026-12-01)
 
 - Preserved the original Mage HTML and audited its recipes, costs, stations, buffs and progression.

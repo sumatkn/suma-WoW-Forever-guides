@@ -26,3 +26,7 @@ Browser verification uses the Python Playwright package and its Chromium install
 ## Boundaries tested
 
 The browser suite exercises local file URLs with the network offline, three viewport widths, local source previews, coins, evidence notes when present, focus/touch/hover, dismissal, check/reload/reset, unavailable clipboard and storage, numeric validation, PDF generation and reading with JavaScript disabled. Unit tests exercise failed route coverage, missing supplies, incompatible themes and offers, invalid thresholds, exact-edition URLs and pack arithmetic. Live Wowhead scripts, game-client automation and hosting are outside the build.
+
+### Grouped shopping
+
+The Mage manifest uses ordered shopping groups and budget labels. Each row has one purpose group, one required/optional designation and, for priced rows, one budget category. Keep required and optional budget categories distinct. A dual-purpose recipe appears once with its additional use in the description. The compiler derives the budget and live checklist values from the same quantities, pack sizes and base prices. Gathered rows count toward completion with no purchase value. Preserve item and section identifiers when regrouping to retain saved checkmarks.

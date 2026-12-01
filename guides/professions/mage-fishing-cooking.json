@@ -1,5 +1,5 @@
 {
-  "version": "0.1",
+  "version": "0.2",
   "edition": "WoW: Forever",
   "checked": "2026-12-01",
   "status": "review candidate",
@@ -7,10 +7,10 @@
     1,
     300
   ],
-  "revision": "First structured edition. Routes, shopping lists and rank gates rebuilt from Forever sources.",
+  "revision": "Shopping now follows the paired Fishing and Cooking route, with separate Mage food choices and a checked-value summary.",
   "id": "mage-fishing-cooking",
   "request": "Rebuild the Horde Mage Fishing & Cooking guide from 1 to 300, keeping smallfish for Fish Bowls.",
-  "title": "Fishing & Cooking",
+  "title": "Fishing & Cooking for Mages",
   "scope": {
     "faction": "horde",
     "class": "mage",
@@ -65,136 +65,230 @@
     {
       "type": "shopping",
       "id": "pack",
-      "title": "Shopping & quest supplies",
-      "intro": "Buy the required scrolls once. Optional scrolls let you cook for spell damage or Fishing; buy only those you plan to use. Recipe scrolls in this list and both Expert books are tradeable. Pack prices cover whole purchases. Subtotals exclude extra batches and incidental travel. Click the coin for the price per purchase.",
+      "title": "Budget & shopping checklist",
+      "intro": "Use your catch to level Cooking and feed your Mage. The required budget covers both professions from a fresh start. Optional purchases assume the quantities shown. Coin previews show prices per purchase.",
       "rows": [
-        {
-          "item": "fishing-pole",
-          "quantity": 1,
-          "group": "Required"
-        },
-        {
-          "item": "recipe-slitherskin-mackerel",
-          "quantity": 1,
-          "group": "Required"
-        },
-        {
-          "item": "recipe-longjaw-mud-snapper",
-          "quantity": 1,
-          "group": "Required"
-        },
-        {
-          "item": "recipe-bristle-whisker-catfish",
-          "quantity": 1,
-          "group": "Required"
-        },
-        {
-          "item": "alterac-swiss",
-          "quantity": 20,
-          "group": "Required"
-        },
-        {
-          "item": "recipe-mithril-head-trout",
-          "quantity": 1,
-          "group": "Required"
-        },
-        {
-          "item": "expert-cookbook",
-          "quantity": 1,
-          "group": "Required"
-        },
-        {
-          "item": "expert-fishing-the-bass-and-you",
-          "quantity": 1,
-          "group": "Required"
-        },
-        {
-          "item": "recipe-spotted-yellowtail",
-          "quantity": 1,
-          "group": "Required"
-        },
-        {
-          "item": "giant-egg",
-          "quantity": 12,
-          "group": "Required"
-        },
-        {
-          "item": "zesty-clam-meat",
-          "quantity": 10,
-          "group": "Required"
-        },
-        {
-          "item": "shiny-bauble",
-          "quantity": 1,
-          "group": "Optional"
-        },
         {
           "item": "apprentice-cooking",
           "quantity": 1,
-          "group": "Required"
+          "group": "Required",
+          "purpose": "cook-train",
+          "budget": "Cooking training & Expert Cookbook"
         },
         {
           "item": "journeyman-cooking",
           "quantity": 1,
-          "group": "Required"
+          "group": "Required",
+          "purpose": "cook-train",
+          "budget": "Cooking training & Expert Cookbook"
+        },
+        {
+          "item": "expert-cookbook",
+          "quantity": 1,
+          "group": "Required",
+          "purpose": "cook-train",
+          "budget": "Cooking training & Expert Cookbook"
+        },
+        {
+          "item": "giant-egg",
+          "quantity": 12,
+          "group": "Required",
+          "purpose": "cook-train",
+          "budget": "Required gear & quest supplies"
+        },
+        {
+          "item": "zesty-clam-meat",
+          "quantity": 10,
+          "group": "Required",
+          "purpose": "cook-train",
+          "budget": "Required gear & quest supplies"
+        },
+        {
+          "item": "alterac-swiss",
+          "quantity": 20,
+          "group": "Required",
+          "purpose": "cook-train",
+          "budget": "Required gear & quest supplies"
         },
         {
           "item": "apprentice-fishing",
           "quantity": 1,
-          "group": "Required"
+          "group": "Required",
+          "purpose": "fish-train",
+          "budget": "Fishing training & Expert book"
         },
         {
           "item": "journeyman-fishing",
           "quantity": 1,
-          "group": "Required"
+          "group": "Required",
+          "purpose": "fish-train",
+          "budget": "Fishing training & Expert book"
+        },
+        {
+          "item": "expert-fishing-the-bass-and-you",
+          "quantity": 1,
+          "group": "Required",
+          "purpose": "fish-train",
+          "budget": "Fishing training & Expert book"
+        },
+        {
+          "item": "recipe-slitherskin-mackerel",
+          "quantity": 1,
+          "group": "Required",
+          "purpose": "level",
+          "budget": "Cooking leveling recipes",
+          "use": "Cooking 1–50"
+        },
+        {
+          "item": "recipe-longjaw-mud-snapper",
+          "quantity": 1,
+          "group": "Required",
+          "purpose": "level",
+          "budget": "Cooking leveling recipes",
+          "use": "Cooking 50–100"
+        },
+        {
+          "item": "recipe-bristle-whisker-catfish",
+          "quantity": 1,
+          "group": "Required",
+          "purpose": "level",
+          "budget": "Cooking leveling recipes",
+          "use": "Cooking 100–175"
+        },
+        {
+          "item": "recipe-mithril-head-trout",
+          "quantity": 1,
+          "group": "Required",
+          "purpose": "level",
+          "budget": "Cooking leveling recipes",
+          "use": "Cooking 175–225"
+        },
+        {
+          "item": "recipe-spotted-yellowtail",
+          "quantity": 1,
+          "group": "Required",
+          "purpose": "level",
+          "budget": "Cooking leveling recipes",
+          "use": "Cooking 225–300"
         },
         {
           "item": "recipe-rainbow-fin-albacore",
           "quantity": 1,
-          "group": "Optional"
+          "group": "Optional",
+          "purpose": "mage",
+          "budget": "Optional purchases"
         },
         {
           "item": "recipe-smoked-sagefish",
           "quantity": 1,
-          "group": "Optional"
+          "group": "Optional",
+          "purpose": "mage",
+          "budget": "Optional purchases"
         },
         {
           "item": "recipe-sagefish-delight",
           "quantity": 1,
-          "group": "Optional"
-        },
-        {
-          "item": "recipe-filet-of-redgill",
-          "quantity": 1,
-          "group": "Optional"
+          "group": "Optional",
+          "purpose": "mage",
+          "budget": "Optional purchases"
         },
         {
           "item": "recipe-nightfin-soup",
           "quantity": 1,
-          "group": "Optional"
+          "group": "Optional",
+          "purpose": "mage",
+          "budget": "Optional purchases"
         },
         {
           "item": "recipe-baked-salmon",
           "quantity": 1,
-          "group": "Optional"
+          "group": "Optional",
+          "purpose": "mage",
+          "budget": "Optional purchases"
         },
         {
           "item": "recipe-lobster-stew",
           "quantity": 1,
-          "group": "Optional"
+          "group": "Optional",
+          "purpose": "mage",
+          "budget": "Optional purchases"
         },
         {
-          "item": "empty-vial",
+          "item": "fishing-pole",
           "quantity": 1,
-          "group": "Optional"
+          "group": "Required",
+          "purpose": "gear",
+          "budget": "Required gear & quest supplies"
+        },
+        {
+          "item": "shiny-bauble",
+          "quantity": 1,
+          "group": "Optional",
+          "purpose": "gear",
+          "budget": "Optional purchases"
         },
         {
           "item": "bright-baubles",
           "quantity": 1,
-          "group": "Optional"
+          "group": "Optional",
+          "purpose": "gear",
+          "budget": "Optional purchases"
+        },
+        {
+          "item": "recipe-filet-of-redgill",
+          "quantity": 1,
+          "group": "Optional",
+          "purpose": "gear",
+          "budget": "Optional purchases"
+        },
+        {
+          "item": "empty-vial",
+          "quantity": 1,
+          "group": "Optional",
+          "purpose": "gear",
+          "budget": "Optional purchases"
         }
       ],
-      "source": "cooking"
+      "source": "cooking",
+      "budget_labels": [
+        "Cooking training & Expert Cookbook",
+        "Fishing training & Expert book",
+        "Cooking leveling recipes",
+        "Required gear & quest supplies",
+        "Optional purchases"
+      ],
+      "groups": [
+        {
+          "id": "cook-train",
+          "title": "Training & rank unlocks",
+          "subtitle": "Cooking",
+          "intro": "Learn the first two ranks, then read the Expert Cookbook. For Artisan, bring the three quest supplies below to Dirge in Gadgetzan at character level 35 and Cooking 225."
+        },
+        {
+          "id": "fish-train",
+          "title": "Training & rank unlocks",
+          "subtitle": "Fishing",
+          "intro": "At character level 35 and Fishing 225, accept Nat Pagle’s quest before catching the four quest fish. See Rank unlocks & Artisan quests for the fishing locations."
+        },
+        {
+          "id": "level",
+          "title": "Cooking leveling recipes",
+          "subtitle": "",
+          "intro": "Buy these five scrolls in skill order. Spotted Yellowtail also gives your Mage spell damage."
+        },
+        {
+          "id": "mage",
+          "title": "Additional Mage recipes",
+          "subtitle": "",
+          "intro": "Choose these for spell damage as suitable fish, character level and cooking stations become available. The primary route reaches 300 with the five scrolls above."
+        },
+        {
+          "id": "gear",
+          "title": "Fishing gear & supplies",
+          "subtitle": "",
+          "intro": "The basic pole is required. Lures and Filet of Redgill boost Fishing; an Empty Vial goes with the Raw Brilliant Smallfish you save for each Fish Bowl."
+        }
+      ]
     },
     {
       "type": "route",

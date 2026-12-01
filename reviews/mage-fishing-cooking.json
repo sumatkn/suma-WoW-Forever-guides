@@ -3,8 +3,8 @@
   "request": "Rebuild the Horde Mage Fishing & Cooking guide from 1 to 300, keeping smallfish for Fish Bowls.",
   "checked": "2026-12-01",
   "artifact": "dist/mage-fishing-cooking.html",
-  "sha256": "1e2f2da28c134e2ab47c2e9df78d24e03ddf237a8a847c79d40e5728702ae443",
-  "source_revision": "c48edc8c5d6a4dfee9e9e5a2ba30951f2a575403e11db8749e358f969d61a2d1",
+  "sha256": "8ddf45c9ce48350757450ad906ac6f13ec011a8a919b09bb6d30e2c57560eae4",
+  "source_revision": "f34af62cea9d3023dd995243ff603da7b688ea293aa5442c1c8d2ff10b470ace",
   "review_method": "Separate editorial pass after browser verification. Followed route in the rendered file. Compared phone/desktop section screenshots and source evidence. No in-game run.",
   "iterations": [
     {
@@ -16,8 +16,16 @@
       "finding": "Phone view required lateral scrolling to read field instructions and reach prices. Reflowed purchase and narrative rows; retained compact numeric tables."
     },
     {
-      "candidate": "final hash above",
+      "candidate": "1e2f2da28c134e2ab47c2e9df78d24e03ddf237a8a847c79d40e5728702ae443",
       "finding": "Repeated rendered inspection, interaction checks, arithmetic and the full rubric."
+    },
+    {
+      "candidate": "cd1743f2b16066c2bf796d00f354192e667a18afbada7a29eb8e2f34c6b588f0",
+      "finding": "Moved the required subtotal directly below its component costs so players can budget for both professions before considering extras."
+    },
+    {
+      "candidate": "8ddf45c9ce48350757450ad906ac6f13ec011a8a919b09bb6d30e2c57560eae4",
+      "finding": "Read the revised budget at 390 and 1150px. Confirmed required and optional amounts, shared Mage and leveling recipe, grouped Training, persistence and reset using the regenerated offline HTML."
     }
   ],
   "criteria": {
@@ -51,7 +59,7 @@
     },
     "function": {
       "result": "pass",
-      "evidence": "File URL offline tests at 360/390/1280; keyboard and touch, viewport clamping, JS-disabled disclosures, copy fallback, reset, print and unavailable storage. Axe at 390/1150 returned zero WCAG rule violations."
+      "evidence": "Offline Chromium tests at 360/390/1280. Selected Expert Cookbook, Baked Salmon scroll and self-gathered Giant Egg. After reload the required value was 1g against 5g 70s 63c, and the full checked value was 3g against 13g 92s 83c. Reset restored zero. Verified keyboard, touch, print and fallback checks."
     },
     "value": {
       "result": "pass",

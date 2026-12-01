@@ -69,6 +69,18 @@ def check(context, path, width):
     page.once("dialog", lambda dialog: dialog.accept())
     page.locator('[data-action="reset"]').click()
     assert not boxes.first.is_checked()
+    if path.stem == "mage-fishing-cooking":
+        progress = page.locator(".check-progress")
+        assert "0/25" in progress.inner_text()
+        for key in ["expert-cookbook", "recipe-baked-salmon", "giant-egg"]:
+            page.locator(f'[data-key="pack/{key}"]').check()
+        page.reload()
+        assert progress.locator("[data-count]").all_text_contents() == ["2/15", "3/25"]
+        assert progress.locator("[data-checked]").all_text_contents() == ["1g", "3g"]
+        assert progress.locator("[data-remaining]").all_text_contents() == ["4g 70s 63c", "10g 92s 83c"]
+        page.once("dialog", lambda dialog: dialog.accept())
+        page.locator('[data-action="reset"]').click()
+        assert "0/25" in progress.inner_text()
     if page.locator(".note").count():
         page.locator(".note summary").first.click()
         assert page.locator(".note[open] a").first.is_visible()
