@@ -78,3 +78,5 @@ Phase 4 CI runs 46717410305 and 46717390937 passed at f0b0960 (15 contract tests
 
 ## Condensed presentation (owner-approved specimen)
 Prior audit commit 546b7e8 passed both CI runs. Owner approved local mage-condensed-progression-review.html after consolidated tables, click-only panels, aligned colored progression and removal of direct entity external links. Integrated the direction in shared renderer, compact.css, both manifests and browser/contract tests. Additional sections and Alliance adaptation require actual visual review. New CI pending. Evidence and publication gates remain blocked; no merge or deploy.
+
+Initial condensed build 724fa90 rendered deterministically but three contract tests failed: stale chapter fixture, old training-only budget assertion, and lost threshold ordering validation. Corrected the fixture, asserted the full Mining total of 55520c (55510c training + 10c pick), restored primary/alternative threshold validation. Mining targets and their bars now form paired rows inside the same cell to avoid ambiguous associations. New CI pending.

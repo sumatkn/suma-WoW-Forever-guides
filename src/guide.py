@@ -252,7 +252,12 @@ def validate(g, db):
                     entity(key)
                     facts = db["recipes"].get(key) or db["nodes"].get(key)
                     if facts:
-                        low, _, _, grey = facts["thresholds"]
+                        check_source(db, facts["source"])
+                        thresholds = facts["thresholds"]
+                        known = [v for v in thresholds if v is not None]
+                        require(len(thresholds) == 4 and known and all(positive(v) for v in known)
+                                and thresholds == sorted(known) + [None] * (4 - len(known)), "Invalid skill thresholds")
+                        low, _, _, grey = thresholds
                         require(
                             row["start"] >= low and (grey is None or current <= grey),
                             f"Unusable route: {key}",
@@ -260,6 +265,12 @@ def validate(g, db):
                 for alternative in row.get("alternatives", []):
                     entity(alternative)
                     require(alternative in db["nodes"], "Invalid route alternative")
+                    facts = db["nodes"][alternative]
+                    check_source(db, facts["source"])
+                    thresholds = facts["thresholds"]
+                    known = [v for v in thresholds if v is not None]
+                    require(len(thresholds) == 4 and known and all(positive(v) for v in known)
+                            and thresholds == sorted(known) + [None] * (4 - len(known)), "Invalid skill thresholds")
                 if "estimate" in row:
                     require(positive(row["estimate"]), "Invalid craft estimate")
                     check_source(db, section["estimateSource"])
@@ -736,11 +747,15 @@ class Renderer:
         # alternative nodes explicitly attached to the relevant stage.
         for row in s["rows"]:
             targets = [row["entity"], *row.get("alternatives",[])] if "entity" in row else []
-            target = "<br>".join(self.entity(k) for k in targets) or self.prose(row["label"])
-            plots = "".join(self.skill_plot(self.db["nodes"][k]["thresholds"]) for k in targets if k in self.db["nodes"])
-            rows.append(self.compact_row([f'{row["start"]}–{row["end"]}',target,plots or self.range_plot(row["start"],row["end"]),self.prose(row["action"])],
-                        ["range","target","difficulty","action"],[s["skill"],"Target","Difficulty","Field instructions"]))
-        return self.compact_table([s["skill"],"Target","Difficulty","Field instructions"],"".join(rows),[9,23,30,38],"gathering-table",2)+self.skill_legend()
+            nodes = []
+            for k in targets:
+                name = self.entity(k)
+                plot = self.skill_plot(self.db["nodes"][k]["thresholds"]) if k in self.db["nodes"] else self.range_plot(row["start"],row["end"])
+                nodes.append(f'<div class="node-line"><div class="node-name">{name}</div>{plot}</div>')
+            target = "".join(nodes) or self.prose(row["label"])
+            rows.append(self.compact_row([f'{row["start"]}–{row["end"]}',target,self.prose(row["action"])],
+                        ["range","target","action"],[s["skill"],"Target & difficulty","Field instructions"]))
+        return self.compact_table([s["skill"],"Target & difficulty","Field instructions"],"".join(rows),[10,50,40],"gathering-table",1)+self.skill_legend()
 
     def component(self, s):
         kind = s["type"]

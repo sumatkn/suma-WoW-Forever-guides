@@ -76,7 +76,7 @@ class GuideContracts(unittest.TestCase):
     def test_coin_tiers_units_and_currency(self):
         html = Renderer(self.mining, self.db).render()
         self.assertIn("Honored / Revered / Exalted <b>" + money_markup(9), html)
-        self.assertIn(money_markup(55510), html)
+        self.assertIn(money_markup(55520), html)
         self.assertEqual(money(0), "0c")
         self.mage["sections"][0].pop("groups")
         self.mage["sections"][0]["rows"] = [
@@ -106,7 +106,7 @@ class GuideContracts(unittest.TestCase):
         other = copy.deepcopy(self.mage)
         other["id"] = "other-mage-fixture"
         other["title"] = "Different Mage Guide"
-        other.pop("chapters")
+        other.pop("chapters", None)
         validate(other, self.db)
         html = Renderer(other, self.db).render()
         self.assertNotIn("The Mage’s Grimoire", html)

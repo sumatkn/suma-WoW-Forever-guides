@@ -70,3 +70,5 @@ The persistent compact horizontal navigation uses native anchors and a return-to
 
 ## Condensed presentation integration
 Shared compact shopping and progression rendering uses canonical manifests and item records, not patched generated HTML. The approved specimen is identified by SHA-256 in COMPONENTS.md. Removed redundant standalone Cooking and Mining difficulty tables and repetitive Mage summary cards, combined additional Mage food entries; retained the full guide's quest, equipment, calculator, farming, and camping sections. Explicit compact route fields reuse canonical items and locations. Test click-only behavior, no direct external quest links, budget arithmetic and chart projection.
+
+Gathering route target/difficulty is one paired column: each primary and alternate node name sits immediately above its own proportional chart. Missing thresholds remain explicitly unlisted rather than extrapolated. Mining full vendor base total 55520c includes the pick as well as training.

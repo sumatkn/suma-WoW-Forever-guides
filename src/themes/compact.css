@@ -82,3 +82,13 @@
  .skill-axis{margin-bottom:2px}.skill-key{margin-right:9px}.key-explain{margin-top:4px}
 }
 @media print{.skill-segment,.skill-key i{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* Each named node is attached to its own aligned chart, including alternatives. */
+.node-line+.node-line{border-top:1px solid #ffffff18;margin-top:6px;padding-top:6px}
+.node-name{margin-bottom:5px}
+.gathering-table .node-line .mobile-axis{display:none}
+@media screen and (max-width:760px){
+ .gathering-table .range{grid-column:1/-1;grid-row:auto}
+ .gathering-table .target,.gathering-table .action{grid-column:1/-1;grid-row:auto}
+ .gathering-table .node-line:first-child .mobile-axis{display:block}
+}
