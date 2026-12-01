@@ -257,5 +257,44 @@
     "ranks",
     "nodes",
     "forge"
-  ]
+  ],
+  "location_refs": {
+    "gelman-stonehand": [
+      "gelman-stonehand"
+    ],
+    "brock-stoneseeker": [
+      "brock-stoneseeker"
+    ],
+    "geofram-bouldertoe": [
+      "geofram-bouldertoe"
+    ],
+    "copper-vein": [
+      "goldshire-copper"
+    ],
+    "tin-vein": [
+      "gold-coast-tin"
+    ],
+    "silver-vein": [
+      "gold-coast-tin"
+    ],
+    "iron-deposit": [
+      "arathi-iron"
+    ],
+    "gold-vein": [
+      "arathi-iron"
+    ],
+    "mithril-deposit": [
+      "tanaris-mithril"
+    ],
+    "truesilver-deposit": [
+      "tanaris-mithril"
+    ],
+    "small-thorium-vein": [
+      "ungoro-thorium"
+    ],
+    "rich-thorium-vein": [
+      "ungoro-thorium",
+      "winterspring-thorium"
+    ]
+  }
 }

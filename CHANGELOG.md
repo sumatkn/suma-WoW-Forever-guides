@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — acquisition/location components (2026-12-01)
+- Add canonical location disclosures, named location tokens, eligible seller previews and explicit distributed search-start vs exact coordinate validation. Migrate selected existing route and catch locations without adding unsupported precision.
+- Add offline location interaction and data contract tests. Previous CI run passed; new tranche verification pending. No release or data audit claim.
+
 ## Unreleased — targeted implementation tranche 1 (2026-12-01)
 - Isolate Mage reference CSS/title by guide ID; compose explicit theme roles; share stat formatting across classes.
 - Render required/optional shopping groups, budget summary and class relevance; retain per-row seller/location and existing base-price arithmetic. Remove item hover underline and shorten Wowhead footer.

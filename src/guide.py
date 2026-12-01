@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 TOKEN = re.compile(r"\[\[([a-z0-9-]+)\]\]")
 KEY = re.compile(r"[a-z][a-z0-9-]*")
+LOCATION_TOKEN = re.compile(r"\[\[loc:([a-z0-9-]+)\]\]")
 DIFFICULTY = ["Orange", "Yellow", "Green", "Grey"]
 THEME_ROLES = ("faction", "class", "race", "subject")
 STAT_STYLES = {"Spell Damage": "spell", "Intellect": "int", "Attack Power": "ap",
@@ -71,6 +72,40 @@ def check_source(db, key):
     url(source["url"])
 
 
+def check_coordinates(coords, key):
+    require(isinstance(coords, list) and len(coords) == 2 and
+            all(type(v) in (int, float) and 0 <= v <= 100 for v in coords),
+            f"Invalid coordinates: {key}")
+
+
+def check_location(db, key):
+    rec = db["locations"][key]
+    check_source(db, rec["source"])
+    require(rec["status"] == "live" and rec["kind"] in ("fixed", "distributed", "area")
+            and rec.get("name") and rec.get("area"), f"Invalid location: {key}")
+    coords = rec.get("coordinates")
+    role = rec.get("coordinate_role")
+    if coords is not None:
+        check_coordinates(coords, key)
+        require(role in ("exact", "approx-search-start"), f"Invalid coordinate role: {key}")
+        require((rec["kind"] == "fixed") == (role == "exact"), f"False spawn precision: {key}")
+    else:
+        require(role is None, f"Missing coordinates: {key}")
+    if rec["kind"] == "distributed":
+        require(rec.get("start"), f"Missing search start: {key}")
+    if rec.get("entity"):
+        target = db["entities"][rec["entity"]]
+        require(target["kind"] == "npc" and target["status"] == "live" and target.get("url"),
+                f"Invalid location NPC: {key}")
+        check_source(db, target["source"])
+    require(rec.get("faction", "both") in ("both", "alliance", "horde"), f"Invalid location faction: {key}")
+    return rec
+
+
+def location_eligible(record, faction):
+    return record.get("faction", "both") in ("both", faction)
+
+
 def validate(g, db):
     def entity(key):
         rec = db["entities"][key]
@@ -125,6 +160,15 @@ def validate(g, db):
     require(len(g["quick"]) > 0 and len(g["sections"]) > 0, "Empty guide")
     for reference in TOKEN.findall(json.dumps(g)):
         entity(reference)
+    # Mapped acquisition references are explicit guide choices, not inferred from names.
+    for key, locations in g.get("location_refs", {}).items():
+        entity(key)
+        require(locations and len(set(locations)) == len(locations), "Invalid location mapping")
+        for location in locations:
+            record = check_location(db, location)
+            require(faction == "both" or location_eligible(record, faction), "Ineligible location")
+    for location in LOCATION_TOKEN.findall(json.dumps(g.get("quick", []))):
+        require(location_eligible(check_location(db, location), faction), "Ineligible quick-reference location")
     for source in g["sources"]:
         check_source(db, source)
     sections = set()
@@ -155,6 +199,8 @@ def validate(g, db):
             route_faction == faction or faction in ("neutral", "both"),
             "Ineligible faction route",
         )
+        for location in LOCATION_TOKEN.findall(json.dumps(section)):
+            require(location_eligible(check_location(db, location), route_faction), "Ineligible section location")
         if kind == "route":
             route_start, route_end = g["scope"]["skills"][section["skill"]]
             current = route_start
@@ -225,17 +271,10 @@ def validate(g, db):
                         f"Invalid offer: {key}",
                     )
                     coords = offer["coordinates"]
-                    require(
-                        coords is None
-                        or (
-                            len(coords) == 2
-                            and all(
-                                type(v) in (int, float) and 0 <= v <= 100
-                                for v in coords
-                            )
-                        ),
-                        "Invalid coordinates",
-                    )
+                    if coords is not None:
+                        check_coordinates(coords, key)
+                    check_source(db, offer["faction_source"])
+                    require(offer["vendor"] and offer["location"], "Missing seller location")
                     if offer["policy"]:
                         policy = db["policies"][offer["policy"]]
                         check_source(db, policy["source"])
@@ -330,6 +369,7 @@ class Renderer:
         self.db = database
         self.counter = 0
         self.notes = {}
+        self.route_faction = guide["scope"]["faction"]
 
     def preview(self, symbol, label, title, body, style):
         self.counter += 1
@@ -364,10 +404,61 @@ class Renderer:
                 f'<div class="bubble" id="{ident}"><strong>{name}</strong>{"".join(lines)}'
                 f'<a class="item-source" href="{url(rec["url"])}">Wowhead</a></div></details>')
 
-    def entity(self, key):
+    def location_preview(self, title, area, body, source, label=None):
+        pin = '<svg aria-hidden="true" width="14" height="16" viewBox="0 0 16 18"><path d="M8 1a5.5 5.5 0 0 0-5.5 5.5C2.5 10.1 8 16.5 8 16.5s5.5-6.4 5.5-10A5.5 5.5 0 0 0 8 1Z" fill="none" stroke="currentColor"/><circle cx="8" cy="6.5" r="1.8" fill="currentColor"/></svg>'
+        visible = pin if label is None else pin + " " + escape(label)
+        return self.preview(visible, "Location: " + title, title,
+                            f'<p class="location-area">{escape(area)}</p>{body}'
+                            f'<a href="{url(source)}">Location reference ↗</a>', "location")
+
+    def location(self, key, named=False):
+        rec = check_location(self.db, key)
+        body = ""
+        if rec.get("start"):
+            body += f'<p><b>Search start:</b> {escape(rec["start"])}</p>'
+        if rec.get("coordinates") is not None:
+            x, y = rec["coordinates"]
+            label = "Coordinates" if rec["coordinate_role"] == "exact" else "Approx. search start"
+            body += f'<p><b>{label}:</b> ({x:g}, {y:g})</p>'
+        if rec.get("route"):
+            body += f'<p>{escape(rec["route"])}</p>'
+        if rec["kind"] == "distributed":
+            body += '<p class="sub">Distributed targets; not a guaranteed spawn point.</p>'
+        source = (self.db["entities"][rec["entity"]]["url"] if rec.get("entity")
+                  else self.db["sources"][rec["source"]]["url"])
+        return self.location_preview(rec["name"], rec["area"], body, source,
+                                     rec["name"] if named else None)
+
+    def offer_location(self, offer, named=False):
+        area = offer["location"]
+        label = offer["vendor"] + " · " + area
+        body = ""
+        if offer.get("coordinates") is not None:
+            x, y = offer["coordinates"]
+            label += f" ({x:g}, {y:g})"
+            body += f'<p><b>Coordinates:</b> ({x:g}, {y:g})</p>'
+        if offer.get("pack", 1) != 1:
+            label += f' · Pack of {offer["pack"]}'
+        source = self.db["sources"][offer["faction_source"]]["url"]
+        return self.location_preview(offer["vendor"], area, body, source, label if named else None)
+
+    def acquisition(self, key):
+        explicit = self.g.get("location_refs", {}).get(key, [])
+        locations = [self.location(ref) for ref in explicit
+                     if location_eligible(self.db["locations"][ref], self.route_faction)]
+        # A named shopping offer is not a claim that every faction can use the seller.
+        offers = [offer for offer in self.db["offers"].values()
+                  if offer["entity"] == key and offer["status"] == "live"
+                  and offer["faction"] in ("both", self.route_faction)]
+        if offers and not locations:
+            locations.append(self.offer_location(offers[0]))
+        return "".join(locations)
+
+    def entity(self, key, acquisition=True):
         rec = self.db["entities"][key]
+        location = self.acquisition(key) if acquisition else ""
         if rec["kind"] == "item":
-            return self.item(rec)
+            return self.item(rec) + location
         name = escape(rec["name"])
         link = f'<a href="{url(rec["url"])}">{name}</a>' if rec["url"] else name
         source = rec["url"] or self.db["sources"][rec["source"]]["url"]
@@ -385,7 +476,7 @@ class Renderer:
             body = "<ul>" + facts + "</ul>" + body
         return link + self.preview(
             "ⓘ", "Preview " + rec["name"], rec["name"], body, "info"
-        )
+        ) + location
 
     def prose(self, value):
         def expand(match):
@@ -413,6 +504,7 @@ class Renderer:
             re.escape(stat) for stat in sorted(STAT_STYLES, key=len, reverse=True)
         ) + r")\b"
         text = re.sub(stat_pattern, lambda m: f'<b class="stat-{STAT_STYLES[m[0].split(" ", 1)[1]]}">{m[0]}</b>', text)
+        text = LOCATION_TOKEN.sub(lambda m: self.location(m[1], named=True), text)
         return TOKEN.sub(expand, text)
 
     def shopping(self, s):
@@ -435,12 +527,7 @@ class Renderer:
                 default_label = "Training fees" if offer["kind"] == "trainer" else "Vendor purchases"
                 label = row.get("budget", default_label)
                 budget[group][label] = budget[group].get(label, 0) + subtotal
-                location = escape(offer["vendor"] + " · " + offer["location"])
-                if offer["coordinates"]:
-                    x, y = offer["coordinates"]
-                    location += f" ({x:g}, {y:g})"
-                if pack != 1:
-                    location += f" · Pack of {pack}"
+                location = self.offer_location(offer, named=True)
                 prices = f'<li>Base <b>{money(base)}</b></li>'
                 if offer["policy"]:
                     policy = self.db["policies"][offer["policy"]]
@@ -450,7 +537,7 @@ class Renderer:
                     prices += f'<li>{escape(policy["standing"])} <b>{value}</b></li>'
                 heading = "Training fee" if offer["kind"] == "trainer" else "Vendor Price"
                 cost = self.preview("●", heading + ": " + name,
-                                    heading + " · " + offer["reputation_faction"],
+                                    heading,
                                     "<ul>" + prices + "</ul>", "coin")
             tracking = f' data-value="{subtotal if subtotal is not None else ""}" data-required="{int(group == "Required")}"'
             check = (f'<input type="checkbox" data-key="{s["id"]}/{key}" data-copy="{qty} × {escape(name)}" '
@@ -465,7 +552,7 @@ class Renderer:
                 details.extend(line for line in rec.get("tooltip", {}).get("lines", [])
                                if re.match(r"Requires (?:Cooking|Fishing|Mining) \\(\\d+\\)$", line))
             binding = "".join(f'<div class="sub">{escape(value)}</div>' for value in dict.fromkeys(details))
-            label = self.entity(key) + binding
+            label = self.entity(key, acquisition=not bool(offer)) + binding
             if row.get("class_relevant"):
                 label = (f'<div class="class-relevant">{label}<small>{escape(row["class_relevant"])} appropriate</small></div>')
             purpose = row.get("purpose", "") if groups else ""
@@ -546,7 +633,7 @@ class Renderer:
                 target = (
                     self.entity(row["entity"])
                     if "entity" in row
-                    else escape(row["label"])
+                    else self.prose(row["label"])
                 )
                 if "estimate" in row:
                     recipe = self.db["recipes"][row["entity"]]
@@ -614,6 +701,7 @@ class Renderer:
         g = self.g
         sections = []
         for s in g["sections"]:
+            self.route_faction = s.get("faction", g["scope"]["faction"])
             self.notes = {n["target"]: n for n in s.get("notes", [])}
             content = self.component(s)
             if "faction" in s:
@@ -680,6 +768,8 @@ class Renderer:
             for k in ("faction", "race", "class")
             if g["scope"].get(k)
         )
+        self.route_faction = g["scope"]["faction"]
+        self.notes = {}
         quick = "".join("<li>" + self.prose(v) + "</li>" for v in g["quick"])
         navigation = f'<nav aria-label="Guide sections">{nav}<a href="#sources">Sources & revision</a></nav>'
         start = f'<section class="start"><h2>Before you start</h2><p>{escape(g["assumptions"])}</p><ul>{quick}</ul></section>'

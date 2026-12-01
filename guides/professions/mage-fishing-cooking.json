@@ -388,19 +388,19 @@
         {
           "start": 1,
           "end": 75,
-          "label": "Sen’jin coast",
+          "label": "[[loc:senjin-coast]]",
           "action": "Durotar needs 1 effective skill to cast and 25 to eliminate escapes. A [[shiny-bauble]] covers that first stretch."
         },
         {
           "start": 75,
           "end": 150,
-          "label": "Thunder Bluff pond",
+          "label": "[[loc:thunder-bluff-pond]]",
           "action": "Buy both recipes from Naal and catch your snapper and catfish. The no-escape threshold here is 75. Buy the Expert Fishing book before you hit the cap."
         },
         {
           "start": 150,
           "end": 225,
-          "label": "Dustwallow inland",
+          "label": "[[loc:dustwallow-inland]]",
           "action": "Aim for 225 effective Fishing for reliable catches. With base 150, [[bright-baubles]] closes the gap. Stay at the city pond for skill if travel would be unsafe.",
           "requires": [
             "expert-fishing-the-bass-and-you"
@@ -409,7 +409,7 @@
         {
           "start": 225,
           "end": 300,
-          "label": "Dustwallow → Tanaris",
+          "label": "[[loc:dustwallow-inland]] → [[loc:tanaris-coast]]",
           "action": "Finish Nat’s quest before grinding. Tanaris coastal water needs 205 effective skill to cast, 300 for reliable catches. Stay here while building your yellowtail supply."
         }
       ]
@@ -885,5 +885,41 @@
         "reference"
       ]
     ]
-  ]
+  ],
+  "location_refs": {
+    "raw-slitherskin-mackerel": [
+      "senjin-coast"
+    ],
+    "raw-longjaw-mud-snapper": [
+      "thunder-bluff-pond"
+    ],
+    "raw-bristle-whisker-catfish": [
+      "thunder-bluff-pond"
+    ],
+    "raw-mithril-head-trout": [
+      "dustwallow-inland"
+    ],
+    "raw-spotted-yellowtail": [
+      "tanaris-coast"
+    ],
+    "raw-rainbow-fin-albacore": [
+      "senjin-coast",
+      "ratchet-coast"
+    ],
+    "raw-sagefish": [
+      "tarren-mill-sagefish"
+    ],
+    "raw-redgill": [
+      "feralas-inland"
+    ],
+    "raw-nightfin-snapper": [
+      "feralas-inland"
+    ],
+    "raw-whitescale-salmon": [
+      "winterspring-inland"
+    ],
+    "darkclaw-lobster": [
+      "bay-of-storms"
+    ]
+  }
 }

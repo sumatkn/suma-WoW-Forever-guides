@@ -46,6 +46,23 @@ def check(context, path, width):
     assert box and box["x"] >= 0 and box["x"] + box["width"] <= width + 1
     coin.locator(".close").click()
     assert not coin.evaluate("e=>e.open")
+    location = page.locator(".location").first
+    location_trigger = location.locator("summary")
+    location_trigger.scroll_into_view_if_needed()
+    location_trigger.focus()
+    assert location.evaluate("e=>e.open")
+    assert location.locator(".bubble a").get_attribute("href").startswith("https://")
+    page.keyboard.press("Escape")
+    assert not location.evaluate("e=>e.open")
+    if width < 500:
+        location_trigger.tap()
+    else:
+        location_trigger.click()
+    assert location.evaluate("e=>e.open")
+    bounds = location.locator(".bubble").bounding_box()
+    assert bounds and bounds["x"] >= 0 and bounds["x"] + bounds["width"] <= width + 1
+    location.locator(".close").click()
+    assert not location.evaluate("e=>e.open")
     preview = page.locator(".info summary").first
     preview.click()
     assert (
@@ -114,6 +131,8 @@ def main():
                 page.goto(path.as_uri())
                 page.locator(".coin summary").first.click()
                 assert page.locator(".coin[open] li").first.is_visible()
+                page.locator(".location summary").first.click()
+                assert page.locator(".location[open] .bubble a").first.is_visible()
                 assert page.locator("tbody tr").count() > 10
                 assert not page.locator(".tools").is_visible()
             with browser.new_context(offline=True) as ctx:

@@ -652,3 +652,11 @@ header:before {
  tr:has(input[data-key]:checked) td:nth-child(2) .item>summary{opacity:.65;text-decoration:line-through}
  tr:has(input[data-key]:checked) td:nth-child(2)>.sub{opacity:.65}
 }
+
+/* Separate acquisition/location disclosures, never part of the game item or coin preview. */
+.location summary{color:#aebfd1;text-align:left;padding:0 .2rem;min-width:1rem;min-height:1rem}
+.location summary svg{vertical-align:-.15em;flex:none;color:var(--trim)}
+.location summary:hover{color:var(--accent)}
+.location-area{color:#e2ebf5}
+.location .bubble p b{color:#e8c46a}
+.location .bubble a{display:block;margin-top:.45rem}

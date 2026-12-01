@@ -133,3 +133,32 @@ class GuideContracts(unittest.TestCase):
         fragment = Renderer(self.mage, self.db).entity("recipe-spotted-yellowtail")
         self.assertIn("[Recipe: Spotted Yellowtail]</summary>", fragment)
         self.assertIn('class="item-source" href="https://www.wowhead.com/forever/item=13939/recipe-spotted-yellowtail">Wowhead</a>', fragment)
+
+    def test_location_disclosure_and_scope(self):
+        renderer = Renderer(self.mage, self.db)
+        html = renderer.entity("recipe-spotted-yellowtail")
+        self.assertIn('class="preview location"', html)
+        self.assertIn("Gikkix", html)
+        self.assertIn("Steamwheedle Port, Tanaris", html)
+        self.assertIn("(66.6, 22)", html)
+        self.assertIn("https://www.wowhead.com/forever/npc=8137/gikkix", html)
+        self.assertIn("class=\"item-source\"", html)
+        self.assertNotIn("Location reference", renderer.item(self.db["entities"]["recipe-spotted-yellowtail"]))
+        self.assertNotIn('class="preview location"', Renderer(self.mining, self.db).entity("fishing-pole"))
+        fish = renderer.entity("raw-slitherskin-mackerel")
+        self.assertIn("Search start:", fish)
+        self.assertIn("not a guaranteed spawn point", fish)
+        self.assertIn("Sen’jin Village", fish)
+        fragment = Renderer(self.mining, self.db).entity("copper-vein")
+        self.assertIn("Goldshire", fragment)
+        self.assertIn("Fargodeep Mine", fragment)
+        self.assertIn("Search start:", fragment)
+        self.assertIn("Coordinates:", Renderer(self.mining, self.db).entity("gelman-stonehand"))
+        invalid = copy.deepcopy(self.mining)
+        invalid["location_refs"]["copper-vein"] = ["senjin-coast"]
+        with self.assertRaises(ValueError):
+            validate(invalid, self.db)
+        self.db["locations"]["goldshire-copper"]["coordinates"] = [50, 50]
+        self.db["locations"]["goldshire-copper"]["coordinate_role"] = "exact"
+        with self.assertRaises(ValueError):
+            validate(self.mining, self.db)

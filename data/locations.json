@@ -1,0 +1,175 @@
+{
+  "gelman-stonehand": {
+    "name": "Gelman Stonehand",
+    "kind": "fixed",
+    "area": "Dwarven District, Stormwind",
+    "source": "mining",
+    "status": "live",
+    "coordinates": [
+      59,
+      37.6
+    ],
+    "coordinate_role": "exact",
+    "entity": "gelman-stonehand",
+    "faction": "alliance"
+  },
+  "brock-stoneseeker": {
+    "name": "Brock Stoneseeker",
+    "kind": "fixed",
+    "area": "Thelsamar, Loch Modan",
+    "source": "mining",
+    "status": "live",
+    "coordinates": [
+      37.2,
+      46.8
+    ],
+    "coordinate_role": "exact",
+    "entity": "brock-stoneseeker",
+    "faction": "alliance"
+  },
+  "geofram-bouldertoe": {
+    "name": "Geofram Bouldertoe",
+    "kind": "fixed",
+    "area": "Great Forge, Ironforge",
+    "source": "mining",
+    "status": "live",
+    "coordinates": [
+      50.4,
+      26
+    ],
+    "coordinate_role": "exact",
+    "entity": "geofram-bouldertoe",
+    "faction": "alliance"
+  },
+  "goldshire-copper": {
+    "name": "Goldshire circuit",
+    "kind": "distributed",
+    "area": "Fargodeep Mine and the low hills east of Goldshire, Elwynn Forest",
+    "source": "loops",
+    "status": "live",
+    "start": "Goldshire",
+    "route": "Sweep Fargodeep Mine and the hills east along the river; return by the north side to the forge.",
+    "faction": "alliance"
+  },
+  "gold-coast-tin": {
+    "name": "Gold Coast Quarry circuit",
+    "kind": "distributed",
+    "area": "Gold Coast Quarry, Westfall",
+    "source": "loops",
+    "status": "live",
+    "start": "Sentinel Hill",
+    "route": "Head west to the quarry, sweep the rim and enter the tunnels if safe. Alternate: Thelgen Rock, Wetlands.",
+    "faction": "alliance"
+  },
+  "arathi-iron": {
+    "name": "Arathi Highlands circuit",
+    "kind": "distributed",
+    "area": "Slopes between Boulderfist Hall and Witherbark Village; northern ridge near Northfold Manor",
+    "source": "loops",
+    "status": "live",
+    "start": "Refuge Pointe",
+    "route": "Sweep the named slopes and northern ridge; avoid Hammerfall guards.",
+    "faction": "alliance"
+  },
+  "tanaris-mithril": {
+    "name": "Tanaris mountain circuit",
+    "kind": "distributed",
+    "area": "Sandsorrow Watch, western mountain edge and Broken Pillar, Tanaris",
+    "source": "loops",
+    "status": "live",
+    "start": "Gadgetzan",
+    "route": "Loop west past Sandsorrow Watch, south along the mountain edge, and return by Broken Pillar.",
+    "faction": "alliance"
+  },
+  "ungoro-thorium": {
+    "name": "Un’Goro northern circuit",
+    "kind": "distributed",
+    "area": "Northern wall, Fungal Rock and tar pits, Un’Goro Crater",
+    "source": "loops",
+    "status": "live",
+    "start": "Marshal’s Refuge",
+    "route": "Follow the northern wall toward Fungal Rock and return through the tar pits. Skip the cave if unsafe.",
+    "faction": "alliance"
+  },
+  "winterspring-thorium": {
+    "name": "Winterspring alternate circuit",
+    "kind": "distributed",
+    "area": "Lake Kel’Theril and northern slopes toward Frostsaber Rock, Winterspring",
+    "source": "loops",
+    "status": "live",
+    "start": "Everlook",
+    "route": "Circle the lake and work the northern slopes.",
+    "faction": "alliance"
+  },
+  "senjin-coast": {
+    "name": "Sen’jin coast",
+    "kind": "distributed",
+    "area": "Coastal water near Sen’jin Village, Durotar",
+    "source": "fishing",
+    "status": "live",
+    "start": "Sen’jin Village",
+    "faction": "horde"
+  },
+  "thunder-bluff-pond": {
+    "name": "Thunder Bluff pond",
+    "kind": "area",
+    "area": "Inland pond, Thunder Bluff",
+    "source": "fishing",
+    "status": "live",
+    "faction": "horde"
+  },
+  "dustwallow-inland": {
+    "name": "Dustwallow inland",
+    "kind": "area",
+    "area": "Inland water, Dustwallow Marsh",
+    "source": "fishing",
+    "status": "live",
+    "faction": "horde"
+  },
+  "tanaris-coast": {
+    "name": "Tanaris coast",
+    "kind": "distributed",
+    "area": "Coastal water near Steamwheedle Port, Tanaris",
+    "source": "cook-route",
+    "status": "live",
+    "start": "Steamwheedle Port",
+    "faction": "horde"
+  },
+  "ratchet-coast": {
+    "name": "Ratchet coast",
+    "kind": "area",
+    "area": "Coastal water near Ratchet, the Barrens",
+    "source": "fish-spots",
+    "status": "live"
+  },
+  "tarren-mill-sagefish": {
+    "name": "Tarren Mill fish schools",
+    "kind": "distributed",
+    "area": "Water near Tarren Mill, Hillsbrad Foothills",
+    "source": "fish-spots",
+    "status": "live",
+    "start": "Tarren Mill",
+    "faction": "horde"
+  },
+  "feralas-inland": {
+    "name": "Feralas inland",
+    "kind": "area",
+    "area": "Inland open water, Feralas",
+    "source": "fish-spots",
+    "status": "live"
+  },
+  "winterspring-inland": {
+    "name": "Winterspring inland",
+    "kind": "area",
+    "area": "High-skill inland waters, Winterspring",
+    "source": "fish-spots",
+    "status": "live"
+  },
+  "bay-of-storms": {
+    "name": "Bay of Storms",
+    "kind": "area",
+    "area": "Coastal water in Bay of Storms, Azshara",
+    "source": "fish-spots",
+    "status": "live"
+  }
+}
