@@ -24,6 +24,13 @@ for key in ("kits", "shortcuts"):
         for item in kit:
             if isinstance(item, int):
                 assert items[item][0] <= chapter[1], (chapter[1], item)
+assert len(data["swaps"]) == len(data["chapters"])
+for chapter, choices in zip(data["chapters"], data["swaps"], strict=True):
+    for item, reason in choices:
+        assert items[item][0] <= chapter[1] and reason.strip()
+for kit in data["kits"][1:] + data["shortcuts"][1:]:
+    assert kit[12] == 274444
+    assert not {19325, 21563}.issubset(kit)
 assert sum(t[1] for t in data["talents"][:14]) == 25
 assert data["talents"][16][:2] == ["Dirty Tricks", 1]
 assert len(set(x[3] for x in data["items"])) == len(data["items"])
