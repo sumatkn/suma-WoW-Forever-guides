@@ -1,0 +1,756 @@
+{
+  "id": "horde-rogue-pvp",
+  "date": "2026-12-13",
+  "edition": "WoW: Forever",
+  "scope": "Horde • Rogue • PvP 1–60 • solo queue and small groups • existing Legacy ranks optional • practical slot targets, no boosting assumed",
+  "items": [
+    [
+      10,
+      4,
+      0,
+      274444,
+      "Greater Insignia of the Horde",
+      "Trinket",
+      "Break movement and control effects · 5 min cooldown",
+      0,
+      "Rank 2 • Grunt. First purchase if control costs you fights. Level 10 marks the start of queuing."
+    ],
+    [
+      18,
+      0,
+      2,
+      20442,
+      "Scout’s Medallion",
+      "Neck",
+      "6 Agi · 2 Sta"
+    ],
+    [
+      18,
+      0,
+      2,
+      20429,
+      "Legionnaire’s Band",
+      "Finger",
+      "4 Agi · 4 Str · 2 Sta"
+    ],
+    [
+      18,
+      0,
+      3,
+      20430,
+      "Legionnaire’s Sword",
+      "Sword",
+      "28–53 / 2.70 · 4 Str · 2 Sta"
+    ],
+    [
+      18,
+      0,
+      3,
+      20437,
+      "Outrider’s Bow",
+      "Ranged",
+      "2 Agi · 3 Sta"
+    ],
+    [
+      18,
+      0,
+      3,
+      20441,
+      "Scout’s Blade",
+      "Dagger",
+      "18–34 / 1.70 · 4 Agi · 2 Sta"
+    ],
+    [
+      19,
+      5,
+      0,
+      5191,
+      "Cruel Barb",
+      "Sword",
+      "30–57 / 2.80 · 12 AP",
+      0,
+      "Edwin VanCleef • The Deadmines, Westfall. Take an existing group. A long trip for one level is poor value."
+    ],
+    [
+      23,
+      5,
+      0,
+      6220,
+      "Meteor Shard",
+      "Dagger",
+      "22–42 / 1.80 · fire proc",
+      0,
+      "Archmage Arugal • Shadowfang Keep, Silverpine Forest. Bridge to Revered or use for Ambush."
+    ],
+    [
+      28,
+      0,
+      2,
+      19537,
+      "Scout’s Medallion",
+      "Neck",
+      "8 Agi · 5 Sta"
+    ],
+    [
+      28,
+      0,
+      2,
+      19513,
+      "Legionnaire’s Band",
+      "Finger",
+      "6 Agi · 6 Str · 4 Sta"
+    ],
+    [
+      28,
+      0,
+      3,
+      19545,
+      "Scout’s Blade",
+      "Dagger",
+      "25–47 / 1.70 · 7 Agi · 3 Sta"
+    ],
+    [
+      28,
+      1,
+      2,
+      20191,
+      "Defiler’s Leather Girdle",
+      "Waist",
+      "24 AP · 4 Sta",
+      8977
+    ],
+    [
+      28,
+      1,
+      3,
+      20188,
+      "Defiler’s Leather Boots",
+      "Feet",
+      "7 Agi · 8 Sta · run speed",
+      13318
+    ],
+    [
+      28,
+      0,
+      3,
+      19553,
+      "Legionnaire’s Sword",
+      "Sword",
+      "40–75 / 2.70 · 7 Str · 3 Sta"
+    ],
+    [
+      28,
+      0,
+      3,
+      19561,
+      "Outrider’s Bow",
+      "Ranged",
+      "2 Agi · 5 Sta"
+    ],
+    [
+      33,
+      2,
+      1,
+      272062,
+      "Relentless Raider’s Seal",
+      "Trinket",
+      "7 Sta · situational resistances",
+      21562
+    ],
+    [
+      38,
+      0,
+      2,
+      19536,
+      "Scout’s Medallion",
+      "Neck",
+      "11 Agi · 7 Sta"
+    ],
+    [
+      38,
+      0,
+      2,
+      19512,
+      "Legionnaire’s Band",
+      "Finger",
+      "8 Agi · 8 Str · 5 Sta"
+    ],
+    [
+      38,
+      0,
+      3,
+      19544,
+      "Scout’s Blade",
+      "Dagger",
+      "34–65 / 1.70 · 8 Agi · 3 Sta"
+    ],
+    [
+      38,
+      1,
+      2,
+      20192,
+      "Defiler’s Leather Girdle",
+      "Waist",
+      "30 AP · 4 Sta",
+      20935
+    ],
+    [
+      38,
+      1,
+      3,
+      20187,
+      "Defiler’s Leather Boots",
+      "Feet",
+      "8 Agi · 10 Sta · run speed · 6 AP",
+      29999
+    ],
+    [
+      38,
+      2,
+      2,
+      272066,
+      "Insurgent’s Band",
+      "Finger",
+      "11 Sta · 12 AP",
+      33057
+    ],
+    [
+      38,
+      2,
+      3,
+      272093,
+      "Darkspear Skirmisher’s Bludgeon",
+      "MH mace",
+      "57–107 / 2.80 · 8 Sta · 7 AP",
+      84774
+    ],
+    [
+      38,
+      0,
+      3,
+      19552,
+      "Legionnaire’s Sword",
+      "Sword",
+      "55–103 / 2.70 · 8 Str · 3 Sta"
+    ],
+    [
+      38,
+      0,
+      3,
+      19560,
+      "Outrider’s Bow",
+      "Ranged",
+      "3 Agi · 6 Sta"
+    ],
+    [
+      48,
+      0,
+      2,
+      19535,
+      "Scout’s Medallion",
+      "Neck",
+      "12 Agi · 8 Sta"
+    ],
+    [
+      48,
+      0,
+      2,
+      19511,
+      "Legionnaire’s Band",
+      "Finger",
+      "9 Agi · 10 Str · 6 Sta"
+    ],
+    [
+      48,
+      0,
+      3,
+      19543,
+      "Scout’s Blade",
+      "Dagger",
+      "41–78 / 1.70 · 11 Agi · 5 Sta"
+    ],
+    [
+      48,
+      1,
+      2,
+      20193,
+      "Defiler’s Leather Girdle",
+      "Waist",
+      "20 AP · 6 Sta · 1% crit",
+      42492
+    ],
+    [
+      48,
+      1,
+      3,
+      20189,
+      "Defiler’s Leather Boots",
+      "Feet",
+      "11 Agi · 13 Sta · run speed · 12 AP",
+      62809
+    ],
+    [
+      48,
+      2,
+      2,
+      272065,
+      "Insurgent’s Band",
+      "Finger",
+      "14 Sta · 15 AP",
+      66606
+    ],
+    [
+      48,
+      2,
+      1,
+      272060,
+      "Relentless Raider’s Seal",
+      "Trinket",
+      "10 Sta · situational resistances",
+      70335
+    ],
+    [
+      48,
+      0,
+      3,
+      19551,
+      "Legionnaire’s Sword",
+      "Sword",
+      "66–124 / 2.70 · 11 Str · 5 Sta"
+    ],
+    [
+      48,
+      0,
+      3,
+      19559,
+      "Outrider’s Bow",
+      "Ranged",
+      "3 Agi · 8 Sta"
+    ],
+    [
+      50,
+      2,
+      4,
+      272100,
+      "Raider Gloves",
+      "Hands",
+      "23 Agi · 10 Str · 12 Sta",
+      61681
+    ],
+    [
+      51,
+      5,
+      0,
+      2244,
+      "Krol Blade",
+      "Sword",
+      "80–149 / 2.80 · 7 Str · 5 Sta · 1% crit",
+      0,
+      "World drop • auction house optional. Skip a costly purchase if you expect the 58 mace."
+    ],
+    [
+      55,
+      3,
+      4,
+      19325,
+      "Don Julio’s Band",
+      "Finger",
+      "10 Sta · 14 AP · 1% hit · 1% crit"
+    ],
+    [
+      58,
+      0,
+      2,
+      19534,
+      "Scout’s Medallion",
+      "Neck",
+      "15 Agi · 10 Sta"
+    ],
+    [
+      58,
+      0,
+      2,
+      19510,
+      "Legionnaire’s Band",
+      "Finger",
+      "11 Agi · 12 Str · 8 Sta"
+    ],
+    [
+      58,
+      0,
+      3,
+      19542,
+      "Scout’s Blade",
+      "Dagger",
+      "49–92 / 1.70 · 13 Agi · 5 Sta"
+    ],
+    [
+      58,
+      1,
+      2,
+      20190,
+      "Defiler’s Leather Girdle",
+      "Waist",
+      "34 AP · 7 Sta · 1% crit",
+      71783
+    ],
+    [
+      58,
+      1,
+      3,
+      20186,
+      "Defiler’s Leather Boots",
+      "Feet",
+      "12 Agi · 16 Sta · run speed · 16 AP",
+      103227
+    ],
+    [
+      58,
+      2,
+      2,
+      272064,
+      "Insurgent’s Band",
+      "Finger",
+      "16 Sta · 17 AP",
+      113345
+    ],
+    [
+      58,
+      2,
+      3,
+      272091,
+      "Darkspear Skirmisher’s Bludgeon",
+      "MH mace",
+      "81–151 / 2.80 · 13 Sta · 11 AP",
+      290705
+    ],
+    [
+      58,
+      0,
+      3,
+      19550,
+      "Legionnaire’s Sword",
+      "Sword",
+      "78–146 / 2.70 · 13 Str · 5 Sta"
+    ],
+    [
+      58,
+      0,
+      3,
+      19558,
+      "Outrider’s Bow",
+      "Ranged",
+      "4 Agi · 10 Sta"
+    ],
+    [
+      60,
+      0,
+      4,
+      22740,
+      "Outrider’s Leather Pants",
+      "Legs",
+      "28 Agi · 27 Sta · 1% crit"
+    ],
+    [
+      60,
+      2,
+      4,
+      272099,
+      "Raider Gloves",
+      "Hands",
+      "27 Agi · 11 Str · 15 Sta",
+      102974
+    ],
+    [
+      60,
+      2,
+      4,
+      272105,
+      "Darkspear Pauldrons",
+      "Shoulder",
+      "27 Agi · 12 Sta · 1% crit",
+      157161
+    ]
+  ],
+  "factions": [
+    [
+      "Warsong Outriders",
+      "Warsong Gulch",
+      "Kelm Hargunth",
+      "The Barrens • Mor’shan Rampart 46.6, 8.4",
+      "Start at 10. Aim for Honored neck and ring. Revered offers a dagger for Ambush, a sword for regular strikes and a bow for passive stats. Exalted pays off at 60 with leather legs.",
+      "Hide along the enemy return path. Let their escort pass, slow the carrier and call the exit. When both flags are out, keep a return team together."
+    ],
+    [
+      "The Defilers",
+      "Arathi Basin",
+      "Rutherford Twing",
+      "Arathi Highlands • Hammerfall 73.4, 29.8",
+      "Start at 20. Honored buys a belt, Revered buys movement speed. Check existing speed effects before valuing the boots. After Revered, move to Raiders if your next upgrade is gloves.",
+      "From Farm, check Blacksmith before committing. On defense, hide away from the flag with sight of it. Call the incoming count before opening. Stop the capture, then buy time for help."
+    ],
+    [
+      "Darkspear Raiders",
+      "Darkspear Islands",
+      "Creeg Bothunk",
+      "The Barrens • north of Ratchet 65.0, 34.6",
+      "Start at 30. Friendly opens a resistance trinket, Honored a stamina ring, Revered a slow mace. Aim for Exalted before 50 only if you intend to use both generations of gloves.",
+      "Four bases score over time. The middle flag scores at a friendly base. Scout a quiet delivery lane, intercept the chase and stay to defend the destination. Without a base, take one first."
+    ],
+    [
+      "Frostwolf Clan",
+      "Alterac Valley",
+      "Jekyll Flandring",
+      "Alterac Mountains • 62.8, 59.6 or Grunnda Wolfheart inside Valley",
+      "Opens at 51 against players up to 60. The Exalted ring requires 55. Work on it across several levels if you want hit and crit. Switch maps for Rank Points.",
+      "Travel with a small group. Scout ahead of the push, report defenders and interrupt back-captures. Hold a contested tower until it burns instead of running immediately to the next flag. Objectives award team-wide reputation. Loot Armor Scraps for Enemy Booty and More Booty! before leaving the instance. The scraps disappear on exit."
+    ],
+    [
+      "Horde rank",
+      "Rank rewards",
+      "Sergeant Ba’sha",
+      "Orgrimmar • Hall of Legends 41.6, 68.6"
+    ],
+    [
+      "Other",
+      "PvE alternatives",
+      "Dungeon or world drop",
+      "See item details"
+    ]
+  ],
+  "chapters": [
+    [
+      1,
+      9,
+      "Build the opener",
+      "No battleground yet",
+      "Train Stealth and Sinister Strike, then Gouge at 6 and Evasion at 8. Practice stopping attacks after Gouge. Pool Energy while the target is disabled, then move behind it for Backstab with a dagger.",
+      "Quest in your starting area. Orc and Troll can stage in Razor Hill, Undead in Brill. Windshapers should finish their Horde introduction on Zephras. Head for a capital before your first queue.",
+      "Save your money for training. Compare weapon damage first. Keep a dagger and a second one-hander for level 10.",
+      "Learn Gouge and stop auto-attacking|Prepare two weapons|Locate a battlemaster"
+    ],
+    [
+      10,
+      19,
+      "Own the return lane",
+      "10 for practice · 12 for Kick · 18–19 for wins",
+      "At 10 train Sap, Sprint, Dual Wield and Slice and Dice. Sap a separated escort before combat. At 12 Kick the healer’s actual cast. At 14 use Garrote for pressure, or leave bleeds off your Gouge target. At 18 add Ambush with a dagger and train Poised. At full Energy out of combat, Poised saves 10 Energy on your next ability.",
+      "Queue Warsong from Orgrimmar or the northern Barrens. Quest around the Crossroads between runs. For a return, wait until the carrier commits to tunnel or ramp before spending Sprint.",
+      "Target Grunt first, then Outriders Honored. At 18 take the neck for an empty slot or the ring for offense. A 19 sword is worth the detour only with a group or a long stay.",
+      "Reach Grunt or check the rank cap|Compare both level 18 rewards|Return a flag with your team"
+    ],
+    [
+      20,
+      29,
+      "Break the defense",
+      "20 for poisons · 26 for stuns · 28–29 for gear",
+      "At 20 train Rupture and start the Horde poison chain in Orgrimmar. Follow The Shattered Salute → Deep Cover → Mission: Possible But Not Probable. Bring help for the elite step. Train Vanish and Distract at 22, Shank at 24 and Cheap Shot at 26.",
+      "Queue Basin for Defilers. In the field, quest from Tarren Mill and watch the Hillsbrad Fields approaches. Pick one exposed opponent, then move before reinforcements arrive. In Basin, Sap a lone guard and let your partner start the capture.",
+      "Finish Outriders Honored if close. Otherwise start Defilers now. At 28, prioritize boots if already Revered. The Honored belt is the shorter grind. Meteor Shard covers a dagger gap without waiting for reputation.",
+      "Finish poisons|Practice Cheap Shot into pooled damage|Compare belt and boots at 28"
+    ],
+    [
+      30,
+      39,
+      "Control the crossing",
+      "30 for Kidney Shot · 34 for Blind · 38–39 for rewards",
+      "Use Premeditation before Cheap Shot when available. Check combo points before Shank so you avoid wasting them. Kidney Shot as the opener ends. Blind the unbled escort at 34. Keep Vanish available for the next interrupt.",
+      "Queue Islands from the Barrens. Between sessions, scout the roads around Grom’gol in Stranglethorn or quest from Hammerfall near the Basin vendor. A small group can pressure a second base while the enemy contests middle.",
+      "Raiders Friendly for the 33 trinket, Honored for the 38 ring. At 38 the Outriders ring favors offense while the Raiders ring gives six more Stamina. Wear both if both slots need work.",
+      "Try all three maps|Keep a control target free of bleeds|Choose the 38 weapon family"
+    ],
+    [
+      40,
+      49,
+      "Force the second fight",
+      "40 for rank review · 44 for Shank · 48–49 for upgrades",
+      "Check H at 40. Once Death Mark is learned, build a bleed on a durable target, rebuild points, mark it and keep attacking through the six-second window. If a short stun will secure the objective, use Kidney Shot instead. Train Shank rank 2 at 44.",
+      "Use the route between Gadgetzan and the eastern Tanaris camps for world encounters. Move clear of neutral guards. In Basin, fake pressure at Gold Mine, watch the rotation and hit the undefended flag with a teammate.",
+      "Compare the 48 crit belt and speed boots against your current items. Prefer Raiders if close to Exalted for 50. Skip the 48 resistance trinket when the 33 version still does its job.",
+      "Check the new rank ceiling|Train Shank rank 2|Decide whether to push Raiders Exalted"
+    ],
+    [
+      50,
+      59,
+      "Choose the right queue",
+      "50 for gloves · 51 for Valley · 55 and 58 for gear",
+      "Use the smaller maps at 50. From 51, split sessions between Frostwolf reputation and the three rank maps. If fighting 60s costs too much uptime, return at 58–59. You can finish the ring after 60.",
+      "Stage at the Frostwolf entrance in Alterac Mountains for Valley. For world fights, scout the Blackrock Mountain approaches from Burning Steppes or Searing Gorge. Look for isolated reinforcements and leave when a full party arrives.",
+      "At 50 check Raiders gloves. At 55 check Don Julio’s Band only if Exalted. At 58 a Revered mace competes with an expensive world-drop sword. Keep your gold if the next weapon is two levels away.",
+      "Check Frostwolf standing|Compare 58 weapons|Finish unspent talent points"
+    ],
+    [
+      60,
+      60,
+      "Finish the field kit",
+      "60 only on the small maps · 51–60 in Valley",
+      "Use your first session to identify the failure. Dying in the opener calls for Stamina and a saved trinket. Losing a healer after the first stun calls for pooled Energy and a saved Kick. Losing bases calls for earlier reports.",
+      "Queue the Call to Arms map when it matches your next reputation goal. Otherwise choose Warsong for legs, Islands for shoulders and gloves, or Valley for the ring. In world PvP, scout dungeon entrances for the group and report numbers before committing.",
+      "Keep 58 jewelry until a real upgrade appears. Compare Exalted pieces against rank rewards. Check the rank vendor at 8–10 for wrist, belt, feet and hands seals, 12–13 for shoulders, legs, head and chest, then 14 for weapons.",
+      "Finish the 51-point build|Compare Exalted and rank pieces|Choose the next faction by slot"
+    ]
+  ],
+  "talents": [
+    [
+      "Master of Deception",
+      3,
+      "Win the first stealth check."
+    ],
+    [
+      "Opportunity",
+      2,
+      "Strengthen Backstab, Ambush and Garrote."
+    ],
+    [
+      "Camouflage",
+      3,
+      "Move faster in Stealth and re-enter it sooner."
+    ],
+    [
+      "Dirty Deeds",
+      2,
+      "Cheaper Garrote and Cheap Shot. Garrote loses its rear requirement."
+    ],
+    [
+      "Premeditation",
+      1,
+      "Two points before opening. Add or spend them within 20 seconds."
+    ],
+    [
+      "Serrated Blades",
+      3,
+      "Armor penetration and stronger Rupture."
+    ],
+    [
+      "Initiative",
+      1,
+      "Extra opener points."
+    ],
+    [
+      "Ghostly Strike",
+      1,
+      "Dodge window and a follow-up Ambush or Garrote outside Stealth within 7 seconds."
+    ],
+    [
+      "Initiative",
+      2,
+      "Finish 3/3 for a reliable extra point."
+    ],
+    [
+      "Elusiveness",
+      2,
+      "More frequent Vanish and Blind once trained."
+    ],
+    [
+      "Hemorrhage",
+      1,
+      "Replace Sinister Strike as your regular builder. Amplify your Garrote and Rupture by 40% for 15 seconds."
+    ],
+    [
+      "Preparation",
+      1,
+      "Reset spent Rogue cooldowns. Check Vanish and Sprint first."
+    ],
+    [
+      "Heightened Senses",
+      2,
+      "Spot opposing stealth and reduce ranged and spell pressure."
+    ],
+    [
+      "Dirty Tricks",
+      1,
+      "Save Energy on Sap and Blind."
+    ],
+    [
+      "Boot Knife",
+      5,
+      "At 5/5 Shank adds two points and discounts your next finisher by 10 Energy."
+    ],
+    [
+      "Death Mark",
+      1,
+      "Store damage for six seconds. Garrote and Rupture count double."
+    ],
+    [
+      "Dirty Tricks",
+      1,
+      "Finish 2/2 for cheaper control."
+    ]
+  ],
+  "ass": [
+    [
+      "Malice",
+      5,
+      "Crit for attacks and poisons."
+    ],
+    [
+      "Improved Gouge",
+      3,
+      "Extend your reset by 1.5 seconds."
+    ],
+    [
+      "Ruthlessness",
+      2,
+      "Sometimes start with a point after a finisher."
+    ],
+    [
+      "Vigor",
+      2,
+      "Pool ten extra Energy before contact."
+    ],
+    [
+      "Lethality",
+      2,
+      "Raise critical damage on Hemorrhage and other builders."
+    ],
+    [
+      "Blood Splatter",
+      1,
+      "Extend Garrote and Rupture. Plan Blind on a second target."
+    ],
+    [
+      "Cold Blood",
+      1,
+      "Pair with Eviscerate or Ambush. Hemorrhage is excluded."
+    ],
+    [
+      "Ruthlessness",
+      1,
+      "Complete 3/3."
+    ],
+    [
+      "Improved Poisons",
+      2,
+      "Improve application frequency and preserve charges."
+    ]
+  ],
+  "races": {
+    "Orc": "My default for solo queues. Hardiness shortens stuns by 20%. Save the trinket when you can survive the shortened stun. Blood Fury gives 10% attack power for 15 seconds, so use it once you have contact. Shatter Curse gives eight seconds of curse and bane immunity with reduced magic damage. Command adds nothing to this kit.",
+    "Undead": "Pick for fear-heavy matches. Will of the Forsaken clears Fear, Charm and Sleep. Keep the insignia for a different control effect. Cannibalize behind cover after a kill. Touch of the Grave adds passive sustain. Underwater Breathing gives you more time on submerged approaches.",
+    "Troll": "For longer skirmishes, activate Berserking after closing the gap for 15 seconds of 10% attack speed. Use Rapid Regeneration early enough to benefit from the heal over time. Regeneration continues partly in combat. Beast Slaying helps with beast pulls between queues.",
+    "Windshaper": "Horde Skyborne. Use Skysight to cut across an escort’s path. It gives 15% movement for 15 seconds, or 30% while Charged from an elemental convergence. Walk on Air lets you glide for ten seconds from high ground. Wind Blessed gives 2% haste. Elemental Insight helps on elemental quests."
+  },
+  "sources": [
+    "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
+    "https://www.wowhead.com/news/how-do-legacy-points-work-in-wow-forever-383029",
+    "https://azeroth.wiki/forever/guides/talent-points-and-build-planning",
+    "https://metammo.com/wow-forever/talents/rogue",
+    "https://metammo.com/wow-forever/builds/rogue",
+    "https://www.wowhead.com/forever/changes/spellbook/rogue/shank",
+    "https://www.wowhead.com/forever/changes/talents/rogue/hemorrhage",
+    "https://azeroth.wiki/forever/guides/rogue-levels-1-to-20",
+    "https://games.gg/world-of-warcraft/guides/wow-forever-rogue-leveling-guide-1-60/",
+    "https://www.wowhead.com/forever/quests/classes/rogue",
+    "https://www.raidbuilds.com/wow-forever/guides/races-and-racials/",
+    "https://forever-tavern.com/reputations/darkspear-raiders/",
+    "https://eternadex.com/en/ruf/die-entweihten/",
+    "https://azeroth.wiki/forever/creatures/kelm-hargunth",
+    "https://azeroth.wiki/forever/creatures/rutherford-twing",
+    "https://azeroth.wiki/forever/creatures/creeg-bothunk",
+    "https://azeroth.wiki/forever/creatures/jekyll-flandring",
+    "https://www.wowhead.com/forever/guide/pvp/warsong-gulch-overview-guide",
+    "https://www.wowhead.com/forever/guide/pvp/arathi-basin-overview-guide",
+    "https://www.wowhead.com/forever/guide/pvp/alterac-valley-overview-guide",
+    "https://www.wowhead.com/forever/changes/spellbook/rogue/poised"
+  ]
+}
