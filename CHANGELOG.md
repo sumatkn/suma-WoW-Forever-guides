@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — Rogue training and openers (2026-12-13)
+
+- Distinguish the two Shank ranks, show Poised at 18 and clarify pre-Cheap Shot instructions.
+
 ## Unreleased — Rogue bracket kits (2026-12-13)
 
 - Added situational swaps, requirement highlights and battleground mark names. Checked level gates and trinket slots during compilation. Flagged the conflicting Mindfang prices.
