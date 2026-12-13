@@ -1195,7 +1195,7 @@
       "20 for poisons · 26 for stuns · 28–29 for gear",
       "At 20 start The Shattered Salute → Deep Cover → Mission: Possible But Not Probable. Prepare Pick Pocket and lockpicking before the tower. Bring help for the elite. Return to Shenthul in Orgrimmar, then do BOTH steps of Hinott’s Assistance in Tarren Mill. Wait for Serge Hinott to finish the cure and turn in the last quest to learn Poisons. Start with Crippling for contact.",
       "Queue Basin for Defilers. In the field, quest from Tarren Mill and watch the Hillsbrad Fields approaches. Pick one exposed opponent, then move before reinforcements arrive. In Basin, Sap a lone guard and let your partner start the capture.",
-      "Finish Outriders Honored if close. Otherwise start Defilers now. At 28, prioritize boots if already Revered. The Honored belt is the shorter grind. Meteor Shard covers a dagger gap without waiting for reputation.",
+      "At 28, start with the Friendly Talisman against physical burst. Compare the two Honored belts, then the speed boots if already Revered. Meteor Shard covers a dagger gap without waiting for reputation.",
       "Finish poisons|Practice Cheap Shot into pooled damage|Compare belt and boots at 28"
     ],
     [
@@ -1205,7 +1205,7 @@
       "30 for Kidney Shot · 34 for Blind · 38–39 for rewards",
       "Open on a separated guard. Delay Kidney Shot until Cheap Shot is ending. Check points before Shank. Once Blind is trained, save it for the unbled escort. Reserve Vanish to interrupt a second capture.",
       "Queue Islands from the Barrens. Between sessions, scout the roads around Grom’gol in Stranglethorn or quest from Hammerfall near the Basin vendor. A small group can pressure a second base while the enemy contests middle.",
-      "Raiders Friendly for the 33 trinket, Honored for the 38 ring. At 38 the Outriders ring favors offense while the Raiders ring gives six more Stamina. Wear both if both slots need work.",
+      "Use the Raiders seal at 33 for resistance matchups. At 38 the Defilers offer a stronger physical shield. Pair the offensive Outriders ring with the higher-Stamina Raiders ring if both slots need work.",
       "Try all three maps|Keep a control target free of bleeds|Choose the 38 weapon family"
     ],
     [
@@ -1215,7 +1215,7 @@
       "40 for rank review · 44 for Shank · 48–49 for upgrades",
       "Check H at 40. Use Kidney Shot when one stun wins the objective. Against durable targets, use the current finisher sequence below. Keep one escape for reinforcements.",
       "Use the route between Gadgetzan and the eastern Tanaris camps for world encounters. Move clear of neutral guards. In Basin, fake pressure at Gold Mine, watch the rotation and hit the undefended flag with a teammate.",
-      "Compare the 48 crit belt and speed boots against your current items. Prefer Raiders if close to Exalted for 50. Skip the 48 resistance trinket when the 33 version still does its job.",
+      "At 46, use Rune of the Guard Captain for pressure. At 48, consider the Defilers Talisman against physical burst, then compare the crit belt and speed boots. Finish Raiders if close to Exalted for 50.",
       "Check the new rank ceiling|Train Shank rank 2|Decide whether to push Raiders Exalted"
     ],
     [
@@ -1225,7 +1225,7 @@
       "50 for gloves · 51 for Valley · 55 and 58 for gear",
       "Use the smaller maps at 50. From 51, split sessions between Frostwolf reputation and the three rank maps. If fighting 60s costs too much uptime, return at 58–59. You can finish the ring after 60.",
       "Stage at the Frostwolf entrance in Alterac Mountains for Valley. For world fights, scout the Blackrock Mountain approaches from Burning Steppes or Searing Gorge. Look for isolated reinforcements and leave when a full party arrives.",
-      "At 50 check Raiders gloves. At 55 check Don Julio’s Band only if Exalted. At 58 a Revered mace competes with an expensive world-drop sword. Keep your gold if the next weapon is two levels away.",
+      "At 50 check Raiders gloves. At 55 fill weak slots with Frostwolf Honored gear. At 58 pair the Defilers Leather Girdle and Boots for 5 extra Stamina. Save the Exalted grind for pieces you will keep.",
       "Check Frostwolf standing|Compare 58 weapons|Finish unspent talent points"
     ],
     [
@@ -1523,9 +1523,9 @@
       4455,
       18948,
       4254,
-      20191,
+      20152,
       13114,
-      20188,
+      20157,
       19513,
       6414,
       274444,
@@ -1548,7 +1548,7 @@
       19512,
       272066,
       274444,
-      272062,
+      21116,
       272093,
       19544,
       19560
@@ -1583,7 +1583,7 @@
       20190,
       15062,
       20186,
-      19510,
+      19325,
       272064,
       274444,
       19120,
@@ -1595,7 +1595,7 @@
       15086,
       19534,
       272105,
-      13340,
+      20068,
       16721,
       16710,
       272099,
@@ -1704,26 +1704,26 @@
       19512,
       272066,
       274444,
-      272062,
+      21115,
       19552,
       19544,
       19560
     ],
     [
       15086,
-      19535,
+      19095,
       8192,
-      11626,
+      19083,
       8175,
       15084,
       15083,
-      20193,
+      19089,
       8193,
       20189,
       19511,
       272065,
       274444,
-      272060,
+      21115,
       19551,
       19543,
       19559
@@ -1732,7 +1732,7 @@
       15086,
       19534,
       16708,
-      11626,
+      13340,
       8175,
       15084,
       15063,
@@ -1742,7 +1742,7 @@
       19510,
       272064,
       274444,
-      272060,
+      21115,
       12940,
       12939,
       19558
@@ -2212,7 +2212,165 @@
         2250,
         2650,
         2650
-      ]
+      ],
+      "rogue": [
+        {
+          "slot": "Head",
+          "name": "Premier Shadowhide Headguard",
+          "id": 272474,
+          "level": 55,
+          "honor": 9000,
+          "marks": 15,
+          "icon": "dark blue",
+          "set": true,
+          "stats": "137 Armor · 25 Sta · 0.5% dodge · 1% crit · 14 AP",
+          "battleground": "Alterac Valley"
+        },
+        {
+          "slot": "Shoulders",
+          "name": "Premier Shadowhide Mantle",
+          "id": 272475,
+          "level": 55,
+          "honor": 6350,
+          "marks": 10,
+          "icon": "purple",
+          "set": true,
+          "stats": "127 Armor · 19 Sta · 0.5% crit · 24 AP",
+          "battleground": "Arathi Basin"
+        },
+        {
+          "slot": "Waist",
+          "name": "Premier Shadowhide Girdle",
+          "id": 272468,
+          "level": 55,
+          "honor": 6000,
+          "marks": 10,
+          "icon": "purple",
+          "set": false,
+          "stats": "95 Armor · 7 Str · 12 Agi · 19 Sta",
+          "battleground": "Arathi Basin"
+        },
+        {
+          "slot": "Legs",
+          "name": "Premier Shadowhide Leggings",
+          "id": 272476,
+          "level": 55,
+          "honor": 9000,
+          "marks": 15,
+          "icon": "pale",
+          "set": true,
+          "stats": "148 Armor · 15 Agi · 26 Sta · 0.5% dodge",
+          "battleground": "Warsong Gulch"
+        },
+        {
+          "slot": "Feet",
+          "name": "Premier Shadowhide Walkers",
+          "id": 272608,
+          "level": 55,
+          "honor": 7500,
+          "marks": 10,
+          "icon": "teal",
+          "set": true,
+          "stats": "116 Armor + 30 bonus · 14 Agi · 19 Sta · Sprint lasts 3 sec longer",
+          "battleground": "Darkspear Islands"
+        },
+        {
+          "slot": "Wrists",
+          "name": "Premier Shadowhide Armguards",
+          "id": 272465,
+          "level": 55,
+          "honor": 4500,
+          "marks": 10,
+          "icon": "pale",
+          "set": false,
+          "stats": "74 Armor · 9 Agi · 15 Sta",
+          "battleground": "Warsong Gulch"
+        },
+        {
+          "slot": "Hands",
+          "name": "Premier Shadowhide Vices",
+          "id": 272467,
+          "level": 55,
+          "honor": 7500,
+          "marks": 10,
+          "icon": "pale",
+          "set": true,
+          "stats": "106 Armor · 19 Sta · 0.5% crit · 24 AP",
+          "battleground": "Warsong Gulch"
+        },
+        {
+          "slot": "Chest",
+          "name": "Premier Shadowhide Hauberk",
+          "id": 272473,
+          "level": 55,
+          "honor": 9350,
+          "marks": 15,
+          "icon": "purple",
+          "set": true,
+          "stats": "169 Armor · 26 Sta · 1% crit · 16 AP",
+          "battleground": "Arathi Basin"
+        }
+      ],
+      "rogueNote": "Screenshots.zip, entries 34–49 (zero-based). All eight Rogue armor tooltips show level 55. Chain is an alternate Hunter view. No armor rank inferred from seals.",
+      "upgrades": [
+        {
+          "name": "Premier Emboldened Wrist Seal",
+          "id": 275240,
+          "level": 60,
+          "rank": 8,
+          "honor": 1200
+        },
+        {
+          "name": "Premier Emboldened Belt Seal",
+          "id": 275244,
+          "level": 60,
+          "rank": 8,
+          "honor": 1500
+        },
+        {
+          "name": "Premier Emboldened Feet Seal",
+          "id": 275243,
+          "level": 60,
+          "rank": 9,
+          "honor": 1500
+        },
+        {
+          "name": "Premier Emboldened Hands Seal",
+          "id": 275239,
+          "level": 60,
+          "rank": 10,
+          "honor": 2250
+        },
+        {
+          "name": "Premier Emboldened Legs Seal",
+          "id": 275242,
+          "level": 60,
+          "rank": 12,
+          "honor": 2650
+        },
+        {
+          "name": "Premier Emboldened Shoulder Seal",
+          "id": 275229,
+          "level": 60,
+          "rank": 12,
+          "honor": 2250
+        },
+        {
+          "name": "Premier Emboldened Head Seal",
+          "id": 275241,
+          "level": 60,
+          "rank": 13,
+          "honor": 2650
+        },
+        {
+          "name": "Premier Emboldened Chest Seal",
+          "id": 275238,
+          "level": 60,
+          "rank": 13,
+          "honor": 2650
+        }
+      ],
+      "markSource": "https://foreverdb.net/npc/12792-lady-palanseer"
     },
     "bork": {
       "name": "Raider Bork",
@@ -2220,5 +2378,75 @@
       "count": 4,
       "goldEach": 100
     }
-  }
+  },
+  "swaps": [
+    [],
+    [],
+    [
+      [
+        20191,
+        "Keep this for 30 more Armor. The level 28 Chain Girdle is also leather and trades that Armor for 1 Stamina at the same 24 AP."
+      ],
+      [
+        20188,
+        "Both pairs increase run speed. Leather gives 30 more Armor and Chain gives 1 more Agility. The later Chain versions are mail."
+      ]
+    ],
+    [
+      [
+        272062,
+        "Keep this in the second slot for its resistances. Against physical openers, the level 38 Talisman absorbs 442–538 for up to 15 seconds."
+      ],
+      [
+        20187,
+        "These preserve the speed bonus and add 6 AP. Skip a fresh Revered grind if you are leaving the bracket soon."
+      ]
+    ],
+    [
+      [
+        21115,
+        "Use for 568–692 physical absorption when you need to survive the opener. Keep the Rune for hit and AP."
+      ],
+      [
+        20193,
+        "At Honored this adds 1% crit. Check it before committing to Revered for the boots."
+      ]
+    ],
+    [
+      [
+        19510,
+        "Wear alongside the Insurgent’s Band until Frostwolf Exalted. Don Julio’s Band then adds hit and crit."
+      ],
+      [
+        21115,
+        "At 48 this already absorbs 568–692 physical damage. Keep it while saving for the next version."
+      ],
+      [
+        20072,
+        "At 58 this absorbs 693–847. Replace the earlier Talisman in the second slot. Keep the Insignia for control breaks."
+      ],
+      [
+        19324,
+        "For Ambush, move this dagger to the main hand and keep Scout’s Blade off hand. At Exalted it costs 125g 66s 18c. Skip it if you are close to a better weapon."
+      ]
+    ],
+    [
+      [
+        20194,
+        "With the level 58 Leather Girdle and Boots, these complete the set for 1% melee crit. The Darkspear shoulders already give 1% crit independently. Do not count both."
+      ],
+      [
+        19099,
+        "At Frostwolf Revered this is a lower-cost dagger for Ambush. Use Scout’s Blade in the other hand."
+      ],
+      [
+        19324,
+        "At Exalted consider this for the chance to slow enemy casts. Its listed 43.3 DPS is only 0.8 above Glacial Blade. Keep the cheaper dagger if gold is tight."
+      ],
+      [
+        20072,
+        "Against physical pressure, replace the Rune with this shield trinket. Keep the Insignia available for control."
+      ]
+    ]
+  ]
 }
