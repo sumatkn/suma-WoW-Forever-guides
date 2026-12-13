@@ -1,0 +1,60 @@
+{
+  "reviewed": "2026-12-13",
+  "baseline": {
+    "source": "https://classicwowforever.com/hit-cap/",
+    "attackerLevel": 60,
+    "weaponSkill": 300,
+    "units": "percentage points before modifiers, displayed targets, live miss floors unverified",
+    "columns": [
+      "ordinaryMeleeSpecial",
+      "dualWieldAuto",
+      "offensiveSpell"
+    ],
+    "equalPlayer": [
+      5,
+      24,
+      4
+    ],
+    "equalNpc": [
+      5,
+      24,
+      4
+    ],
+    "raidBoss": [
+      8,
+      27,
+      17
+    ],
+    "playerAvoidance": "target-specific",
+    "bossFrontalParry": {
+      "status": "disputed",
+      "candidates": [
+        14,
+        16.5
+      ],
+      "source": "https://kovarel.com/wow-forever/tools/stat-caps"
+    }
+  },
+  "rogue": {
+    "agiPerDodge": {
+      "level60GuideEstimate": 14.5,
+      "otherLevels": null,
+      "source": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/stat-priority-pve-dps"
+    },
+    "spells": {
+      "16511": {
+        "name": "Hemorrhage",
+        "source": "https://www.wowhead.com/forever/spell=16511/hemorrhage",
+        "weaponDamageMultiplier": 1.45,
+        "daggerMultiplier": 2.1
+      },
+      "1329283": {
+        "name": "Shank",
+        "source": "https://www.wowhead.com/forever/spell=1329283/shank",
+        "hand": "off",
+        "baseWeaponDamageMultiplier": 0.5,
+        "canMiss": false
+      }
+    }
+  }
+}
