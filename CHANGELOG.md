@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — Horde Rogue PvP vendor pass (2026-12-13)
+
+- Added Rogue Shadowhide gear and seal ranks, Defilers leveling comparisons and Frostwolf purchase options. Shared inventory merges by item ID.
+
 ## Unreleased — layered guide development (2026-12-13)
 
 - Added eight passes to the guide production contract, with section checks, research stopping rules, a reusable tracker and handoff guidance. Existing release standards remain in effect.
