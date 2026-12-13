@@ -1,6 +1,6 @@
 {
   "observed": "2026-12-13",
-  "source": "Player-supplied vendor screenshots, Orgrimmar. Prices displayed on this character. Discount state unknown. Truncated names grouped by visible prices. Mark colors describe icons only.",
+  "source": "Player-supplied vendor screenshots, Orgrimmar. Prices displayed on this character. Discount state unknown. Truncated names grouped by visible prices. Mark colors describe icons only. Updated with all 22 Thunderhorn tooltips. Currency names for Stonehide and one-handers cross-checked with Warcraft Tavern. Sale values excluded.",
   "stonehide": {
     "name": "Brave Stonehide",
     "role": "Officer Accessories Quartermaster",
@@ -21,12 +21,12 @@
         "1g"
       ],
       [
-        "Premier Sergeant’s • two choices",
-        "4,500 Honor + 10 purple marks each"
+        "Premier Sergeant’s Cloak or Cape",
+        "4,500 Honor + 10 Arathi Basin marks each"
       ],
       [
-        "Premier Senior Sergeant’s",
-        "7,500 Honor + 10 teal marks"
+        "Premier Senior Sergeant’s Insignia",
+        "7,500 Honor + 10 Darkspear Islands marks"
       ],
       [
         "Combat Healing Potion",
@@ -44,7 +44,52 @@
         "Horde Battle Standard",
         "5g"
       ]
-    ]
+    ],
+    "accessories": [
+      [
+        272578,
+        133759,
+        "Premier Sergeant’s Cloak",
+        3,
+        55,
+        "Back",
+        "43 armor · 8 each Str, Agi, Sta, Int and Spirit",
+        4500,
+        10,
+        "Arathi Basin"
+      ],
+      [
+        272589,
+        133759,
+        "Premier Sergeant’s Cape",
+        3,
+        55,
+        "Back",
+        "43 armor · 67 bonus armor · 16 Sta",
+        4500,
+        10,
+        "Arathi Basin"
+      ],
+      [
+        274968,
+        134317,
+        "Premier Senior Sergeant’s Insignia",
+        4,
+        55,
+        "Neck",
+        "16 Sta · 7 Spirit",
+        7500,
+        10,
+        "Darkspear Islands"
+      ]
+    ],
+    "standard": {
+      "id": 18607,
+      "iconId": 132485,
+      "rank": 7,
+      "copper": 50000,
+      "description": "Battlegrounds only. The standard has 1,500 health and increases maximum health by 15% for party members within 45 yards. Lasts 2 minutes. Cooldown 10 minutes."
+    }
   },
   "thunderhorn": {
     "name": "Sergeant Thunderhorn",
@@ -131,8 +176,152 @@
           "44–82",
           2,
           31.5
+        ],
+        [
+          272684,
+          135275,
+          "Quickblade",
+          "Sword",
+          "68–102",
+          1.8,
+          47.2
+        ],
+        [
+          272595,
+          135539,
+          "Crossbow",
+          "Crossbow",
+          "85–129",
+          2.9,
+          36.9
+        ],
+        [
+          272599,
+          135615,
+          "Street Sweeper",
+          "Gun",
+          "85–129",
+          2.9,
+          36.9
+        ],
+        [
+          272594,
+          135496,
+          "Recurve",
+          "Bow",
+          "53–80",
+          1.8,
+          36.9
+        ],
+        [
+          272597,
+          134296,
+          "Right Claw",
+          "MH fist",
+          "109–165",
+          2.9,
+          47.2
+        ],
+        [
+          272598,
+          134297,
+          "Left Claw",
+          "OH fist",
+          "109–165",
+          2.9,
+          47.2
         ]
-      ]
+      ],
+      "stats": {
+        "47.2": "2 Sta, 1% crit, 24 AP",
+        "36.9": "6 Sta, 32 AP",
+        "31.6": "12 Sta, 7 Int, 176 healing, 58 spell damage, 5 mana/5s",
+        "31.5": "8 Sta, 7 Int, 1% crit, 94 spell damage and healing"
+      },
+      "otherTiers": [
+        {
+          "honor": 10500,
+          "marks": 10,
+          "icon": "teal",
+          "items": [
+            [
+              272591,
+              134965,
+              "Shield Wall",
+              "Shield • 2468 armor, 44 block, 9 Str, 21 Sta, 5% on being struck to deal 35–65 Nature damage"
+            ],
+            [
+              272685,
+              133747,
+              "Tome of Destruction",
+              "Held in off-hand • 15 Sta, 14 Int, 18 spell damage and healing"
+            ],
+            [
+              272686,
+              133746,
+              "Tome of Mending",
+              "Held in off-hand • 13 Sta, 13 Int, 13 Spirit, 28 healing, 9 spell damage"
+            ],
+            [
+              278469,
+              134965,
+              "Barricade",
+              "Shield • 2468 armor, 44 block, 21 Sta, 9 Int, 18 healing, 6 spell damage"
+            ]
+          ]
+        },
+        {
+          "honor": 22500,
+          "marks": 20,
+          "icon": "dark blue",
+          "items": [
+            [
+              272604,
+              135358,
+              "Greatsword",
+              "Sword",
+              "Two-hand • 187–281 / 3.80, 61.6 DPS, 23 Str, 35 Sta, 1% crit"
+            ],
+            [
+              272593,
+              132415,
+              "Battle Axe",
+              "Axe",
+              "Two-hand • 187–281 / 3.80, 61.6 DPS, 23 Str, 35 Sta, 1% crit"
+            ],
+            [
+              272601,
+              133047,
+              "Pulverizer",
+              "Mace",
+              "Two-hand • 187–281 / 3.80, 61.6 DPS, 23 Str, 35 Sta, 1% crit"
+            ],
+            [
+              272602,
+              135124,
+              "Pig Sticker",
+              "Polearm",
+              "Two-hand • 187–281 / 3.80, 61.6 DPS, 23 Str, 35 Sta, 1% crit"
+            ],
+            [
+              272603,
+              133729,
+              "War Staff",
+              "Staff",
+              "Two-hand • 109–165 / 3.00, 45.7 DPS, 36 Sta, 20 Int, 94 spell damage and healing, 5 spell penetration"
+            ],
+            [
+              272682,
+              133484,
+              "Destroyer",
+              "Mace",
+              "Two-hand • 187–281 / 3.80, 61.6 DPS, 15 Str, 25 Sta, 24 Int, 24 spell damage and healing"
+            ]
+          ]
+        }
+      ],
+      "binding": "Binds when picked up",
+      "fistTraining": "Sayoc • Valley of Honor, Orgrimmar 81.5, 19.6 • 10s shown by trainer addon on Hunter"
     }
   },
   "palanseer": {
