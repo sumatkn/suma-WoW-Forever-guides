@@ -16,6 +16,28 @@
       "Rank 2 • Grunt. First purchase if control costs you fights. Level 10 marks the start of queuing."
     ],
     [
+      10,
+      5,
+      0,
+      4368,
+      "Flying Tiger Goggles",
+      "Head",
+      "4 Sta · 4 Spirit",
+      0,
+      "Engineering 100 to use. Craft or buy. Level 10 marks this guide’s first queue."
+    ],
+    [
+      10,
+      5,
+      0,
+      4381,
+      "Minor Recombobulator",
+      "Trinket",
+      "10 expendable charges • remove Polymorph from an ally and restore health and mana",
+      0,
+      "Engineering 140 to use. Craft or buy. Level 10 marks this guide’s first queue."
+    ],
+    [
       14,
       5,
       0,
@@ -137,6 +159,28 @@
       "+3 Strength · +5 Agility · +6 Stamina",
       0,
       "Leatherworking • commission a crafter or compare the auction house."
+    ],
+    [
+      18,
+      5,
+      0,
+      6414,
+      "Seal of Sylvanas",
+      "Finger",
+      "8 Sta · 6 AP",
+      0,
+      "Arugal Must Die • Horde quest, Shadowfang Keep, Silverpine Forest. Minimum quest level 18. Bring a group for Archmage Arugal."
+    ],
+    [
+      18,
+      5,
+      0,
+      6449,
+      "Glowing Lizardscale Cloak",
+      "Back",
+      "6 Agi · 2 Nature resistance",
+      0,
+      "Skum • Wailing Caverns, The Barrens. Combine with the Fang pieces."
     ],
     [
       19,
@@ -337,6 +381,17 @@
       "+13 Stamina",
       0,
       "Leatherworking • commission a crafter or compare the auction house."
+    ],
+    [
+      29,
+      5,
+      0,
+      13108,
+      "Tigerstrike Mantle",
+      "Back",
+      "8 Agi · 7 Sta",
+      0,
+      "Bind on equip • world drop or auction house. Despite the name this is a cloak. Keep the Skum drop if the upgrade costs too much."
     ],
     [
       30,
@@ -932,7 +987,7 @@
       "Horde rank",
       "Rank rewards",
       "Brave Stonehide",
-      "Orgrimmar • Officer Accessories Quartermaster. Check the current currency cost before spending Honor."
+      "Hall of Legends • Orgrimmar, near 40.6, 69.5. Also mapped at 36.6, 65.9. Target Brave Stonehide inside."
     ],
     [
       "Other",
@@ -1188,7 +1243,13 @@
     "https://www.wowhead.com/forever/quest=98888",
     "https://www.wowhead.com/forever/quest=7862",
     "https://www.wowhead.com/forever/npc=12793",
-    "https://www.wowhead.com/forever/guide/classes/rogue/combat/dps-leveling-tips"
+    "https://www.wowhead.com/forever/guide/classes/rogue/combat/dps-leveling-tips",
+    "https://makgora.io/guides/rogue-pvp-wow-forever",
+    "https://www.azebott.com/npc/14754-kelm-hargunth",
+    "https://www.azebott.com/npc/13219-jekyll-flandring",
+    "https://www.azebott.com/npc/12793-brave-stonehide",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/",
+    "https://wowforevertalents.com/rogue/talents/hemorrhage/"
   ],
   "train": {
     "1": "Stealth, Sinister Strike, Eviscerate",
@@ -1262,10 +1323,10 @@
   "kits": [
     [],
     [
-      "Engineering 100 • Flying Tiger Goggles",
+      4368,
       20442,
       5404,
-      2316,
+      6449,
       10399,
       14569,
       10413,
@@ -1273,9 +1334,9 @@
       10410,
       1121,
       20429,
-      "Quest ring • Agi or Sta",
+      6414,
       274444,
-      "Engineering 140 • Minor Recombobulator",
+      4381,
       20430,
       20441,
       20437
@@ -1284,7 +1345,7 @@
       4724,
       19537,
       2264,
-      2316,
+      13108,
       4455,
       18948,
       4254,
@@ -1292,7 +1353,7 @@
       13114,
       20188,
       19513,
-      1491,
+      6414,
       274444,
       21120,
       19553,
@@ -1303,7 +1364,7 @@
       8176,
       19536,
       8192,
-      2316,
+      13108,
       8175,
       18948,
       18238,
@@ -1421,7 +1482,7 @@
       4724,
       20442,
       5404,
-      2316,
+      6449,
       10399,
       14569,
       10413,
@@ -1429,7 +1490,7 @@
       10410,
       1121,
       20429,
-      1491,
+      6414,
       274444,
       21120,
       5191,
@@ -1440,7 +1501,7 @@
       4724,
       19537,
       2264,
-      2316,
+      6449,
       7374,
       7378,
       4254,
@@ -1448,7 +1509,7 @@
       7373,
       20188,
       19513,
-      1491,
+      6414,
       274444,
       21120,
       19553,
@@ -1459,7 +1520,7 @@
       8176,
       19536,
       8192,
-      2316,
+      13108,
       8175,
       7378,
       18238,
@@ -1514,10 +1575,10 @@
     ]
   ],
   "turnins": [
-    "Captain Shatterskull • Mor’shan Base Camp. Quell the Silverwing Usurpers lists a win and one mark. The level 60 record shows 200 rep.",
+    "Captain Shatterskull • Mor’shan Base Camp. Quell the Silverwing Usurpers lists a win and one mark. The level 60 record shows 200 rep. The December hotfix increased flag capture Honor to 180. Keep this out of the reputation field.",
     "Deathstalker Mortis • Hammerfall. Cut Arathor Supply Lines lists a win and one mark. The 30 version shows 200 rep and 2,750 XP.",
     "Horde Warbringer • check the Conflict at Darkspear Islands quest. The level 30 version lists three marks for 100 rep.",
-    "Inside Valley, return Armor Scraps before leaving. Objective credit is team-wide."
+    "Inside Valley, return Armor Scraps before leaving. Objective credit is team-wide. Prioritize towers and graveyards over rushing the general. The long-match bonus starts at 20 minutes. Hold graveyards and mines through the finish."
   ],
   "matchups": [
     "Use the first levels to practice turning off auto-attack after Gouge.",
@@ -1527,5 +1588,65 @@
     "Against a Mage, save Sprint for the gap after Blink. Interrupt the control cast when it would expose your carrier. Save the insignia for control that costs an objective.",
     "Against a geared 60 in Valley, interrupt a heal or delay a tower capture and disengage. Avoid trading cooldowns for a solo kill far from the group.",
     "Against a guarded healer, coordinate the first stun with your partner. Keep the off-target clean for Blind. Track the trinket before investing a second control chain."
+  ],
+  "referencePrices": {
+    "19325": 755555,
+    "19510": 75000,
+    "19511": 60000,
+    "19512": 45000,
+    "19513": 20000,
+    "19534": 75000,
+    "19535": 60000,
+    "19536": 45000,
+    "19537": 20000,
+    "19542": 297673,
+    "19543": 174910,
+    "19544": 86791,
+    "19545": 34845,
+    "19550": 274611,
+    "19551": 160783,
+    "19552": 79498,
+    "19553": 34217,
+    "19558": 220059,
+    "19559": 120587,
+    "19560": 59624,
+    "19561": 25663,
+    "20429": 20000,
+    "20430": 12169,
+    "20437": 9126,
+    "20441": 12169,
+    "20442": 20000,
+    "22740": 219678
+  },
+  "mobility": [
+    [
+      "Efficient Strikes",
+      2,
+      "Save 5 Energy per builder at full rank."
+    ],
+    [
+      "Coup de Grace",
+      3,
+      "Increase Eviscerate damage."
+    ],
+    [
+      "Improved Sprint",
+      2,
+      "At full rank Sprint clears movement impairing effects."
+    ],
+    [
+      "Precision",
+      2,
+      "Two points add 2% melee hit. Count it once."
+    ]
+  ],
+  "exits": [
+    "Arrive at 10 with a second usable weapon and money to train.",
+    "If you already have the Honored jewelry, stay for Revered only if the weapon will see use. Otherwise gain 20 for poisons and Basin.",
+    "Finish the poison quest before pushing 30. Leave once your belt is covered unless the boots are within reach.",
+    "Do not delay 40 solely for a 38 upgrade. Keep the standing and buy the next version later. Check H at 40.",
+    "Cross to 50 for Kidney Shot rank 2 and the Raiders gloves if Exalted. Valley starts one level later.",
+    "Finish any planned 59 matches before crossing into the separate 60 queue. Reputation carries forward.",
+    "Choose the next upgrade by the slot it actually replaces. Compare the gain against the time required, including queue time."
   ]
 }
