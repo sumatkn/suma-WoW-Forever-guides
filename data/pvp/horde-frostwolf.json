@@ -1,0 +1,96 @@
+{
+  "vendor": "Jekyll Flandring",
+  "source": "Screenshots.zip, entries 111–138, zero-based. Rogue selections. Merchant prices in copper, discounts unknown.",
+  "observed": "2026-12-13",
+  "partial": true,
+  "items": [
+    [
+      55,
+      3,
+      2,
+      19083,
+      "Frostwolf Legionnaire’s Cloak",
+      "Back",
+      "43 Armor · 11 Sta · 5 Frost resistance · 24 AP",
+      75224
+    ],
+    [
+      55,
+      3,
+      2,
+      19095,
+      "Frostwolf Legionnaire’s Pendant",
+      "Neck",
+      "15 Sta · 18 AP",
+      71648
+    ],
+    [
+      55,
+      3,
+      2,
+      19089,
+      "Frostwolf Leather Belt",
+      "Waist",
+      "95 Armor · 11 Str · 10 Agi · 15 Sta · 5 Frost resistance",
+      59304
+    ],
+    [
+      60,
+      3,
+      3,
+      19099,
+      "Glacial Blade",
+      "One-hand",
+      "Dagger · 53–100 / 1.80 · 10 Agi · chance on hit for 45 Frost damage",
+      315329
+    ],
+    [
+      55,
+      3,
+      4,
+      19325,
+      "Don Julio’s Band",
+      "Finger",
+      "10 Sta · 14 AP · 1% hit · 1% crit",
+      755500,
+      "Unique-equipped • Band of Don (1). Shares a limit with Don Rodrigo’s Band."
+    ],
+    [
+      55,
+      3,
+      4,
+      19324,
+      "The Lobotomizer",
+      "One-hand",
+      "Dagger · 54–102 / 1.80 · chance on hit for 200–300 damage and 25% longer spell casts for 30 sec",
+      1256618
+    ],
+    [
+      60,
+      3,
+      4,
+      21563,
+      "Don Rodrigo’s Band",
+      "Finger",
+      "6 Sta · 1% crit · 5 spell piercing",
+      755500,
+      "Shares Band of Don (1) with Don Julio’s Band."
+    ]
+  ],
+  "extras": [
+    {
+      "id": 19046,
+      "name": "Frostwolf Battle Standard",
+      "rep": "Revered",
+      "copper": 50000,
+      "effect": "Alterac Valley only • +10% maximum health for party members within 45 yards for 2 min • 15 min cooldown"
+    },
+    {
+      "id": 19029,
+      "name": "Horn of the Frostwolf Howler",
+      "rep": "Exalted",
+      "level": 60,
+      "copper": 2000000
+    }
+  ]
+}
