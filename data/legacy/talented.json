@@ -7,5 +7,12 @@
   "maxRank": 5,
   "minimumForMax": 10,
   "cap": 51,
-  "source": "Owner in-game confirmation, 2026-12-13. Tooltip shows a five-point Adventure gate and preceding talents. Owner identifies Well Rested and confirms early active talent eligibility. Applies to class talents only."
+  "source": "Owner in-game confirmation, 2026-12-13. Tooltip shows a five-point Adventure gate and preceding talents. Owner identifies Well Rested and confirms early active talent eligibility. Applies to class talents only.",
+  "wellRested": {
+    "spellId": 1225478,
+    "iconId": 136090,
+    "firstRank": "Rested experience accumulates 4% faster and its cap increases by 4%.",
+    "source": "Owner screenshot at 0/5, December 13 2026"
+  },
+  "iconId": 132222
 }
