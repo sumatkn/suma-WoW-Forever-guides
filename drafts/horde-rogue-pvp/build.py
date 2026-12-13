@@ -5,10 +5,22 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent
 data = json.loads((root / "guide.json").read_text(encoding="utf8"))
+data["legacy"] = json.loads((root.parents[1] / "data/legacy/talented.json").read_text(encoding="utf8"))
+assert data["legacy"]["required"] + data["legacy"]["maxRank"] == 10
+assert sum(t[1] for t in data["mobility"]) == 9
+items = {row[3]: row for row in data["items"]}
+for key in ("kits", "shortcuts"):
+    for chapter, kit in zip(data["chapters"][1:], data[key][1:], strict=True):
+        assert len(kit) == 17
+        for item in kit:
+            if isinstance(item, int):
+                assert items[item][0] <= chapter[1], (chapter[1], item)
+assert sum(t[1] for t in data["talents"][:14]) == 25
+assert data["talents"][16][:2] == ["Dirty Tricks", 1]
 assert len(set(x[3] for x in data["items"])) == len(data["items"])
 assert sum(x[1] for x in data["talents"]) == 32
 assert sum(x[1] for x in data["ass"]) == 19
-assert sum(x[1] for x in data["ass"][:8]) == 16
+assert sum(x[1] for x in data["ass"][:7]) == 16
 template = (root / "template.html").read_text(encoding="utf8")
 assert template.count("__DATA__") == 1
 payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
