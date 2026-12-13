@@ -1,0 +1,11 @@
+{
+  "name": "Talented",
+  "spellId": 1225474,
+  "tree": "Adventure",
+  "prerequisite": "Well Rested",
+  "required": 5,
+  "maxRank": 5,
+  "minimumForMax": 10,
+  "cap": 51,
+  "source": "Owner in-game confirmation, 2026-12-13. Tooltip shows a five-point Adventure gate and preceding talents. Owner identifies Well Rested and confirms early active talent eligibility. Applies to class talents only."
+}
