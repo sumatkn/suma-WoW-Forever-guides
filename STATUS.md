@@ -1,4 +1,12 @@
-# Project status • 1 December 2026
+# Project status • 13 December 2026
+
+## Guide workflow and active branch
+
+[Layered production](docs/PRODUCTION.md#layered-guide-development) applies to new guides and revisions. Use the existing guide action list or the [pass checklist](docs/GUIDE-CHECKLIST.md). Verified the saved instructions, contract, checklist and changelog against intended edits, eight pass rows and consistent tracker columns. Documentation only. No guide rendering or release review performed in this change.
+
+Next on the Horde Rogue PvP branch, compare the current guide and action list against the requested player outcomes. Identify the first missing section or actionable gap and work on that section. Broader mechanics audits stay deferred unless the current decision requires one.
+
+## Earlier Mage work • 1 December 2026
 
 **Owner correction: Mage v0.3 rejected for formatting, colors, theme and tooltip content. Previous pass superseded. Current priority is a targeted Mage design correction, not additional guide production. Read [binding visual reference](docs/MAGE-DESIGN-REFERENCE.md) and open the original archive before proceeding. Avoid redundant research or rebuilding the project.**
 
