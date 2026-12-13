@@ -387,6 +387,155 @@
       2250,
       2650,
       2650
+    ],
+    "rogue": [
+      {
+        "slot": "Head",
+        "name": "Premier Shadowhide Headguard",
+        "id": 272474,
+        "level": 55,
+        "honor": 9000,
+        "marks": 15,
+        "icon": "dark blue",
+        "set": true,
+        "stats": "137 Armor · 25 Sta · 0.5% dodge · 1% crit · 14 AP"
+      },
+      {
+        "slot": "Shoulders",
+        "name": "Premier Shadowhide Mantle",
+        "id": 272475,
+        "level": 55,
+        "honor": 6350,
+        "marks": 10,
+        "icon": "purple",
+        "set": true,
+        "stats": "127 Armor · 19 Sta · 0.5% crit · 24 AP"
+      },
+      {
+        "slot": "Waist",
+        "name": "Premier Shadowhide Girdle",
+        "id": 272468,
+        "level": 55,
+        "honor": 6000,
+        "marks": 10,
+        "icon": "purple",
+        "set": false,
+        "stats": "95 Armor · 7 Str · 12 Agi · 19 Sta"
+      },
+      {
+        "slot": "Legs",
+        "name": "Premier Shadowhide Leggings",
+        "id": 272476,
+        "level": 55,
+        "honor": 9000,
+        "marks": 15,
+        "icon": "pale",
+        "set": true,
+        "stats": "148 Armor · 15 Agi · 26 Sta · 0.5% dodge"
+      },
+      {
+        "slot": "Feet",
+        "name": "Premier Shadowhide Walkers",
+        "id": 272608,
+        "level": 55,
+        "honor": 7500,
+        "marks": 10,
+        "icon": "teal",
+        "set": true,
+        "stats": "116 Armor + 30 bonus · 14 Agi · 19 Sta · Sprint lasts 3 sec longer"
+      },
+      {
+        "slot": "Wrists",
+        "name": "Premier Shadowhide Armguards",
+        "id": 272465,
+        "level": 55,
+        "honor": 4500,
+        "marks": 10,
+        "icon": "pale",
+        "set": false,
+        "stats": "74 Armor · 9 Agi · 15 Sta"
+      },
+      {
+        "slot": "Hands",
+        "name": "Premier Shadowhide Vices",
+        "id": 272467,
+        "level": 55,
+        "honor": 7500,
+        "marks": 10,
+        "icon": "pale",
+        "set": true,
+        "stats": "106 Armor · 19 Sta · 0.5% crit · 24 AP"
+      },
+      {
+        "slot": "Chest",
+        "name": "Premier Shadowhide Hauberk",
+        "id": 272473,
+        "level": 55,
+        "honor": 9350,
+        "marks": 15,
+        "icon": "purple",
+        "set": true,
+        "stats": "169 Armor · 26 Sta · 1% crit · 16 AP"
+      }
+    ],
+    "rogueNote": "Screenshots.zip, entries 34–49 (zero-based). All eight Rogue armor tooltips show level 55. Chain is an alternate Hunter view. No armor rank inferred from seals.",
+    "upgrades": [
+      {
+        "name": "Premier Emboldened Wrist Seal",
+        "id": 275240,
+        "level": 60,
+        "rank": 8,
+        "honor": 1200
+      },
+      {
+        "name": "Premier Emboldened Belt Seal",
+        "id": 275244,
+        "level": 60,
+        "rank": 8,
+        "honor": 1500
+      },
+      {
+        "name": "Premier Emboldened Feet Seal",
+        "id": 275243,
+        "level": 60,
+        "rank": 9,
+        "honor": 1500
+      },
+      {
+        "name": "Premier Emboldened Hands Seal",
+        "id": 275239,
+        "level": 60,
+        "rank": 10,
+        "honor": 2250
+      },
+      {
+        "name": "Premier Emboldened Legs Seal",
+        "id": 275242,
+        "level": 60,
+        "rank": 12,
+        "honor": 2650
+      },
+      {
+        "name": "Premier Emboldened Shoulder Seal",
+        "id": 275229,
+        "level": 60,
+        "rank": 12,
+        "honor": 2250
+      },
+      {
+        "name": "Premier Emboldened Head Seal",
+        "id": 275241,
+        "level": 60,
+        "rank": 13,
+        "honor": 2650
+      },
+      {
+        "name": "Premier Emboldened Chest Seal",
+        "id": 275238,
+        "level": 60,
+        "rank": 13,
+        "honor": 2650
+      }
     ]
   },
   "bork": {
