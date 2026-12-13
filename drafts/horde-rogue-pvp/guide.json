@@ -94,52 +94,6 @@
     ],
     [
       18,
-      0,
-      2,
-      20442,
-      "Scout’s Medallion",
-      "Neck",
-      "6 Agi · 2 Sta"
-    ],
-    [
-      18,
-      0,
-      2,
-      20429,
-      "Legionnaire’s Band",
-      "Finger",
-      "4 Agi · 4 Str · 2 Sta",
-      21052
-    ],
-    [
-      18,
-      0,
-      3,
-      20430,
-      "Legionnaire’s Sword",
-      "Sword",
-      "28–53 / 2.70 · 4 Str · 2 Sta"
-    ],
-    [
-      18,
-      0,
-      3,
-      20437,
-      "Outrider’s Bow",
-      "Ranged",
-      "2 Agi · 3 Sta"
-    ],
-    [
-      18,
-      0,
-      3,
-      20441,
-      "Scout’s Blade",
-      "Dagger",
-      "18–34 / 1.70 · 4 Agi · 2 Sta"
-    ],
-    [
-      18,
       5,
       0,
       5404,
@@ -283,35 +237,6 @@
     ],
     [
       28,
-      0,
-      2,
-      19537,
-      "Scout’s Medallion",
-      "Neck",
-      "8 Agi · 5 Sta",
-      21052
-    ],
-    [
-      28,
-      0,
-      2,
-      19513,
-      "Legionnaire’s Band",
-      "Finger",
-      "6 Agi · 6 Str · 4 Sta"
-    ],
-    [
-      28,
-      0,
-      3,
-      19545,
-      "Scout’s Blade",
-      "Dagger",
-      "25–47 / 1.70 · 7 Agi · 3 Sta",
-      34845
-    ],
-    [
-      28,
       1,
       2,
       20191,
@@ -329,26 +254,6 @@
       "Feet",
       "7 Agi · 8 Sta · run speed",
       13318
-    ],
-    [
-      28,
-      0,
-      3,
-      19553,
-      "Legionnaire’s Sword",
-      "Sword",
-      "40–75 / 2.70 · 7 Str · 3 Sta",
-      36017
-    ],
-    [
-      28,
-      0,
-      3,
-      19561,
-      "Outrider’s Bow",
-      "Ranged",
-      "2 Agi · 5 Sta",
-      27013
     ],
     [
       28,
@@ -471,35 +376,6 @@
     ],
     [
       38,
-      0,
-      2,
-      19536,
-      "Scout’s Medallion",
-      "Neck",
-      "11 Agi · 7 Sta"
-    ],
-    [
-      38,
-      0,
-      2,
-      19512,
-      "Legionnaire’s Band",
-      "Finger",
-      "8 Agi · 8 Str · 5 Sta",
-      47368
-    ],
-    [
-      38,
-      0,
-      3,
-      19544,
-      "Scout’s Blade",
-      "Dagger",
-      "34–65 / 1.70 · 8 Agi · 3 Sta",
-      91358
-    ],
-    [
-      38,
       1,
       2,
       20192,
@@ -539,26 +415,6 @@
       84774
     ],
     [
-      38,
-      0,
-      3,
-      19552,
-      "Legionnaire’s Sword",
-      "Sword",
-      "55–103 / 2.70 · 8 Str · 3 Sta",
-      83682
-    ],
-    [
-      38,
-      0,
-      3,
-      19560,
-      "Outrider’s Bow",
-      "Ranged",
-      "3 Agi · 6 Sta",
-      62762
-    ],
-    [
       41,
       5,
       0,
@@ -590,36 +446,6 @@
       "+12 Agility · +11 Stamina",
       0,
       "Leatherworking • commission a crafter or compare the auction house."
-    ],
-    [
-      48,
-      0,
-      2,
-      19535,
-      "Scout’s Medallion",
-      "Neck",
-      "12 Agi · 8 Sta",
-      63157
-    ],
-    [
-      48,
-      0,
-      2,
-      19511,
-      "Legionnaire’s Band",
-      "Finger",
-      "9 Agi · 10 Str · 6 Sta",
-      63157
-    ],
-    [
-      48,
-      0,
-      3,
-      19543,
-      "Scout’s Blade",
-      "Dagger",
-      "41–78 / 1.70 · 11 Agi · 5 Sta",
-      184115
     ],
     [
       48,
@@ -660,25 +486,6 @@
       "Trinket",
       "10 Sta · situational resistances",
       70335
-    ],
-    [
-      48,
-      0,
-      3,
-      19551,
-      "Legionnaire’s Sword",
-      "Sword",
-      "66–124 / 2.70 · 11 Str · 5 Sta"
-    ],
-    [
-      48,
-      0,
-      3,
-      19559,
-      "Outrider’s Bow",
-      "Ranged",
-      "3 Agi · 8 Sta",
-      126933
     ],
     [
       48,
@@ -822,36 +629,6 @@
     ],
     [
       58,
-      0,
-      2,
-      19534,
-      "Scout’s Medallion",
-      "Neck",
-      "15 Agi · 10 Sta",
-      78947
-    ],
-    [
-      58,
-      0,
-      2,
-      19510,
-      "Legionnaire’s Band",
-      "Finger",
-      "11 Agi · 12 Str · 8 Sta",
-      78947
-    ],
-    [
-      58,
-      0,
-      3,
-      19542,
-      "Scout’s Blade",
-      "Dagger",
-      "49–92 / 1.70 · 13 Agi · 5 Sta",
-      313340
-    ],
-    [
-      58,
       1,
       2,
       20190,
@@ -889,25 +666,6 @@
       "MH mace",
       "81–151 / 2.80 · 13 Sta · 11 AP",
       290705
-    ],
-    [
-      58,
-      0,
-      3,
-      19550,
-      "Legionnaire’s Sword",
-      "Sword",
-      "78–146 / 2.70 · 13 Str · 5 Sta",
-      289064
-    ],
-    [
-      58,
-      0,
-      3,
-      19558,
-      "Outrider’s Bow",
-      "Ranged",
-      "4 Agi · 10 Sta"
     ],
     [
       58,
@@ -952,15 +710,6 @@
       "52 - 97 Damage Speed 1.80 · +100 Armor · Increased Defense +7.",
       0,
       "Warchief Rend Blackhand • Upper Blackrock Spire"
-    ],
-    [
-      60,
-      0,
-      4,
-      22740,
-      "Outrider’s Leather Pants",
-      "Legs",
-      "28 Agi · 27 Sta · 1% crit"
     ],
     [
       60,
@@ -1121,7 +870,7 @@
       "Warsong Gulch",
       "Kelm Hargunth",
       "The Barrens • Mor’shan Rampart 46.6, 8.4",
-      "Start at 10. Aim for Honored neck and ring. Revered offers a dagger for Ambush, a sword for regular strikes and a bow for passive stats. Exalted pays off at 60 with leather legs.",
+      "Start at 10. At 18 compare Honored jewelry and Revered weapons. Friendly offers Rune of Duty at 20 and 40. Exalted unlocks leather bracers at 40, 50 and 60, plus pants at 60.",
       "Hide along the enemy return path. Let their escort pass, intercept the carrier and call the exit. When both flags are out, keep a return team together."
     ],
     [
@@ -1559,7 +1308,7 @@
       8192,
       11626,
       8175,
-      15084,
+      19590,
       15083,
       20193,
       8193,
@@ -1578,7 +1327,7 @@
       16708,
       13340,
       16721,
-      16710,
+      19589,
       272100,
       20190,
       15062,
@@ -1597,7 +1346,7 @@
       272105,
       20068,
       16721,
-      16710,
+      19587,
       272099,
       20190,
       22740,
@@ -1734,7 +1483,7 @@
       16708,
       13340,
       8175,
-      15084,
+      16710,
       15063,
       20190,
       15062,
@@ -2381,8 +2130,17 @@
   },
   "swaps": [
     [],
-    [],
     [
+      [
+        20429,
+        "If both jewelry slots are empty, start with the Band for 4 Strength and 4 Agility. The Medallion gives 6 Agility and the same Stamina. Both cost 2g each."
+      ]
+    ],
+    [
+      [
+        21568,
+        "At Friendly, consider this for resistance against casters. Keep your control break and swap the second trinket for the Talisman against physical damage."
+      ],
       [
         20191,
         "Keep this for 30 more Armor. The level 28 Chain Girdle is also leather and trades that Armor for 1 Stamina at the same 24 AP."
@@ -2404,12 +2162,20 @@
     ],
     [
       [
+        21567,
+        "Against casters, this gives 3 to all resistances, rising to 10 in Forest and Grassland. It replaces the level 20 rune."
+      ],
+      [
         21115,
         "Use for 568–692 physical absorption when you need to survive the opener. Keep the Rune for hit and AP."
       ],
       [
         20193,
         "At Honored this adds 1% crit. Check it before committing to Revered for the boots."
+      ],
+      [
+        15084,
+        "Keep these crafted bracers if Exalted is still far away. Forest Stalker’s adds 8 Strength, 3 Agility and 1 Stamina over this pair."
       ]
     ],
     [
@@ -2428,6 +2194,10 @@
       [
         19324,
         "For Ambush, move this dagger to the main hand and keep Scout’s Blade off hand. At Exalted it costs 125g 66s 18c. Skip it if you are close to a better weapon."
+      ],
+      [
+        16710,
+        "Already wearing Shadowcraft? Forest Stalker’s at 50 adds 9 Strength and 2 Agility with the same Stamina. Skip the grind if leaving soon."
       ]
     ],
     [
@@ -2446,6 +2216,10 @@
       [
         20072,
         "Against physical pressure, replace the Rune with this shield trinket. Keep the Insignia available for control."
+      ],
+      [
+        19589,
+        "If wearing the level 50 pair, the level 60 upgrade adds 2 Strength, 2 Agility, 1 Stamina and 11 Armor."
       ]
     ]
   ]
