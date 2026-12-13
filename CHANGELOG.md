@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — Darkspear Raiders (2026-12-13)
+
+- Added Darkspear shopping by bracket, exact seal resistance totals, Warding Pendant alternatives and the missing level 48 main-hand mace.
+
 ## Unreleased — Warsong Outriders (2026-12-13)
 
 - Added a bracket shopping list, observed prices, Rune of Battle restrictions and Exalted bracer targets for the Horde Rogue PvP guide.
