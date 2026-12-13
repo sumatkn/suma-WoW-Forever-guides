@@ -1,0 +1,238 @@
+WoW: Forever | Primary stats by class
+
+Attack power gained per 1 point of Strength or Agility
+AP = melee attack power. RAP = ranged attack power.
+Class      1 STR     1 AGI
+--------------------------------
+Warrior    +2 AP     +2 RAP
+Paladin    +2 AP      —
+Hunter     +1 AP     +1 AP, +2 RAP
+Rogue      +1 AP     +1 AP, +2 RAP
+Priest     +1 AP      —
+Shaman     +2 AP      —
+Mage       +1 AP      —
+Warlock    +1 AP      —
+Druid      +2 AP     +1 AP in Cat
+
+A dash means zero attack power from Agility. The crit, dodge and armor benefits below still apply. These are base values before talents and buffs.
+
+STR • Strength
+Increases melee AP as shown above. For Warriors, Paladins and Shamans using a shield, 20 STR also gives +1 block value (damage stopped per block).
+
+AGI • Agility
+Every class gains physical crit chance, dodge chance and +2 armor per point. The amount needed for +1% crit depends on class and level. Warriors gain ranged AP from AGI and zero melee AP. Druids gain melee AP from AGI only in Cat Form.
+
+STA • Stamina
+Every class gains max health. Each point above 20 total STA gives +15 health. The first 20 give +1 health each.
+
+INT • Intellect
+Mana users gain max mana and spell crit chance. Each point above 20 total INT gives +15 mana. The first 20 give +1 mana each. INT also speeds up weapon skill gains, including for Warriors and Rogues.
+
+SPI • Spirit
+Every class regenerates health faster out of combat. Mana users also regenerate mana from Spirit, including during combat, once 5 seconds have passed since they last spent mana. Talents can let some of that regeneration continue during the 5-second window.
+
+Class and level lookup: https://foreverdb.net/stats 
+WoW: Forever • Level 60 stats • 1/3
+Hit, expertise and weapon skill
+
+Hit reduces misses on melee attacks, ranged attacks and offensive spells. At 60, 10 Hit Rating = +1% hit. These targets assume 300 weapon skill for weapon attacks. Count talents and racials that apply to that attack.
+
+Hit needed        Lv60 enemy   Raid boss
+Melee special          5%           8%
+1H/shield or 2H auto   5%           8%
+Ranged weapon          5%           8%
+Dual-wield auto       24%          27%*
+Offensive spell        4%          17%*
+
+Hunter: 8% covers shots against a raid boss. If you also dual wield, the higher miss chance applies to your melee auto-attacks.
+
+Rogue / Fury Warrior: 8% is a soft cap. Your melee specials reach their hit target there, but additional hit still helps auto-attacks from BOTH hands. A talent limited to one hand only counts for that hand.
+
+Caster: 17% is the displayed boss target, or 170 rating with no other bonuses. A landed spell can still encounter school resistance.
+
+27% and 17% are Forever character-sheet figures. Published guides disagree on the dual-wield boss cap and whether spells retain a 1% miss floor in live combat.
+
+Expertise reduces enemy dodge and parry. 10 rating = 1 percentage point off each. Against a standard raid boss:
+• From behind: 6.5% (65 rating) removes dodge. Bosses normally cannot parry from behind.
+• From the front: expertise keeps reducing parry past 6.5%. The reported tooltip says 16.5% (165 rating); some simulators use 14%. The live frontal cap is disputed.
+
+Weapon skill: Train each weapon type to 300 at 60. Lower skill can increase misses and worsen glancing blows. Hit, expertise and weapon skill affect different outcomes.
+
+https://foreverdb.net/stats
+https://kovarel.com/wow-forever/tools/stat-caps
+WoW: Forever • Level 60 stats • 2/3
+Damage, healing and regeneration
+
+Rating needed for +1% at level 60
+Hit          10       Haste       10
+Crit         14       Expertise   10
+
+Crit raises critical-strike chance for melee, ranged and eligible spells, including heals. Dual-wield melee auto-attacks can reach a practical crit cap below 100% because misses, dodges and glancing blows occupy part of the attack table. Your hit, expertise, target and position change that cap. There is no single crit target for every class.
+
+Haste speeds up eligible attacks and spellcasts. 10% attack haste means 10% more swings over the same time. Its practical value depends on cast times, cooldowns and resources. There is no universal level-60 haste target.
+
+Attack Power (AP / RAP) increases melee or ranged weapon damage respectively. 14 applicable AP adds 1 weapon DPS before mitigation. On a 3.0-speed main-hand weapon, that adds 3 damage per normal hit before mitigation. No standard gearing cap.
+
+Weapon DPS and speed: DPS measures damage over time. At equal DPS, a slower weapon hits harder per swing. Abilities that use weapon damage can therefore value speed differently from auto-attacks.
+
+Spell damage / healing increases eligible spells according to each spell’s coefficient. School-specific bonuses apply only to that school. In Forever, +healing gear also grants one-third as much bonus spell damage: +60 healing gives +20 spell damage. No standard gearing cap.
+
+Spell Piercing Lowers the target’s effective magic resistance and can push it below zero, giving eligible spell hits a chance to deal bonus damage.
+
+Armor Penetration bypasses armor for attacks affected by armor. Neither replaces Hit.
+
+MP5 / HP5 restores the listed mana or health per 5 seconds. MP5 continues while casting, including during Spirit’s five-second pause. No fixed gearing cap.
+
+https://foreverdb.net/stats
+https://github.com/wowsims/forever/issues/76 
+WoW: Forever • Level 60 stats • 3/3
+Defense, mitigation and tank breakpoints
+
+Stat       At level 60
+Defense     1 rating = 1 skill
+Dodge      12 rating = 1% chance
+Parry      15 rating = 1% chance
+Block       5 rating = 1% chance
+
+Defense • 440 total is the standard threshold for immunity to ordinary melee crits from a level-63 raid boss, assuming no other crit reduction. That’s 300 trained skill + 140 bonus, including talents. Each Defense skill reduces incoming crit chance by 0.04 percentage points and improves miss, dodge, parry and block where available. Defense still has avoidance value past 440.
+
+Dodge and parry each prevent the damage from an eligible attack. Block chance determines how often you block. Block value determines how much damage a successful shield block absorbs. A blocked swing can still deal damage.
+
+Crushing blows • 102.4% combined coverage is the standard shield-tank breakpoint against a level-63 boss. Add enemy miss + your dodge + parry + block using same-level sheet values. At full coverage, ordinary frontal melee swings have no room to crush. If you reach it using Shield Block or another temporary effect, coverage lasts only while the effect and its charges last. 440 Defense alone does not prevent crushing blows.
+
+Armor • 75% maximum reduction against physical damage affected by armor. The armor amount needed depends on attacker level. The exact Forever boss armor formula is less certain than the percentage cap.
+
+Magic resistance is separate for Fire, Frost, Nature, Shadow and Arcane. The commonly cited Classic benchmark is 300 resistance vs. a level-60 caster or 315 vs. a level-63 boss for maximum average mitigation. Live combat data has yet to establish a resistance cap for tanks against raid bosses. Individual spells and encounter mechanics can behave differently.
+
+https://foreverdb.net/stats
+https://www.wowhead.com/forever/guide/classes/warrior/protection/stat-priority-pve-tank 
+WoW: Forever • Cap formulas 1/3 • Hit & expertise
+
+How much more rating do I need?
+Pick the target for your attack.
+Subtract the bonus you already have for THAT attack.
+Multiply the gap by 10. Round up to a whole rating point. If already capped, the answer is 0.
+
+Use percentage points: enter 5 for 5%. Count talents, racials and gear once each.
+
+HIT • 10 rating = 1%
+With weapon skill trained to 5 × your level:
+
+Attack type         Your level   Raid boss*
+Melee special           5%           8%
+Single-weapon swing     5%           8%
+Ranged weapon           5%           8%
+Dual-wield auto        24%          27%
+Offensive spell         4%          17%
+
+Example: A level 24 Hunter has 120 bow skill and 2% hit. Against a level 24 enemy:
+(5 − 2) × 10 = 30 more hit rating.
+
+Example: A level 60 Rogue has 6% applicable hit. Against a raid boss, the displayed targets give:
+Specials: (8 − 6) × 10 = 20 more rating.
+Auto-attacks: (27 − 6) × 10 = 210 more rating.
+That makes 8% a soft cap for the Rogue overall.
+
+EXPERTISE • 10 rating = 1% less dodge AND parry
+Behind an ordinary NPC: target its dodge %.
+In front: target the HIGHER of dodge % or parry %. One point reduces both, so don't add them together.
+
+Equal-level baseline: 5% dodge / 5% parry.
+Raid-boss tooltip: 6.5% dodge / 16.5% parry.*
+Example: 2% expertise attacking a boss from behind:
+(6.5 − 2) × 10 = 45 more rating.
+
+*Raid figures are client targets. The live frontal parry cap and final spell-miss floor remain unsettled. For intermediate-level mobs, published physical-hit tables disagree; a straight line between 5% and 8% is unreliable.
+
+https://classicwowforever.com/hit-cap/
+https://foreverdb.net/stats
+WoW: Forever • Cap formulas 2/3 • Tank defenses
+
+DEFENSE • Immunity to ordinary melee crits
+Normal trained Defense = 5 × your level.
+At 60 vs. a raid boss: target 440 TOTAL Defense, assuming no separate talent or effect reduces incoming crit chance.
+
+More Defense needed = 440 − current total Defense.
+Example: 418 total → 22 more Defense.
+If a talent is already included on your sheet, it already counts.
+
+For another level, the general calculation is:
+Extra Defense = remaining enemy crit chance ÷ crit reduction per point of Defense.
+Round up. Use percentage points for both inputs.
+
+At 60, each point removes 0.04 percentage points of incoming crit chance: 5.6 ÷ 0.04 = 140 extra, on top of 300 trained. Lower-level tooltip reports differ, so 140 extra is not an established target throughout leveling.
+
+CRUSHING BLOWS • Shield tanks
+Ordinary mobs fewer than 3 levels above you cannot crush a player with fully trained base Defense. For a level 60 shield tank facing a raid boss, the standard target is 102.4% combined coverage.
+
+Coverage = enemy miss + your dodge + parry + block.
+Gap = 102.4 − coverage. Use same-level sheet values.
+
+Example: 98.4% coverage leaves 4 percentage points.
+If filling that gap with ONE stat:
+• Block: 4 × 5 = 20 block rating.
+• Dodge: 4 × 12 = 48 dodge rating.
+• Parry: 4 × 15 = 60 parry rating.
+
+Count a temporary block buff only while active and charges remain. Block VALUE changes damage absorbed; it adds zero coverage. 440 Defense and 102.4% coverage solve different problems.
+
+ARMOR
+Hard cap = 75% reduction against armor-affected damage.
+Remaining mitigation = 75% − reduction vs. that attacker.
+That gives the gap in percentage points. Armor scales nonlinearly, and the exact all-level Forever formula for converting the gap to armor is unverified.
+
+https://foreverdb.net/stats
+WoW: Forever • Cap formulas 3/3 • Crit & resistance
+
+MELEE AUTO-ATTACK CRIT • A moving soft cap
+For ordinary melee swings from behind an NPC:
+
+Room for actual crits = 100 − remaining miss % − remaining dodge % − glancing blow %.
+
+Use the miss and dodge chances AFTER your hit and expertise. Attacking from the front also requires subtracting applicable parry and block chances.
+
+Example using standard raid-boss assumptions:
+Dual wield, 8% hit, 6.5% expertise, attacking from behind.
+Remaining miss = 27 − 8 = 19%.
+Remaining dodge = 6.5 − 6.5 = 0%.
+Assume 40% glancing blows.
+Room for actual crits = 100 − 19 − 0 − 40 = 41%.
+
+That 41% is the share of all swings available to crit. To get a CHARACTER-SHEET crit target, add the target's crit suppression. Published boss models use 4.8 points, giving 45.8% sheet crit in this example. Treat suppression as a model assumption. Melee specials use a different table.
+
+MAGIC RESISTANCE
+There is no verified all-level Forever formula for the resistance required to cap average mitigation. “5 × enemy level” is a Classic benchmark. Live Forever logs showing an individual hit resisted by 75% do not establish that 300 or 315 resistance caps average mitigation.
+
+SPELL PIERCING
+Zero target resistance is not a hard cap. Live Forever logs show that piercing can drive effective resistance below zero and increase damage on eligible spells. The benefit varies by spell.
+
+NO SINGLE CAP TO CHASE
+AP/RAP, spell damage, healing, MP5, HP5 and haste have no universal gearing target. A conversion such as 14 AP = 1 weapon DPS or 10 haste rating = 1% haste tells you what the next item adds, not when to stop.
+
+https://github.com/wowsims/forever/issues/76
+https://foreverdb.net/stats
+WoW: Forever • Where to stand and which stats matter
+
+What counts as “behind”?
+Picture the target standing on a clock, facing 12. Its front half runs from 9 through 12 to 3. Its rear half runs from 3 through 6 to 9. For melee DPS, aim for 5 or 7 o’clock. That puts you clearly behind it. If the target turns, the clock turns with it.
+
+Ordinary melee attacks
+Position              What the defender can do
+NPC facing you        Dodge, parry, block*
+NPC facing away       Dodge
+Player facing you     Dodge, parry, block*
+Player facing away    None of those three
+*Only if the defender has that ability.
+
+Hit reduces your chance to MISS from any direction. Getting behind the target does not lower your hit requirement.
+
+Expertise reduces DODGE and PARRY. From the front, both can matter. Behind an NPC, expertise still helps until you remove its dodge chance. Behind a player, neither normally applies. Expertise never removes block.
+
+For a tank: Face the enemies hitting you so your own dodge, parry and shield block can work. Turn the enemies away from the group. Melee DPS can then attack their backs.
+
+For a Hunter: If your pet is tanking, let the mob face your pet. Your melee swings follow the NPC rules above. Ordinary bow, gun and crossbow shots can miss or crit and use ranged AP for damage. They normally bypass dodge and parry, so expertise adds nothing to those shots. A defender that can block may block a shot from the front.
+
+For a caster: An ordinary spell like Fireball uses spell hit from either direction. Moving behind the target does not bypass its resistance or increase spell crit. Range, line of sight and the spell’s own facing requirements still apply.
+
+https://warcraft.wiki.gg/wiki/Facing
+https://classicwowforever.com/hit-cap/
