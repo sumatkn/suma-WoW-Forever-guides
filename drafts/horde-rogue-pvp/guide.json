@@ -13,7 +13,7 @@
       "Trinket",
       "Break movement and control effects · 5 min cooldown",
       10000,
-      "Rank 2 • Grunt. First purchase if control costs you fights. Level 10 marks the start of queuing."
+      "Rank 2 • Grunt. Binds when picked up. Unique-Equipped. Removes movement impairments and loss of control. The 37s 50c shown in the tooltip is resale value. No mark cost appears on the purchase row."
     ],
     [
       10,
@@ -948,6 +948,72 @@
       "Shoulder",
       "27 Agi · 12 Sta · 1% crit",
       157161
+    ],
+    [
+      60,
+      6,
+      0,
+      272452,
+      "Premier High Warlord’s Blade",
+      "Sword",
+      "109–165 / 2.90 · 47.2 DPS · 2 Sta · 1% crit · 24 AP",
+      0,
+      "Binds when picked up. One-hand physical option. Match your trained proficiency."
+    ],
+    [
+      60,
+      6,
+      0,
+      272592,
+      "Premier High Warlord’s Cleaver",
+      "Axe",
+      "109–165 / 2.90 · 47.2 DPS · 2 Sta · 1% crit · 24 AP",
+      0,
+      "Binds when picked up. One-hand physical option. Match your trained proficiency."
+    ],
+    [
+      60,
+      6,
+      0,
+      272600,
+      "Premier High Warlord’s Bludgeon",
+      "Mace",
+      "109–165 / 2.90 · 47.2 DPS · 2 Sta · 1% crit · 24 AP",
+      0,
+      "Binds when picked up. One-hand physical option. Match your trained proficiency."
+    ],
+    [
+      60,
+      6,
+      0,
+      272596,
+      "Premier High Warlord’s Razor",
+      "Dagger",
+      "75–114 / 2.00 · 47.2 DPS · 2 Sta · 1% crit · 24 AP",
+      0,
+      "Binds when picked up. One-hand dagger. Use in the main hand for Ambush and Backstab."
+    ],
+    [
+      60,
+      6,
+      0,
+      272681,
+      "Premier High Warlord’s Battle Mace",
+      "MH mace",
+      "64–119 / 2.90 · 31.6 DPS · 12 Sta · 7 Int · 176 healing · 58 spell damage · 5 mana/5s",
+      0,
+      "Binds when picked up. Caster main hand. Skip for Rogue melee."
+    ],
+    [
+      60,
+      6,
+      0,
+      272683,
+      "Premier High Warlord’s Spellblade",
+      "MH dagger",
+      "44–82 / 2.00 · 31.5 DPS · 8 Sta · 7 Int · 1% crit · 94 spell damage and healing",
+      0,
+      "Binds when picked up. Caster main hand. Skip for Rogue melee."
     ]
   ],
   "factions": [
@@ -994,6 +1060,12 @@
       "PvE alternatives",
       "Alternative acquisition",
       ""
+    ],
+    [
+      "High Warlord",
+      "Rank 14",
+      "Sergeant Thunderhorn",
+      "Hall of Legends • Orgrimmar"
     ]
   ],
   "chapters": [
@@ -1249,7 +1321,9 @@
     "https://www.azebott.com/npc/13219-jekyll-flandring",
     "https://www.azebott.com/npc/12793-brave-stonehide",
     "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/",
-    "https://wowforevertalents.com/rogue/talents/hemorrhage/"
+    "https://wowforevertalents.com/rogue/talents/hemorrhage/",
+    "https://www.warcrafttavern.com/forever/guides/pvp/",
+    "https://forever.wowfun.fyi/en/pvp/premier-high-warlords-weapons/"
   ],
   "train": {
     "1": "Stealth, Sinister Strike, Eviscerate",
@@ -1659,7 +1733,12 @@
       "insignia": {
         "id": 274444,
         "copper": 10000,
-        "honor": 5250
+        "honor": 5250,
+        "rank": 2,
+        "iconId": 133453,
+        "binding": "Binds when picked up • Unique-Equipped",
+        "cooldownSeconds": 300,
+        "sellCopper": 3750
       },
       "other": [
         [
@@ -1715,7 +1794,71 @@
           10,
           "teal"
         ]
-      ]
+      ],
+      "rank14": {
+        "level": 60,
+        "rank": 14,
+        "honor": 12000,
+        "marks": 10,
+        "currency": "Darkspear Islands Mark of Honor",
+        "source": "Player tooltips and merchant pages • currency names cross-checked against Warcraft Tavern. Ignore Marksmanship addon scores and sale values.",
+        "items": [
+          [
+            272452,
+            135291,
+            "Blade",
+            "Sword",
+            "109–165",
+            2.9,
+            47.2
+          ],
+          [
+            272592,
+            132393,
+            "Cleaver",
+            "Axe",
+            "109–165",
+            2.9,
+            47.2
+          ],
+          [
+            272600,
+            133057,
+            "Bludgeon",
+            "Mace",
+            "109–165",
+            2.9,
+            47.2
+          ],
+          [
+            272596,
+            135649,
+            "Razor",
+            "Dagger",
+            "75–114",
+            2,
+            47.2
+          ],
+          [
+            272681,
+            133039,
+            "Battle Mace",
+            "MH mace",
+            "64–119",
+            2.9,
+            31.6
+          ],
+          [
+            272683,
+            135651,
+            "Spellblade",
+            "MH dagger",
+            "44–82",
+            2,
+            31.5
+          ]
+        ]
+      }
     },
     "palanseer": {
       "name": "Lady Palanseer",
