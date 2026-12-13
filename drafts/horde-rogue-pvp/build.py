@@ -9,8 +9,13 @@ data["legacy"] = json.loads((root.parents[1] / "data/legacy/talented.json").read
 data["vendors"] = json.loads((root.parents[1] / "data/pvp/horde-hall-of-legends.json").read_text(encoding="utf8"))
 data["defilers"] = json.loads((root.parents[1] / "data/pvp/horde-defilers.json").read_text(encoding="utf8"))
 data["frostwolf"] = json.loads((root.parents[1] / "data/pvp/horde-frostwolf.json").read_text(encoding="utf8"))
+data["warsong"] = json.loads((root.parents[1] / "data/pvp/horde-warsong.json").read_text(encoding="utf8"))
+wsg = data["warsong"]["items"]
+assert len(wsg) == len({row[3] for row in wsg}) == 33
+assert all(row[1] == 0 and row[7] > 0 and str(row[3]) in data["warsong"]["evidence"] for row in wsg)
+assert all(sum(row[0] == level and row[2] in (2,3) for row in wsg) == 5 for level in range(18,59,10))
 inventory = {row[3]: row for row in data["items"]}
-for faction in ("defilers", "frostwolf"):
+for faction in ("defilers", "frostwolf", "warsong"):
     for entry in data[faction]["items"]:
         inventory[entry[3]] = entry
 data["items"] = list(inventory.values())
