@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — Warsong Outriders (2026-12-13)
+
+- Added a bracket shopping list, observed prices, Rune of Battle restrictions and Exalted bracer targets for the Horde Rogue PvP guide.
+
 ## Unreleased — Rogue training and openers (2026-12-13)
 
 - Distinguish the two Shank ranks, show Poised at 18 and clarify pre-Cheap Shot instructions.
