@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — layered guide development (2026-12-13)
+
+- Added eight passes to the guide production contract, with section checks, research stopping rules, a reusable tracker and handoff guidance. Existing release standards remain in effect.
+
 ## Unreleased — direct item evidence audit (2026-12-01)
 - Compare 35 item records/embedded output panels against exact Forever database pages, add verified stack fields, separate recipe scroll and canonical output presentation, record checked field provenance.
 - Add Nat Pagle location and Feralas search start, smallfish area and qualify high-level fishing catch claim. Reopen evidence criteria explicitly for both drafts. Remaining quality, sell coin denomination, seller and other item evidence audit pending.
