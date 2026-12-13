@@ -4,6 +4,8 @@
 
 **Design scope:** The archived Mage Fishing & Cooking HTML and its specimen are binding visual references only for revisions of the `mage-fishing-cooking` guide. They are not the global template, mandatory palette, chapter order or fixed composition for other guides, including other Mage guides. Shared component and usability standards apply project-wide; appearance and content structure are composed independently for the actual request using docs/THEMES.md and docs/PRODUCTION.md.
 
+For all new guides and revisions, follow [layered guide development](docs/PRODUCTION.md#layered-guide-development). Work one section at a time across successive passes. Reuse the guide action list or the [section tracker](docs/GUIDE-CHECKLIST.md). Keep research tied to the current player decision and preserve the mandatory final review.
+
 ## Start here
 1. Read [STATUS.md](STATUS.md) first to determine the current phase, active branch, completed work, blockers and next tasks. Verify its claims against the actual repository and Git state; it may lag if a prior session was interrupted.
 2. Read [PROJECT.md](docs/PROJECT.md), [PRODUCTION.md](docs/PRODUCTION.md), [RESEARCH.md](docs/RESEARCH.md), [GUIDE-STANDARD.md](docs/GUIDE-STANDARD.md), [THEMES.md](docs/THEMES.md), [TOOLTIPS.md](docs/TOOLTIPS.md), [PRICING.md](docs/PRICING.md) and [ARCHITECTURE.md](docs/ARCHITECTURE.md) and [QUALITY-REVIEW.md](docs/QUALITY-REVIEW.md). Consult [CHANGELOG.md](CHANGELOG.md) for historical decisions and changes.
