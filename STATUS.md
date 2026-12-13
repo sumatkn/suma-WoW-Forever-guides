@@ -4,7 +4,7 @@
 
 [Layered production](docs/PRODUCTION.md#layered-guide-development) applies to new guides and revisions. Use the existing guide action list or the [pass checklist](docs/GUIDE-CHECKLIST.md). Verified the saved instructions, contract, checklist and changelog against intended edits, eight pass rows and consistent tracker columns. Documentation only. No guide rendering or release review performed in this change.
 
-Next on the Horde Rogue PvP branch, compare the current guide and action list against the requested player outcomes. Identify the first missing section or actionable gap and work on that section. Broader mechanics audits stay deferred unless the current decision requires one.
+Rogue PvP vendor content pass • reviewed 139 screenshots. Updated data/pvp, draft template, builder and dist/horde-rogue-pvp.html. Rebuild and stale checks passed. Offline vendor panels checked at 360 and 1280 px, including Don Julio’s price. Next, compare bracket kits with these purchases. Keep Mindfang price, mark names and discounts open. Final review pending.
 
 ## Earlier Mage work • 1 December 2026
 
