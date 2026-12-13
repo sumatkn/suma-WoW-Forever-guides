@@ -1,0 +1,140 @@
+{
+  "observed": "2026-12-13",
+  "source": "Player-supplied vendor screenshots, Orgrimmar. Prices displayed on this character. Discount state unknown. Truncated names grouped by visible prices. Mark colors describe icons only.",
+  "stonehide": {
+    "name": "Brave Stonehide",
+    "role": "Officer Accessories Quartermaster",
+    "count": 9,
+    "insignia": {
+      "id": 274444,
+      "copper": 10000,
+      "honor": 5250
+    },
+    "other": [
+      [
+        "Scout’s Tabard",
+        "1g"
+      ],
+      [
+        "Premier Sergeant’s • two choices",
+        "4,500 Honor + 10 purple marks each"
+      ],
+      [
+        "Premier Senior Sergeant’s",
+        "7,500 Honor + 10 teal marks"
+      ],
+      [
+        "Combat Healing Potion",
+        "10s"
+      ],
+      [
+        "Combat Mana Potion",
+        "11s"
+      ],
+      [
+        "Stone Guard’s Herald",
+        "4g"
+      ],
+      [
+        "Horde Battle Standard",
+        "5g"
+      ]
+    ]
+  },
+  "thunderhorn": {
+    "name": "Sergeant Thunderhorn",
+    "role": "Weapons Quartermaster",
+    "count": 22,
+    "tiers": [
+      [
+        6,
+        22500,
+        20,
+        "dark blue"
+      ],
+      [
+        12,
+        12000,
+        10,
+        "teal"
+      ],
+      [
+        4,
+        10500,
+        10,
+        "teal"
+      ]
+    ]
+  },
+  "palanseer": {
+    "name": "Lady Palanseer",
+    "role": "Armor Quartermaster",
+    "count": 16,
+    "chain": [
+      [
+        "Head",
+        9000,
+        15,
+        "dark blue"
+      ],
+      [
+        "Shoulders",
+        6350,
+        10,
+        "purple"
+      ],
+      [
+        "Waist",
+        6000,
+        10,
+        "purple"
+      ],
+      [
+        "Legs",
+        9000,
+        15,
+        "pale"
+      ],
+      [
+        "Feet",
+        7500,
+        10,
+        "teal"
+      ],
+      [
+        "Wrists",
+        4500,
+        10,
+        "pale"
+      ],
+      [
+        "Hands",
+        7500,
+        10,
+        "pale"
+      ],
+      [
+        "Chest",
+        9350,
+        15,
+        "purple"
+      ]
+    ],
+    "seals": [
+      1200,
+      1500,
+      1500,
+      2250,
+      2650,
+      2250,
+      2650,
+      2650
+    ]
+  },
+  "bork": {
+    "name": "Raider Bork",
+    "role": "Mount Quartermaster",
+    "count": 4,
+    "goldEach": 100
+  }
+}
