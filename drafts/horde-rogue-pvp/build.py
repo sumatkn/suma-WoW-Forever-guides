@@ -6,6 +6,8 @@ from pathlib import Path
 root = Path(__file__).resolve().parent
 data = json.loads((root / "guide.json").read_text(encoding="utf8"))
 data["legacy"] = json.loads((root.parents[1] / "data/legacy/talented.json").read_text(encoding="utf8"))
+data["vendors"] = json.loads((root.parents[1] / "data/pvp/horde-hall-of-legends.json").read_text(encoding="utf8"))
+assert sum(group["count"] for group in data["vendors"].values() if isinstance(group,dict)) == 51
 assert data["legacy"]["required"] + data["legacy"]["maxRank"] == 10
 assert sum(t[1] for t in data["mobility"]) == 9
 items = {row[3]: row for row in data["items"]}
