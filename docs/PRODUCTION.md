@@ -30,6 +30,43 @@ Proposed defaults:
 
 Compare credible candidate routes. Explain the primary recommendation and conditional alternatives. Where timing, spawn rates, yield or prices lack sufficient measured evidence, use a qualitative comparison or transparent estimate with assumptions, not invented precision or universal optimality. Do not make the primary route depend on unsupported claims. Separate self-gathered quantities from purchases and avoid double counting resources.
 
+## Layered guide development
+
+Apply this workflow to every guide, including revisions. The requested player outcome defines the scope. Keep one active section and one pass objective at a time. Cover the guide at the current level of detail before deepening any one section. Preserve completed work when resuming. A targeted correction can start at the affected pass.
+
+### Working loop
+
+1. Read the request, current artifact and action list. Write one sentence describing what the player will be able to do. List the sections in player order and identify the first gap that affects that outcome.
+2. Choose one section. State the player decision, the change needed and a small observable check for this pass. Reuse the existing action list or copy the [pass checklist](GUIDE-CHECKLIST.md).
+3. Make the change in the guide. Research only questions that could change this decision or are required for this pass. Use [research standards](RESEARCH.md). Record reusable evidence as a byproduct. Defer unrelated systems, other classes and broad audits.
+4. Run the stated check. Record the result and remaining uncertainty. Once the section meets this pass's criterion, move to the next section without waiting for approval between routine steps. Once all applicable sections have been addressed, advance the pass.
+5. On interruption, leave a single concrete next action with the section, pass and check. At handoff, reconcile the tracker with the actual artifact. Never infer completion from a prior plan or a percentage.
+
+### Passes and exit criteria
+
+| Pass | Work | Ready to move on when |
+|---|---|---|
+| 1. Foundation | Map audience, constraints, progression and sections. | Every requested outcome has a home and dependencies are visible. |
+| 2. Content | Draft usable instructions across the guide. | Each section tells the player what to do, when and why, or identifies a specific blocker. |
+| 3. Mechanics | Check the rules and calculations behind each decision. | Each material recommendation has a defensible rationale and its assumptions are recorded. |
+| 4. Accuracy | Check edition, patch, ranks, eligibility, prices and sources as applicable. | Material claims have evidence, a supported fallback or an explicit blocker. |
+| 5. Optimization | Compare realistic alternatives for the stated objective. | A practical default and the conditions that change it are clear. |
+| 6. Presentation | Render and inspect hierarchy, navigation, interactions and readability. | The player can find and follow the instructions at desktop and mobile widths. |
+| 7. QA | Exercise the rendered guide and check cross-section consistency. | Applicable tests have recorded results and failures have actionable entries. |
+| 8. Final polish | Resolve defects and perform the [mandatory final review](QUALITY-REVIEW.md). | The exact final revision passes the release criteria and has a review record. |
+
+### When to stop researching
+
+Ask whether the missing fact can change the next player action, invalidate a required step or materially change a result. If it can, check the narrowest relevant source or test. If the question remains open, use a supported alternative or mark the affected decision blocked. Continue independent work. If it cannot, capture the question with a reason to revisit it and move on.
+
+Keep provisional claims visibly labeled in working notes. Only publish uncertainties allowed by the research policy. Never make a required step or total depend on an unverified value. A blocked section stays open across passes. A release blocker prevents release, even when other sections advance.
+
+For example, a Rogue guide can explain when to spend Energy without first resolving every dodge coefficient. A profession guide cannot count an unidentified vendor recipe as its only route through a required skill range. Provide a verified alternative or flag that step as blocked.
+
+### Revisions and delivery
+
+If later evidence changes a decision, reopen the affected section and dependent calculations, instructions and tests. Preserve independent results. Repeat relevant checks after corrections and rerun final review on the actual delivery artifact. The procedure below defines obligations across the passes. Its research and comparison steps recur within sections. The eight passes do not require eight separate reports or releases.
+
 ## Production procedure
 1. Resolve request and check for existing related guides/canonical data; define objective and scope.
 2. Research current game with Wowhead first; record exact evidence and update only relevant canonical records, resolving contradictions and live applicability.
