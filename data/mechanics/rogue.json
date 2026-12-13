@@ -1,0 +1,190 @@
+{
+  "asOf": "2026-12-13",
+  "scope": "Base tooltip values without talents unless stated. Chance expressed as fraction. Times in seconds. Do not apply December hotfix deltas a second time.",
+  "sources": {
+    "shank1": "https://www.wowhead.com/forever/spell=1329283/shank",
+    "stats": "https://foreverdb.net/stats/rogue",
+    "tuning": "https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-10-2026",
+    "design": "https://news.blizzard.com/en-gb/article/24310968/world-of-warcraft-forever-class-deep-dives-rogue-and-warlock",
+    "leveling": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/dps-leveling-tips",
+    "rotation": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/rotation-cooldowns-pve-dps",
+    "combat": "https://www.wowhead.com/forever/guide/classes/rogue/combat/overview-pve-dps",
+    "assassination": "https://www.wowhead.com/forever/fr/guide/classes/rogue/assassination/stat-priority-pve-dps",
+    "poised": "https://www.wowhead.com/forever/changes/spellbook/rogue/poised",
+    "shank2": "https://www.wowhead.com/forever/spell=1329549/shank",
+    "boot": "https://www.wowhead.com/forever/changes/talents/rogue/boot-knife",
+    "hemo": "https://www.wowhead.com/forever/spell=16511/hemorrhage",
+    "rupture": "https://www.wowhead.com/forever/spell=11275/rupture",
+    "garrote": "https://www.wowhead.com/forever/spell=703/garrote",
+    "instant": "https://www.wowhead.com/forever/spell=8681/instant-poison",
+    "deadly": "https://www.wowhead.com/forever/item=2892/deadly-poison",
+    "wound": "https://www.wowhead.com/forever/changes/spellbook/rogue/wound-poison",
+    "crippling2": "https://www.wowhead.com/forever/spell=3421/crippling-poison-ii",
+    "client": "https://foreverdb.net/guide/leveling-rogue",
+    "build": "https://foreverdb.net/article/class-tuning-december-4-7-rogue-buffs-tank-threat-hunter-nerfs",
+    "procs": "https://github.com/wowsims/forever/issues/964",
+    "audit": "https://github.com/gunba/wow-forever-sim/blob/forever/docs/beta-pass/rogue.md",
+    "sim": "https://github.com/gunba/wow-forever-sim/blob/forever/docs/forever_rules.md",
+    "bug": "https://us.forums.blizzard.com/en/wow/t/rogue-shank-hemorrhage-and-premeditation-wiping-combo-points-on-a-single-target/2448054",
+    "discussion": "https://www.reddit.com/r/wowforever/comments/1yjlp6u/hemo_sub_rogue_when_is_it_worth_not_mainhanding_a/",
+    "pvp": "https://www.reddit.com/r/worldofpvp/comments/1yb4jmo/forever_rogue_pvp/",
+    "energy": "https://us.forums.blizzard.com/en/wow/t/rogue-beta-discussion/2374518",
+    "calculator": "https://mattjcr.github.io/wowforeverultimatecalculator/en/classes/rogue/calculator/summary/"
+  },
+  "poised": {
+    "level": 18,
+    "requires": [
+      "out of combat",
+      "maximum energy"
+    ],
+    "nextCostReduction": 10,
+    "refs": [
+      "poised"
+    ]
+  },
+  "shank": {
+    "cost": 5,
+    "cooldown": 10,
+    "offHandMultiplier": 0.5,
+    "canMiss": false,
+    "ranks": [
+      {
+        "id": 1329283,
+        "level": 24,
+        "generated": 15,
+        "ref": "shank1"
+      },
+      {
+        "id": 1329549,
+        "level": 44,
+        "generated": 25,
+        "ref": "shank2"
+      }
+    ],
+    "bootKnifeOnProc": {
+      "comboPoints": 2,
+      "nextFinisherDiscount": 10,
+      "rankOneChance": 0.2,
+      "refs": [
+        "boot",
+        "tuning"
+      ]
+    },
+    "venom": {
+      "duration": 6,
+      "poisonDamageBonus": 0.3,
+      "applicationBonusText": "20% increase, stacking arithmetic unverified",
+      "refs": [
+        "shank2",
+        "assassination"
+      ]
+    }
+  },
+  "hemorrhage": {
+    "id": 16511,
+    "cost": 35,
+    "dagger": 2.1,
+    "other": 1.45,
+    "duration": 15,
+    "ownerBleeds": [
+      "Garrote",
+      "Rupture"
+    ],
+    "bleedBonus": 0.4,
+    "refs": [
+      "tuning",
+      "hemo"
+    ]
+  },
+  "rupture": {
+    "id": 11275,
+    "level": 60,
+    "cost": 25,
+    "comboPoints": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "seconds": [
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "basePerTick": [
+      46.58,
+      52.16,
+      57.74,
+      63.32,
+      68.9
+    ],
+    "apCoefficient": null,
+    "refs": [
+      "rupture",
+      "audit"
+    ]
+  },
+  "poisons": {
+    "instant1": {
+      "level": 20,
+      "chance": 0.2,
+      "nature": [
+        16,
+        20
+      ],
+      "refs": [
+        "instant",
+        "procs"
+      ]
+    },
+    "deadly1": {
+      "level": 30,
+      "chance": 0.3,
+      "naturePerFullStackApplication": 32,
+      "duration": 12,
+      "maxStacks": 5,
+      "refs": [
+        "deadly",
+        "procs"
+      ]
+    },
+    "wound1": {
+      "level": 32,
+      "chance": 0.3,
+      "flatHealingReductionPerStack": 67,
+      "duration": 15,
+      "maxStacks": 5,
+      "refs": [
+        "wound"
+      ]
+    },
+    "crippling1": {
+      "level": 20,
+      "chance": 0.3,
+      "slow": 0.5,
+      "duration": 12,
+      "refs": [
+        "client"
+      ]
+    },
+    "crippling2": {
+      "level": 50,
+      "chance": 0.3,
+      "slow": 0.7,
+      "duration": 12,
+      "refs": [
+        "crippling2"
+      ]
+    }
+  },
+  "unknowns": [
+    "live normalized AP factors",
+    "bleed snapshot timing",
+    "agility per dodge below 60",
+    "poison resistance and application rolls by hand",
+    "Venom on pre-existing stacks"
+  ]
+}
