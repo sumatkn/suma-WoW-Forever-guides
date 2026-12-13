@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — Rogue bracket kits (2026-12-13)
+
+- Added situational swaps, requirement highlights and battleground mark names. Checked level gates and trinket slots during compilation. Flagged the conflicting Mindfang prices.
+
 ## Unreleased — Horde Rogue PvP vendor pass (2026-12-13)
 
 - Added Rogue Shadowhide gear and seal ranks, Defilers leveling comparisons and Frostwolf purchase options. Shared inventory merges by item ID.
