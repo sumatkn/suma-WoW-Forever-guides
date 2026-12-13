@@ -8,7 +8,12 @@
     "insignia": {
       "id": 274444,
       "copper": 10000,
-      "honor": 5250
+      "honor": 5250,
+      "rank": 2,
+      "iconId": 133453,
+      "binding": "Binds when picked up • Unique-Equipped",
+      "cooldownSeconds": 300,
+      "sellCopper": 3750
     },
     "other": [
       [
@@ -64,7 +69,71 @@
         10,
         "teal"
       ]
-    ]
+    ],
+    "rank14": {
+      "level": 60,
+      "rank": 14,
+      "honor": 12000,
+      "marks": 10,
+      "currency": "Darkspear Islands Mark of Honor",
+      "source": "Player tooltips and merchant pages • currency names cross-checked against Warcraft Tavern. Ignore Marksmanship addon scores and sale values.",
+      "items": [
+        [
+          272452,
+          135291,
+          "Blade",
+          "Sword",
+          "109–165",
+          2.9,
+          47.2
+        ],
+        [
+          272592,
+          132393,
+          "Cleaver",
+          "Axe",
+          "109–165",
+          2.9,
+          47.2
+        ],
+        [
+          272600,
+          133057,
+          "Bludgeon",
+          "Mace",
+          "109–165",
+          2.9,
+          47.2
+        ],
+        [
+          272596,
+          135649,
+          "Razor",
+          "Dagger",
+          "75–114",
+          2,
+          47.2
+        ],
+        [
+          272681,
+          133039,
+          "Battle Mace",
+          "MH mace",
+          "64–119",
+          2.9,
+          31.6
+        ],
+        [
+          272683,
+          135651,
+          "Spellblade",
+          "MH dagger",
+          "44–82",
+          2,
+          31.5
+        ]
+      ]
+    }
   },
   "palanseer": {
     "name": "Lady Palanseer",
