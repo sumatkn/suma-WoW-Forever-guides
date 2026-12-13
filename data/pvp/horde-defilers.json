@@ -1,0 +1,188 @@
+{
+  "vendor": "Rutherford Twing",
+  "observed": "2026-12-13",
+  "totalPages": 8,
+  "partial": true,
+  "source": "Screenshots.zip, zero-based 50–110. Rogue selections, observed purchase prices in copper. Discounts unknown. Missing prices are obscured.",
+  "items": [
+    [
+      28,
+      1,
+      1,
+      21120,
+      "Defiler’s Talisman",
+      "Trinket",
+      "6 Sta · absorbs 347–423 physical damage for up to 15 sec · 3 min cooldown",
+      7230,
+      "Unique-equipped • Talisman of Battle (1). Replace the earlier version."
+    ],
+    [
+      38,
+      1,
+      1,
+      21116,
+      "Defiler’s Talisman",
+      "Trinket",
+      "8 Sta · absorbs 442–538 physical damage for up to 15 sec · 3 min cooldown",
+      15230,
+      "Unique-equipped • Talisman of Battle (1). Replace the earlier version."
+    ],
+    [
+      48,
+      1,
+      1,
+      21115,
+      "Defiler’s Talisman",
+      "Trinket",
+      "10 Sta · absorbs 568–692 physical damage for up to 15 sec · 3 min cooldown",
+      28230,
+      "Unique-equipped • Talisman of Battle (1). Replace the earlier version."
+    ],
+    [
+      58,
+      1,
+      1,
+      20072,
+      "Defiler’s Talisman",
+      "Trinket",
+      "12 Sta · absorbs 693–847 physical damage for up to 15 sec · 3 min cooldown",
+      41230,
+      "Unique-equipped • Talisman of Battle (1). Replace the earlier version."
+    ],
+    [
+      28,
+      1,
+      2,
+      20152,
+      "Defiler’s Chain Girdle",
+      "Waist",
+      "Leather · 61 Armor · 5 Sta · 24 AP",
+      8774,
+      "Unique. The tooltip lists Leather despite the name."
+    ],
+    [
+      28,
+      1,
+      2,
+      20191,
+      "Defiler’s Leather Girdle",
+      "Waist",
+      "24 AP · 4 Sta · 61 Armor + 30 bonus",
+      8977
+    ],
+    [
+      28,
+      1,
+      3,
+      20188,
+      "Defiler’s Leather Boots",
+      "Feet",
+      "7 Agi · 8 Sta · run speed · 74 Armor + 30 bonus",
+      13318
+    ],
+    [
+      38,
+      1,
+      2,
+      20192,
+      "Defiler’s Leather Girdle",
+      "Waist",
+      "30 AP · 4 Sta · 73 Armor + 40 bonus",
+      20935
+    ],
+    [
+      38,
+      1,
+      3,
+      20187,
+      "Defiler’s Leather Boots",
+      "Feet",
+      "8 Agi · 10 Sta · run speed · 6 AP · 89 Armor + 40 bonus",
+      29999
+    ],
+    [
+      48,
+      1,
+      2,
+      20193,
+      "Defiler’s Leather Girdle",
+      "Waist",
+      "20 AP · 6 Sta · 1% crit · 86 Armor + 50 bonus",
+      42492
+    ],
+    [
+      48,
+      1,
+      3,
+      20189,
+      "Defiler’s Leather Boots",
+      "Feet",
+      "11 Agi · 13 Sta · run speed · 12 AP · 105 Armor + 50 bonus",
+      62809
+    ],
+    [
+      58,
+      1,
+      2,
+      20190,
+      "Defiler’s Leather Girdle",
+      "Waist",
+      "34 AP · 7 Sta · 1% crit · 99 Armor + 60 bonus",
+      71783,
+      "The Defiler’s Purpose • pair for 5 Stamina. Add the level 60 shoulders for 1% melee crit."
+    ],
+    [
+      58,
+      1,
+      3,
+      20186,
+      "Defiler’s Leather Boots",
+      "Feet",
+      "12 Agi · 16 Sta · run speed · 16 AP · 121 Armor + 60 bonus",
+      103227,
+      "The Defiler’s Purpose • pair for 5 Stamina. Add the level 60 shoulders for 1% melee crit."
+    ],
+    [
+      28,
+      1,
+      3,
+      20157,
+      "Defiler’s Chain Greaves",
+      "Feet",
+      "Leather · 74 Armor · 8 Agi · 8 Sta · run speed",
+      13766
+    ],
+    [
+      60,
+      1,
+      4,
+      20068,
+      "Deathguard’s Cloak",
+      "Back",
+      "50 Armor · 5 Agi · 11 Sta · 34 AP",
+      131769
+    ],
+    [
+      60,
+      1,
+      4,
+      20194,
+      "Defiler’s Leather Shoulders",
+      "Shoulder",
+      "148 Armor + 110 bonus · 18 Agi · 17 Sta · 30 AP",
+      160616,
+      "The Defiler’s Purpose • combine with level 58 Leather Boots and Girdle for 5 Sta and 1% melee crit."
+    ],
+    [
+      55,
+      1,
+      4,
+      20214,
+      "Mindfang",
+      "Main hand",
+      "Dagger · 34–64 / 1.70 · 8 Sta · 30 Armor · 1% crit · 88 spell damage and healing",
+      null,
+      "Spell bonus is not melee AP. Purchase price obscured."
+    ]
+  ]
+}
