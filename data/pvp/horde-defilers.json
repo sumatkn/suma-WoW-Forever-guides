@@ -181,8 +181,14 @@
       "Mindfang",
       "Main hand",
       "Dagger · 34–64 / 1.70 · 8 Sta · 30 Armor · 1% crit · 88 spell damage and healing",
-      null,
-      "Spell bonus is not melee AP. Purchase price obscured."
+      428268,
+      "Spell damage does not add melee AP. The merchant price is obscured. ForeverDB lists 42g 82s 68c. Wowhead also shows 45g 8s 8c in its vendor table. Confirm before buying."
     ]
-  ]
+  ],
+  "referencePriceSources": {
+    "20214": [
+      "https://foreverdb.net/npc/15126-rutherford-twing",
+      "https://www.wowhead.com/forever/item=20214/mindfang"
+    ]
+  }
 }
