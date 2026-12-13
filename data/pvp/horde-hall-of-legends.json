@@ -398,7 +398,8 @@
         "marks": 15,
         "icon": "dark blue",
         "set": true,
-        "stats": "137 Armor · 25 Sta · 0.5% dodge · 1% crit · 14 AP"
+        "stats": "137 Armor · 25 Sta · 0.5% dodge · 1% crit · 14 AP",
+        "battleground": "Alterac Valley"
       },
       {
         "slot": "Shoulders",
@@ -409,7 +410,8 @@
         "marks": 10,
         "icon": "purple",
         "set": true,
-        "stats": "127 Armor · 19 Sta · 0.5% crit · 24 AP"
+        "stats": "127 Armor · 19 Sta · 0.5% crit · 24 AP",
+        "battleground": "Arathi Basin"
       },
       {
         "slot": "Waist",
@@ -420,7 +422,8 @@
         "marks": 10,
         "icon": "purple",
         "set": false,
-        "stats": "95 Armor · 7 Str · 12 Agi · 19 Sta"
+        "stats": "95 Armor · 7 Str · 12 Agi · 19 Sta",
+        "battleground": "Arathi Basin"
       },
       {
         "slot": "Legs",
@@ -431,7 +434,8 @@
         "marks": 15,
         "icon": "pale",
         "set": true,
-        "stats": "148 Armor · 15 Agi · 26 Sta · 0.5% dodge"
+        "stats": "148 Armor · 15 Agi · 26 Sta · 0.5% dodge",
+        "battleground": "Warsong Gulch"
       },
       {
         "slot": "Feet",
@@ -442,7 +446,8 @@
         "marks": 10,
         "icon": "teal",
         "set": true,
-        "stats": "116 Armor + 30 bonus · 14 Agi · 19 Sta · Sprint lasts 3 sec longer"
+        "stats": "116 Armor + 30 bonus · 14 Agi · 19 Sta · Sprint lasts 3 sec longer",
+        "battleground": "Darkspear Islands"
       },
       {
         "slot": "Wrists",
@@ -453,7 +458,8 @@
         "marks": 10,
         "icon": "pale",
         "set": false,
-        "stats": "74 Armor · 9 Agi · 15 Sta"
+        "stats": "74 Armor · 9 Agi · 15 Sta",
+        "battleground": "Warsong Gulch"
       },
       {
         "slot": "Hands",
@@ -464,7 +470,8 @@
         "marks": 10,
         "icon": "pale",
         "set": true,
-        "stats": "106 Armor · 19 Sta · 0.5% crit · 24 AP"
+        "stats": "106 Armor · 19 Sta · 0.5% crit · 24 AP",
+        "battleground": "Warsong Gulch"
       },
       {
         "slot": "Chest",
@@ -475,7 +482,8 @@
         "marks": 15,
         "icon": "purple",
         "set": true,
-        "stats": "169 Armor · 26 Sta · 1% crit · 16 AP"
+        "stats": "169 Armor · 26 Sta · 1% crit · 16 AP",
+        "battleground": "Arathi Basin"
       }
     ],
     "rogueNote": "Screenshots.zip, entries 34–49 (zero-based). All eight Rogue armor tooltips show level 55. Chain is an alternate Hunter view. No armor rank inferred from seals.",
@@ -536,7 +544,8 @@
         "rank": 13,
         "honor": 2650
       }
-    ]
+    ],
+    "markSource": "https://foreverdb.net/npc/12792-lady-palanseer"
   },
   "bork": {
     "name": "Raider Bork",
