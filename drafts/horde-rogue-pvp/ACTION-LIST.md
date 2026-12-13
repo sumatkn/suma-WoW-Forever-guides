@@ -1,6 +1,6 @@
 # Horde Rogue PvP • ordered action list for owner review
 
-13 December 2026 • draft revision 3 • publication on hold
+13 December 2026 • draft revision 4 • publication on hold
 
 The earlier CONTENT-QA.md covers revision 1. Use this list for the revised draft. Completed means the stated change is in the draft. Partial means the remaining work below is still required.
 
@@ -12,7 +12,7 @@ The earlier CONTENT-QA.md covers revision 1. Use this list for the revised draft
 | 4 | Complete | Split rank from standing objectives. Reset progress when changing standing, exclude Valley from rank recommendations and allow a specific faction target. Use observed reputation per match and optional XP inputs for bracket forecasts. |
 | 5 | Partial | Verify marks, hand-in NPCs, repeatability, XP and normal versus Call to Arms reputation for each bracket. Regular and Call to Arms sessions now have separate saved rates per map. Current examples are quest-specific. Do not extrapolate the examples as repeatable payouts. Collect a match log for each map before adding default rates. |
 | 6 | Partial | Compare two loadouts across 17 positions for each PvP bracket and 60. The 91-entry catalog includes dungeon, crafted, quest, auction and reputation alternatives. Replace generic fillers where justified. Audit item availability, off-hand restrictions, competing raid gear at 60 and enchant options before calling any loadout absolute BiS. |
-| 7 | Partial | 46 of 47 faction/rank rows have a published cost or a secondary reference. Resolve 16 conflicting prices, verify the Grunt insignia in game and confirm discounts and currencies. Show only supported tiers. |
+| 7 | Partial | All 47 faction/rank rows have a reference or observed price. Brave Stonehide’s Greater Insignia showed 1g plus 5,250 Honor on 13 December. Seven screenshots cover 51 Hall of Legends offers. Confirm mark identities, discount status and the 16 separate Warsong price conflicts. Show only supported tiers. |
 | 8 | Partial | Documented the community level 60 hit target and the 2% Precision contribution for Mobility. Validate percentage-to-rating conversions and PvP hit thresholds by bracket. Keep editorial weights labeled until combat data supports changes. Test dagger and slow main-hand sequences against equivalent armor. |
 | 9 | Partial | Review the revised order in actual play. Bracket entry and endpoint, trainer route, talent timing, equipment, map notes, racial advice and current combat toolkit are present. Expand matchup coverage, poison preparation, profession and consumable costs, and per-bracket exit checks. |
 | 10 | Complete for this draft | Chrome offline sweep covered 1,080 level/rank/build combinations, 17 gear positions per PvP bracket, Legacy totals, Death Mark timing, standing reset, rank choice, 91 catalog dialogs and checklist persistence. Checked 360 px width at seven levels and inspected desktop loadout and mobile screenshots. This tests the guide, not game mechanics. |
@@ -26,4 +26,4 @@ The earlier CONTENT-QA.md covers revision 1. Use this list for the revised draft
 - At 51 switch between Rank Points and Frostwolf. Check the change in map and objective.
 - At 60 compare both sets, including weapons and the reputation cost of Don Julio’s Band.
 
-Reviewed local HTML SHA-256 • E7FD40B5C08FC82C1E8CEDFD1D1CFEF65C62D0D9344C6AD8FD0DD03D133510A0
+Reviewed local HTML SHA-256 • 059D5FF32BE7B1E6C45D6A131DEC428986B1BC1BB08022EA2D6DE421C2299079
