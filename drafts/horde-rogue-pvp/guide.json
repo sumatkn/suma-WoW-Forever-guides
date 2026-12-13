@@ -321,16 +321,6 @@
       "Leatherworking • commission a crafter or compare the auction house."
     ],
     [
-      33,
-      2,
-      1,
-      272062,
-      "Relentless Raider’s Seal",
-      "Trinket",
-      "7 Sta · situational resistances",
-      21562
-    ],
-    [
       35,
       5,
       0,
@@ -395,26 +385,6 @@
       29999
     ],
     [
-      38,
-      2,
-      2,
-      272066,
-      "Insurgent’s Band",
-      "Finger",
-      "11 Sta · 12 AP",
-      33057
-    ],
-    [
-      38,
-      2,
-      3,
-      272093,
-      "Darkspear Skirmisher’s Bludgeon",
-      "MH mace",
-      "57–107 / 2.80 · 8 Sta · 7 AP",
-      84774
-    ],
-    [
       41,
       5,
       0,
@@ -469,26 +439,6 @@
     ],
     [
       48,
-      2,
-      2,
-      272065,
-      "Insurgent’s Band",
-      "Finger",
-      "14 Sta · 15 AP",
-      66606
-    ],
-    [
-      48,
-      2,
-      1,
-      272060,
-      "Relentless Raider’s Seal",
-      "Trinket",
-      "10 Sta · situational resistances",
-      70335
-    ],
-    [
-      48,
       5,
       0,
       11626,
@@ -508,16 +458,6 @@
       "+11 Agility · +5 Stamina",
       0,
       "Leatherworking • commission a crafter or compare the auction house."
-    ],
-    [
-      50,
-      2,
-      4,
-      272100,
-      "Raider Gloves",
-      "Hands",
-      "23 Agi · 10 Str · 12 Sta",
-      61681
     ],
     [
       51,
@@ -649,26 +589,6 @@
     ],
     [
       58,
-      2,
-      2,
-      272064,
-      "Insurgent’s Band",
-      "Finger",
-      "16 Sta · 17 AP",
-      113345
-    ],
-    [
-      58,
-      2,
-      3,
-      272091,
-      "Darkspear Skirmisher’s Bludgeon",
-      "MH mace",
-      "81–151 / 2.80 · 13 Sta · 11 AP",
-      290705
-    ],
-    [
-      58,
       5,
       0,
       16721,
@@ -710,26 +630,6 @@
       "52 - 97 Damage Speed 1.80 · +100 Armor · Increased Defense +7.",
       0,
       "Warchief Rend Blackhand • Upper Blackrock Spire"
-    ],
-    [
-      60,
-      2,
-      4,
-      272099,
-      "Raider Gloves",
-      "Hands",
-      "27 Agi · 11 Str · 15 Sta",
-      102974
-    ],
-    [
-      60,
-      2,
-      4,
-      272105,
-      "Darkspear Pauldrons",
-      "Shoulder",
-      "27 Agi · 12 Sta · 1% crit",
-      157161
     ],
     [
       60,
@@ -886,7 +786,7 @@
       "Darkspear Islands",
       "Creeg Bothunk",
       "The Barrens • north of Ratchet 65.0, 34.6",
-      "Start at 30. Friendly opens a resistance trinket, Honored a stamina ring, Revered a slow mace. Aim for Exalted before 50 only if you intend to use both generations of gloves.",
+      "Start at 30. Look for the resistance seal at 33, then the Band and main-hand mace at 38. Check upgrades at 48 and 58. At Exalted, compare leather gloves at 50 and 60 and Pauldrons at 60.",
       "Four bases score over time. The middle flag scores at a friendly base. Scout a quiet delivery lane, intercept the chase and stay to defend the destination. Without a base, take one first."
     ],
     [
@@ -2158,6 +2058,10 @@
       [
         20187,
         "These preserve the speed bonus and add 6 AP. Skip a fresh Revered grind if you are leaving the bracket soon."
+      ],
+      [
+        272074,
+        "Trade 11 Agility for 4 extra Stamina versus the level 38 Scout’s Medallion. Keep the Medallion for offense."
       ]
     ],
     [
@@ -2176,6 +2080,14 @@
       [
         15084,
         "Keep these crafted bracers if Exalted is still far away. Forest Stalker’s adds 8 Strength, 3 Agility and 1 Stamina over this pair."
+      ],
+      [
+        272060,
+        "At 48 this replaces the 33 seal. In Forest and Grassland the total resistance rises from 8 to 12. Use the Talisman instead for physical burst."
+      ],
+      [
+        272092,
+        "Compared with the level 48 Legionnaire’s Sword, this main-hand mace gives 6 more Stamina and slightly higher base damage. Keep the sword if your mace skill is low."
       ]
     ],
     [
@@ -2198,6 +2110,10 @@
       [
         16710,
         "Already wearing Shadowcraft? Forest Stalker’s at 50 adds 9 Strength and 2 Agility with the same Stamina. Skip the grind if leaving soon."
+      ],
+      [
+        272072,
+        "At 58 this trades the Scout’s Medallion’s 15 Agility for 5 extra Stamina. Prefer the Frostwolf Legionnaire’s Pendant if available for the same Stamina plus 18 AP."
       ]
     ],
     [
@@ -2220,6 +2136,10 @@
       [
         19589,
         "If wearing the level 50 pair, the level 60 upgrade adds 2 Strength, 2 Agility, 1 Stamina and 11 Armor."
+      ],
+      [
+        272100,
+        "Keep the level 50 gloves if gold is tight. Upgrading adds 4 Agility, 1 Strength, 3 Stamina and 15 Armor."
       ]
     ]
   ]
