@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — Horde Rogue 50–59 Content correction (2026-12-14)
+
+- Kept Arathi Basin as the default throughout 50–59. Explained when to switch for marks, jewelry or Frostwolf reputation.
+- Distinguished Alterac Valley entry at 51 from the Horde quest at 58. Added the level 59 decision using actual mark offers, XP and remaining rewards.
+- Updated the affected expectations and tested the compiled chapter in offline Chrome. Reassessed the same tracker entry and stopped before level 60.
+
 ## Unreleased — Horde Rogue Content pass for levels 50–59 (2026-12-14)
 
 - Aligned the lesson, checklist, equipment and optional planner with each battleground goal. Protected changed tasks from older saved values.

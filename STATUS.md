@@ -2,11 +2,11 @@
 
 ## Guide workflow and active branch
 
-**Stopped for owner review after levels 50–59.** Revision 18 of the [Horde Rogue PvP guide](dist/horde-rogue-pvp.html) is on `guide/horde-rogue-pvp`. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) records eleven Foundation decisions and seven Content decisions through level 59. No section is active. Level 60 and all later passes remain open. Publication is on hold.
+**Stopped for owner review after the 50–59 correction.** Revision 19 of the [Horde Rogue PvP guide](dist/horde-rogue-pvp.html) is on `guide/horde-rogue-pvp`. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) still records eleven Foundation and seven Content decisions. Only the existing 50–59 decision was reopened and reassessed. No section is active. Publication is on hold.
 
-The [50–59 decision](drafts/horde-rogue-pvp/ACTION-LIST.md#content-decision-for-levels-50-to-59) records all nine checks, goal changes, saved tasks, equipment choices, evidence and digests. The build check and [1,080 combinations within 50–59](drafts/horde-rogue-pvp/valley.cjs) passed. Verify Rank 7, quest offers and vendor currencies in game. Browser layout and persistence remain unverified.
+The [revised decision](drafts/horde-rogue-pvp/ACTION-LIST.md#content-decision-for-levels-50-to-59) keeps Arathi Basin as the default, separates optional Valley entry at 51 from the Horde battle quest at 58 and gives criteria for leaving at 59. The build check, [1,080 scoped combinations](drafts/horde-rogue-pvp/valley.cjs) and [offline Chrome checks at 1280 and 360 pixels](drafts/horde-rogue-pvp/valley-browser.cjs) passed. In-game rank limits, vendor costs and specific quest offers remain unverified.
 
-**Next action** — Review the 50–59 decision with the owner. Keep level 60 and all other drafts on hold.
+**Next action** — Review the corrected 50–59 recommendation with the owner. Keep level 60 and later passes on hold until requested.
 
 Follow the [section decision procedure](docs/PRODUCTION.md#section-decisions). The previous 1,080 script combinations and 131 catalog targets covered selected behaviors. They did not establish instructional coverage or final browser compatibility. See the tracker for remaining defects and historical results.
 

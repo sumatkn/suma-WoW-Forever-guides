@@ -26,7 +26,7 @@ const checks=()=>{
   ok($('bar').value===points,here+'allocated');ok(txt('summary').includes((r?5+r:0)+' minimum Legacy'),here+'legacy')
   ok(note.includes('Death Mark')===(a!==2&&l>=40+2*a-r),here+'Death Mark')
   if(l>=20) {
-   const next=txt('next'),map=l<30?'Arathi Basin':l<40?'Darkspear Islands':l<=50||l===59?'Arathi Basin':l<60?'Alterac Valley':'Warsong Gulch'
+   const next=txt('next'),map=l<30?'Arathi Basin':l<40?'Darkspear Islands':l<60?'Arathi Basin':'Warsong Gulch'
    ok(next.includes(map)&&txt('route').includes(map),here+'map '+next.slice(0,46))
    for(let [skill,at] of [['Cheap Shot',26],['Shank',24],['Kidney Shot',30],['Vanish',22],['Blind',34],['Hemorrhage',a===1?32-r:30-r],['Preparation',a===1?33-r:31-r]])ok(note.includes(skill)===(l>=at),here+skill)
    ok(txt('train').includes('Flash Powder')===(l>=22),here+'Flash powder')

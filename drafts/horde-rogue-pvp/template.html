@@ -47,7 +47,7 @@
 <p class=settingsNote>Choose your current level to see what to train and where to play. The default needs no Legacy points. If you unlock Talented, first spend five in Well Rested. Each Talented rank costs one more point, up to ten points in all. Enter only the ranks you own. Your race selects nearby trainers, a battlemaster and racial advice. Your build changes the talent order and gear weights.</p><div class="flex tools"><label><span>Character level</span><input id=level type=number min=1 max=60 value=1></label><label><span>Talented rank</span><select id=legacy><option value="0">0 / 5</option><option value="1">1 / 5</option><option value="2">2 / 5</option><option value="3">3 / 5</option><option value="4">4 / 5</option><option value="5">5 / 5</option></select></label><label><span>Horde race</span><select id=race><option>Orc</option><option>Undead</option><option>Troll</option><option value="Windshaper">Windshaper Skyborne</option></select></label><label><span>Talent route</span><select id=build></select></label></div>
 <small>Select a bracket to see its first level. Use the level buttons to plan a later visit.</small><nav id=brackets aria-label="Level brackets"></nav><div id=edge class=flex></div><div class=tabs><a href=#bgAdvice>Battleground goals</a><a id=trainJump href=#train>Training</a><a id=fightJump href=#fight>Combat</a><span id=wsLinks hidden><a href="#wsRewards">Rank and gear</a><a href="#wsExit">Marks and XP</a></span><a id=buyJump hidden href="#purchases">Purchases</a><a id=kitJump href=#kit>Loadouts</a><a href=#gear>Gear</a><a href=#priority>Session planner</a><a href=#rep>Reputation</a><a href=#tal>Talent order</a><a href=#stats>Stat weights</a><a id=matchJump href="#opponents" hidden>Opponents</a><a href=#raceNotes>Racials</a><a href=#sources>Sources</a></div></div>
 <section class="grid hero" id="levelGuide"><div id=route></div><div id=plan></div></section><div id=starterPath hidden></div><div id=warsongPath hidden><section id=wsRewards></section><section id=wsExit></section></div><div id=campaignPath hidden><section id=purchases></section></div><section id=priority><div class=ey>Optional session planner</div><h2>Estimate your next reward</h2><p>Use this if you want to pursue a particular faction or PvP rank. Automatic follows the chapter’s first reputation goal. Your saved standing can move it to the next reward. It cannot see your equipment. <span id="goalHelp">A faction selection estimates your chosen goal independently of the main lesson.</span></p><p>Leave experience (XP) blank for a reputation goal alone. To estimate how many matches you have left, enter your remaining XP and the average XP you actually gain per game, including only the turn-ins you plan to make. With 1,000 reputation left and an average of 100 per game, plan for about ten matches. If 600 XP separates you from the next bracket and you earn 150 XP each match, you’ll leave after about four. Wait on a short-lived upgrade. These are example numbers. Leave unknown rates blank. The planner saves remaining XP for each level and average XP for each battleground in that bracket. Update your remaining XP after you play.</p><div class="flex tools"><label><span>Goal</span><select id=goal><option value=auto>Automatic · chapter goal</option><option value=rank>Rank Points</option><option value=0>Warsong Outriders</option><option value=1>The Defilers</option><option value=2>Darkspear Raiders</option><option value=3>Frostwolf Clan</option></select></label><label><span>Target standing</span><select id=targetRep><option value=0>Next reward</option><option value=1>Friendly</option><option value=2>Honored</option><option value=3>Revered</option><option value=4>Exalted</option></select></label><label><span>XP until next bracket</span><input type=number min=0 id=xp placeholder="Optional"></label><label><span>Average XP / match</span><input type=number min=0 id=avg placeholder="Optional"></label></div><div id=next></div><a href=#rep>Edit standing and rep per match ↓</a></section><section id=train></section>
-<noscript>Enable JavaScript to calculate bracket routes and gear in this offline guide. Start Warsong at 10, Basin at 20, Islands at 30 and Valley at 51.</noscript>
+<noscript>Enable JavaScript to calculate bracket routes and gear in this offline guide. Start Warsong at 10, Basin at 20, Islands at 30 and optional Alterac Valley at 51.</noscript>
 <section id=tal><div class=ey>Assassination / Combat / Subtlety</div><h2>Your talent order</h2><div id=summary></div><progress id=bar max=51></progress><div id=breaks></div><details><summary>Full allocation order and individual ranks</summary><div id=order></div></details></section>
 
 <section id=kit></section><section id=gear><div class=ey>Quartermaster • equipment options</div><h2>Gear for this bracket</h2><p id=shopping></p><div class=flex><label><span>Show items</span><select id=filter><option>Bracket targets</option><option>All levels</option><option>Meets current filters</option></select></label><label><span>Engineering skill</span><input id=eng type=number min=0 max=300 value=0></label><label><span>Horde PvP rank</span><select id=rank><option value=0>Below Grunt</option><option value=2>Grunt · 2</option><option value=3>Sergeant · 3</option><option value=4>Senior Sergeant · 4</option><option value=5>First Sergeant · 5</option><option value=6>Stone Guard · 6</option><option value=7>Blood Guard · 7</option><option value=8>Legionnaire · 8</option><option value=9>Centurion · 9</option><option value=10>Champion · 10</option><option value=11>Lieutenant General · 11</option><option value=12>General · 12</option><option value=13>Warlord · 13</option><option value=14>High Warlord</option></select></label></div><p class=muted>Catalog of upgrades and alternatives. Tap an item or its gold coin for the price and source. Use the four shopping lists below to budget. You can select a future reward before you qualify. The marked level and standing still apply. Stats show the main tradeoffs. Filters check level, standing, rank and Engineering. Check your currency balance and weapon training separately.</p><details><summary>Warsong Gulch • Kelm Hargunth • shopping list</summary><div id=wsg></div></details><details><summary>Darkspear Islands • Creeg Bothunk • shopping list</summary><div id=raiderShop></div></details><details><summary>Arathi Basin • Rutherford Twing • shopping list</summary><p>At Friendly, buy the highest Defiler’s Talisman you can equip if physical burst is a problem. Only one Talisman of Battle can be equipped. At Honored, check the level 28 Chain Girdle. It is leather and gives 1 more Stamina at the same attack power as the listed Leather Girdle. The Leather Girdle gives 30 more Armor. At Revered, Chain Greaves trade 30 Armor for 1 Agility versus Leather Boots at 28. Both increase run speed. Higher Chain tiers are mail. At 58, the Leather pair adds 5 Stamina together. Add the Exalted shoulders at 60 for 1% melee crit.</p><div id=twing></div></details><details><summary>Alterac Valley • Jekyll Flandring • shopping list</summary><p>At 55, compare the three Honored pieces against your weakest slots. At Exalted, choose Don Julio’s Band for melee. You cannot wear it with Don Rodrigo’s Band. The Lobotomizer is available five levels before Glacial Blade, but requires higher reputation.</p><div id=frostList></div></details><div id=vendorPanel></div><div id=loot></div><small>⚠ Prices are reference amounts for one item. Check the vendor for discounts and currencies. Missing prices are unknown. No auction estimate is assumed.</small></section>
@@ -324,7 +324,7 @@ function showWarsong(level,stage,has,points,order,when){
 // The level 50 fallback teaches Farm while preserving a selected Frostwolf goal for 51.
 function fiftyRoute(L,goal){
  const locked=L===50&&goal==='3',rank=goal==='rank'
- const faction=locked||rank?1:/^[0-3]$/.test(goal)?Number(goal):L===50||L===59?1:3
+ const faction=!locked&&/^[0-3]$/.test(goal)?Number(goal):1
  return {faction,job:D.campaign[5].routes[faction],locked,rank,automatic:goal==='auto'}
 }
 function showCampaign(c,L,idx,points,order,when,has,unlock,alt,fifty){
@@ -334,7 +334,7 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt,fifty){
  const job=fifty?.job||c,standings=fifty?.faction??c.goal
  const rankCheck=fifty&&(fifty.rank||L===50&&fifty.automatic)
  const advice=fifty?[
-  L===59&&standings===3?'If Frostwolf is your remaining goal, you can level whenever you like.':stage[0]===L?stage[1]:'',
+  L>=58&&standings===3?'Pick up The Battle for Alterac if you still need it.':stage[0]===L?stage[1]:'',
   fifty.locked?'Alterac Valley opens at 51. Until then, earn Honor in Arathi Basin and guard Farm.':job.start,
   rankCheck?'Compare Rank Points before and after the match.':'',
   L===59&&fifty.automatic?'Frostwolf reputation can wait until 60.':''
@@ -346,10 +346,13 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt,fifty){
  set('route',`<div class=ey>Level ${L} · ${job.job}</div><h2>${job.brief}</h2><p>${job.aim}</p>
  <p><b>Where to queue</b><br>${job.queue}</p>
  ${rankCheck?`<p>${c.rankCheck}</p>`:''}
- ${fifty&&(fifty.locked||L===50&&fifty.automatic)?'<p>Alterac Valley opens at 51. Join then for Frostwolf Clan reputation, or stay here for Rank Points.</p>':''}
+ ${fifty?.automatic&&L<59?`<p>${c.brackets}</p><p>${c.chooseMap}</p>`:''}
+ ${fifty?.locked?'<p>Keep Frostwolf Clan selected. You will switch to Alterac Valley at 51.</p>':''}
+ ${fifty?.automatic&&L<58?`<p><b>Optional Frostwolf route</b><br>${c.valleyOption} The battle quest opens at 58.</p>`:''}
+ ${fifty&&standings===3&&L<58?'<p>You can play now. The Horde quest <i>The Battle for Alterac</i> opens at 58.</p>':''}
+ ${fifty&&L===59?`<p>Warsong Gulch, Arathi Basin and Darkspear Islands put level 60 players in separate games. ${standings===3?'Stay in the Valley if Frostwolf is your only goal. The same 51–60 queue continues when you level.':'Finish the games you want on these maps while you are at the top of the bracket.'} There is no XP lock. Check your XP bar before handing in ${standings===3?'Armor Scraps':'marks'}.</p>`:''}
+ ${fifty&&L>=58&&(fifty.automatic||standings===3)?`<p><b>${standings===3?'Your level 58 quest':'Optional Alterac Valley quest'}</b><br>${fifty.automatic?'The 51–60 queue awards no match Rank Points. ':''}${c.valleyQuest}</p>`:''}
  ${fifty?`<p>${fifty.automatic?'Recommended route ·':'Selected goal · '+(fifty.rank?'Rank Points':D.factions[fifty.locked?3:standings][0])+'.'} <a href="#priority">${fifty.automatic?'Change your goal':'Choose Automatic for the recommended route'}</a></p>`:''}
- ${fifty?.automatic&&L===58?'<p>Before your longer session at 59, compare the Defilers belt and boots below. If the boots would help more than another Frostwolf reward, switch to Arathi Basin now.</p>':''}
- ${fifty&&L===59?`<p>Warsong Gulch, Arathi Basin and Darkspear Islands put level 60 players in separate games. ${standings===3?'Stay in the Valley if Frostwolf is your only goal. If you still want games on those maps at 59, fit them in before an XP reward takes you to 60.':'Play those maps first at 59 with your level 58 gear.'} There is no XP lock. Check your XP bar before handing in ${standings===3?'Armor Scraps':'marks'}.</p>`:''}
  ${farm?`<p>${c.rankCheck}</p>${fold('Players report a Rank 5 limit at levels 40–49',`<p>${c.rankNote}</p>`)}`:''}
  ${L===hi&&!finish&&!fifty?`<p><b>Staying at ${L}?</b> Play your matches before quest turn-ins. Forever has no XP lock. Check the XP bar before you hand in marks.</p>`:''}
  <div class=tabs>${prefix}<a href="#train">Training</a><a href="#fight">In the match</a><a href="#purchases">What to buy</a></div>`)
@@ -518,11 +521,15 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt,fifty){
   const armor=`<p>If runners escape when Sprint ends, buy Premier Shadowhide Walkers from Lady Palanseer in Orgrimmar’s Hall of Legends. They extend Sprint by 3 seconds. Add the Premier Shadowhide Mantle for the two-piece Champion’s Vestments bonus of 40 Attack Power. The pair costs 13,850 Honor, 10 Darkspear Islands marks and 10 Arathi Basin marks. Verify the mark icons before spending.</p>
    <p>At 58, keep the Walkers if the Mantle is your only other set piece. Switching to ${itemReference(20186)} gives constant run speed but costs 3 seconds of Sprint and the 40 Attack Power bonus. Equip a third set piece first to keep that bonus. The Shadowhide wrist and waist do not count.</p>
    <button type=button onclick="showArmor()">Compare costs and marks</button>`
+  const frostChoice=standings===3?'':`<p>Already Honored with Frostwolf Clan? Check ${itemReference(19095)} at Jekyll Flandring in the Alterac Mountains (62.8, 59.6) before spending Honor on a necklace. If your neck is already strong, skip the reputation grind.</p>`
   const hall=armor+fold('Budget for both pieces and a Rank 3 cloak', (fifty.rank?'':rankBack)+'<p>Buying the pair and one back piece takes 18,350 Honor, 20 Arathi Basin marks and 10 Darkspear Islands marks. Reserve those marks before turning any in.</p>')
   const title=fifty.rank?'Choose one back piece at Sergeant':job.buyTitle
-  const exit=L===50&&fifty.automatic?'At 51, follow your team into Alterac Valley for Frostwolf reputation. If you want rank, keep defending Farm.':
+  const exit=L===59?c.exit:
    fifty.locked?'At 51, join Alterac Valley. Follow your team to the flag at the top of Stonehearth Bunker.':
-   L<59&&!fifty.automatic&&standings!==3?`Stay in ${job.job} ${fifty.rank?'while your Rank Points rise. If they stop, play for a useful faction reward or level up.':'while the reward still improves your gear. Once you have it, keep leveling or choose a different goal.'}`:c.exit
+   standings===3?'Once you have the reward you came for, return to the smaller maps. Frostwolf reputation can wait because the Valley keeps the same queue at 60.':
+   fifty.rank?'Keep playing Arathi Basin while your Rank Points rise. If they stop, check the cap and play for a useful faction reward or level up.':
+   fifty.automatic?(L<55?'Keep defending Farm for rank and marks. At 55, check what you can buy before turning in marks.':L<58?'At 58, compare the Defilers belt and boots with your current gear.':'At 59, play for the faction reward you still want before turning in quests.'):
+   `Stay in ${job.job} while the reward still improves your gear. Once you have it, keep leveling or choose a different goal.`
   const lead=fifty.rank?'At 55 and Rank 3, look at the Cape if you die early or the Cloak for damage. Save your marks if your back piece is already strong.':job.lead
   const gear=vendor+offers+(standings===3?`<p>For a weak back or waist, compare ${itemReference(19083)} and ${itemReference(19089)} at Honored before spending marks.</p>`:'')
   const choice=fifty.rank?(L<55?fold('At 55 · Brave Stonehide in Orgrimmar',rankBack):rankBack)+fold('If you also need Defilers gear at 58',gear):
@@ -538,11 +545,13 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt,fifty){
    ${L<(fifty.rank?55:standings===3?55:58)?`<p>${lead}</p>`:''}
    ${choice}
    <p>${L<55?'Keep your gold for training and wear quest upgrades. ':''}Keep ${itemReference(274444)} to break a stun or root. At Rank 2, buy it from Brave Stonehide in Orgrimmar’s Hall of Legends if you still need it.</p>
+   ${L>=55&&L<58?frostChoice:''}
    ${L<55?fold('Level 55 · Shadowhide costs and set bonuses',hall):'<h3>Level 55 · Should you spend marks on Shadowhide?</h3>'+hall}
    ${L>=58&&standings===3?fold('Compare the Defilers belt and boots at 58',`<p>Visit Rutherford Twing in Hammerfall (73.4, 29.8). Earn reputation in Arathi Basin.</p>`+c.rewards.filter(r=>[20190,20186].includes(r[1])).map(reward).join('')):''}
    <div class=tabs><a href="#kit">Compare all 17 slots</a><a href="#gear">Vendor equipment</a><a href="#priority">Estimate matches</a></div>
-   <h3>Before you leave this bracket</h3>
-   ${L<59?'<p>Save your longer Warsong Gulch, Arathi Basin or Darkspear Islands session for 59. You can use your level 58 upgrades then. There is no XP lock, so play before turning in quests.</p>':''}
+   <h3>${L===59?'Stay at 59 or level up?':'Before you leave this bracket'}</h3>
+   ${L===59?`<p>${c.repExample}</p>`:''}
+   ${L<59?'<p>Save your longest session on the smaller maps for 59, when you can use your level 58 upgrades. There is no XP lock, so play before turning in quests.</p>':''}
    ${L>=58?lastGames:fold('Plan your last games at 59 · reputation and XP',lastGames)}
    <p>${exit}</p><button onclick="choose(60);$('levelGuide').scrollIntoView()">Continue to level 60 →</button>`)
   return
@@ -665,6 +674,10 @@ if(idx===4&&L>=maps[f]){
 if(idx===2&&f===1&&s<t){
  if(available&&runs&&available<=runs)advice+=' At this pace you would reach 30 before you could use that reward here. Finish the matches you want to play and keep your reputation for later.'
  else if(!explicit)advice+=t===1?' Aim for Friendly first. Buy the Talisman only if you need protection from physical attacks.':t===2?' The Chain Girdle is my pick for a weak belt slot. Skip it if your current belt is close.':' Pursue the boots only if you need the speed and are close to Revered. Otherwise, keep leveling.'
+}
+if(fifty?.automatic&&s<t&&(!available||!runs||available>runs)){
+ if(t===2)advice+=' Aim for the level 58 Leather Girdle if you need a belt. Save Basin marks for the Shadowhide Mantle.'
+ if(t===3)advice+=' Check whether replacing your boots would break the Shadowhide set bonus before grinding to Revered.'
 }
 if(fifty&&s<t){
  if(laterReward)advice+=' This is a level 60 purchase. Keep your current gear for this bracket.'

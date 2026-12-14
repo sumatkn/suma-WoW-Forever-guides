@@ -26,7 +26,7 @@ const {pathToFileURL}=require('node:url');
      check(!/undefined|NaN|\[object Object\]/.test(document.body.innerText),'invalid output');
      check(document.documentElement.scrollWidth<=innerWidth,'width');
      check($('purchases').compareDocumentPosition($('priority'))&Node.DOCUMENT_POSITION_FOLLOWING,'route after tool');
-     const map=n<30?'Arathi Basin':n<40?'Darkspear Islands':n<=50||n===59?'Arathi Basin':n<60?'Alterac Valley':'Warsong Gulch';
+     const map=n<30?'Arathi Basin':n<40?'Darkspear Islands':n<60?'Arathi Basin':'Warsong Gulch';
      check(text('next').includes(map)&&text('route').toLowerCase().includes(map.toLowerCase()),'map '+map);
      for(const [skill,at] of [['Vanish',22],['Shank',24],['Cheap Shot',26],['Kidney Shot',30],['Blind',34],['Death Mark',40],['Rank 2 costs',44]]){
       check(text('fight').includes(skill)===(n>=at),skill)
