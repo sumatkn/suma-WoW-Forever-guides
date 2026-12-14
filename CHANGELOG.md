@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — Reader guidance and Horde Rogue reassessment (2026-12-13)
+
+- Strengthened Foundation, Content and review within the existing eight passes. Require a recommended route that works without optional inputs, plain terminology, conditional alternatives, stopping points and a reader walkthrough.
+- Reassessed [Horde Rogue PvP revision 10](drafts/horde-rogue-pvp/FOUNDATION.md) offline, mapped seven level ranges and reconciled the [action list](drafts/horde-rogue-pvp/ACTION-LIST.md). The opening is next. The guide HTML and game data are unchanged.
+
 ## Unreleased — Darkspear Raiders (2026-12-13)
 
 - Added Darkspear shopping by bracket, exact seal resistance totals, Warding Pendant alternatives and the missing level 48 main-hand mace.
