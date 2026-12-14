@@ -39,8 +39,19 @@ Apply this workflow to every guide, including revisions. The requested player ou
 1. Read the request, current artifact and action list. Write one sentence describing what the player will be able to do. List the sections in player order and identify the first gap that affects that outcome.
 2. Choose one section. State the player decision, the change needed and a small observable check for this pass. Reuse the existing action list or copy the [pass checklist](GUIDE-CHECKLIST.md).
 3. Make the change in the guide. Research only questions that could change this decision or are required for this pass. Use [research standards](RESEARCH.md). Record reusable evidence as a byproduct. Defer unrelated systems, other classes and broad audits.
-4. Run the stated check. Record the result and remaining uncertainty. Once the section meets this pass's criterion, move to the next section without waiting for approval between routine steps. Once all applicable sections have been addressed, advance the pass.
+4. Run the stated check and record a [section decision](#section-decisions) before advancing. Continue within the authorized scope without waiting between routine steps. If the owner requests one section, an assessment or a pause, stop at that boundary. A handoff sentence may name the next destination. Leave that destination untouched. Advance the pass only after accounting for every applicable section.
 5. On interruption, leave a single concrete next action with the section, pass and check. At handoff, reconcile the tracker with the actual artifact. Never infer completion from a prior plan or a percentage.
+
+### Section decisions
+
+At the outset, name the active section, pass, reader decision and stopping point. Set a small check with an expected result. If an existing tracker already contains that information, use it. Keep a single active entry.
+
+Before starting the next section, add a short dated or revision-specific record to that tracker. Include the starting conditions, expected and observed behavior, the consequential exception tested, evidence, remaining uncertainty and disposition. For Content, check all [nine questions](#content-acceptance) against the actual words the reader sees. Follow the default with optional inputs untouched, then change one important condition. Check a direct entry where applicable. Explain what the reader does, why, when to stop and where to go next. For other passes, test the applicable exit criterion below.
+
+- Mark only the reviewed section and pass done when the record demonstrates its criterion. A written draft, link count, successful compilation or test of shared code cannot establish acceptance elsewhere. Record the limits of any simulation separately from browser inspection and live evidence.
+- Keep incomplete work active, or record a blocker with its effect and the evidence needed to clear it. Continue independent work only within the requested scope. When the owner requested an assessment, give the disposition and outstanding questions before doing more work.
+- Preserve useful drafts and prior evidence. Reopen affected cells when a change invalidates the evidence. Recheck saved choices by meaning when an existing task changes. Separate prior results from checks on the current artifact. Keep unrelated findings in the action list.
+- A section decision does not certify release. Complete the [final review](QUALITY-REVIEW.md) on the exact release candidate.
 
 ### Passes and exit criteria
 

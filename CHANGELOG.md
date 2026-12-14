@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — Section decisions and Rogue reassessment (2026-12-14)
+
+- Require a recorded result per section and pass before advancing, including the default, an exception, supporting evidence, its limits and any requested stopping point.
+- Restored the prior Rogue acceptance baseline. Preserved the later drafts and test records, logged the saved task and rank objective defects and reopened levels 20–29 for Content only.
+
 ## Unreleased — Horde Rogue levels 20–60 (2026-12-14)
 
 - Added the Horde Poisons walkthrough, Farm defense, Darkspear base and flag tactics, rank and Frostwolf choices, and a repeatable flag return exercise at 60.

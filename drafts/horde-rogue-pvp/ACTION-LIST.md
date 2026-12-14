@@ -1,14 +1,23 @@
 # Horde Rogue PvP • action list
 
-**Revision 14 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
+**Revision 15 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
 
 ## Next action
 
-**Pass 6, start with the 19 → 20 transition.** Open the exact revision below offline in Chrome. Run the build check and the scripts listed below, then inspect the first Poisons lesson and the route through the Farm defense at both 360 and 1280 px. Follow each remaining transition in order. Check the planner after each written recommendation. Keep publication on hold.
+**Pass 2 · Levels 20–29 only.** Start at 20 with no Legacy points, no reputation or equipment assumed and optional fields blank. A solo Rogue should be able to learn Poisons or safely defer the tower, claim and defend Farm, decide what to buy and recognize when to leave at 29. Check direct entry and exceptions before giving the owner an assessment. Stop there.
 
-## Levels 20–60 and supporting sections • revision 14
+## Reassessment of revision 14
 
-The reader can choose a level and play a session with every optional field blank. Read the route first. Training, the objective, a specific purchase or reason to skip it and the exit decision come before the session planner.
+Restored the revision 13 acceptance baseline. All eleven Foundation entries and the first three Content entries retain their evidence. Reopened eight Content entries and cleared 26 unsupported completions across Mechanics, Accuracy and Optimization. The other chapters remain drafts. The following open items belong to separate reviews.
+
+- Check bracket-specific stat priorities and practical gear options. Existing build weights span every bracket. No best-in-slot claim has been established.
+- At 51, choosing Rank Points directs the player to Farm while the checklist still asks about Frostwolf standing. Reconcile before approving that section.
+- Saved tasks changed meaning after revision 13. For example, the old build completion key `c60` now checks off a flag return. Verify migration of changed tasks and preservation of unchanged ones before accepting persistence.
+- Final offline desktop and mobile checks remain unverified. The previous successful script checks are useful technical evidence only.
+
+## Historical draft and test notes • revision 14
+
+The notes below describe [revision 14](https://github.com/sumatkn/suma-WoW-Forever-guides/commit/2488bad04e7127cb6f3cc25795ea49e55d0497bc). The current tracker supersedes its completion claims.
 
 | Section | Decision and check |
 |---|---|
@@ -57,21 +66,21 @@ The reader can choose a level and play a session with every optional field blank
 
 ## Section tracker
 
-D means done for that pass only. Blank means pending in this reassessment. A marks one active section. B means a specific blocker and needs a note. Prior implementation and tests remain evidence for future checks. The next section is queued until writing begins.
+D means done for that pass only. Blank means pending in this reassessment. A marks one active section. B means a specific blocker and needs a note. Prior implementation and tests remain evidence for future checks.
 
 | Section | 1 Foundation | 2 Content | 3 Mechanics | 4 Accuracy | 5 Optimization | 6 Presentation | 7 QA | 8 Polish | Evidence or check result |
 |---|---|---|---|---|---|---|---|---|---|
-| Start here and fundamentals | D | D | D | D | D | B |  |  | Written default retained. Review the final mobile layout first. |
-| 1–9 | D | D | D | D | D | B |  |  | Review the starter path with no optional inputs after rebuilding. |
-| 10–19 | D | D | D | B | D | B |  |  | Recheck the Greater Insignia and repeat offers. Walk the exit into Poisons. |
-| 20–29 | D | D | D | D | D | B |  |  | Lockpicking target qualified. Check visible quest order and Farm on mobile. |
-| 30–39 | D | D | D | D | D | B |  |  | Base, escort, rings and trained mace choice. Confirm saved goals in Chrome. |
-| 40–49 | D | D | D | D | D | B |  |  | Rank, Shank and gloves timing. Check the 49 exit at both widths. |
-| 50–59 | D | D | D | D | D | B |  |  | Rank or Frostwolf and the 59 exit. Verify both paths in Chrome. |
-| 60 | D | D | D | D |  | B |  |  | Return and retry. Endgame comparisons remain open. |
-| Builds, training and opponents | D | D | D | B | D | B |  |  | Talent budgets passed script checks. Verify live talent spending. |
-| Maps, vendors and equipment | D | D | D | B |  | B |  |  | Verify outstanding discounts. Compare enchants and alternatives. |
-| Planner, weights and sources | D | D | D | B |  | B |  |  | Check repeat rewards and comparable targets. Inspect live form persistence. |
+| Start here and fundamentals | D | D | | | | | | | Revision 11. Revisit bracket-specific weights in the relevant later pass. |
+| 1–9 | D | D | | | | | | | Revision 12. First fight and handoff to Warsong Gulch. |
+| 10–19 | D | D | | | | | | | Revision 13. Flag return and exit decision. Price verification remains open. |
+| 20–29 | D | A | | | | | | | Pass 2 only. Check the route with blank inputs, a delayed tower and an early talent unlock. |
+| 30–39 | D |  | | | | | | | Draft. Check how a new player takes and defends the first base. |
+| 40–49 | D |  | | | | | | | Draft. Check when the faction switch is worthwhile. |
+| 50–59 | D |  | | | | | | | Draft. Resolve the level 51 objective mismatch. |
+| 60 | D |  | | | | | | | Draft. Recheck the retry exercise and previous saved tasks. |
+| Builds, training and opponents | D |  | | | | | | | Draft. Check which learned skills change a decision. |
+| Maps, vendors and equipment | D |  | | | | | | | Draft. Verify acquisition advice and price exceptions. |
+| Planner, weights and sources | D |  | | | | | | | Draft. Check recommendations against the written defaults. |
 
 ## Historical baseline • revision 6 actions reconciled with revision 10
 

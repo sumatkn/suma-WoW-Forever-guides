@@ -6,7 +6,7 @@ Use this as a working document or adapt the existing action list. Keep one row p
 
 - Guide, revision and artifact path
 - Player outcome and constraints
-- Out of scope for this revision
+- Out of scope for this revision and requested stopping point
 - Current pass and active section
 - Player decision and smallest check that demonstrates progress
 
@@ -18,7 +18,7 @@ Use this as a working document or adapt the existing action list. Keep one row p
 
 ## Section tracker
 
-Use blank for pending, A for active, D for done for this pass, B for blocked and N/A for inapplicable. Explain exceptions in the notes. Only one A at a time. D applies to one cell.
+Use blank for pending, A for active, D for done for this pass, B for blocked and N/A for inapplicable. Explain exceptions in the notes. Only one A at a time. D applies to one cell. Link the [section decision](PRODUCTION.md#section-decisions) before marking D. Keep existing drafts as pending until assessed. A shared test may supply evidence for a specific check without advancing other cells.
 
 | Section | 1 Foundation | 2 Content | 3 Mechanics | 4 Accuracy | 5 Optimization | 6 Presentation | 7 QA | 8 Polish | Evidence or check result |
 |---|---|---|---|---|---|---|---|---|---|
@@ -33,6 +33,17 @@ Use the [nine questions](PRODUCTION.md#content-acceptance) as editing prompts. R
 - [ ] Tell the reader when to stop and where to go next.
 - [ ] Check game names, build labels, first-use definitions and natural prose against [content voice](GUIDE-STANDARD.md#content-voice).
 - [ ] Read without optional tools. Then try a relevant exception and check that any tool explains its inputs, limitations and effect on the recommendation.
+
+## Record before moving on
+
+Keep one short record per section and pass in the working tracker. Reuse the fields below or equivalent notes.
+
+| Revision, section and pass | Starting conditions and expected decision | Observed default and reason | Exception tested and result | Evidence and limits | Disposition and next step |
+|---|---|---|---|---|---|
+
+- [ ] Check the exit criterion for this pass. For Content, cover all nine questions, including completion and transition. Test direct entry when supported.
+- [ ] Distinguish script results, browser checks and in-game observations. Check the meaning of saved choices when revised.
+- [ ] Update only the reviewed cell. Record uncertainties, keep blockers visible and stop at any requested review boundary.
 
 ## Open questions
 

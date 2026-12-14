@@ -2,13 +2,11 @@
 
 ## Guide workflow and active branch
 
-**Active branch** — `guide/horde-rogue-pvp`. Revision 14 of the [Horde Rogue PvP draft](dist/horde-rogue-pvp.html) completes the Content pass through 60 and the supporting sections. Each bracket has an objective, training, solo and partner tactics, a gear decision and a reason to move on. The [action list](drafts/horde-rogue-pvp/ACTION-LIST.md) records each pass, the exact digest and remaining checks. Publication remains on hold.
+The [Horde Rogue PvP guide](dist/horde-rogue-pvp.html) on `guide/horde-rogue-pvp` is a draft. Publication remains on hold. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md) supersedes the broad status claims in revision 14. The first three Content entries retain their decisions. Later chapters and supporting sections are preliminary.
 
-**Next** — Check the final build with `python drafts/horde-rogue-pvp/build.py --check`. Resume Presentation at the level 19 → 20 transition in offline Chrome at 360 and 1280 px. Inspect the remaining transitions in order and follow the [test list](drafts/horde-rogue-pvp/ACTION-LIST.md#evidence-and-remaining-work). The desktop session disconnected during regression testing.
+**Next action** — Pass 2, levels 20–29 only. Read the route with optional inputs blank, test the tower fallback and a direct entry, record the nine Content checks and stop for owner review. The other sections, later passes and [final review](docs/QUALITY-REVIEW.md) remain open.
 
-**Validation** — The compiled HTML passed [script checks](drafts/horde-rogue-pvp/route-logic.cjs) in V8 across 1,080 combinations, 131 catalog targets, goal changes, talent prerequisites, session estimates and shopping totals. Intermediate Chrome results are recorded separately. Final browser tests, price and repeat quest evidence, endgame optimization and the mandatory [quality review](docs/QUALITY-REVIEW.md) remain open.
-
-**Development strategy** — Use the [eight passes](docs/PRODUCTION.md#layered-guide-development), [content checks](docs/PRODUCTION.md#content-acceptance), [clear terminology](docs/GUIDE-STANDARD.md#content-voice) and [reader walkthrough](docs/QUALITY-REVIEW.md#reader-walkthrough).
+Follow the [section decision procedure](docs/PRODUCTION.md#section-decisions). The previous 1,080 script combinations and 131 catalog targets covered selected behaviors. They did not establish instructional coverage or final browser compatibility. See the tracker for remaining defects and historical results.
 
 ## Earlier Rogue implementation and tests
 
