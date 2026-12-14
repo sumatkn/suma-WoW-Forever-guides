@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — Horde Rogue PvP fundamentals (2026-12-13)
+
+- Added the level-aware opening, recommended 19/0/32 build, two alternatives, gear weights and a worked level 38 ring comparison.
+- Recommended five bracket stops, linked reputation goals to vendor rewards and explained Call to Arms, XP-sensitive turn-ins and the Alterac Valley exception. Fresh visits start at level 1. Saved choices persist.
+- Rebuilt the standalone draft and added offline reader checks. See the [revision 11 handoff](drafts/horde-rogue-pvp/ACTION-LIST.md).
+
 ## Unreleased — Reader guidance and Horde Rogue reassessment (2026-12-13)
 
 - Strengthened Foundation, Content and review within the existing eight passes. Require a recommended route that works without optional inputs, plain terminology, conditional alternatives, stopping points and a reader walkthrough.
