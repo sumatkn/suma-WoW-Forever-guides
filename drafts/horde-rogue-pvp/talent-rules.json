@@ -1,0 +1,140 @@
+{
+  "checked": "2026-12-14",
+  "source": "https://foreverdb.net/class/Rogue/subtlety?ht=talents&lvl=60&t=1260df.30530021201-3200002-0322232313211011",
+  "requires": {
+    "Death Mark": [
+      "Preparation",
+      1
+    ],
+    "Hemorrhage": [
+      "Serrated Blades",
+      3
+    ],
+    "Lethality": [
+      "Malice",
+      5
+    ]
+  },
+  "dependencies": [
+    "https://wowforevertalents.com/rogue/talents/hemorrhage/",
+    "https://foreverdb.net/class/Rogue/subtlety?ht=talents&lvl=60&t=1260df.30530021201-3200002-0322232313211011",
+    "https://wowforevertalents.com/rogue/talents/death-mark/"
+  ],
+  "notes": "Each pair gives the one-based talent tier and rank maximum. The player-confirmed Talented setting shifts the class point schedule only. Check early spending in the live client separately.",
+  "trees": [
+    {
+      "Malice": [
+        1,
+        5
+      ],
+      "Improved Gouge": [
+        1,
+        3
+      ],
+      "Ruthlessness": [
+        2,
+        3
+      ],
+      "Vigor": [
+        3,
+        2
+      ],
+      "Lethality": [
+        3,
+        2
+      ],
+      "Blood Splatter": [
+        3,
+        1
+      ],
+      "Cold Blood": [
+        4,
+        1
+      ],
+      "Improved Poisons": [
+        4,
+        5
+      ]
+    },
+    {
+      "Efficient Strikes": [
+        1,
+        2
+      ],
+      "Coup de Grace": [
+        1,
+        3
+      ],
+      "Improved Sprint": [
+        2,
+        2
+      ],
+      "Precision": [
+        2,
+        3
+      ]
+    },
+    {
+      "Master of Deception": [
+        1,
+        3
+      ],
+      "Opportunity": [
+        1,
+        5
+      ],
+      "Camouflage": [
+        2,
+        3
+      ],
+      "Dirty Deeds": [
+        2,
+        2
+      ],
+      "Premeditation": [
+        3,
+        1
+      ],
+      "Serrated Blades": [
+        3,
+        3
+      ],
+      "Initiative": [
+        3,
+        3
+      ],
+      "Ghostly Strike": [
+        4,
+        1
+      ],
+      "Elusiveness": [
+        4,
+        2
+      ],
+      "Hemorrhage": [
+        5,
+        1
+      ],
+      "Preparation": [
+        5,
+        1
+      ],
+      "Heightened Senses": [
+        5,
+        2
+      ],
+      "Dirty Tricks": [
+        2,
+        2
+      ],
+      "Boot Knife": [
+        6,
+        5
+      ],
+      "Death Mark": [
+        7,
+        1
+      ]
+    }
+  ]
+}

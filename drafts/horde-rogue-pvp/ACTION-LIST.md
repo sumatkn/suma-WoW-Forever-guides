@@ -1,10 +1,34 @@
 # Horde Rogue PvP • action list
 
-**Revision 13 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
+**Revision 14 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
 
 ## Next action
 
-**Pass 2, levels 20–29.** Start with Shenthul. Walk a new Horde Rogue through the Poisons quests and both Hinott steps. Check what to bring, where to practice Pick Lock if needed and what to do when questing solo. Apply the first poison choice to defending a base in Arathi Basin. Keep Cheap Shot out of earlier instructions until 26. Use the [content checks](../../docs/PRODUCTION.md#content-acceptance).
+**Pass 6, start with the 19 → 20 transition.** Open the exact revision below offline in Chrome. Run the build check and the scripts listed below, then inspect the first Poisons lesson and the route through the Farm defense at both 360 and 1280 px. Follow each remaining transition in order. Check the planner after each written recommendation. Keep publication on hold.
+
+## Levels 20–60 and supporting sections • revision 14
+
+The reader can choose a level and play a session with every optional field blank. Read the route first. Training, the objective, a specific purchase or reason to skip it and the exit decision come before the session planner.
+
+| Section | Decision and check |
+|---|---|
+| 20–29 | Follow Shenthul through the tower and both Hinott quests. Practice to about 75 Lockpicking if needed. This is a preparation target because player reports vary. Check the first poison recipe and cost, then stop the capture at Farm. At 24 Shank appears, at 26 Cheap Shot appears and at 28 the defensive trinket and belt choices are explained. |
+| 30–39 | Keep a base, call a clear destination and delay the pursuer. Kidney Shot appears at 30, Wound Poison at 32 and Blind at 34. Compare the two rings at 38 and leave a long mace grind for later. |
+| 40–49 | Check rank progress, protect Farm and compare the Honored belt against a switch for level 50 gloves. The 39 → 40 default moves from the Islands to the Basin. Shank Rank 2 at 44 leaves 90 Energy from 70 before regeneration. |
+| 50–59 | At 50 start in Arathi Basin. At 51 the default switches to a Frostwolf bunker. Rank Points keep the Farm lesson. Separate Honored gear and Shadowhide at 55 from the level 58 Defilers pair. At 59 finish the smaller battlegrounds first. |
+| 60 | Return the flag, identify one reason the chase failed and change one thing for the next attempt. Compare one weak slot, check the matching armor and seal, then compare rank and faction alternatives. |
+| Builds, training and opponents | Compared all-round, questing and flag pursuit schedules. Checked prerequisites, the five-point opening, powders and the different Talented timings. Nine opponent lessons, solo and partner choices and revised racial tips accompany the route. |
+| Maps, vendors and equipment | Checked 12 loadouts of 17 slots for level, duplicates and slot types including hand restrictions. Compared the four observed faction price lists with the separate Shadowhide and seal budget. Mantle and Walkers together cost 13,850 Honor, 10 Arathi Basin marks and 10 Darkspear Islands marks. |
+| Planner, weights and sources | Checked standing changes, custom goals, rank versus Valley, budget totals and the XP example. From 1,000 remaining at 100 per game, ten games are needed. With 600 XP left at 150 per game only four fit. The level and map changes now restore the correct inputs. Editorial weights are starting preferences. Source search covers 108 distinct links. |
+
+### Evidence and remaining work
+
+- **Exact HTML SHA-256** `8D446ECA4E293533FBDB545F8B0EBB75C00D8DBCC75853DB79652F8A11505DAE`.
+- **Completed on these bytes** — Ran the compiled script with the minimal document in [route-logic.cjs](route-logic.cjs) in V8. Passed all 60 levels × 3 builds × 6 Talented settings, all 131 item dialog targets, the gated abilities and build splits, the planning cases and shopping totals. Checked campaign stages, source keys, reward levels and all equipment slots against the compiled data. All six test scripts parsed. The alternate assembly reproduced the prior revision byte for byte before generating this build.
+- **Earlier browser evidence** — During this revision, checked bracket changes and sample shopping totals in Chrome. Starter, fundamentals and Warsong ran at both widths on an intermediate build. The full sweep caught a level 60 build split display issue. The corrected split passed the script test. The desktop disconnected before final browser verification. These results do not certify the final layout.
+- **Remaining build and browser checks** — From this directory, run `python build.py --check`, then `node route-logic.cjs`. With Playwright and Chromium available run `node check.cjs`, `node starter.cjs`, `node fundamentals.cjs`, `node warsong.cjs` and `node campaign.cjs`. Check the saved session after reload, navigation with closed panels, gear dialogs and shopping totals. Inspect the screenshots at both widths and repeat the [reader walkthrough](../../docs/QUALITY-REVIEW.md#reader-walkthrough). Record the resulting hash after any fixes.
+- **Live evidence** — The Greater Insignia purchase row shows 1g plus 5,250 Honor. Database listings show 1g 50s plus the same Honor. Verify the current Brave Stonehide row alongside Bartering rank and standing before applying any discount formula. Keep the observed vendor prices distinct from resale values. Check Mindfang and remaining Warsong price differences. Do not infer repeatable reputation or XP from a single quest. Compare first and repeat offers on the same character and record regular and Call to Arms sessions separately.
+- **Optimization still open** — Confirm the three talent paths against live spending, check comparable-level hit and avoidance before assigning any simulated weights, and compare enchants, off-hand options and realistic endgame alternatives. The recommended kits are practical comparisons. A best-in-slot claim and a final release decision remain open.
 
 ## Levels 10–19 check • revision 13
 
@@ -37,19 +61,19 @@ D means done for that pass only. Blank means pending in this reassessment. A mar
 
 | Section | 1 Foundation | 2 Content | 3 Mechanics | 4 Accuracy | 5 Optimization | 6 Presentation | 7 QA | 8 Polish | Evidence or check result |
 |---|---|---|---|---|---|---|---|---|---|
-| Start here and fundamentals | D | D | | | | | | | Level 1, 20 and saved 59 passed. See the checks above. |
-| 1–9 | D | D | | | | | | | Starting fight, Gouge exercise and first queue checked. See revision 12 above. |
-| 10–19 | D | D | | | | | | | First return, training, Grunt purchase, Honored rewards and level 19 XP decision checked. See revision 13 above. |
-| 20–29 | D | | | | | | | | Both Hinott steps present. The checklist now says 26. Check the complete quest and preparation sequence. |
-| 30–39 | D | | | | | | | | Replace the three-map checklist with a base and flag objective. |
-| 40–49 | D | | | | | | | | Reconcile Basin advice with Islands suggestion. Explain the rank check and Shank Rank 2. |
-| 50–59 | D | | | | | | | | Distinguish 50 from 51, rank from Frostwolf progress and 55 from 58 purchases. |
-| 60 | D | | | | | | | | Diagnosis exists. Teach one return, one adjustment and one retry before shopping. |
-| Builds, training and opponents | D | | | | | | | | Put build names and tradeoffs before controls. Bring the relevant lesson into each bracket. |
-| Maps, vendors and equipment | D | | | | | | | | Connect each objective to one reward or reason to skip it. Retain 17-slot comparisons. |
-| Planner, weights and sources | D | | | | | | | | Explain inputs and limits. Check personalized goals against the new defaults. The fresh 60 suggestion no longer leads with the seal. |
+| Start here and fundamentals | D | D | D | D | D | B |  |  | Written default retained. Review the final mobile layout first. |
+| 1–9 | D | D | D | D | D | B |  |  | Review the starter path with no optional inputs after rebuilding. |
+| 10–19 | D | D | D | B | D | B |  |  | Recheck the Greater Insignia and repeat offers. Walk the exit into Poisons. |
+| 20–29 | D | D | D | D | D | B |  |  | Lockpicking target qualified. Check visible quest order and Farm on mobile. |
+| 30–39 | D | D | D | D | D | B |  |  | Base, escort, rings and trained mace choice. Confirm saved goals in Chrome. |
+| 40–49 | D | D | D | D | D | B |  |  | Rank, Shank and gloves timing. Check the 49 exit at both widths. |
+| 50–59 | D | D | D | D | D | B |  |  | Rank or Frostwolf and the 59 exit. Verify both paths in Chrome. |
+| 60 | D | D | D | D |  | B |  |  | Return and retry. Endgame comparisons remain open. |
+| Builds, training and opponents | D | D | D | B | D | B |  |  | Talent budgets passed script checks. Verify live talent spending. |
+| Maps, vendors and equipment | D | D | D | B |  | B |  |  | Verify outstanding discounts. Compare enchants and alternatives. |
+| Planner, weights and sources | D | D | D | B |  | B |  |  | Check repeat rewards and comparable targets. Inspect live form persistence. |
 
-## Revision 6 actions reconciled with revision 10
+## Historical baseline • revision 6 actions reconciled with revision 10
 
 | Original action | Evidence retained | Remaining work and pass |
 |---|---|---|

@@ -48,6 +48,33 @@ assert len(set(x[3] for x in data["items"])) == len(data["items"])
 assert sum(x[1] for x in data["talents"]) == 32
 assert sum(x[1] for x in data["ass"]) == 19
 assert sum(x[1] for x in data["ass"][:7]) == 16
+# Audit slot restrictions independently of the available character settings.
+slots = ["Head", "Neck", "Shoulder", "Back", "Chest", "Wrist", "Hands",
+         "Waist", "Legs", "Feet", "Finger", "Finger", "Trinket", "Trinket",
+         "Main hand", "Off hand", "Ranged"]
+for plan in data["kits"][1:] + data["shortcuts"][1:]:
+    ids = [key for key in plan if isinstance(key, int)]
+    assert len(ids) == len(set(ids))
+    for slot, key in zip(slots, plan, strict=True):
+        if not isinstance(key, int):
+            continue
+        kind = items[key][5]
+        if slot == "Main hand":
+            assert kind in {"Sword", "Dagger", "MH mace", "Mace", "MH fist"} and key != 12939
+        elif slot == "Off hand":
+            assert kind in {"Sword", "Dagger", "Mace", "OH fist"} and key not in {12940, 2244}
+        else:
+            assert slot == kind, (slot, key)
+for index, chapter in enumerate(data["chapters"][2:], 2):
+    section = data["campaign"][str(index)]
+    milestones = [row[0] for row in section["stages"]]
+    assert sorted(set(milestones)) == milestones
+    assert milestones[0] == chapter[0] and milestones[-1] == chapter[1]
+    assert len(section["checkLevels"]) == len(chapter[7].split("|"))
+    for level, key, *_ in section["rewards"]:
+        assert items[key][0] == level, (key, level)
+assert set(data["references"]).issubset(data["sources"])
+assert len(set(data["sources"])) == len(data["sources"])
 template = (root / "template.html").read_text(encoding="utf8")
 assert template.count("__DATA__") == 1
 payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))

@@ -1,14 +1,14 @@
-# Project status • 13 December 2026
+# Project status • 14 December 2026
 
 ## Guide workflow and active branch
 
-**Active branch** — `guide/horde-rogue-pvp`. Revision 13 of the [Horde Rogue PvP draft](dist/horde-rogue-pvp.html) completes the Content pass for levels 10–19. Returning the Horde flag is the first recommended job. Training, rank purchases, level 18 gear and the level 19 XP decision come before the optional planner. The [action list](drafts/horde-rogue-pvp/ACTION-LIST.md) records the tested revision. Publication remains on hold.
+**Active branch** — `guide/horde-rogue-pvp`. Revision 14 of the [Horde Rogue PvP draft](dist/horde-rogue-pvp.html) completes the Content pass through 60 and the supporting sections. Each bracket has an objective, training, solo and partner tactics, a gear decision and a reason to move on. The [action list](drafts/horde-rogue-pvp/ACTION-LIST.md) records each pass, the exact digest and remaining checks. Publication remains on hold.
 
-**Next** — Pass 2, levels 20–29. Follow the Horde Poisons chain from Shenthul through Hinott, then teach the first Arathi Basin defense and the level 26 Cheap Shot decision.
+**Next** — Check the final build with `python drafts/horde-rogue-pvp/build.py --check`. Resume Presentation at the level 19 → 20 transition in offline Chrome at 360 and 1280 px. Inspect the remaining transitions in order and follow the [test list](drafts/horde-rogue-pvp/ACTION-LIST.md#evidence-and-remaining-work). The desktop session disconnected during regression testing.
 
-**Development strategy** — The [eight passes](docs/PRODUCTION.md#layered-guide-development) now require a written default, [content checks](docs/PRODUCTION.md#content-acceptance), [clear terminology](docs/GUIDE-STANDARD.md#content-voice) and a [reader walkthrough](docs/QUALITY-REVIEW.md#reader-walkthrough). Reuse the [checklist](docs/GUIDE-CHECKLIST.md) or the existing guide tracker.
+**Validation** — The compiled HTML passed [script checks](drafts/horde-rogue-pvp/route-logic.cjs) in V8 across 1,080 combinations, 131 catalog targets, goal changes, talent prerequisites, session estimates and shopping totals. Intermediate Chrome results are recorded separately. Final browser tests, price and repeat quest evidence, endgame optimization and the mandatory [quality review](docs/QUALITY-REVIEW.md) remain open.
 
-**Validation** — Rebuild and stale-output check passed. [Warsong](drafts/horde-rogue-pvp/warsong.cjs), starter and fundamentals checks passed offline in Chrome at 360 and 1280 px. The regression sweep covered 1,080 build combinations and 131 catalog entries. Inspected the rendered route and fixed a premature gear reminder. See the action list for the digest. Verify the Greater Insignia price, exact mark turn-in sequence and event rates in game. The remaining brackets and release review are open.
+**Development strategy** — Use the [eight passes](docs/PRODUCTION.md#layered-guide-development), [content checks](docs/PRODUCTION.md#content-acceptance), [clear terminology](docs/GUIDE-STANDARD.md#content-voice) and [reader walkthrough](docs/QUALITY-REVIEW.md#reader-walkthrough).
 
 ## Earlier Rogue implementation and tests
 

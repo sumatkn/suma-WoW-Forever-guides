@@ -1,6 +1,6 @@
 {
   "id": "horde-rogue-pvp",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "edition": "WoW: Forever",
   "scope": "Horde • Rogue • PvP 1–60 • solo queue and small groups • existing Legacy ranks optional • practical slot targets, no boosting assumed",
   "items": [
@@ -778,8 +778,8 @@
       "Arathi Basin",
       "Rutherford Twing",
       "Arathi Highlands • Hammerfall 73.4, 29.8",
-      "Start at 20. Honored buys a belt, Revered buys movement speed. Check existing speed effects before valuing the boots. After Revered, move to Raiders if your next upgrade is gloves.",
-      "From Farm, check Blacksmith before committing. On defense, hide away from the flag with sight of it. Call the incoming count before opening. Stop the capture, then buy time for help."
+      "Start at 20. Check the Talisman at Friendly and belts at Honored. The level 28 Chain Girdle is leather. At Revered compare the speed boots. If yours are already good, consider the Islands for gloves at 50.",
+      "Defend Farm where you can reach its flag. Report numbers and direction. Hit the player taking it. If Farm is already covered, watch the approach from Blacksmith."
     ],
     [
       "Darkspear Raiders",
@@ -787,7 +787,7 @@
       "Creeg Bothunk",
       "The Barrens • north of Ratchet 65.0, 34.6",
       "Start at 30. Look for the resistance seal at 33, then the Band and main-hand mace at 38. Check upgrades at 48 and 58. At Exalted, compare leather gloves at 50 and 60 and Pauldrons at 60.",
-      "Four bases score over time. The middle flag scores at a friendly base. Scout a quiet delivery lane, intercept the chase and stay to defend the destination. Without a base, take one first."
+      "Take a base, then intercept pursuers on the way back from the middle flag. Protect the base until the carrier scores."
     ],
     [
       "Frostwolf Clan",
@@ -795,7 +795,7 @@
       "Jekyll Flandring",
       "Alterac Mountains • 62.8, 59.6 or Grunnda Wolfheart inside Valley",
       "Opens at 51 against players up to 60. The Exalted ring requires 55. Work on it across several levels if you want hit and crit. Switch maps for Rank Points.",
-      "Travel with a small group. Scout ahead of the push, report defenders and interrupt back-captures. Hold a contested tower until it burns instead of running immediately to the next flag. Objectives award team-wide reputation. Loot Armor Scraps for Enemy Booty and More Booty! before leaving the instance. The scraps disappear on exit."
+      "Follow your team into an Alliance bunker and guard the flag until the bunker burns. On defense, retake a contested Horde tower. Return Armor Scraps to Smith Regzar inside the Valley."
     ],
     [
       "Horde rank",
@@ -806,7 +806,7 @@
     [
       "Other",
       "PvE alternatives",
-      "Alternative acquisition",
+      "How to get it",
       ""
     ],
     [
@@ -840,52 +840,52 @@
     [
       20,
       29,
-      "Break the defense",
-      "20 for poisons · 26 for stuns · 28–29 for gear",
-      "At 20 start The Shattered Salute → Deep Cover → Mission: Possible But Not Probable. Prepare Pick Pocket and lockpicking before the tower. Bring help for the elite. Return to Shenthul in Orgrimmar, then do BOTH steps of Hinott’s Assistance in Tarren Mill. Wait for Serge Hinott to finish the cure and turn in the last quest to learn Poisons. Start with Crippling for contact.",
-      "Queue for Arathi Basin to earn reputation with The Defilers. While leveling, quest from Tarren Mill and watch the roads into Hillsbrad Fields. Pick one exposed opponent, then move before reinforcements arrive. In Basin, Sap a lone guard and let your partner start the capture.",
-      "At 28, start with the Friendly Talisman against physical burst. Compare the two Honored belts, then the speed boots if already Revered. Meteor Shard covers a dagger gap without waiting for reputation.",
+      "Hold Farm in Arathi Basin",
+      "Arathi Basin",
+      "Start the Poisons quests with Shenthul in Orgrimmar. Take Crippling Poison into Arathi Basin to slow attackers. If the tower stalls you, practice defending Farm while you level.",
+      "Between queues, quest from Tarren Mill in Hillsbrad. If you meet another player on the road, practice closing the gap after they turn to run. Leave when their teammates arrive.",
+      "At 28, start with the Talisman if physical damage is a problem. Compare the two leather belts at Honored. Take a speed upgrade at Revered only if you will use it.",
       "Finish the Poisons quest chain|At 26, train Cheap Shot and let Energy recover during the stun|At 28, check whether the belt or boots would help"
     ],
     [
       30,
       39,
-      "Protect the flag route",
-      "30 for Kidney Shot · 34 for Blind · 38–39 for rewards",
-      "Open on a separated guard. Delay Kidney Shot until Cheap Shot is ending. Check points before Shank. Once Blind is trained, save it for the unbled escort. Reserve Vanish to interrupt a second capture.",
-      "Queue for Darkspear Islands from the Barrens. While leveling, scout the roads around Grom’gol in Stranglethorn or quest from Hammerfall near the Arathi Basin vendor. A small group can pressure a second base while the enemy contests middle.",
-      "Use the Raiders seal at 33 for resistance matchups. At 38 the Defilers offer a stronger physical shield. Pair the offensive Outriders ring with the higher-Stamina Raiders ring if both slots need work.",
-      "Defend a base on Darkspear Islands|Avoid bleeds on the enemy you plan to Blind at 34|At 38, compare your weapon options"
+      "Secure a base for your flag carrier",
+      "Darkspear Islands",
+      "Train Kidney Shot and Disarm Trap. Queue for Darkspear Islands. Stay with a group heading to a base before going after the flag.",
+      "Quest from Grom’gol in Stranglethorn Vale. On the road, pick a fight only if you have a way back to cover. Try staying within Kick range as an enemy caster moves.",
+      "Aim for the ring at Honored if you need health. Spend time on the Revered mace only if you can use it and will keep it.",
+      "Protect a base until your carrier scores|At 34, delay a pursuer with Blind|At 38, compare both rings and your main hand"
     ],
     [
       40,
       49,
-      "Force the second fight",
-      "40 for rank review · 44 for Shank Rank 2 · 48–49 for upgrades",
-      "Open the PvP panel at 40 to see whether your rank can advance. Use Kidney Shot when one stun wins the objective. Against durable targets, use the current finisher sequence below. Keep one escape for reinforcements.",
-      "Use the route between Gadgetzan and the eastern Tanaris camps for world encounters. Move clear of neutral guards. In Basin, fake pressure at Gold Mine, watch the rotation and hit the undefended flag with a teammate.",
-      "At 46, use Rune of the Guard Captain for pressure. At 48, consider the Defilers Talisman against physical burst, then compare the crit belt and speed boots. Finish Raiders if close to Exalted for 50.",
-      "Check the new rank ceiling|Train Shank rank 2|Decide whether to push Raiders Exalted"
+      "Hold the base after the first attack",
+      "Arathi Basin",
+      "Check your Rank Points and current cap in the PvP tab. Start in Arathi Basin. Defend Farm or Blacksmith and save one way to stop a second attacker.",
+      "While questing in Tanaris, watch the roads east of Gadgetzan. Fight away from neutral guards. If another opponent appears, use the same habit as at Farm and check your escape before chasing.",
+      "Start with the level 48 belt. If your slot is already strong, check the boots or switch to the Islands for the level 50 gloves.",
+      "Compare Rank Points before and after a match|At 44, train Shank Rank 2|At 48, compare a belt upgrade with the level 50 gloves"
     ],
     [
       50,
       59,
-      "Choose the right queue",
-      "50 for gloves · 51 for Valley · 55 and 58 for gear",
-      "At 50, play Arathi Basin. From 51, switch to Alterac Valley for Frostwolf Clan reputation. Stay on the smaller maps for Rank Points. If level 60 opponents keep you out of the fight, return at 58–59. You can finish the ring after 60.",
-      "Stage at the Frostwolf entrance in Alterac Mountains for Valley. For world fights, scout the Blackrock Mountain approaches from Burning Steppes or Searing Gorge. Look for isolated reinforcements and leave when a full party arrives.",
-      "At 50 check Raiders gloves. At 55 fill weak slots with Frostwolf Honored gear. At 58 pair the Defilers Leather Girdle and Boots for 5 extra Stamina. Save the Exalted grind for pieces you will keep.",
-      "Check Frostwolf standing|Compare 58 weapons|Finish unspent talent points"
+      "Play for rank in Arathi Basin",
+      "Arathi Basin",
+      "Train Kidney Shot Rank 2 and Ambush Rank 5. Play Arathi Basin. Check Raider Gloves if you’re already Exalted with the Darkspear Raiders. Alterac Valley opens at 51.",
+      "Quest in the Burning Steppes between matches. Scout the approaches to Blackrock Mountain with your group. Avoid chasing opponents into an arriving party.",
+      "Keep the Greater Insignia. Compare the level 55 neck, then look at a back piece. At 58 compare both Defilers pieces together.",
+      "At 51, check Frostwolf Clan standing|At 58, compare the belt and boots together|Check the next talent or review the completed build"
     ],
     [
       60,
       60,
-      "Finish the field kit",
-      "60 only on the small maps · 51–60 in Valley",
-      "Use your first session to identify the failure. Dying in the opener calls for Stamina and a saved trinket. Losing a healer after the first stun calls for pooled Energy and a saved Kick. Losing bases calls for earlier reports.",
-      "Queue the Call to Arms map when it matches your next reputation goal. Otherwise choose Warsong for legs, Islands for shoulders and gloves, or Valley for the ring. In world PvP, scout dungeon entrances for the group and report numbers before committing.",
-      "Keep 58 jewelry until a real upgrade appears. Compare Exalted pieces against rank rewards. Check the rank vendor at 8–10 for wrist, belt, feet and hands seals, 12–13 for shoulders, legs, head and chest, then 14 for weapons.",
-      "Finish the 51-point build|Compare Exalted and rank pieces|Choose the next faction by slot"
+      "Win one flag return before you buy gear",
+      "Warsong Gulch",
+      "Start with a flag return in Warsong Gulch. Call the exit, delay the escort and right-click the dropped Horde flag. If the carrier escapes, change one thing on the next chase.",
+      "In world PvP, scout the dungeon approach for your group. Report numbers and direction before you attack. After a battleground, review unused cooldowns and replenish your powders.",
+      "Keep your strongest level 58 pieces. Decide which slot you need from the last match, then compare a reputation reward with your current gear and rank options.",
+      "Help return the Horde flag|Change one thing and try again|Compare one weak slot before buying"
     ]
   ],
   "talents": [
@@ -932,7 +932,7 @@
     [
       "Initiative",
       2,
-      "Finish 3/3 for a reliable extra point."
+      "At 3/3, Ambush, Garrote and Cheap Shot add one extra combo point."
     ],
     [
       "Elusiveness",
@@ -957,7 +957,7 @@
     [
       "Dirty Tricks",
       1,
-      "Save Energy on Sap and Blind."
+      "Spend less Energy on Sap and Blind."
     ],
     [
       "Boot Knife",
@@ -967,12 +967,12 @@
     [
       "Death Mark",
       1,
-      "Store damage for six seconds. Garrote and Rupture count double."
+      "Spend points to store a share of your damage for six seconds. Garrote and Rupture count double."
     ],
     [
       "Dirty Tricks",
       1,
-      "Finish 2/2 for cheaper control."
+      "At 2/2, Sap and Blind cost half their normal Energy."
     ]
   ],
   "ass": [
@@ -1004,7 +1004,7 @@
     [
       "Blood Splatter",
       1,
-      "Extend Garrote and Rupture. Plan Blind on a second target."
+      "Use with Eviscerate or Ambush. It does not affect Hemorrhage."
     ],
     [
       "Cold Blood",
@@ -1023,10 +1023,10 @@
     ]
   ],
   "races": {
-    "Orc": "My default for solo queues. Hardiness shortens stuns by 20%. Save the trinket when you can survive the shortened stun. Blood Fury gives 10% attack power for 15 seconds, so use it once you have contact. Shatter Curse gives eight seconds of curse and bane immunity with reduced magic damage. Command adds nothing to this kit.",
-    "Undead": "Pick for fear-heavy matches. Will of the Forsaken clears Fear, Charm and Sleep. Keep the insignia for a different control effect. Cannibalize behind cover after a kill. Touch of the Grave adds passive sustain. Underwater Breathing gives you more time on submerged approaches.",
-    "Troll": "For longer skirmishes, activate Berserking after closing the gap for 15 seconds of 10% attack speed. Use Rapid Regeneration early enough to benefit from the heal over time. Regeneration continues partly in combat. Beast Slaying helps with beast pulls between queues.",
-    "Windshaper": "Horde Skyborne. Use Skysight to cut across an escort’s path. It gives 15% movement for 15 seconds, or 30% while Charged from an elemental convergence. Walk on Air lets you glide for ten seconds from high ground. Wind Blessed gives 2% haste. Elemental Insight helps on elemental quests."
+    "Orc": "My default for solo queues. Hardiness shortens stuns by 20%. Save your trinket if you can wait out the stun. Use Blood Fury once you are in reach for 10% more Attack Power for 15 seconds. Shatter Curse gives eight seconds of curse and bane immunity and reduces magic damage taken by 5%.",
+    "Undead": "Will of the Forsaken clears Fear, Charm and Sleep. Save your insignia for a stun or root. Use Cannibalize behind cover after a kill. Touch of the Grave can restore health during a fight.",
+    "Troll": "Use Berserking after closing the gap for 15 seconds of 10% faster attacks. Save Rapid Regeneration for a safe pause. It can restore half your maximum health over six seconds, but moving, acting or taking damage ends it. Check for bleeds first.",
+    "Windshaper": "Windshaper Skyborne. Use Skysight to intercept a carrier. It gives 15% movement speed for 30 seconds, including while mounted. The bonus doubles while Charged from an elemental convergence. Walk on Air lets you glide for ten seconds. Wind Blessed gives 2% haste."
   },
   "sources": [
     "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
@@ -1105,7 +1105,38 @@
     "https://www.wowhead.com/forever/quest=8389",
     "https://foreverdb.net/npc/3401-shenthul",
     "https://foreverdb.net/guide/deathknell",
-    "https://www.wowhead.com/forever/spell=674/dual-wield"
+    "https://www.wowhead.com/forever/spell=674/dual-wield",
+    "https://polestar.guide/guides/class/rogue/poisons-horde",
+    "https://foreverdb.net/npc/3334-rekkul",
+    "https://www.wowhead.com/forever/spell=3420/crippling-poison",
+    "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704?page=2",
+    "https://wow-forever.gg/guides/rogue/poisons-quest/",
+    "https://worldofwarcraft.blizzard.com/en-us/news/24307308",
+    "https://www.wowhead.com/forever/spell=6510/blinding-powder",
+    "https://www.wowhead.com/forever/spell=13218/wound-poison",
+    "https://www.wowhead.com/forever/changes/talents/rogue/death-mark",
+    "https://www.wowhead.com/forever/spell=1329549/shank",
+    "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/567",
+    "https://www.wowhead.com/forever/item-set=486/the-defilers-purpose",
+    "https://foreverdb.net/npc/11947-captain-galvangar",
+    "https://www.wowhead.com/forever/item=24102/manual-of-eviscerate-ix",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040",
+    "https://foreverdb.net/npc/12792-lady-palanseer",
+    "https://www.wowhead.com/forever/item=19325/don-julios-band",
+    "https://www.wowhead.com/forever/guide/new-race-class-combinations",
+    "https://www.wowhead.com/forever/spell=1260270/rapid-regeneration",
+    "https://www.wowhead.com/forever/spell=1259686/skysight",
+    "https://www.wowhead.com/forever/spell=1833/cheap-shot",
+    "https://www.wowhead.com/forever/spell=408/kidney-shot",
+    "https://www.wowhead.com/forever/spell=14177/cold-blood",
+    "https://www.wowhead.com/forever/quest=8162/cut-arathor-supply-lines",
+    "https://www.reddit.com/r/wowforever/comments/1xly1m6/wow_forever_rogues_what_how_and_why/",
+    "https://www.wowhead.com/forever/legacy-calculator/AAFCBFD",
+    "https://wowforevertalents.com/rogue/talents/death-mark/",
+    "https://conquestcapped.com/guides/wow-forever/subtlety-rogue-pvp-stats/",
+    "https://www.wowhead.com/forever/guide/legacy-system-overview-rewards",
+    "https://www.wowhead.com/forever/quest=7224/enemy-booty",
+    "https://www.wowhead.com/forever/spell=13220/wound-poison"
   ],
   "train": {
     "1": "Stealth, Sinister Strike, Eviscerate",
@@ -1117,27 +1148,27 @@
     "14": "Garrote, Expose Armor and Sinister Strike Rank 3",
     "16": "Eviscerate Rank 3 and Feint",
     "18": "Ambush, Poised and Gouge Rank 2",
-    "20": "Stealth, Rupture, Backstab • start poison chain",
-    "22": "Vanish (carry Flash Powder), Distract, Garrote, Sinister Strike",
-    "24": "Shank Rank 1 (5 Energy spent, 15 gained), Detect Traps, Eviscerate",
-    "26": "Cheap Shot, Kick, Ambush",
-    "28": "Sap, Rupture, Backstab",
-    "30": "Kidney Shot, Disarm Trap, Garrote, Sinister Strike",
-    "32": "Wound Poison for healers, Gouge, Eviscerate",
-    "34": "Blind (carry Blinding Powder), Sprint, Ambush",
-    "36": "Rupture, Backstab",
-    "38": "Garrote, Sinister Strike",
-    "40": "Stealth, Eviscerate",
-    "42": "Vanish, Slice and Dice, Kick, Ambush",
-    "44": "Shank Rank 2 (5 Energy spent, 25 gained), Backstab, Rupture",
-    "46": "Gouge, Sinister Strike, Garrote",
-    "48": "Sap, Eviscerate",
-    "50": "Kidney Shot, Ambush",
-    "52": "Rupture, Backstab",
-    "54": "Sinister Strike, Garrote",
-    "56": "Eviscerate",
-    "58": "Sprint, Kick, Ambush",
-    "60": "Stealth, Gouge, Backstab, Rupture • check Eviscerate rank source"
+    "20": "Stealth Rank 2, Rupture and Backstab Rank 3",
+    "22": "Vanish Rank 1, Distract, Garrote Rank 2 and Sinister Strike Rank 4",
+    "24": "Shank Rank 1, Detect Traps and Eviscerate Rank 4",
+    "26": "Cheap Shot, Kick Rank 2, Ambush Rank 2 and Expose Armor Rank 2",
+    "28": "Sap Rank 2, Rupture Rank 2, Backstab Rank 4 and Feint Rank 2",
+    "30": "Kidney Shot Rank 1, Disarm Trap, Garrote Rank 3 and Sinister Strike Rank 5",
+    "32": "Gouge Rank 3 and Eviscerate Rank 5. Check your Rogue trainer for Wound Poison.",
+    "34": "Blind, Sprint Rank 2 and Ambush Rank 3. Make Blinding Powder with Fadeleaf.",
+    "36": "Backstab Rank 5, Expose Armor Rank 3 and Rupture Rank 3",
+    "38": "Garrote Rank 4 and Sinister Strike Rank 6",
+    "40": "Stealth Rank 3, Eviscerate Rank 6, Safe Fall and Feint Rank 3",
+    "42": "Vanish Rank 2, Kick Rank 3, Slice and Dice Rank 2 and Ambush Rank 4",
+    "44": "Shank Rank 2, Backstab Rank 6 and Rupture Rank 4",
+    "46": "Gouge Rank 4, Expose Armor Rank 4, Garrote Rank 5 and Sinister Strike Rank 7",
+    "48": "Eviscerate Rank 7 and Sap Rank 3",
+    "50": "Kidney Shot Rank 2 and Ambush Rank 5",
+    "52": "Backstab Rank 7, Rupture Rank 5 and Feint Rank 4",
+    "54": "Garrote Rank 6 and Sinister Strike Rank 8",
+    "56": "Eviscerate Rank 8 and Expose Armor Rank 5",
+    "58": "Kick Rank 4, Sprint Rank 3 and Ambush Rank 6",
+    "60": "Review Stealth Rank 4, Gouge Rank 5, Rupture Rank 6, Feint Rank 5 and your highest Backstab rank. Check for Eviscerate Rank 9 in your spellbook. If missing, look for Manual of Eviscerate IX from Blackhand Assassins. Keep using Rank 8 until you learn it."
   },
   "legacy": {
     "name": "Talented",
@@ -1432,18 +1463,18 @@
   ],
   "turnins": [
     "In the 10–19 bracket, check Quell the Silverwing Usurpers with Captain Shatterskull at Mor’shan Base Camp or Battle of Warsong Gulch with a Horde Warbringer. Check the XP reward before turning in marks. A flag capture’s Honor award is separate from reputation.",
-    "Deathstalker Mortis • Hammerfall. Cut Arathor Supply Lines lists a win and one mark. The 30 version shows 200 rep and 2,750 XP.",
+    "At Hammerfall, ask Deathstalker Mortis about Cut Arathor Supply Lines. Quest 8162 starts at 20 and lists a win, one mark, 200 reputation and 2,000 XP. Its objective text mentions a crate. Match the item request in your quest log and avoid assuming these are repeat rewards.",
     "Horde Warbringer • check the Conflict at Darkspear Islands quest. The level 30 version lists three marks for 100 rep.",
-    "Inside Valley, return Armor Scraps before leaving. Objective credit is team-wide. Prioritize towers and graveyards over rushing the general. The long-match bonus starts at 20 minutes. Hold graveyards and mines through the finish."
+    "In Alterac Valley, take 20 Armor Scraps to Smith Regzar in Frostwolf Village (49.5, 82.7) for Enemy Booty. Look for More Booty! on later visits. Turn them in before leaving. At 20 minutes the long-match bonus applies. Holding mines and graveyards at the end helps reputation."
   ],
   "matchups": [
     "If a second enemy joins in, use Gouge on the one you want to leave alone. Damage from you or a partner will break the effect.",
     "Against melee opponents, use Evasion before you run low on health. From 12, keep 25 Energy ready to interrupt a heal with Kick.",
-    "Against a Hunter, use Detect Traps from 24. Approach from the side and save Sprint for separation. Use Gouge to buy time if the pet is controlled.",
-    "Against a healer and guard, Blind the clean target after 34. Stop damage on that target. Against a Rogue keep Garrote on the kill target to interfere with resets.",
-    "Against a Mage, save Sprint for the gap after Blink. Interrupt the control cast when it would expose your carrier. Save the insignia for control that costs an objective.",
-    "Against a geared 60 in Valley, interrupt a heal or delay a tower capture and disengage. Avoid trading cooldowns for a solo kill far from the group.",
-    "Against a guarded healer, coordinate the first stun with your partner. Keep the off-target clean for Blind. Track the trinket before investing a second control chain."
+    "Approach from the side and keep Sprint for the moment the Hunter pulls away. If the pet keeps hitting you, Gouging the Hunter alone won’t give you a safe chance to bandage.",
+    "Use Kick on a heal. Stop an escort facing you with Gouge. Ask teammates to leave that player alone until your carrier is clear.",
+    "Save Sprint for the gap after Blink. If a Polymorph would leave the flag open, use Kick on that cast. Keep the Greater Insignia available if you cannot get close enough to interrupt.",
+    "Use Wound Poison on the enemy taking the heals. Save Kick for a cast that would keep them alive.",
+    "Keep the guard free of bleeds for Blind. If the healer uses a trinket on the first stun, call it so your partner can time the next one."
   ],
   "referencePrices": {
     "19325": 755555,
@@ -1499,11 +1530,11 @@
   "exits": [
     "At 10, visit your Rogue trainer and equip your second weapon. Queue for Warsong Gulch and help return the Horde flag.",
     "At 20, visit Shenthul in Orgrimmar (43.1, 53.5). Start The Shattered Salute to learn Poisons through the Horde quest chain, then try Arathi Basin.",
-    "Finish the poison quest before pushing 30. Leave once your belt is covered unless the boots are within reach.",
-    "Do not delay 40 solely for a 38 upgrade. Keep the standing and buy the next version later. Check the rank limit in the PvP panel at 40.",
-    "Cross to 50 for Kidney Shot rank 2 and the Raiders gloves if Exalted. Valley starts one level later.",
-    "Finish your planned level 59 games on the smaller maps before entering their separate level 60 queues. You keep your reputation. Alterac Valley still uses the same 51–60 bracket.",
-    "Choose the next upgrade by the slot it actually replaces. Compare the gain against the time required, including queue time."
+    "At 29, play before handing in quests. The level 20 version of Cut Arathor Supply Lines lists 2,000 XP. If the reward shown would bring you to 30, save that turn-in. Leave once you have a good belt unless the boots are close. At 30 train Kidney Shot and Disarm Trap, then try Darkspear Islands.",
+    "At 39, stay for a ring you can reach soon or for more games with your group. At 40, check your rank progress and return to Arathi Basin. You keep your Raiders reputation.",
+    "Stay at 49 for a useful reward you can reach in a few matches. If the grind is long, keep leveling. Train Kidney Shot Rank 2 at 50. Alterac Valley opens at 51.",
+    "At 59, play your planned small-map matches first. If Frostwolf reputation is your only remaining goal, go ahead and level. The same ring and queue are available at 60.",
+    "Queue for the faction that supplies your chosen slot. If your priority is Rank Points, choose a smaller map with an active queue. Check the PvP tab after the match and restock before the next one."
   ],
   "vendors": {
     "observed": "2026-12-13",
@@ -2186,12 +2217,12 @@
       [
         "Questing",
         "16/3/32",
-        "If you spend more time questing than fighting players, take two ranks of Efficient Strikes first. Sinister Strike and Hemorrhage cost 5 less Energy per use. You get Hemorrhage and Preparation two levels later than on the all-round route."
+        "If you spend more time questing than fighting players, take two ranks of Efficient Strikes first. Sinister Strike and Hemorrhage cost 5 less Energy per use. You get Hemorrhage and Preparation two levels later than on the all-round route. A full Combat route has an advantage when you spend most of the session fighting groups of creatures with Blade Flurry. For frequent battlegrounds, keep this short Combat opening so you still get Preparation."
       ],
       [
         "Flag pursuit",
         "16/9/26",
-        "If roots and slows repeatedly keep you from reaching the flag carrier, take Improved Sprint. At full rank, activating Sprint removes those effects. You keep the first 25 Subtlety points from the all-round route but give up Boot Knife and Death Mark."
+        "If roots and slows repeatedly keep you from reaching the flag carrier, choose this route for Improved Sprint. At full rank, activating Sprint removes those effects. You keep the first 25 Subtlety points from the all-round route but give up Boot Knife and Death Mark. Improved Sprint reaches its second rank at 42 with no Legacy investment. At low levels, save Sprint until the enemy moves away."
       ]
     ],
     "weights": [
@@ -2283,11 +2314,11 @@
     "entry": [
       "Pick one enemy away from the others. Use Sinister Strike to build combo points and spend them with Eviscerate. You’ll practice timing your attacks before entering Warsong Gulch at 10.",
       "Train Sap and Sprint, then queue for Warsong Gulch. Help your teammates return the Horde flag so your side can score.",
-      "Learn Poisons before your first Arathi Basin match. Crippling Poison slows a fleeing enemy, giving you more time to protect a base. Follow the quest steps below, then defend a flag.",
-      "Queue for Darkspear Islands. Help secure a base so your team has somewhere to deliver the middle flag. Once you have a base, intercept pursuers on the return route.",
-      "Open the PvP panel to check your rank progress. Start in Arathi Basin to defend a base and earn reputation with The Defilers. Switch to Darkspear Islands if you are close to Exalted and want the level 50 gloves.",
-      "Queue for Arathi Basin. Alterac Valley opens at 51.",
-      "Start with a flag return in Warsong Gulch. If you lose the carrier, decide whether you used Sprint too early or spent too long stunned. Try one change on the next return before buying gear."
+      "Start the Poisons quests with Shenthul in Orgrimmar. Take Crippling Poison into Arathi Basin to slow attackers. If the tower stalls you, practice defending Farm while you level.",
+      "Train Kidney Shot and Disarm Trap. Queue for Darkspear Islands. Stay with a group heading to a base before going after the flag.",
+      "Check your Rank Points and current cap in the PvP tab. Start in Arathi Basin. Defend Farm or Blacksmith and save one way to stop a second attacker.",
+      "Train Kidney Shot Rank 2 and Ambush Rank 5. Play Arathi Basin. Check Raider Gloves if you’re already Exalted with the Darkspear Raiders. Alterac Valley opens at 51.",
+      "Start with a flag return in Warsong Gulch. Call the exit, delay the escort and right-click the dropped Horde flag. If the carrier escapes, change one thing on the next chase."
     ]
   },
   "starter": {
@@ -2470,7 +2501,7 @@
         18,
         "Choose your opening attack",
         "Train Ambush, Poised and Gouge Rank 2. Check the Warsong Outriders rewards for an upgrade, then practice your opening attack.",
-        "Look at your main hand before you queue. With a dagger, practice opening with Ambush. With a sword, lead with Sinister Strike if you might need to stop the same enemy with Gouge."
+        "Look at your main hand before you queue. With a dagger, practice opening with Ambush. Without a dagger, lead with Sinister Strike if you might need to stop the same enemy with Gouge."
       ],
       [
         19,
@@ -2593,5 +2624,595 @@
         "83.8, 71.5"
       ]
     }
-  }
+  },
+  "references": {
+    "https://polestar.guide/guides/class/rogue/poisons-horde": "Polestar • Tide Razor practice and tower preparation",
+    "https://foreverdb.net/npc/3334-rekkul": "ForeverDB • Rekkul and supplies",
+    "https://www.wowhead.com/forever/spell=3420/crippling-poison": "Wowhead • Crippling Poison ingredients and effect",
+    "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704?page=2": "Wowhead • developer notes on Shank",
+    "https://wow-forever.gg/guides/rogue/poisons-quest/": "WoW Forever • Horde Poisons walkthrough",
+    "https://worldofwarcraft.blizzard.com/en-us/news/24307308": "Blizzard • Darkspear Islands objectives and queues",
+    "https://www.wowhead.com/forever/spell=6510/blinding-powder": "Wowhead • Blinding Powder recipe",
+    "https://www.wowhead.com/forever/spell=13218/wound-poison": "Wowhead • Wound Poison healing reduction",
+    "https://www.wowhead.com/forever/changes/talents/rogue/death-mark": "Wowhead • Death Mark as a finisher",
+    "https://www.wowhead.com/forever/spell=1329549/shank": "Wowhead • Shank Rank 2",
+    "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/567": "Blizzard • Alterac Valley long-match changes",
+    "https://www.wowhead.com/forever/item-set=486/the-defilers-purpose": "Wowhead • The Defiler’s Purpose",
+    "https://foreverdb.net/npc/11947-captain-galvangar": "ForeverDB • Horde scrap turn-in",
+    "https://www.wowhead.com/forever/item=24102/manual-of-eviscerate-ix": "Wowhead • Manual of Eviscerate IX",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040": "Blizzard • Rogue damage hotfixes",
+    "https://foreverdb.net/npc/12792-lady-palanseer": "ForeverDB • Lady Palanseer and battleground marks",
+    "https://www.wowhead.com/forever/item=19325/don-julios-band": "Wowhead • Don Julio’s Band requirements",
+    "https://www.wowhead.com/forever/guide/new-race-class-combinations": "Wowhead • current Horde racial abilities",
+    "https://www.wowhead.com/forever/spell=1260270/rapid-regeneration": "Wowhead • Rapid Regeneration channel",
+    "https://www.wowhead.com/forever/spell=1259686/skysight": "Wowhead • Skysight and Charged",
+    "https://www.wowhead.com/forever/spell=1833/cheap-shot": "Wowhead • Cheap Shot and combo points",
+    "https://www.wowhead.com/forever/spell=408/kidney-shot": "Wowhead • Kidney Shot cost and timing",
+    "https://www.wowhead.com/forever/spell=14177/cold-blood": "Wowhead • Cold Blood eligibility",
+    "https://www.wowhead.com/forever/quest=8162/cut-arathor-supply-lines": "Wowhead • Cut Arathor Supply Lines (requires level 20)",
+    "https://www.reddit.com/r/wowforever/comments/1xly1m6/wow_forever_rogues_what_how_and_why/": "Player discussion • when a second Vanish helps",
+    "https://www.wowhead.com/forever/legacy-calculator/AAFCBFD": "Wowhead • Legacy, Bartering and Reagent Economy",
+    "https://wowforevertalents.com/rogue/talents/death-mark/": "Death Mark • Preparation prerequisite",
+    "https://conquestcapped.com/guides/wow-forever/subtlety-rogue-pvp-stats/": "Community estimate • equal-level PvP Hit",
+    "https://azeroth.wiki/forever/creatures/creeg-bothunk": "Darkspear Islands • Creeg Bothunk",
+    "https://azeroth.wiki/forever/creatures/jekyll-flandring": "Alterac Valley • Jekyll Flandring",
+    "https://www.wowhead.com/forever/guide/legacy-system-overview-rewards": "Wowhead • Legacy gold discount and reagent perks",
+    "https://www.wowhead.com/forever/quest=7224/enemy-booty": "Wowhead • Enemy Booty at level 51",
+    "https://www.wowhead.com/forever/spell=13220/wound-poison": "Wowhead • first Wound Poison recipe",
+    "https://foreverdb.net/class/Rogue/subtlety?ht=talents&lvl=60&t=1260df.30530021201-3200002-0322232313211011": "ForeverDB • Rogue talent tiers, ranks and effects"
+  },
+  "poisons": [
+    [
+      "Pack before leaving Orgrimmar.",
+      "Visit Shenthul in the Cleft of Shadow (43.1, 53.5). Check that you have Pick Pocket, Pick Lock and Thieves’ Tools. Missing tools? Rekkul (42.2, 49.6) lists them for 15s. Keep the set from Wrenix if you have it. Target Shenthul for The Shattered Salute. Return his salute with /salute, then accept Deep Cover."
+    ],
+    [
+      "Practice if needed.",
+      "Aim for about 75 Lockpicking. Player guides put the lock around 70–75. If you are short, pick Buccaneer’s Strongboxes on the middle deck of the Tide Razor, the beached ship south of Ratchet. Skip the detour if you’re ready."
+    ],
+    [
+      "Deep Cover.",
+      "North of the Sludge Fen in the Barrens, stop outside the tower. Use the quest Flare Gun twice before approaching Taskmaster Fizzule (55.4, 5.5). Target him, type /salute and wait until he’s friendly."
+    ],
+    [
+      "Mission: Possible But Not Probable.",
+      "In Stealth, use Pick Pocket on Foreman Silixiz before attacking. Check your bags for Silixiz’s Tower Key. Kill two Mutated Venture Co. Drones, two Venture Co. Patrollers and two Venture Co. Lookouts. Pull one at a time. Bring a partner for Grand Foreman Puzik Gallywix upstairs. If you can’t beat him alone, return with help or a few more levels. You can defend Farm in the meantime."
+    ],
+    [
+      "Check your bags before leaving.",
+      "Loot Gallywix’s Head. Use Pick Lock on his lockbox for the Cache of Zanzil’s Altered Mixture. Bring the key, head and cache to Shenthul in Orgrimmar."
+    ],
+    [
+      "Hinott’s Assistance, twice.",
+      "Take the sample from Shenthul. Ride the zeppelin to Tirisfal and travel south through Silverpine to Tarren Mill in Hillsbrad Foothills. Deliver it to Serge Hinott (61.6, 19.2). Accept the second quest with the same name, wait for the cure and speak to him again. Check your spellbook for Poisons."
+    ]
+  ],
+  "coating": "Check the Rogue trainer for Crippling Poison. Make one dose with 1 Essence of Pain and 1 Empty Vial. Apply it to your off hand for repeated chances to slow a runner. With only one weapon, coat that one. A strike has a 30% chance to slow the enemy by 50% for 12 seconds. Watch for the slow before committing Sprint.",
+  "supplies": "Rekkul in Orgrimmar (42.2, 49.6) lists Essence of Pain for 50c and Empty Vial for 20c. Five of each cost 3s 50c for five doses. Keep extra gold for training.",
+  "campaign": {
+    "2": {
+      "brief": "Hold Farm in Arathi Basin",
+      "queue": "In Orgrimmar, speak to Deze Snowbane in the Valley of Honor (79.6, 29.6). Coming from Tarren Mill? The Hammerfall portal in Arathi Highlands (73.7, 29.3) also works. In Undercity, use Sir Malory Wheeler in the throne room (61.2, 92.4).",
+      "aim": "Every base your team holds earns resources. Start at Farm, the nearest Horde base. If a teammate stays there, offer to watch the road from Blacksmith. See who needs help before riding away.",
+      "stages": [
+        [
+          20,
+          "Start the Poisons quests with Shenthul in Orgrimmar. Take Crippling Poison into Arathi Basin to slow attackers. If the tower stalls you, practice defending Farm while you level."
+        ],
+        [
+          22,
+          "Train Vanish and carry Flash Powder. At Farm, break away after stopping a capture, then watch for a second attempt."
+        ],
+        [
+          24,
+          "Train Shank and Detect Traps. Check the approach to Farm and use Shank after spending Energy."
+        ],
+        [
+          26,
+          "Train Cheap Shot. Stun the player taking Farm, then save enough Energy to interrupt a heal."
+        ],
+        [
+          28,
+          "Check the level 28 Defilers rewards at Hammerfall. Buy the Talisman if physical attacks keep killing you before help arrives."
+        ],
+        [
+          29,
+          "Play your longer Arathi Basin session before turning in marks. If the next upgrade is far away, continue to 30 for Kidney Shot and Darkspear Islands."
+        ]
+      ],
+      "steps": [
+        [
+          "Report the attack.",
+          "Stay in Stealth a few steps from the flag with a clear path to it. Call “/bg Farm, two from Blacksmith” as soon as you see them."
+        ],
+        [
+          "Hit the player touching the flag.",
+          "A capture takes 10 seconds. Any damage stops the attempt. Strike immediately if you arrived late. Ignore a second player trying to lead you away."
+        ],
+        [
+          "Recover a contested base.",
+          "If the Alliance finishes the capture on a Horde base, you have 60 seconds to reclaim it. Have a teammate keep attackers away while you right-click the flag and finish the channel. Stay until the Horde controls it."
+        ]
+      ],
+      "solo": "Against two attackers, interrupt each attempt and use Evasion early against melee. You win time for reinforcements even when you cannot kill either opponent.",
+      "pair": "One of you watches the road while the other stays close to the flag. To take an enemy base, Sap a lone guard out of combat and have your partner start capturing immediately. Be ready if the guard breaks free.",
+      "enemy": "Hunter",
+      "opponent": "Approach from the side and keep Sprint for the moment the Hunter pulls away. If the pet keeps hitting you, Gouging the Hunter alone won’t give you a safe chance to bandage.",
+      "field": "Between queues, quest from Tarren Mill in Hillsbrad. If you meet another player on the road, practice closing the gap after they turn to run. Leave when their teammates arrive.",
+      "rewards": [
+        [
+          28,
+          21120,
+          "Friendly",
+          "Use this in the second trinket slot against physical damage. At level 28 it absorbs 347–423 physical damage for up to 15 seconds. Keep the Greater Insignia equipped."
+        ],
+        [
+          28,
+          20152,
+          "Honored",
+          "My default belt if the slot is weak. Despite its name, the level 28 version is leather. Both belts give 24 Attack Power. Choose 1 extra Stamina here or 30 extra Armor on the Leather Girdle."
+        ],
+        [
+          28,
+          20157,
+          "Revered",
+          "Take the movement speed if you often arrive late and have no equivalent effect. These level 28 greaves are leather. They trade 30 Armor for 1 Agility compared with the Leather Boots."
+        ]
+      ],
+      "exit": "At 29, play before handing in quests. The level 20 version of Cut Arathor Supply Lines lists 2,000 XP. If the reward shown would bring you to 30, save that turn-in. Leave once you have a good belt unless the boots are close. At 30 train Kidney Shot and Disarm Trap, then try Darkspear Islands.",
+      "goal": 1,
+      "job": "Arathi Basin · Farm defense",
+      "checkLevels": [
+        20,
+        26,
+        28
+      ]
+    },
+    "3": {
+      "goal": 2,
+      "job": "Darkspear Islands",
+      "brief": "Secure a base for your flag carrier",
+      "title": "Bring the middle flag home",
+      "queue": "Take the portal at the Darkspear Raiders’ base on the Merchant Coast, north of Ratchet in the Barrens. If you are already in a capital, ask a guard for the battlemasters and choose Darkspear Islands.",
+      "aim": "Each of the four bases earns points over time. Your team also scores by taking the middle flag to a base it controls. Start with the nearby base your team is moving toward. Stay there until another defender can cover it.",
+      "stages": [
+        [
+          30,
+          "Train Kidney Shot and Disarm Trap. Queue for Darkspear Islands. Stay with a group heading to a base before going after the flag."
+        ],
+        [
+          32,
+          "If healing keeps saving the enemy, put Wound Poison on your main hand. Attack the player receiving the heals. Keep Kick for the healer."
+        ],
+        [
+          33,
+          "Compare the Raiders’ resistance trinket with your second trinket. Keep the Greater Insignia equipped if you have it."
+        ],
+        [
+          34,
+          "Train Blind and bring Blinding Powder. Practice stopping a pursuer without damaging them while your carrier runs past."
+        ],
+        [
+          36,
+          "Train the new Rupture rank. Bleed a player you intend to keep attacking and leave the one you plan to Blind alone."
+        ],
+        [
+          38,
+          "Compare the two level 38 rings. Take the extra Stamina if you are dying early. Check your main hand before buying a new one."
+        ],
+        [
+          39,
+          "Finish your planned Islands games before accepting quest XP. Continue to 40 if the next reward would take longer to earn than you expect to wear it."
+        ]
+      ],
+      "steps": [
+        [
+          "Take a base with your group.",
+          "Stay in Stealth between the flag and the nearest approach. If your team already owns a base, check for incoming enemies before leaving to meet your carrier."
+        ],
+        [
+          "Call the destination.",
+          "Pick the nearest friendly base with defenders. Tell the carrier which route is clear. If your team loses it, call another friendly base or help retake one."
+        ],
+        [
+          "Delay the closest pursuer.",
+          "Use Cheap Shot, then Kidney Shot if the carrier still needs time. Turn back with your teammate once the gap opens. Stay to defend the delivery point after the score."
+        ]
+      ],
+      "solo": "When no one is carrying, protect a lightly guarded base. If several enemies are waiting in the middle, report them and watch the path back to your base.",
+      "pair": "Have one player take the flag and the Rogue scout ahead. If two enemies chase, stop the closer one while your partner keeps running toward the friendly base.",
+      "enemy": "Healer and escort",
+      "opponent": "Use Kick on a heal. Stop an escort facing you with Gouge. Ask teammates to leave that player alone until your carrier is clear.",
+      "field": "Quest from Grom’gol in Stranglethorn Vale. On the road, pick a fight only if you have a way back to cover. Try staying within Kick range as an enemy caster moves.",
+      "rewards": [
+        [
+          33,
+          272062,
+          "Friendly",
+          "Use it against repeated spell damage. Leave it at the vendor if you mostly die to melee."
+        ],
+        [
+          38,
+          272066,
+          "Honored",
+          "Choose 11 Stamina and 12 Attack Power if you need to survive the opening attack. The level 38 Legionnaire’s Band is the offensive alternative at Honored with Warsong Outriders. Wear both if two slots need help."
+        ],
+        [
+          38,
+          272093,
+          "Revered",
+          "Choose this main-hand mace for hard individual strikes if you have trained maces and have an off hand. Keep a main-hand dagger if you rely on Ambush or Backstab."
+        ]
+      ],
+      "exit": "At 39, stay for a ring you can reach soon or for more games with your group. At 40, check your rank progress and return to Arathi Basin. You keep your Raiders reputation.",
+      "checkLevels": [
+        30,
+        34,
+        38
+      ]
+    },
+    "4": {
+      "goal": 1,
+      "job": "Arathi Basin",
+      "brief": "Hold the base after the first attack",
+      "title": "Keep a second attacker off the flag",
+      "queue": "Join Arathi Basin through Deze Snowbane in Orgrimmar (79.6, 29.6) or the Hammerfall portal (73.7, 29.3).",
+      "aim": "Check Rank Points in the PvP tab before queuing. If you can progress, compare your total after the first match. If capped, keep playing for The Defilers or level between games. The next belt is available at 48.",
+      "stages": [
+        [
+          40,
+          "Check your Rank Points and current cap in the PvP tab. Start in Arathi Basin. Defend Farm or Blacksmith and save one way to stop a second attacker."
+        ],
+        [
+          42,
+          "Upgrade Vanish and Kick. Hold Kick for a heal and keep Vanish for the next attacker at the flag."
+        ],
+        [
+          44,
+          "Train Shank Rank 2. Spend some Energy first. It costs 5 and gives 25 back, twice the net gain of Rank 1."
+        ],
+        [
+          46,
+          "Upgrade Gouge. If a group is forming for Revantusk Village, check the Rune of the Guard Captain. Otherwise keep working toward the level 48 belt in Arathi Basin."
+        ],
+        [
+          48,
+          "At Honored, compare the Defiler’s Leather Girdle with your belt. If your belt is strong and you’re close to Exalted with the Darkspear Raiders, play the Islands for the level 50 gloves."
+        ],
+        [
+          49,
+          "Finish your Arathi Basin matches before quest turn-ins. Switch to Darkspear Islands if you can finish Exalted soon and will wear the level 50 gloves."
+        ]
+      ],
+      "steps": [
+        [
+          "Call the first attack.",
+          "Stay near your flag in Stealth. Report where the attackers are coming from and how many you see. If a player heads away from the base, let them go."
+        ],
+        [
+          "Keep an answer for the next attempt.",
+          "Hit the player taking the flag. If they are alone and you can win with a stun, save Blind for the next player. If they use a trinket to break your stun, tell your partner."
+        ],
+        [
+          "Look back at the flag.",
+          "Break off the chase as soon as another enemy appears. If they are already taking the base, hit them immediately. If they have yet to reach the flag, Blind can keep them away until help arrives."
+        ]
+      ],
+      "solo": "Stand where you can see both the road and the flag. If both enemies attack, use Evasion against melee pressure. Do not disappear with Vanish for so long that you give up the base.",
+      "pair": "One player stays by the flag. The other scouts toward Blacksmith. If enemies leave another base undefended, report it before deciding who can move.",
+      "enemy": "Mage",
+      "opponent": "Save Sprint for the gap after Blink. If a Polymorph would leave the flag open, use Kick on that cast. Keep the Greater Insignia available if you cannot get close enough to interrupt.",
+      "field": "While questing in Tanaris, watch the roads east of Gadgetzan. Fight away from neutral guards. If another opponent appears, use the same habit as at Farm and check your escape before chasing.",
+      "rewards": [
+        [
+          46,
+          19120,
+          "Optional group quest",
+          "At Revantusk Village in the Hinterlands, check the Call to Arms! notice for Job Opening: Guard Captain of Revantusk Village. Join a group for the elite quest, then return to Primal Torntusk. Level 46 is the quest minimum. Check the reward tooltip before planning to equip it."
+        ],
+        [
+          48,
+          20193,
+          "Honored",
+          "Take the belt for 1% critical strike chance, 20 Attack Power and 6 Stamina if it improves a weak slot."
+        ],
+        [
+          48,
+          20189,
+          "Revered",
+          "Buy the boots if closing gaps matters and you lack a comparable speed bonus. Keep your current pair if the next upgrade is near."
+        ],
+        [
+          50,
+          272100,
+          "Darkspear Raiders · Exalted",
+          "Check Creeg Bothunk north of Ratchet (65.0, 34.6). Plan ahead only if you expect to wear these gloves for several levels."
+        ]
+      ],
+      "exit": "Stay at 49 for a useful reward you can reach in a few matches. If the grind is long, keep leveling. Train Kidney Shot Rank 2 at 50. Alterac Valley opens at 51.",
+      "checkLevels": [
+        40,
+        44,
+        48
+      ]
+    },
+    "5": {
+      "job": "Arathi Basin",
+      "brief": "Play for rank in Arathi Basin",
+      "title": "Keep the road to Farm open",
+      "queue": "Use Deze Snowbane in Orgrimmar (79.6, 29.6) or the Hammerfall portal (73.7, 29.3).",
+      "aim": "Earn Rank Points and Defilers reputation here. From 51, choose Alterac Valley for Frostwolf reputation. The Valley awards Honor but no Rank Points.",
+      "steps": [
+        [
+          "Count the defenders.",
+          "If Farm is empty, stay by its flag. Otherwise scout toward Blacksmith and report anyone riding past you."
+        ],
+        [
+          "Protect the path back.",
+          "Step between a pursuer and the teammate coming to reinforce Farm. Stun the pursuer and return to the flag."
+        ],
+        [
+          "Watch the objective.",
+          "Hit a player attempting to take the flag. Keep Kick for a heal. If the rest of your team arrives, call which road is clear before you leave."
+        ]
+      ],
+      "solo": "Stay by the flag when attackers back away. Time spent chasing a kill gives another enemy an opening.",
+      "pair": "One player guards the flag. The other rides just far enough to warn of the next attack.",
+      "enemy": "Enemy healer",
+      "opponent": "Use Wound Poison on the enemy taking the heals. Save Kick for a cast that would keep them alive.",
+      "field": "Quest in the Burning Steppes between matches. Scout the approaches to Blackrock Mountain with your group. Avoid chasing opponents into an arriving party.",
+      "goal": 3,
+      "checkLevels": [
+        51,
+        58,
+        50
+      ],
+      "variants": [
+        {
+          "level": 51,
+          "job": "Alterac Valley",
+          "brief": "Hold a bunker for Frostwolf reputation",
+          "title": "Stay until the bunker burns",
+          "queue": "Speak to Kartra Bloodsnarl in Orgrimmar (79.6, 31.0) or Grizzle Halfmane in Undercity (56.6, 86.6). The Frostwolf portal is in Alterac Mountains (63.4, 59.2).",
+          "aim": "Levels 51–60 share this match. Join a group attacking an Alliance bunker. Earn Frostwolf reputation and Honor here. For Rank Points, choose Arathi Basin and defend Farm instead.",
+          "steps": [
+            [
+              "Follow a group inside.",
+              "At Stonehearth or Icewing Bunker, approach in Stealth. Right-click the flag for a 10-second capture if nobody else is doing it. If a teammate starts, protect them."
+            ],
+            [
+              "Guard the flag.",
+              "Report incoming defenders. Hit anyone trying to reclaim the flag and stay until the bunker burns. On defense, help recapture a contested Horde tower before it burns."
+            ],
+            [
+              "Use the return trip.",
+              "Loot Armor Scraps. If you pass Frostwolf Village with 20 scraps, see Smith Regzar (49.5, 82.7) for Enemy Booty or More Booty! before leaving the match. In games lasting at least 20 minutes, holding mines and graveyards at the end helps reputation."
+            ]
+          ],
+          "solo": "At the low end of the bracket, stay close to friendly players. Call enemy numbers and interrupt a capture. If level 60 opponents repeatedly kill you on arrival, try the smaller maps until 58.",
+          "pair": "One teammate watches the stairs. The other stays by the flag. When defenders come in together, delay one and attack the other as a pair.",
+          "enemy": "A higher-level opponent",
+          "opponent": "If you cannot win the duel, stop the next capture and retreat toward your group. Keep Blind available for the second defender.",
+          "field": "Quest in the Burning Steppes between matches. Scout the approaches to Blackrock Mountain with your group. Avoid chasing opponents into an arriving party."
+        },
+        {
+          "job": "Arathi Basin",
+          "brief": "Finish your smaller battlegrounds at 59",
+          "title": "Keep the road to Farm open",
+          "queue": "Use Deze Snowbane in Orgrimmar (79.6, 29.6) or the Hammerfall portal (73.7, 29.3).",
+          "aim": "Warsong Gulch, Arathi Basin and Darkspear Islands move you into separate level 60 games when you level. Finish those matches first. Frostwolf reputation can wait because the Valley keeps the same bracket.",
+          "steps": [
+            [
+              "Count the defenders.",
+              "If Farm is empty, stay by its flag. Otherwise scout toward Blacksmith and report anyone riding past you."
+            ],
+            [
+              "Protect the path back.",
+              "Step between a pursuer and the teammate coming to reinforce Farm. Stun the pursuer and return to the flag."
+            ],
+            [
+              "Watch the objective.",
+              "Hit a player attempting to take the flag. Keep Kick for a heal. If the rest of your team arrives, call which road is clear before you leave."
+            ]
+          ],
+          "solo": "Stay by the flag when attackers back away. Time spent chasing a kill gives another enemy an opening.",
+          "pair": "One player guards the flag. The other rides just far enough to warn of the next attack.",
+          "enemy": "Enemy healer",
+          "opponent": "Use Wound Poison on the enemy taking the heals. Save Kick for a cast that would keep them alive.",
+          "field": "Quest in the Burning Steppes between matches. Scout the approaches to Blackrock Mountain with your group. Avoid chasing opponents into an arriving party.",
+          "level": 59
+        }
+      ],
+      "stages": [
+        [
+          50,
+          "Train Kidney Shot Rank 2 and Ambush Rank 5. Play Arathi Basin. Check Raider Gloves if you’re already Exalted with the Darkspear Raiders. Alterac Valley opens at 51."
+        ],
+        [
+          51,
+          "Join Alterac Valley for Frostwolf reputation. Help hold a bunker until it burns. For Rank Points, play Arathi Basin instead."
+        ],
+        [
+          52,
+          "Upgrade Backstab and Rupture. Stay with your team in Alterac Valley and stop attempts to recapture a bunker."
+        ],
+        [
+          54,
+          "Upgrade Garrote and Sinister Strike. Check how close you are to Honored with Frostwolf Clan before shopping at 55."
+        ],
+        [
+          55,
+          "Compare one weak slot with the Frostwolf Honored rewards before spending Honor at the Hall of Legends. Continue in Alterac Valley for the ring."
+        ],
+        [
+          56,
+          "Train Eviscerate Rank 8. If your Frostwolf gear covers your weak slots, choose Arathi Basin for Rank Points or keep working toward the Exalted ring."
+        ],
+        [
+          58,
+          "Upgrade Sprint, Kick and Ambush. Check the Defilers belt and boots together, then decide which smaller battleground to finish at 59."
+        ],
+        [
+          59,
+          "Finish your Warsong Gulch, Arathi Basin or Darkspear Islands games before leveling. Start with Arathi Basin for The Defilers. You can keep earning Frostwolf Clan reputation in Alterac Valley at 60."
+        ]
+      ],
+      "buyTitle": "Spend for the slot you’ll keep",
+      "rewards": [
+        [
+          50,
+          272100,
+          "Darkspear Raiders · Exalted",
+          "Buy these from Creeg Bothunk north of Ratchet if already eligible. Skip a long grind if your gloves are strong."
+        ],
+        [
+          55,
+          19095,
+          "Frostwolf Clan · Honored",
+          "15 Stamina and 18 Attack Power make this my first neck check. Compare the Honored cloak and belt if your neck is strong."
+        ],
+        [
+          55,
+          272578,
+          "Rank 3 · Sergeant",
+          "At Brave Stonehide choose the Cloak for damage or the Cape for 8 more Stamina. If your back is covered, keep your marks. Check Lady Palanseer’s Walkers and Mantle for a longer Sprint and 40 Attack Power together."
+        ],
+        [
+          55,
+          19325,
+          "Frostwolf Clan · Exalted",
+          "The ring has 1% hit and 1% critical strike chance. The observed price is 75g 55s. Budget for it only if you will wear it at 60."
+        ],
+        [
+          58,
+          20186,
+          "The Defilers · Revered",
+          "Pair with the level 58 Leather Girdle at Honored for 5 extra Stamina. Rutherford Twing is at Hammerfall (73.4, 29.8). Check the pair before replacing either piece."
+        ]
+      ],
+      "exit": "At 59, play your planned small-map matches first. If Frostwolf reputation is your only remaining goal, go ahead and level. The same ring and queue are available at 60."
+    },
+    "6": {
+      "job": "Warsong Gulch",
+      "brief": "Win one flag return before you buy gear",
+      "title": "Try one change on the next chase",
+      "goal": 0,
+      "checkLevels": [
+        60,
+        60,
+        60
+      ],
+      "aim": "Join teammates chasing the enemy carrying your flag. Watch how that player gets away. On the next attempt, change one thing so you can tell whether it helped.",
+      "queue": "Brakgul Deathbringer in Orgrimmar (79.6, 30.6) or Kurden Bloodclaw in Undercity (54.8, 95.0). The Warsong Outriders portal is in the Barrens (47.3, 8.2).",
+      "stages": [
+        [
+          60,
+          "Start with a flag return in Warsong Gulch. Call the exit, delay the escort and right-click the dropped Horde flag. If the carrier escapes, change one thing on the next chase."
+        ]
+      ],
+      "steps": [
+        [
+          "Make the first attempt.",
+          "Call the exit and number of escorts. Sap one who is out of combat, or Blind one who has no damage ticking. Stay on the carrier. Move close enough to right-click the dropped flag immediately."
+        ],
+        [
+          "Identify what cost you the return.",
+          "If you lost contact, save Sprint until the carrier turns up the ramp or leaves the tunnel. If a stun stopped you at the flag, keep the Greater Insignia ready. If a late heal saved the carrier, hold 25 Energy for Kick."
+        ],
+        [
+          "Repeat the chase.",
+          "Try the one adjustment you chose. Did you reach the carrier, stop the heal or click the flag? If you still die before you can act, try a higher-Stamina piece or a defensive trinket before starting a reputation grind."
+        ]
+      ],
+      "solo": "Report the carrier’s route and wait ahead of them for your team. Against a large escort, delaying one player in a narrow passage can do more than chasing the carrier alone.",
+      "pair": "One player stays with the carrier. The other marks the healer and calls when the heal is interrupted. Decide who will click the dropped flag before it falls.",
+      "enemy": "Healer with a guard",
+      "opponent": "Keep the guard free of bleeds for Blind. If the healer uses a trinket on the first stun, call it so your partner can time the next one.",
+      "field": "In world PvP, scout the dungeon approach for your group. Report numbers and direction before you attack. After a battleground, review unused cooldowns and replenish your powders.",
+      "buyTitle": "Choose one slot to improve",
+      "rewards": [
+        [
+          60,
+          22740,
+          "Warsong Outriders · Exalted",
+          "Continue Warsong for legs or bracers if either slot is weak. Spend elsewhere if your current pair is close."
+        ],
+        [
+          60,
+          272105,
+          "Darkspear Raiders · Exalted",
+          "Play Darkspear Islands for shoulders or gloves. Creeg Bothunk is north of Ratchet (65.0, 34.6). These shoulders carry their own crit bonus."
+        ],
+        [
+          60,
+          20194,
+          "The Defilers · Exalted",
+          "Rutherford Twing at Hammerfall (73.4, 29.8) sells these. With both level 58 Defilers pieces, the third piece gives 1% melee crit. Compare the three slots together."
+        ],
+        [
+          55,
+          19325,
+          "Frostwolf Clan · Exalted",
+          "If a ring is weak, see Jekyll Flandring in Alterac Mountains (62.8, 59.6). Keep the level 58 rings if the cost or standing is out of reach."
+        ]
+      ],
+      "exit": "Queue for the faction that supplies your chosen slot. If your priority is Rank Points, choose a smaller map with an active queue. Check the PvP tab after the match and restock before the next one."
+    }
+  },
+  "opponents": [
+    [
+      "Warrior",
+      "Use Evasion while you still have health. If they turn to follow you, Gouge and move back toward your team.",
+      26,
+      "Use Cheap Shot to stop a Warrior chasing your carrier. Use Evasion once the stun ends if they turn on you."
+    ],
+    [
+      "Paladin",
+      "Save Gouge for a heal if the Paladin faces you and no one is hitting them.",
+      12,
+      "Kick a heal. If the Paladin becomes immune, turn to the flag or another enemy and save your next stun."
+    ],
+    [
+      "Hunter",
+      "Approach from the side. Use Sprint when the Hunter starts to pull away. A pet can still interrupt a bandage.",
+      24,
+      "Look for revealed traps before crossing the flag room. Keep Sprint for the gap after the Hunter gets away."
+    ],
+    [
+      "Rogue",
+      "Watch the flag from an angle. If the other Rogue attacks first, use Evasion after you can act.",
+      14,
+      "Use Garrote on a Rogue you intend to chase. Leave them free of bleeds if you need Gouge to hold them in place."
+    ],
+    [
+      "Priest",
+      "Try Gouge if the Priest faces you. Ask a teammate to cover healing casts.",
+      12,
+      "Stand close enough to Kick a heal. If the Priest fears you, use your escape only when the delay threatens the objective."
+    ],
+    [
+      "Shaman",
+      "If a Shaman starts casting from the edge of a fight, move close while your teammate attacks the carrier.",
+      12,
+      "Hold Kick for a heal on the flag carrier. If the Shaman runs, check your flag before you chase."
+    ],
+    [
+      "Mage",
+      "Save Sprint until after the Mage opens a gap. Avoid fighting on top of teammates if they are being hit by area spells.",
+      12,
+      "Save Sprint for Blink and Kick for Polymorph when a cast would leave your flag exposed."
+    ],
+    [
+      "Warlock",
+      "Delay the Warlock and let your carrier pass. Their pet can still attack while the Warlock is unable to act.",
+      22,
+      "Interrupt Fear with Kick. Check for damage ticking on you before spending Vanish."
+    ],
+    [
+      "Druid",
+      "Report where the Druid is heading. Save Sprint for the moment they pull ahead.",
+      26,
+      "Use Cheap Shot while your team catches up. If the Druid changes form and casts a heal, use Kick."
+    ]
+  ]
 }

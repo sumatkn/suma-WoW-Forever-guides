@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — Horde Rogue levels 20–60 (2026-12-14)
+
+- Added the Horde Poisons walkthrough, Farm defense, Darkspear base and flag tactics, rank and Frostwolf choices, and a repeatable flag return exercise at 60.
+- Connected level-specific training, Talented progression, opponents, racial tips, consumable examples and gear choices to each bracket.
+- Added four faction shopping totals, a separate Shadowhide and seal budget and searchable evidence. Kept optional reputation estimates after the written recommendations. Saved XP inputs now follow the selected level and battleground.
+- Extended equipment, skill, talent prerequisite and transition checks. Final browser review remains open.
+
 ## Unreleased — Horde Rogue levels 10–19 (2026-12-13)
 
 - Added the first Warsong Gulch flag return, city trainer and queue directions, level-specific combat choices and an optional Ratchet detour.
