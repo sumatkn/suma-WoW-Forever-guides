@@ -822,7 +822,7 @@
       9,
       "Build the opener",
       "No battleground yet",
-      "Before level 6, use Sinister Strike and Eviscerate. From 6, practice stopping white swings after Gouge. Recover Energy, reposition behind the target and Backstab with a dagger.",
+      "Use Sinister Strike and finish with Eviscerate. After learning Gouge at 6, stop auto-attacking to keep the enemy incapacitated. Let Energy recover, move behind the target and use Backstab if you have a dagger equipped.",
       "Quest in your starting area. Orc and Troll can stage in Razor Hill, Undead in Brill. Windshapers should finish their Horde introduction on Zephras. Head for a capital before your first queue.",
       "Save your money for training. Compare weapon damage first. Keep a dagger and a second one-hander for level 10.",
       "Learn Gouge and stop auto-attacking|Prepare two weapons|Locate a battlemaster"
@@ -832,8 +832,8 @@
       19,
       "Own the return lane",
       "10 for practice · 12 for Kick · 18–19 for wins",
-      "At 10 Sap a separated escort before combat. From 12 Kick a real heal. From 14 Garrote a target you intend to pressure. Keep your Gouge target clean. At 18 Poised saves 10 Energy on your next ability at full Energy out of combat.",
-      "Queue Warsong from Orgrimmar or the northern Barrens. Quest around the Crossroads between runs. Wait until the enemy carrier commits to tunnel or ramp before spending Sprint. Before level 20, rely on teammates for slows.",
+      "At 10, use Sap on an escort who is out of combat. At 12, use Kick to interrupt a heal. At 14, use Garrote on the enemy you intend to keep attacking. A bleed can break Gouge early, so choose a different target for it. At 18, Poised saves 10 Energy on your next ability when you are out of combat at full Energy.",
+      "Queue Warsong from Orgrimmar or the northern Barrens. Quest around the Crossroads while leveling. At 19, pause those quests if you want more games here. Wait until the enemy carrier commits to tunnel or ramp before spending Sprint. Before level 20, rely on teammates for slows.",
       "Aim for Grunt first. Reserve 1g and 5,250 Honor for the Greater Insignia, then check Outriders Honored jewelry at 18. A Deadmines trip for the 19 sword makes sense with a ready group or a long stay.",
       "Reach Grunt or check the rank cap|Compare both level 18 rewards|Return a flag with your team"
     ],
@@ -843,26 +843,26 @@
       "Break the defense",
       "20 for poisons · 26 for stuns · 28–29 for gear",
       "At 20 start The Shattered Salute → Deep Cover → Mission: Possible But Not Probable. Prepare Pick Pocket and lockpicking before the tower. Bring help for the elite. Return to Shenthul in Orgrimmar, then do BOTH steps of Hinott’s Assistance in Tarren Mill. Wait for Serge Hinott to finish the cure and turn in the last quest to learn Poisons. Start with Crippling for contact.",
-      "Queue Basin for Defilers. In the field, quest from Tarren Mill and watch the Hillsbrad Fields approaches. Pick one exposed opponent, then move before reinforcements arrive. In Basin, Sap a lone guard and let your partner start the capture.",
+      "Queue for Arathi Basin to earn reputation with The Defilers. While leveling, quest from Tarren Mill and watch the roads into Hillsbrad Fields. Pick one exposed opponent, then move before reinforcements arrive. In Basin, Sap a lone guard and let your partner start the capture.",
       "At 28, start with the Friendly Talisman against physical burst. Compare the two Honored belts, then the speed boots if already Revered. Meteor Shard covers a dagger gap without waiting for reputation.",
-      "Finish poisons|Practice Cheap Shot into pooled damage|Compare belt and boots at 28"
+      "Finish the Poisons quest chain|At 26, train Cheap Shot and let Energy recover during the stun|At 28, check whether the belt or boots would help"
     ],
     [
       30,
       39,
-      "Control the crossing",
+      "Protect the flag route",
       "30 for Kidney Shot · 34 for Blind · 38–39 for rewards",
       "Open on a separated guard. Delay Kidney Shot until Cheap Shot is ending. Check points before Shank. Once Blind is trained, save it for the unbled escort. Reserve Vanish to interrupt a second capture.",
-      "Queue Islands from the Barrens. Between sessions, scout the roads around Grom’gol in Stranglethorn or quest from Hammerfall near the Basin vendor. A small group can pressure a second base while the enemy contests middle.",
+      "Queue for Darkspear Islands from the Barrens. While leveling, scout the roads around Grom’gol in Stranglethorn or quest from Hammerfall near the Arathi Basin vendor. A small group can pressure a second base while the enemy contests middle.",
       "Use the Raiders seal at 33 for resistance matchups. At 38 the Defilers offer a stronger physical shield. Pair the offensive Outriders ring with the higher-Stamina Raiders ring if both slots need work.",
-      "Try all three maps|Keep a control target free of bleeds|Choose the 38 weapon family"
+      "Defend a base on Darkspear Islands|Avoid bleeds on the enemy you plan to Blind at 34|At 38, compare your weapon options"
     ],
     [
       40,
       49,
       "Force the second fight",
-      "40 for rank review · 44 for Shank · 48–49 for upgrades",
-      "Check H at 40. Use Kidney Shot when one stun wins the objective. Against durable targets, use the current finisher sequence below. Keep one escape for reinforcements.",
+      "40 for rank review · 44 for Shank Rank 2 · 48–49 for upgrades",
+      "Open the PvP panel at 40 to see whether your rank can advance. Use Kidney Shot when one stun wins the objective. Against durable targets, use the current finisher sequence below. Keep one escape for reinforcements.",
       "Use the route between Gadgetzan and the eastern Tanaris camps for world encounters. Move clear of neutral guards. In Basin, fake pressure at Gold Mine, watch the rotation and hit the undefended flag with a teammate.",
       "At 46, use Rune of the Guard Captain for pressure. At 48, consider the Defilers Talisman against physical burst, then compare the crit belt and speed boots. Finish Raiders if close to Exalted for 50.",
       "Check the new rank ceiling|Train Shank rank 2|Decide whether to push Raiders Exalted"
@@ -872,7 +872,7 @@
       59,
       "Choose the right queue",
       "50 for gloves · 51 for Valley · 55 and 58 for gear",
-      "Use the smaller maps at 50. From 51, split sessions between Frostwolf reputation and the three rank maps. If fighting 60s costs too much uptime, return at 58–59. You can finish the ring after 60.",
+      "At 50, play Arathi Basin. From 51, switch to Alterac Valley for Frostwolf Clan reputation. Stay on the smaller maps for Rank Points. If level 60 opponents keep you out of the fight, return at 58–59. You can finish the ring after 60.",
       "Stage at the Frostwolf entrance in Alterac Mountains for Valley. For world fights, scout the Blackrock Mountain approaches from Burning Steppes or Searing Gorge. Look for isolated reinforcements and leave when a full party arrives.",
       "At 50 check Raiders gloves. At 55 fill weak slots with Frostwolf Honored gear. At 58 pair the Defilers Leather Girdle and Boots for 5 extra Stamina. Save the Exalted grind for pieces you will keep.",
       "Check Frostwolf standing|Compare 58 weapons|Finish unspent talent points"
@@ -1072,7 +1072,10 @@
     "https://wowforevertalents.com/rogue/talents/hemorrhage/",
     "https://www.warcrafttavern.com/forever/guides/pvp/",
     "https://forever.wowfun.fyi/en/pvp/premier-high-warlords-weapons/",
-    "https://foreverdb.net/item/272684-premier-high-warlords-quickblade"
+    "https://foreverdb.net/item/272684-premier-high-warlords-quickblade",
+    "https://foreverdb.net/class/Rogue/subtlety?ht=talents&lvl=60&t=1260df.30530021201-3200002-0322232313211011",
+    "https://us.forums.blizzard.com/en/wow/t/wow-forever-twink-battlegrounds/2445001",
+    "https://us.forums.blizzard.com/en/wow/t/allow-players-to-disable-xp-gain/2442539"
   ],
   "train": {
     "1": "Stealth, Sinister Strike, Eviscerate",
@@ -1465,11 +1468,11 @@
   ],
   "exits": [
     "Arrive at 10 with a second usable weapon and money to train.",
-    "If you already have the Honored jewelry, stay for Revered only if the weapon will see use. Otherwise gain 20 for poisons and Basin.",
+    "At 19, stay for a Revered weapon only if you plan to use it for several more matches. Otherwise, continue to 20 for Poisons and Arathi Basin.",
     "Finish the poison quest before pushing 30. Leave once your belt is covered unless the boots are within reach.",
-    "Do not delay 40 solely for a 38 upgrade. Keep the standing and buy the next version later. Check H at 40.",
+    "Do not delay 40 solely for a 38 upgrade. Keep the standing and buy the next version later. Check the rank limit in the PvP panel at 40.",
     "Cross to 50 for Kidney Shot rank 2 and the Raiders gloves if Exalted. Valley starts one level later.",
-    "Finish any planned 59 matches before crossing into the separate 60 queue. Reputation carries forward.",
+    "Finish your planned level 59 games on the smaller maps before entering their separate level 60 queues. You keep your reputation. Alterac Valley still uses the same 51–60 bracket.",
     "Choose the next upgrade by the slot it actually replaces. Compare the gain against the time required, including queue time."
   ],
   "vendors": {
@@ -2142,5 +2145,119 @@
         "Keep the level 50 gloves if gold is tight. Upgrading adds 4 Agility, 1 Strength, 3 Stamina and 15 Armor."
       ]
     ]
-  ]
+  ],
+  "fundamentals": {
+    "builds": [
+      [
+        "All-round PvP",
+        "19/0/32",
+        "Put your first 32 points into Subtlety. Start with three ranks of Master of Deception to make it harder for enemies to spot you in Stealth. Hemorrhage builds combo points for finishing moves. Preparation lets you use Sprint or Vanish a second time, which can turn a missed interception into a flag return. Finish with 19 points in Assassination."
+      ],
+      [
+        "Questing",
+        "16/3/32",
+        "If you spend more time questing than fighting players, take two ranks of Efficient Strikes first. Sinister Strike and Hemorrhage cost 5 less Energy per use. You get Hemorrhage and Preparation two levels later than on the all-round route."
+      ],
+      [
+        "Flag pursuit",
+        "16/9/26",
+        "If roots and slows repeatedly keep you from reaching the flag carrier, take Improved Sprint. At full rank, activating Sprint removes those effects. You keep the first 25 Subtlety points from the all-round route but give up Boot Knife and Death Mark."
+      ]
+    ],
+    "weights": [
+      [
+        "Agility",
+        1,
+        1,
+        1
+      ],
+      [
+        "Stamina",
+        1.15,
+        0.85,
+        1.05
+      ],
+      [
+        "Strength",
+        0.55,
+        0.55,
+        0.55
+      ],
+      [
+        "Attack Power",
+        0.55,
+        0.55,
+        0.55
+      ],
+      [
+        "Hit",
+        11,
+        10,
+        11
+      ],
+      [
+        "Critical strike",
+        9,
+        10,
+        9
+      ],
+      [
+        "Haste",
+        4,
+        6,
+        5
+      ]
+    ],
+    "stops": [
+      [
+        19,
+        0,
+        "Help return your flag. Call the enemy carrier’s route and use Sap on a separated escort before combat.",
+        2,
+        20442,
+        "Take the medallion if your neck slot is empty. If you are still far from Honored and want Poisons, go on to 20 and earn the rest later."
+      ],
+      [
+        29,
+        1,
+        "Defend a base. Report incoming enemies before you interrupt the capture so your team has time to arrive.",
+        1,
+        21120,
+        "Take the physical damage shield if melee attackers keep killing you. Skip it if your trinkets already solve that problem."
+      ],
+      [
+        39,
+        2,
+        "Secure a base before contesting the middle flag. Protect the teammate bringing the flag home.",
+        2,
+        272066,
+        "Choose the extra Stamina if you die before a second stun. Keep a comparable ring and continue to 40."
+      ],
+      [
+        49,
+        1,
+        "Defend an exposed flag while your team moves to another base.",
+        2,
+        20193,
+        "Replace a weak belt. If yours is strong and you are close to Exalted with the Darkspear Raiders, switch to the Islands for the level 50 gloves."
+      ],
+      [
+        59,
+        1,
+        "Finish your planned small-map games before 60. Hold a base and call enemy numbers early.",
+        3,
+        20186,
+        "Consider the boots if movement speed helps you reach an objective. Switch to Alterac Valley for Frostwolf Clan reputation, or continue that goal at 60."
+      ]
+    ],
+    "entry": [
+      "Quest in your starting area. Use Sinister Strike to build combo points, then spend them with Eviscerate. At level 6, learn Gouge and practice stopping your attacks so the enemy stays incapacitated. Train Sap and Sprint at 10, then queue for Warsong Gulch.",
+      "Queue for Warsong Gulch. Follow your flag’s return team and call the enemy carrier’s route before you attack. Save Sprint until you know which exit the carrier is taking.",
+      "Learn Poisons before your first Arathi Basin match. Crippling Poison slows a fleeing enemy, giving you more time to protect a base. Follow the quest steps below, then defend a flag.",
+      "Queue for Darkspear Islands. Help secure a base so your team has somewhere to deliver the middle flag. Once you have a base, intercept pursuers on the return route.",
+      "Open the PvP panel to check your rank progress. Start in Arathi Basin to defend a base and earn reputation with The Defilers. Switch to Darkspear Islands if you are close to Exalted and want the level 50 gloves.",
+      "Queue for Arathi Basin. Alterac Valley opens at 51.",
+      "Start with a flag return in Warsong Gulch. If you lose the carrier, decide whether you used Sprint too early or spent too long stunned. Try one change on the next return before buying gear."
+    ]
+  }
 }
