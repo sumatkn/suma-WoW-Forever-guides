@@ -2,13 +2,21 @@
 
 ## Guide workflow and active branch
 
-[Layered production](docs/PRODUCTION.md#layered-guide-development) applies to new guides and revisions. Use the existing guide action list or the [pass checklist](docs/GUIDE-CHECKLIST.md). Verified the saved instructions, contract, checklist and changelog against intended edits, eight pass rows and consistent tracker columns. Documentation only. No guide rendering or release review performed in this change.
+**Active branch** — `guide/horde-rogue-pvp`. The [Foundation reassessment](drafts/horde-rogue-pvp/FOUNDATION.md) covers the seven level ranges and supporting references in revision 10. The [action list](drafts/horde-rogue-pvp/ACTION-LIST.md) reconciles the earlier eleven actions with the current HTML. The HTML, renderer and underlying game data are unchanged. Publication remains on hold.
 
-Revision 10 • Darkspear Raiders. Indexed 43 tooltips from a 53-offer vendor and added 14 Rogue options to data/pvp/horde-darkspear.json. Rebuild and stale checks passed. Verified all 14 Darkspear and 33 Warsong entries at 360 and 1280 px offline, saved selections, the level 48 total and 1,080 build cases. Personal discounts unknown. Next, review the full guide before release.
+**Next** — Pass 2, Start here. Write the opening so a new player can start at 1 or resume at their level without setting up a planner. Check fresh entry, level 20 and saved progress before moving to 1–9. Keep later mechanics, vendor verification and release work in the action list.
+
+**Development strategy** — The [eight passes](docs/PRODUCTION.md#layered-guide-development) now require a written default, [content checks](docs/PRODUCTION.md#content-acceptance), [clear terminology](docs/GUIDE-STANDARD.md#content-voice) and a [reader walkthrough](docs/QUALITY-REVIEW.md#reader-walkthrough). Reuse the [checklist](docs/GUIDE-CHECKLIST.md) or the existing guide tracker.
+
+**Validation** — Matched the local HTML to the branch copy and inspected it offline in Chrome. Checked fresh entry, all seven level ranges, talent timing, a standing change and rank versus faction goals. The opening defaults to 19, the level 20 checklist gets ahead of training and the level 60 automatic suggestion lacks equipment context. See the reassessment for the digest and observations. This was a targeted reading check. Full regression and release review are pending.
+
+## Earlier Rogue implementation and tests
+
+Revision 10 • Darkspear Raiders. Indexed 43 tooltips from a 53-offer vendor and added 14 Rogue options to data/pvp/horde-darkspear.json. Rebuild and stale checks passed. Verified all 14 Darkspear and 33 Warsong entries at 360 and 1280 px offline, saved selections, the level 48 total and 1,080 build cases. Personal discounts unknown.
 
 Revision 9 • Warsong Outriders. Reviewed 62 captures and recorded 33 Rogue choices in data/pvp/horde-warsong.json. Verified all 33 shopping entries at 360 and 1280 px offline, saved selections, rune warning, jewelry total, 1,080 build cases and the stale check. Discounts remain unconfirmed. Full release review pending.
 
-Rogue PvP vendor content pass • reviewed 139 screenshots. Updated data/pvp, draft template, builder and dist/horde-rogue-pvp.html. Rebuild and stale checks passed. Offline vendor panels checked at 360 and 1280 px, including Don Julio’s price. Revision 8 reconciled the bracket kits with vendor inventory. All eight Shadowhide mark types match the ForeverDB vendor listing. Mindfang price remains a reference only. Offline checks passed for 1,080 build combinations and 560 kit interactions at each of 360 and 1280 px, including requirement changes and armor navigation. Also corrected Shank and Poised energy guidance, removed the duplicate low-level opener and checked ability transitions across 1,080 combinations. Next, verify any remaining discrepancies in live pricing and complete the release review before publishing. Final review pending.
+Rogue PvP vendor content pass • reviewed 139 screenshots. Updated data/pvp, draft template, builder and dist/horde-rogue-pvp.html. Rebuild and stale checks passed. Offline vendor panels checked at 360 and 1280 px, including Don Julio’s price. Revision 8 reconciled the bracket kits with vendor inventory. All eight Shadowhide mark types match the ForeverDB vendor listing. Mindfang price remains a reference only. Offline checks passed for 1,080 build combinations and 560 kit interactions at each of 360 and 1280 px, including requirement changes and armor navigation. Also corrected Shank and Poised energy guidance, removed the duplicate low-level opener and checked ability transitions across 1,080 combinations. Remaining price discrepancies and release review are tracked above.
 
 ## Earlier Mage work • 1 December 2026
 
