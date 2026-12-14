@@ -1,29 +1,51 @@
-# Horde Rogue PvP • ordered action list for owner review
+# Horde Rogue PvP • action list
 
-13 December 2026 • draft revision 6 • publication on hold
+**Revision 10 · Publication on hold.** [Foundation reassessment](FOUNDATION.md) complete. The HTML is unchanged. The existing material is the starting point for Content. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
 
-The earlier CONTENT-QA.md covers revision 1. Use this list for the revised draft. Completed means the stated change is in the draft. Partial means the remaining work below is still required.
+## Next action
 
-| Order | Status | Work and acceptance check |
+**Pass 2, Start here.** Write the opening in [template.html](template.html), using [guide.json](guide.json) for authored guide data. State who this is for, what to do first and why the default build suits that job. Explain the optional settings after the recommendation. Avoid unrelated calculator or visual changes.
+
+**Acceptance check.** Open the rebuilt guide with no saved state. Can a new player begin at level 1, describe the first practice fight and identify the first battleground without choosing a build or entering Legacy, standing or match rates? Then enter at level 20. The player should find the Poisons prerequisite and the reason to do it before queuing, with Cheap Shot reserved for later. Record the result and any dependency on the 20–29 section. Resume a saved level without silently resetting it. Apply the [content checks](../../docs/PRODUCTION.md#content-acceptance) before marking the opening done.
+
+## Section tracker
+
+D means done for that pass only. Blank means pending in this reassessment. A marks one active section. B means a specific blocker and needs a note. Prior implementation and tests remain evidence for future checks. The next section is queued until writing begins.
+
+| Section | 1 Foundation | 2 Content | 3 Mechanics | 4 Accuracy | 5 Optimization | 6 Presentation | 7 QA | 8 Polish | Evidence or check result |
+|---|---|---|---|---|---|---|---|---|---|
+| Start here | D | | | | | | | | Fresh entry opens at 19. Teach the level 1 default and direct entry. |
+| 1–9 | D | | | | | | | | Keep the first quest pull. Define auto-attacks and explain the Gouge exercise. |
+| 10–19 | D | | | | | | | | Split first return, rank goal and optional level 18 purchase. |
+| 20–29 | D | | | | | | | | Both Hinott steps present. Separate level 20 preparation from level 26 practice. |
+| 30–39 | D | | | | | | | | Replace the three-map checklist with a base and flag objective. |
+| 40–49 | D | | | | | | | | Reconcile Basin advice with Islands suggestion. Explain the rank check and Shank Rank 2. |
+| 50–59 | D | | | | | | | | Distinguish 50 from 51, rank from Frostwolf progress and 55 from 58 purchases. |
+| 60 | D | | | | | | | | Diagnosis exists. Teach one return, one adjustment and one retry before shopping. |
+| Builds, training and opponents | D | | | | | | | | Put build names and tradeoffs before controls. Bring the relevant lesson into each bracket. |
+| Maps, vendors and equipment | D | | | | | | | | Connect each objective to one reward or reason to skip it. Retain 17-slot comparisons. |
+| Planner, weights and sources | D | | | | | | | | Explain inputs and limits. Reconcile the level 60 seal example with the route. |
+
+## Revision 6 actions reconciled with revision 10
+
+| Original action | Evidence retained | Remaining work and pass |
 |---|---|---|
-| 1 | Complete | Record the in-game Legacy evidence. See data/legacy/talented.json. Well Rested 5/5 precedes Talented. Minimum spend for Talented ranks 1–5 is 6–10. Rank zero needs no investment. Active talent eligibility advances with the perk, per owner confirmation. Trainer skills retain their levels. |
-| 2 | Complete | Restore the missing Hinott’s Assistance steps in sequence. Surface level-specific training, powders, poison timing and trap skills before combat instructions. Use Brave Stonehide for the Grunt trinket. |
-| 3 | Partial | Tested Control, Efficiency and Mobility through 60. Corrected an extra hidden allocation and added an exact 51-point assertion. Mobility trades Death Mark for Improved Sprint and Precision. Check every prerequisite arrow in the current game and compare with a Combat-focused alternative before making a meta claim. |
-| 4 | Complete | Split rank from standing objectives. Reset progress when changing standing, exclude Valley from rank recommendations and allow a specific faction target. Use observed reputation per match and optional XP inputs for bracket forecasts. |
-| 5 | Partial | Verify marks, hand-in NPCs, repeatability, XP and normal versus Call to Arms reputation for each bracket. Regular and Call to Arms sessions now have separate saved rates per map. Current examples are quest-specific. Do not extrapolate the examples as repeatable payouts. Collect a match log for each map before adding default rates. |
-| 6 | Partial | Compare two loadouts across 17 positions for each PvP bracket and 60. The 106-entry catalog includes dungeon, crafted, quest, auction and reputation alternatives. Replace generic fillers where justified. Audit item availability, off-hand restrictions, competing raid gear at 60 and enchant options before calling any loadout absolute BiS. |
-| 7 | Partial | All 62 faction/rank rows have a reference or observed price. Brave Stonehide’s Greater Insignia showed 1g plus 5,250 Honor on 13 December. Seven screenshots cover 51 Hall of Legends offers. All 22 Thunderhorn items now have tooltip records. The catalog includes 12 one-hand and ranged options. The other 10 are held separately. Stonehide level 55 accessories and the Rank 7 standard are documented. Confirm remaining mark identities, discount status and the 16 separate Warsong price conflicts. Show only supported tiers. |
-| 8 | Partial | Documented the community level 60 hit target and the 2% Precision contribution for Mobility. Validate percentage-to-rating conversions and PvP hit thresholds by bracket. Keep editorial weights labeled until combat data supports changes. Test dagger and slow main-hand sequences against equivalent armor. |
-| 9 | Partial | Review the revised order in actual play. Bracket entry and endpoint, trainer route, talent timing, equipment, map notes, racial advice and current combat toolkit are present. Expand matchup coverage, poison preparation, profession and consumable costs, and per-bracket exit checks. |
-| 10 | Complete for this draft | Chrome offline sweep covered 1,080 level/rank/build combinations, 17 gear positions per PvP bracket, Legacy totals, Death Mark timing, standing reset, rank choice, 106 catalog dialogs, level 55 and Rank 3/4/7 gates, corrected text-option filtering, level 19 bracket exclusions and level 60 Rank 14 gates and checklist persistence. Checked 360 px width at seven levels and inspected desktop loadout and mobile screenshots. This tests the guide, not game mechanics. |
-| 11 | Pending review | Resolve remaining evidence gaps and integrate the dedicated renderer with the shared release checks. The draft builder now reads the shared Legacy file and passed a byte-identical rebuild and stale-output check. Repeat QA against the final digest. Obtain owner review before publication. |
+| 1. Legacy | [Shared evidence](../../data/legacy/talented.json) and advancement schedule retained. | Content. Explain zero investment before optional Well Rested and Talented costs. |
+| 2. Unlocks | Both Hinott steps, powders, trap skills and Brave Stonehide are present. | Content. Put prerequisites before combat. Verify individual skill and supply requirements during Accuracy. |
+| 3. Builds | Three routes and 51-point schedules remain. | Mechanics. Check prerequisites in game. Compare a Combat alternative in Optimization before making any broad ranking claim. |
+| 4. Rank and reputation | Explicit objectives work. Changing standing reset prior progress in the walkthrough. | Content. Explain what changes the written choice. Retain the separation of Valley and rank objectives. |
+| 5. Rates and turn-ins | Separate regular and Call to Arms observations exist. | Accuracy. Confirm NPCs, marks, repeatability and experience before assuming payouts. Leave rates blank without map-specific samples. |
+| 6. Equipment | Two 17-slot views per PvP band and 131 distinct catalog IDs. | Accuracy and Optimization. Review generic slots, availability, off-hand restrictions, enchants and realistic alternatives, including raid competition at 60. |
+| 7. Vendors | Later work added Rogue armor, seals and four faction inventories. Retain the Greater Insignia purchase row and Shadowhide mark evidence. | Accuracy. Reconcile remaining discounts, Mindfang and prior Warsong discrepancies against the newer captures. Keep unknowns out of required totals. |
+| 8. Combat math | Editorial weights and examples exist. | Mechanics and Optimization. Check hit thresholds by level, rating conversion, Precision and equivalent-target comparisons before stronger claims. |
+| 9. Player route | Seven brackets, trainer data, exit text and tactics exist. | Content. Follow the order above. Include poison use, optional profession and consumable costs, solo and partner tactics and a reason to leave each bracket. |
+| 10. Regression | Earlier technical checks remain tied to those builds. [Focused walkthrough](FOUNDATION.md#what-was-checked) covers this reassessment. | QA. Repeat offline, saved-state, mobile, desktop, eligibility and reader checks on the revised HTML. |
+| 11. Release | Dedicated renderer remains in use. | Keep release on hold. Resolve material gaps, check shared release integration, rebuild, test and complete [final review](../../docs/QUALITY-REVIEW.md) against the final digest. Obtain owner review before publication. |
 
-## Review checkpoints
+## Keep these regression cases
 
-- At 19 choose Outriders and Revered. Confirm the weapon goal stays visible after Honored.
-- At 25 choose Control and Talented 5. Confirm Hemorrhage and a ten-point Legacy investment. At 26 check Preparation. Compare Efficiency, which spends two Combat points first.
-- At 35 compare Control with Talented 5 and 0. Death Mark should appear only for the first choice.
-- At 51 switch between Rank Points and Frostwolf. Check the change in map and objective.
-- At 60 compare both sets, including weapons and the reputation cost of Don Julio’s Band.
-
-Reviewed local HTML SHA-256 • 74FED96F3D39EDF50B184C6D758FA0BF98A712C5E460D55684D3C9998AAA8C6F
+- At 19 with Honored Warsong Outriders, select Revered. The weapon goal stays visible.
+- At 25 with Talented 5, the default shows Hemorrhage and ten Legacy points spent. At 26 check Preparation. Compare the two-point Combat opening.
+- At 35 compare Talented 5 and 0. Death Mark should be available only on the first default schedule.
+- At 51 switch between Rank Points and Frostwolf Clan. Check the map, reason and next objective.
+- At 60 compare both loadouts, including weapons and the cost and standing for Don Julio’s Band. Verify that a reputation suggestion cannot masquerade as a personalized upgrade.
