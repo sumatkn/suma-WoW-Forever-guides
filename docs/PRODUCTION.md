@@ -46,14 +46,38 @@ Apply this workflow to every guide, including revisions. The requested player ou
 
 | Pass | Work | Ready to move on when |
 |---|---|---|
-| 1. Foundation | Map audience, constraints, progression and sections. | Every requested outcome has a home and dependencies are visible. |
-| 2. Content | Draft usable instructions across the guide. | Each section tells the player what to do, when and why, or identifies a specific blocker. |
+| 1. Foundation | Specify the reader, prior knowledge, outcome and default route. Map current content, gaps and dependencies in reading order. | Every requested outcome has a home. A reader can trace the proposed route from entry to completion without configuring optional tools. |
+| 2. Content | Write one section at a time in player order. Apply the [content checks](#content-acceptance) to decisions and transitions. | The default route works in prose. Each applicable section passes a reader check. Mark an unresolved essential step blocked, then continue independent work. |
 | 3. Mechanics | Check the rules and calculations behind each decision. | Each material recommendation has a defensible rationale and its assumptions are recorded. |
 | 4. Accuracy | Check edition, patch, ranks, eligibility, prices and sources as applicable. | Material claims have evidence, a supported fallback or an explicit blocker. |
 | 5. Optimization | Compare realistic alternatives for the stated objective. | A practical default and the conditions that change it are clear. |
 | 6. Presentation | Render and inspect hierarchy, navigation, interactions and readability. | The player can find and follow the instructions at desktop and mobile widths. |
 | 7. QA | Exercise the rendered guide and check cross-section consistency. | Applicable tests have recorded results and failures have actionable entries. |
 | 8. Final polish | Resolve defects and perform the [mandatory final review](QUALITY-REVIEW.md). | The exact final revision passes the release criteria and has a review record. |
+
+### Content acceptance
+
+**The player must be able to follow the recommended route without configuring a planner, scoring gear, interpreting a database or opening another guide.** Retain ordinary navigation and relevant level or character selection. Essential instructions belong on the route. A tool may tailor the advice or explain a tradeoff. Where a tool itself is the requested deliverable, show a usable starting example and explain the result.
+
+For each instructional section, answer these questions in the course of the writing. Use the questions to review the section, without imposing a heading or repeated paragraph for each one.
+
+| Check | What the reader should understand |
+|---|---|
+| Purpose | What will I accomplish? |
+| Context | Why does this matter at this point? |
+| Recommendation | What should I do first given the stated starting conditions? |
+| Reasoning | Which benefit or tradeoff makes this the practical choice? |
+| Prerequisites | What must I know, have, unlock or be able to reach before I start? |
+| Execution | Where do I go, what do I do and in what order? |
+| Alternatives | What specific condition changes the recommendation, and what do I do then? |
+| Completion | How do I recognize success, or know when to stop investing? |
+| Transition | What do I do next, and when? |
+
+Read the section once using only the stated starting conditions. Record the action a new reader can take, the reason and the next step in the existing tracker. Try the most consequential exception if there is one. If the text amounts to “compare these choices,” supplies a label with no explanation or depends on an optional field, fix that gap before marking the section done. For reference sections, check that the player can identify when to consult them, interpret the result and return to the route.
+
+Apply [content voice](GUIDE-STANDARD.md#content-voice) throughout. Explain optional tools beside their first use. State what decision the tool helps with, what inputs mean, what happens if they are blank, how to interpret the result and what it cannot infer. Put the written default before customization. Keep saved preferences and automatic suggestions distinguishable from that default.
+
+Make a small supporting change when needed to teach the current step. Track unrelated features and deeper comparisons for the appropriate pass. A pass can move forward around a blocked section, but the block stays visible until resolved. Neither a successful build nor a working calculator establishes that the instructions are usable.
 
 ### When to stop researching
 
