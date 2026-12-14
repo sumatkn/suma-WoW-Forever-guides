@@ -3,7 +3,7 @@
 'use strict'
 const fs=require('node:fs')
 const path=require('node:path')
-const run=(checks,source,rules)=>{
+const run=(checks,source,rules,saved={})=>{
  const code=source.split('<script>')[1].split('</script>')[0]
  const els={},defaults={race:'Orc',build:'0',legacy:'0',level:'1',rank:'0',eng:'0',goal:'auto',targetRep:'0',filter:'0',sampleType:'Regular',sampleMap:'0'}
  function node(id=''){
@@ -14,7 +14,7 @@ const run=(checks,source,rules)=>{
  let all=[...Object.keys(defaults),'xp','avg','minutes','gained','games',...[0,1,2,3].flatMap(i=>['s'+i,'p'+i,'r'+i])]
  let doc={getElementById:id=>id?(els[id]??=node(id)):null,querySelectorAll:s=>all.map(x=>doc.getElementById(x)),createComment:()=>node(),addEventListener(){}}
  let f=new Function("document","location","window","localStorage","rules",code+"\nreturn ("+checks+")()")
- return f(doc,{hash:''},{addEventListener(){}},{getItem(){return null},setItem(){}},rules)
+ return f(doc,{hash:''},{addEventListener(){}},{getItem(){return JSON.stringify(saved)},setItem(){}},rules)
 }
 
 const checks=()=>{
@@ -70,5 +70,8 @@ const checks=()=>{
  ok(!txt('links').includes('undefined'),'source labels')
  return {count,dialogs,verified:'allocation, skills, eligibility, goals, mark budgets, four faction totals'}
 }
-const html=fs.readFileSync(path.join(__dirname,'../../dist/horde-rogue-pvp.html'),'utf8')
-console.log(run(checks,html,require('./talent-rules.json')))
+module.exports=run
+if(require.main===module){
+ const html=fs.readFileSync(path.join(__dirname,'../../dist/horde-rogue-pvp.html'),'utf8')
+ console.log(run(checks,html,require('./talent-rules.json')))
+}

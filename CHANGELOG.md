@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — Horde Rogue Content pass for levels 20–29 (2026-12-14)
+
+- Explained how to resume the Poisons chain, recover from a failed solo attempt, make the first coating and defend Farm with or without poison.
+- Connected combat advice to the selected build, level and Talented rank. Added level 28 gear choices and a worked level 29 XP decision.
+- Recorded the nine Content findings and the limits of the focused script checks. Stopped for review at the requested chapter boundary.
+
 ## Unreleased — Section decisions and Rogue reassessment (2026-12-14)
 
 - Require a recorded result per section and pass before advancing, including the default, an exception, supporting evidence, its limits and any requested stopping point.

@@ -2,13 +2,45 @@
 
 **Revision 15 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
 
-## Next action
+## Review checkpoint
 
-**Pass 2 · Levels 20–29 only.** Start at 20 with no Legacy points, no reputation or equipment assumed and optional fields blank. A solo Rogue should be able to learn Poisons or safely defer the tower, claim and defend Farm, decide what to buy and recognize when to leave at 29. Check direct entry and exceptions before giving the owner an assessment. Stop there.
+**Stop here for owner review.** The levels 20–29 Content pass is complete. No other section is active. The handoff at level 30 is the final line of this lesson. No later chapter or pass has been advanced. Publication remains on hold.
+
+## Content decision for levels 20 to 29
+
+**Expected result.** A solo Horde Rogue at 20 with no assumed reputation, Legacy points, special equipment or partner can prepare for Arathi Basin, keep Farm red and decide whether to stay at 29. Optional inputs stay blank. A stalled quest must leave the player with a useful job.
+
+| Content check | Observed result in the compiled lesson |
+|---|---|
+| Purpose | Stop a capture at Farm and hold it until reinforcements arrive. Success is visible on the map even without a kill. |
+| Context | The nearest Horde base earns resources. Crippling Poison slows a runner so the Rogue can turn back toward the flag. |
+| Recommendation | Visit Shenthul first. Queue for Arathi Basin, claim Farm if unclaimed, or protect the player taking it. |
+| Reasoning | Attacking the player at the flag interrupts the capture. Leaving to pursue a wounded opponent exposes the flag. |
+| Prerequisites | Before the tower, check Pick Pocket, Pick Lock and Thieves’ Tools. About 75 Lockpicking is a practice target. The route explains the ship, trainer, materials and separate training fee. |
+| Execution | Follow the two flares and salute, take the key, clear the tower, loot the head and cache, return to Shenthul and complete both Hinott quests. Prepare the first coating. Read the map colors, call the attack, interrupt the flag attempt and recover a contested base. |
+| Alternatives | If Gallywix is too hard, defend without poison. Return with help or more levels and use Fizzule’s Whistle on approach. The direct-entry route keeps recovery steps accessible. With a partner, split road and flag duties. |
+| Completion | Check for Poisons in the spellbook and watch the Farm icon turn solid red. At 28, look for the Friendly Talisman against physical damage or the Honored belt for a weak waist slot. Skip a long wait for boots. |
+| Transition | Play the longer session at 29. With 1,200 XP to go, a displayed 2,000 XP hand-in ends the stay. Check the live reward, play first and turn in when ready. The handoff names the next training visit and destination. |
+
+### Evidence and limits for 20–29
+
+- Read the generated default from level 20 with optional sections closed. At 25, all four race choices retained the tower instructions. The default build gave Ghostly Strike advice, while Cheap Shot remained a future training step until 26. A player with Talented 5 received the all-round build’s Ghostly Strike at 20. The Questing route with no extra points waited until 27.
+- Tried the stalled tower, no dagger, a guarded flag and an XP shortfall. With 1,000 reputation left at 100 per game and 600 XP left at 150 per game, the planner estimates ten games needed and only four before leveling. It recommends finishing the desired matches without counting on that reward. Separately checked the targets after changing standing.
+- Ran `python3 build.py --check` and [`node basin.cjs`](basin.cjs) in this directory. All 180 combinations of 10 levels, 3 builds and 6 Talented ranks passed the focused script assertions. Checked three existing task meanings with supplied saved values. Inspected generated HTML fragments for the ten levels, including collapsed sections and local link targets. Compared authoring data with revision 14. Only bracket index 2 and its source records changed.
+- These are a reading review and script tests with a minimal document. They do not establish visual quality, real browser persistence or live game behavior. The Chromium executable was unavailable. Check actual turn-in rewards, discounts and skill thresholds in their respective later passes. The known issues outside this bracket remain open.
+- The guide links the [Horde quest sequence](https://foreverdb.net/quest-chain/deep-cover), [tower recovery](https://polestar.guide/guides/class/rogue/poisons-horde), [poison recipes](https://foreverdb.net/class/Rogue/poisons), [Arathi Basin rules](https://www.wowhead.com/forever/guide/pvp/arathi-basin-overview-guide), [Ghostly Strike](https://www.wowhead.com/forever/spell=14278/ghostly-strike) and [quest 8162](https://www.wowhead.com/forever/quest=8162/cut-arathor-supply-lines). The reward example uses the initial version only. Equipment choices follow the [captured Defilers inventory](../../data/pvp/horde-defilers.json).
+
+**Disposition** — Accepted for Content only. Await owner assessment before any further work.
+
+### Revision 15 fingerprints
+
+- horde-rogue-pvp.html SHA-256 `95fdf7f8d6a97403e7f4119391fbcc58b4179ccdbfd762f8307a1a02651c9b99`
+- guide.json SHA-256 `b999961a0a647e7c845c04e1ee30a975c40244a7e580c49cac60ec8999ec2604`
+- template.html SHA-256 `b62a8f5b76373f1e641aedfe5c7aa5df8dbbbdc8e881f98b940e791e61afdbf3`
 
 ## Reassessment of revision 14
 
-Restored the revision 13 acceptance baseline. All eleven Foundation entries and the first three Content entries retain their evidence. Reopened eight Content entries and cleared 26 unsupported completions across Mechanics, Accuracy and Optimization. The other chapters remain drafts. The following open items belong to separate reviews.
+Restored the revision 13 acceptance baseline. All eleven Foundation entries and the first three Content entries retain their evidence. Reopened eight Content entries before reviewing 20–29 and cleared 26 unsupported completions across Mechanics, Accuracy and Optimization. The other chapters remain drafts. The following open items belong to separate reviews.
 
 - Check bracket-specific stat priorities and practical gear options. Existing build weights span every bracket. No best-in-slot claim has been established.
 - At 51, choosing Rank Points directs the player to Farm while the checklist still asks about Frostwolf standing. Reconcile before approving that section.
@@ -73,7 +105,7 @@ D means done for that pass only. Blank means pending in this reassessment. A mar
 | Start here and fundamentals | D | D | | | | | | | Revision 11. Revisit bracket-specific weights in the relevant later pass. |
 | 1–9 | D | D | | | | | | | Revision 12. First fight and handoff to Warsong Gulch. |
 | 10–19 | D | D | | | | | | | Revision 13. Flag return and exit decision. Price verification remains open. |
-| 20–29 | D | A | | | | | | | Pass 2 only. Check the route with blank inputs, a delayed tower and an early talent unlock. |
+| 20–29 | D | D | | | | | | | [Revision 15 decision](#content-decision-for-levels-20-to-29). Default and exceptions checked. Stopped for owner review. |
 | 30–39 | D |  | | | | | | | Draft. Check how a new player takes and defends the first base. |
 | 40–49 | D |  | | | | | | | Draft. Check when the faction switch is worthwhile. |
 | 50–59 | D |  | | | | | | | Draft. Resolve the level 51 objective mismatch. |

@@ -2,9 +2,11 @@
 
 ## Guide workflow and active branch
 
-The [Horde Rogue PvP guide](dist/horde-rogue-pvp.html) on `guide/horde-rogue-pvp` is a draft. Publication remains on hold. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md) supersedes the broad status claims in revision 14. The first three Content entries retain their decisions. Later chapters and supporting sections are preliminary.
+**Stopped for owner review after levels 20–29.** Revision 15 of the [Horde Rogue PvP guide](dist/horde-rogue-pvp.html) is on `guide/horde-rogue-pvp`. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) records eleven Foundation decisions and four Content decisions through level 29. No other section is active. All later passes remain open. Publication is on hold.
 
-**Next action** — Pass 2, levels 20–29 only. Read the route with optional inputs blank, test the tower fallback and a direct entry, record the nine Content checks and stop for owner review. The other sections, later passes and [final review](docs/QUALITY-REVIEW.md) remain open.
+The [20–29 decision](drafts/horde-rogue-pvp/ACTION-LIST.md#content-decision-for-levels-20-to-29) records all nine checks, the direct entry and alternative cases, supporting sources and digests. The build check and [180 focused script combinations](drafts/horde-rogue-pvp/basin.cjs) passed. Browser layout, actual saved sessions and live gameplay remain unverified.
+
+**Next action** — Review the recorded 20–29 decision with the owner before any further work. Preserve the later drafts and deferred issues in the tracker.
 
 Follow the [section decision procedure](docs/PRODUCTION.md#section-decisions). The previous 1,080 script combinations and 131 catalog targets covered selected behaviors. They did not establish instructional coverage or final browser compatibility. See the tracker for remaining defects and historical results.
 

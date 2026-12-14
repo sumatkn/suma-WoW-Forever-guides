@@ -840,11 +840,11 @@
     [
       20,
       29,
-      "Hold Farm in Arathi Basin",
+      "Claim Farm and hold it until help arrives",
       "Arathi Basin",
-      "Start the Poisons quests with Shenthul in Orgrimmar. Take Crippling Poison into Arathi Basin to slow attackers. If the tower stalls you, practice defending Farm while you level.",
-      "Between queues, quest from Tarren Mill in Hillsbrad. If you meet another player on the road, practice closing the gap after they turn to run. Leave when their teammates arrive.",
-      "At 28, start with the Talisman if physical damage is a problem. Compare the two leather belts at Honored. Take a speed upgrade at Revered only if you will use it.",
+      "Visit Shenthul in Orgrimmar for Poisons. Crippling Poison helps you keep a runner in reach. If the tower is too hard alone, try defending Farm in Arathi Basin while you wait for help.",
+      "Quest around Tarren Mill in Hillsbrad Foothills. If an enemy runs for help, practice turning back before their teammates arrive. At Farm, that same decision keeps you close enough to stop the next capture.",
+      "Keep leveling while you earn reputation. All three rewards below require level 28. Start with the Talisman if physical damage is the problem. Otherwise save for a belt if yours is weak.",
       "Finish the Poisons quest chain|At 26, train Cheap Shot and let Energy recover during the stun|At 28, check whether the belt or boots would help"
     ],
     [
@@ -1136,7 +1136,14 @@
     "https://conquestcapped.com/guides/wow-forever/subtlety-rogue-pvp-stats/",
     "https://www.wowhead.com/forever/guide/legacy-system-overview-rewards",
     "https://www.wowhead.com/forever/quest=7224/enemy-booty",
-    "https://www.wowhead.com/forever/spell=13220/wound-poison"
+    "https://www.wowhead.com/forever/spell=13220/wound-poison",
+    "https://foreverdb.net/item/8066-fizzules-whistle",
+    "https://www.wowhead.com/forever/spell=9991/touch-of-zanzil",
+    "https://foreverdb.net/class/Rogue/poisons",
+    "https://www.wowhead.com/forever/spell=14278/ghostly-strike",
+    "https://www.wowhead.com/forever/spell=1329283/shank",
+    "https://www.wowhead.com/forever/spell=2836/detect-traps",
+    "https://www.wowhead.com/forever/spell=13976/initiative?rank=3"
   ],
   "train": {
     "1": "Stealth, Sinister Strike, Eviscerate",
@@ -1530,7 +1537,7 @@
   "exits": [
     "At 10, visit your Rogue trainer and equip your second weapon. Queue for Warsong Gulch and help return the Horde flag.",
     "At 20, visit Shenthul in Orgrimmar (43.1, 53.5). Start The Shattered Salute to learn Poisons through the Horde quest chain, then try Arathi Basin.",
-    "At 29, play before handing in quests. The level 20 version of Cut Arathor Supply Lines lists 2,000 XP. If the reward shown would bring you to 30, save that turn-in. Leave once you have a good belt unless the boots are close. At 30 train Kidney Shot and Disarm Trap, then try Darkspear Islands.",
+    "Plan your longest Arathi Basin session at 29, after training your level 28 skills. Stay for a useful upgrade if you are close, especially a belt at Honored. If you already have a good belt, skip the long grind for boots and keep leveling. At 30, train Kidney Shot and Disarm Trap, then try Darkspear Islands.",
     "At 39, stay for a ring you can reach soon or for more games with your group. At 40, check your rank progress and return to Arathi Basin. You keep your Raiders reputation.",
     "Stay at 49 for a useful reward you can reach in a few matches. If the grind is long, keep leveling. Train Kidney Shot Rank 2 at 50. Alterac Valley opens at 51.",
     "At 59, play your planned small-map matches first. If Frostwolf reputation is your only remaining goal, go ahead and level. The same ring and queue are available at 60.",
@@ -2103,15 +2110,15 @@
     [
       [
         21568,
-        "At Friendly, consider this for resistance against casters. Keep your control break and swap the second trinket for the Talisman against physical damage."
+        "At Friendly with Warsong Outriders, use Rune of Duty against spells. At 28, use Defiler’s Talisman in that slot against physical attacks. If you own the Greater Insignia of the Horde, keep it equipped to break a stun or escape a root."
       ],
       [
         20191,
-        "Keep this for 30 more Armor. The level 28 Chain Girdle is also leather and trades that Armor for 1 Stamina at the same 24 AP."
+        "Choose this belt for 30 extra Armor. The level 28 Chain Girdle is also leather and gives 1 more Stamina instead. Both give 24 Attack Power."
       ],
       [
         20188,
-        "Both pairs increase run speed. Leather gives 30 more Armor and Chain gives 1 more Agility. The later Chain versions are mail."
+        "Both pairs increase run speed. The Leather Boots give 30 more Armor. The level 28 Chain Greaves give 1 more Agility. Check the armor type again before buying a higher-level pair."
       ]
     ],
     [
@@ -2659,7 +2666,14 @@
     "https://www.wowhead.com/forever/guide/legacy-system-overview-rewards": "Wowhead • Legacy gold discount and reagent perks",
     "https://www.wowhead.com/forever/quest=7224/enemy-booty": "Wowhead • Enemy Booty at level 51",
     "https://www.wowhead.com/forever/spell=13220/wound-poison": "Wowhead • first Wound Poison recipe",
-    "https://foreverdb.net/class/Rogue/subtlety?ht=talents&lvl=60&t=1260df.30530021201-3200002-0322232313211011": "ForeverDB • Rogue talent tiers, ranks and effects"
+    "https://foreverdb.net/class/Rogue/subtlety?ht=talents&lvl=60&t=1260df.30530021201-3200002-0322232313211011": "ForeverDB • Rogue talent tiers, ranks and effects",
+    "https://foreverdb.net/item/8066-fizzules-whistle": "ForeverDB • Fizzule’s Whistle and returning to the tower",
+    "https://www.wowhead.com/forever/spell=9991/touch-of-zanzil": "Wowhead • Touch of Zanzil and Stealth",
+    "https://foreverdb.net/class/Rogue/poisons": "ForeverDB • Crippling Poison training and recipes",
+    "https://www.wowhead.com/forever/spell=14278/ghostly-strike": "Wowhead • Ghostly Strike and its seven-second follow-up",
+    "https://www.wowhead.com/forever/spell=1329283/shank": "Wowhead • Shank Rank 1",
+    "https://www.wowhead.com/forever/spell=2836/detect-traps": "Wowhead • Detect Traps at level 24",
+    "https://www.wowhead.com/forever/spell=13976/initiative?rank=3": "Wowhead • Initiative and extra combo points"
   },
   "poisons": [
     [
@@ -2691,82 +2705,130 @@
   "supplies": "Rekkul in Orgrimmar (42.2, 49.6) lists Essence of Pain for 50c and Empty Vial for 20c. Five of each cost 3s 50c for five doses. Keep extra gold for training.",
   "campaign": {
     "2": {
-      "brief": "Hold Farm in Arathi Basin",
-      "queue": "In Orgrimmar, speak to Deze Snowbane in the Valley of Honor (79.6, 29.6). Coming from Tarren Mill? The Hammerfall portal in Arathi Highlands (73.7, 29.3) also works. In Undercity, use Sir Malory Wheeler in the throne room (61.2, 92.4).",
-      "aim": "Every base your team holds earns resources. Start at Farm, the nearest Horde base. If a teammate stays there, offer to watch the road from Blacksmith. See who needs help before riding away.",
+      "brief": "Claim Farm and hold it until help arrives",
+      "queue": "See Deze Snowbane in Orgrimmar’s Valley of Honor (79.6, 29.6) or Sir Malory Wheeler in the Undercity throne room (61.2, 92.4). Already in Arathi Highlands? Use the portal in Hammerfall (73.7, 29.3).",
+      "aim": "Head to Farm, the closest base to the Horde start. Each base you hold earns resources for your team. If you still need Poisons, start with Shenthul in Orgrimmar or join a match while you wait for help at the tower.",
       "stages": [
         [
           20,
-          "Start the Poisons quests with Shenthul in Orgrimmar. Take Crippling Poison into Arathi Basin to slow attackers. If the tower stalls you, practice defending Farm while you level."
+          "Visit Shenthul in Orgrimmar for Poisons. Crippling Poison helps you keep a runner in reach. If the tower is too hard alone, try defending Farm in Arathi Basin while you wait for help."
         ],
         [
           22,
-          "Train Vanish and carry Flash Powder. At Farm, break away after stopping a capture, then watch for a second attempt."
+          "Train Vanish and carry Flash Powder. Stop a capture at Farm, then hide nearby and watch for a second attempt."
         ],
         [
           24,
-          "Train Shank and Detect Traps. Check the approach to Farm and use Shank after spending Energy."
+          "Train Shank and Detect Traps. Spend some Energy before using Shank so you have room to recover it. Watch for traps on the way to Farm."
+        ],
+        [
+          25,
+          "Stay close to Farm when a wounded enemy runs. If they draw you away, a second player can take the flag."
         ],
         [
           26,
-          "Train Cheap Shot. Stun the player taking Farm, then save enough Energy to interrupt a heal."
+          "Train Cheap Shot. Stun the attacker at Farm, let Energy recover and strike again if they try to take the flag."
         ],
         [
           28,
-          "Check the level 28 Defilers rewards at Hammerfall. Buy the Talisman if physical attacks keep killing you before help arrives."
+          "Check The Defilers in your Reputation panel. If physical attacks keep killing you before help arrives, look for Defiler’s Talisman at Friendly."
         ],
         [
           29,
-          "Play your longer Arathi Basin session before turning in marks. If the next upgrade is far away, continue to 30 for Kidney Shot and Darkspear Islands."
+          "Play your planned Arathi Basin matches before turning in quests. Keep leveling if you already have a good belt and the next useful reward is still far away."
         ]
       ],
       "steps": [
         [
-          "Report the attack.",
-          "Stay in Stealth a few steps from the flag with a clear path to it. Call “/bg Farm, two from Blacksmith” as soon as you see them."
+          "Gray means unclaimed.",
+          "If nobody is taking Farm, right-click the flag and stay still for 10 seconds. Damage interrupts you. If a teammate starts first, stand between them and the road and intercept anyone approaching."
         ],
         [
-          "Hit the player touching the flag.",
-          "A capture takes 10 seconds. Any damage stops the attempt. Strike immediately if you arrived late. Ignore a second player trying to lead you away."
+          "Half red means the Horde is taking it.",
+          "Guard the flag for 60 seconds. Solid red means Farm is earning resources for the Horde. Stay in Stealth within striking distance. If another defender stays, watch the road from Blacksmith."
         ],
         [
-          "Recover a contested base.",
-          "If the Alliance finishes the capture on a Horde base, you have 60 seconds to reclaim it. Have a teammate keep attackers away while you right-click the flag and finish the channel. Stay until the Horde controls it."
+          "Call for help and stop the capture.",
+          "Report the location, enemy count and direction in battleground chat. Try “Farm, two from Blacksmith.” If someone is already touching the flag, hit them first. Any damage stops the attempt. Let a fleeing opponent go."
+        ],
+        [
+          "Half blue means the Alliance is taking it.",
+          "If Farm was solid red, finish your own 10-second capture before the enemy’s 60 seconds run out. That restores Horde control immediately. If Farm is already solid blue, regroup, take the flag together and guard it through the full countdown."
         ]
       ],
-      "solo": "Against two attackers, interrupt each attempt and use Evasion early against melee. You win time for reinforcements even when you cannot kill either opponent.",
-      "pair": "One of you watches the road while the other stays close to the flag. To take an enemy base, Sap a lone guard out of combat and have your partner start capturing immediately. Be ready if the guard breaks free.",
-      "enemy": "Hunter",
-      "opponent": "Approach from the side and keep Sprint for the moment the Hunter pulls away. If the pet keeps hitting you, Gouging the Hunter alone won’t give you a safe chance to bandage.",
-      "field": "Between queues, quest from Tarren Mill in Hillsbrad. If you meet another player on the road, practice closing the gap after they turn to run. Leave when their teammates arrive.",
+      "solo": "Against two attackers, hit whoever tries to take the flag. Use Evasion early against melee attacks. Keeping Farm red until help arrives is a win even without a kill.",
+      "pair": "One of you watches the road while the other guards the flag. To retake a base, use Sap on a lone guard out of combat. Your partner should start capturing immediately. Be ready to stop the guard if they break free.",
+      "enemy": "Against a Hunter",
+      "opponent": "If the Hunter backs away, keep guarding the flag. Gouge can stop the Hunter, but their pet can still interrupt your bandage.",
+      "field": "Quest around Tarren Mill in Hillsbrad Foothills. If an enemy runs for help, practice turning back before their teammates arrive. At Farm, that same decision keeps you close enough to stop the next capture.",
       "rewards": [
         [
           28,
           21120,
           "Friendly",
-          "Use this in the second trinket slot against physical damage. At level 28 it absorbs 347–423 physical damage for up to 15 seconds. Keep the Greater Insignia equipped."
+          "Choose this trinket if melee attacks kill you before help arrives. Use it as attackers reach you to absorb 347–423 physical damage for up to 15 seconds. Its cooldown is 3 minutes."
         ],
         [
           28,
           20152,
           "Honored",
-          "My default belt if the slot is weak. Despite its name, the level 28 version is leather. Both belts give 24 Attack Power. Choose 1 extra Stamina here or 30 extra Armor on the Leather Girdle."
+          "Take the Chain Girdle for a weak waist slot. At 28 it is leather. Both belts give 24 Attack Power. This one has 1 more Stamina. Keep the Leather Girdle if you already have it and prefer its 30 extra Armor."
         ],
         [
           28,
           20157,
           "Revered",
-          "Take the movement speed if you often arrive late and have no equivalent effect. These level 28 greaves are leather. They trade 30 Armor for 1 Agility compared with the Leather Boots."
+          "Choose these leather greaves if you need a speed boost. Both pairs increase run speed. The greaves give 1 more Agility and the Leather Boots give 30 more Armor."
         ]
       ],
-      "exit": "At 29, play before handing in quests. The level 20 version of Cut Arathor Supply Lines lists 2,000 XP. If the reward shown would bring you to 30, save that turn-in. Leave once you have a good belt unless the boots are close. At 30 train Kidney Shot and Disarm Trap, then try Darkspear Islands.",
+      "exit": "Plan your longest Arathi Basin session at 29, after training your level 28 skills. Stay for a useful upgrade if you are close, especially a belt at Honored. If you already have a good belt, skip the long grind for boots and keep leveling. At 30, train Kidney Shot and Disarm Trap, then try Darkspear Islands.",
       "goal": 1,
       "job": "Arathi Basin · Farm defense",
       "checkLevels": [
         20,
         26,
         28
-      ]
+      ],
+      "title": "What to do at the Farm flag",
+      "buyTitle": "Which Defilers reward is worth staying for?",
+      "chain": [
+        [
+          "Start in Orgrimmar.",
+          "Find Shenthul in the Cleft of Shadow (43.1, 53.5). Accept The Shattered Salute. Target him and type /salute after he salutes you. Turn it in and accept Deep Cover. Check your spellbook for Pick Pocket and Pick Lock. Ask Shenthul for any missing training before leaving."
+        ],
+        [
+          "Bring Thieves’ Tools.",
+          "Keep the set from Wrenix or buy one from Rekkul nearby (42.2, 49.6) for a listed 15s. For five doses of Crippling Poison, buy five Essence of Pain and five Empty Vials here."
+        ],
+        [
+          "Practice if needed.",
+          "Aim for about 75 Lockpicking as a preparation target. If you need practice, pick Buccaneer’s Strongboxes on the middle deck of the Tide Razor, the beached ship south of Ratchet."
+        ],
+        [
+          "Make contact at the tower.",
+          "Go north of the Sludge Fen in the Barrens. With the tower in sight, use the Flare Gun twice before approaching Taskmaster Fizzule (55.4, 5.5). Target him, type /salute and wait until he is friendly. Turn in Deep Cover, keep Fizzule’s Whistle and accept Mission: Possible But Not Probable."
+        ],
+        [
+          "Get the key before fighting.",
+          "In Stealth, use Pick Pocket on Foreman Silixiz outside the tower. Look for Silixiz’s Tower Key in your bags. Clear two Mutated Venture Co. Drones downstairs, two Venture Co. Patrollers on the next floor and two Venture Co. Lookouts above them."
+        ],
+        [
+          "Take a partner upstairs if possible.",
+          "Grand Foreman Puzik Gallywix is an elite. If you cannot beat him solo, leave the quest in your log, defend Farm without poison and return with help or a few more levels. Use Fizzule’s Whistle to identify yourself before approaching Fizzule again."
+        ],
+        [
+          "Open the lockbox last.",
+          "Loot Gallywix’s Head. Use Pick Lock on his lockbox for the Cache of Zanzil’s Altered Mixture. If your skill is too low, practice at the ship. Touch of Zanzil reduces Agility and makes you easier to spot in Stealth. If the box poisons you, avoid extra fights. Take the key, head and cache to Shenthul even if the poison wears off."
+        ],
+        [
+          "Finish both parts of Hinott’s Assistance.",
+          "Accept Hinott’s Assistance from Shenthul. Take the sample by zeppelin to Tirisfal Glades, then follow the road south through Silverpine Forest to Tarren Mill in Hillsbrad Foothills. Give it to Serge Hinott (61.6, 19.2). Accept the second quest with the same name, wait for the cure and speak to him again. Check your spellbook for Poisons."
+        ]
+      ],
+      "coating": "Visit Carolyn Ward in Undercity (83.8, 71.5) on your way back or see your usual Rogue trainer. Learn Crippling Poison if needed. The listed training fee is 43s. Open Poisons, combine one Essence of Pain and one Empty Vial, then use the dose on your off hand or your only weapon.",
+      "supplies": "At Rekkul’s listed prices, five doses cost 3s 50c in materials. Each takes one Essence of Pain (50c) and one Empty Vial (20c). Training and tools are separate.",
+      "reputation": "Earn reputation with The Defilers by playing Arathi Basin. Check the Reputation panel after each match. Aim for Friendly first, then Honored if your belt is weak. In Hammerfall, ask Deathstalker Mortis about Cut Arathor Supply Lines. The first version lists a win and one Arathi Basin Mark of Honor for 200 reputation. Check the exact requirements in your quest log.",
+      "xpExample": "Forever has no XP lock. Check your experience bar after each match. The first version of Cut Arathor Supply Lines lists 2,000 experience points (XP). If you need 1,200 XP to reach 30 and your quest shows 2,000 XP, save the turn-in until after your last game."
     },
     "3": {
       "goal": 2,
