@@ -2,13 +2,13 @@
 
 ## Guide workflow and active branch
 
-**Active branch** — `guide/horde-rogue-pvp`. The [Foundation reassessment](drafts/horde-rogue-pvp/FOUNDATION.md) covers the seven level ranges and supporting references in revision 10. The [action list](drafts/horde-rogue-pvp/ACTION-LIST.md) reconciles the earlier eleven actions with the current HTML. The HTML, renderer and underlying game data are unchanged. Publication remains on hold.
+**Active branch** — `guide/horde-rogue-pvp`. Revision 11 of the [Horde Rogue PvP draft](dist/horde-rogue-pvp.html) opens with general and situational talent builds, gear decisions, stat weights and battleground reputation stops. The [action list](drafts/horde-rogue-pvp/ACTION-LIST.md) records the completed opening, [Foundation](drafts/horde-rogue-pvp/FOUNDATION.md) and remaining checks. Publication remains on hold.
 
-**Next** — Pass 2, Start here. Write the opening so a new player can start at 1 or resume at their level without setting up a planner. Check fresh entry, level 20 and saved progress before moving to 1–9. Keep later mechanics, vendor verification and release work in the action list.
+**Next** — Pass 2, levels 1–9. Teach the first fight, stopping attacks after Gouge and the transition to level 10. Include a path without a dagger. Defer detailed mechanics, vendor verification and final review to their scheduled passes.
 
 **Development strategy** — The [eight passes](docs/PRODUCTION.md#layered-guide-development) now require a written default, [content checks](docs/PRODUCTION.md#content-acceptance), [clear terminology](docs/GUIDE-STANDARD.md#content-voice) and a [reader walkthrough](docs/QUALITY-REVIEW.md#reader-walkthrough). Reuse the [checklist](docs/GUIDE-CHECKLIST.md) or the existing guide tracker.
 
-**Validation** — Matched the local HTML to the branch copy and inspected it offline in Chrome. Checked fresh entry, all seven level ranges, talent timing, a standing change and rank versus faction goals. The opening defaults to 19, the level 20 checklist gets ahead of training and the level 60 automatic suggestion lacks equipment context. See the reassessment for the digest and observations. This was a targeted reading check. Full regression and release review are pending.
+**Validation** — Rebuilt the standalone guide and checked for stale output. Offline Chrome checks passed at 360 and 1280 px for the new opening, build and gear comparisons, five bracket stops, saved character and vendor panels. The existing sweep passed 1,080 combinations and 131 catalog dialogs. See the action list for the artifact digest. Live XP behavior and the relative value of the stat weights remain unverified.
 
 ## Earlier Rogue implementation and tests
 
