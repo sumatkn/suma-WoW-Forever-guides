@@ -2,11 +2,11 @@
 
 ## Guide workflow and active branch
 
-**Stopped for owner review after levels 20–29.** Revision 15 of the [Horde Rogue PvP guide](dist/horde-rogue-pvp.html) is on `guide/horde-rogue-pvp`. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) records eleven Foundation decisions and four Content decisions through level 29. No other section is active. All later passes remain open. Publication is on hold.
+**Stopped for owner review after levels 30–39.** Revision 16 of the [Horde Rogue PvP guide](dist/horde-rogue-pvp.html) is on `guide/horde-rogue-pvp`. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) records eleven Foundation decisions and five Content decisions through level 39. No section is active. All later passes remain open. Publication is on hold.
 
-The [20–29 decision](drafts/horde-rogue-pvp/ACTION-LIST.md#content-decision-for-levels-20-to-29) records all nine checks, the direct entry and alternative cases, supporting sources and digests. The build check and [180 focused script combinations](drafts/horde-rogue-pvp/basin.cjs) passed. Browser layout, actual saved sessions and live gameplay remain unverified.
+The [30–39 decision](drafts/horde-rogue-pvp/ACTION-LIST.md#content-decision-for-levels-30-to-39) records all nine checks, direct entry, alternatives, references and digests. The build check and [180 focused script combinations](drafts/horde-rogue-pvp/islands.cjs) passed. The banner interaction and reward sequence need live confirmation. Browser layout and actual saved sessions remain unverified.
 
-**Next action** — Review the recorded 20–29 decision with the owner before any further work. Preserve the later drafts and deferred issues in the tracker.
+**Next action** — Review the 30–39 decision with the owner. No further chapter or pass is authorized at this checkpoint.
 
 Follow the [section decision procedure](docs/PRODUCTION.md#section-decisions). The previous 1,080 script combinations and 131 catalog targets covered selected behaviors. They did not establish instructional coverage or final browser compatibility. See the tracker for remaining defects and historical results.
 

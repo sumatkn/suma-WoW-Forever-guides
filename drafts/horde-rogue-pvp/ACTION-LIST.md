@@ -1,10 +1,49 @@
 # Horde Rogue PvP • action list
 
-**Revision 15 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
+**Revision 16 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
 
 ## Review checkpoint
 
-**Stop here for owner review.** The levels 20–29 Content pass is complete. No other section is active. The handoff at level 30 is the final line of this lesson. No later chapter or pass has been advanced. Publication remains on hold.
+**Stopped for owner review after levels 30–39.** The Content decision below is the only new acceptance. No section is active. The sentence directing the reader to Arathi Basin at 40 ends this lesson. Later chapters retain their draft status. Publication remains on hold.
+
+## Content decision for levels 30 to 39
+
+**Expected result.** An unranked solo Horde Rogue at 30, with the all-round build, no Talented ranks and no planner entries, can defend a base on Darkspear Islands. The player can recover when the intended destination falls and decide whether another reward is worth staying for at 39.
+
+| Content check | Observed result in the compiled lesson |
+|---|---|
+| Purpose | Secure a place to deliver the middle flag. The solo task succeeds when Camp or Ruins belongs to the Horde, even if nobody has taken the flag. |
+| Context | Holding a base generates points and gives the carrier a destination. A Rogue who leaves to chase an attacker can lose both advantages. |
+| Recommendation | Train Kidney Shot and Disarm Trap, queue for one game and go to Camp. Cover Ruins if Camp has several players and Ruins has none. |
+| Reasoning | The two southern bases are close to the Horde start. A sole defender protects the banner. With a partner, one can intercept the chase while the other protects the destination. |
+| Prerequisites | The lesson names trainers, battlemaster locations, the Merchant Coast portal, coatings and powders. A player missing Poisons can defend with stuns and return to the embedded quest instructions. |
+| Execution | Check the banner, guard the player taking it and wait for the map to show ownership. Report the count and base. Premeditation, Cheap Shot and Initiative fill five points. Reserve 25 Energy for Kidney Shot if the carrier needs more time. Choose Eviscerate for an immediate finish. |
+| Alternatives | Redirect the carrier if Camp falls. With no friendly base, take one first. At 34, Blind can stop a second pursuer if damage will not break it. Without powder, use Gouge on an enemy facing you. |
+| Completion | Recognize ownership on the map. At 38, the extra 6 Stamina on Insurgent’s Band favors surviving a counterattack. Compare Legionnaire’s Band for offense and keep a main-hand dagger if relying on Ambush or Backstab. |
+| Transition | Plan the longest session for 39. With 100 reputation and 1,200 XP left, a 150 reputation and 1,500 XP offer unlocks the purchase as the player leaves the bracket. Play first, then check the rank limit and queue Arathi Basin at 40. |
+
+### Evidence and limits for 30–39
+
+- Read the generated level 30 route with optional controls untouched and extra sections closed. Checked direct entry at 34 for all four races, the expanded equipment comparison at 38 and the XP decision at 39. Verified that the default does not invent a match rate. Tested an empty approach, an occupied banner, the loss of the destination and missing powder as reading scenarios.
+- The planner with 1,000 reputation left and 100 per game needs ten games. With 600 XP left at 150 per game it allows about four. Four or ten games remaining triggered the warning. Twelve left two to use the reward. Also checked the automatic Honored and Revered targets and an explicit Friendly goal.
+- Ran `python3 build.py --check` and [`node islands.cjs`](islands.cjs) from this directory. All 180 combinations of levels 30–39, three builds and six Talented settings passed the focused assertions. At 35, Talented 5 on the all-round route exposed Death Mark. With zero extra points it stayed absent. Checked the generated chapter links and purchase buttons at all ten levels and compared the data with revision 15. Changes are limited to this chapter, its Darkspear turn-in and supporting references.
+- The new tasks measure southern base ownership, a second pursuer and the ring decision. Revision 13 and 15 used the same positional keys for different activities. Supplied old `c30`, `c31` and `c32` values leave all three new boxes clear. Supplied named values restore the matching tasks. Old data remains stored. Other brackets’ tasks are unchanged.
+- The check uses a minimal document and parsed HTML fragments. Chromium was unavailable. No browser persistence, layout, in-game timing or live reward verification is implied. Recheck the banner interaction and defense prompts in the client. The lesson uses the map for completion and gives a guard role when the banner is unavailable. Confirm turn-in order, repeat rewards and any modifiers before projecting reputation rates. Optimization, including bracket-specific weights, remains open.
+
+### Sources for the 30–39 decisions
+
+- [Blizzard’s objectives and queues](https://news.blizzard.com/en-gb/article/24307308/battle-for-the-darkspear-islands-in-world-of-warcraft-forever), [Wowhead’s Forever PvP guide](https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards), [ForeverDB map positions](https://foreverdb.net/guide/battleground-strategies), [Horde starting area](https://wowforeverinfo.com/guides/darkspear-islands/) and [player documentation of assault and defense states](https://www.curseforge.com/wow/addons/battleground-map-forever). Camp first is an editorial recommendation. No exact capture timer is assumed.
+- [Kidney Shot](https://www.wowhead.com/forever/spell=408/kidney-shot), [Blind](https://www.wowhead.com/forever/spell=2094), [Disarm Trap](https://www.wowhead.com/forever/changes/spellbook/rogue/disarm-trap), [Initiative](https://www.wowhead.com/forever/guide/classes/rogue/subtlety/overview-pve-dps), [Boot Knife](https://www.wowhead.com/forever/spell=1329286/boot-knife) and [poison recipes](https://foreverdb.net/class/Rogue/poisons).
+- The [Darkspear Raiders](../../data/pvp/horde-darkspear.json) and [Warsong Outriders](../../data/pvp/horde-warsong.json) records supply the item comparisons. The identically named quests [98887](https://www.wowhead.com/forever/quest=98887/conflict-at-darkspear-islands) and [98888](https://www.wowhead.com/forever/quest=98888) list 150 and 100 reputation respectively. The [1,500 XP example](https://www.foreverdb.app/en/forever/quests/98887/conflict-at-darkspear-islands) is conditional on the actual offer.
+
+**Disposition** — Accepted for Content only. Await owner review.
+
+### Revision 16 fingerprints
+
+- horde-rogue-pvp.html SHA-256 `519b8f93a29fe64c2865f508024db94c96373f84427cdbac1571ef0e3d357ec4`
+- guide.json SHA-256 `4ed2525a77e2e6e12cc4b28a46adb127d08dea6ccf88df61107d126fd3a86e8d`
+- template.html SHA-256 `001103ca4c80cbf14b6cc98c55dee11f69c9dbeb057c36d7d3970de6d78d5fe8`
+- islands.cjs SHA-256 `275b90a4f2de73965823e1230f2be362313a8e88f2611fd987e7bf5c2e7245be`
 
 ## Content decision for levels 20 to 29
 
@@ -105,8 +144,8 @@ D means done for that pass only. Blank means pending in this reassessment. A mar
 | Start here and fundamentals | D | D | | | | | | | Revision 11. Revisit bracket-specific weights in the relevant later pass. |
 | 1–9 | D | D | | | | | | | Revision 12. First fight and handoff to Warsong Gulch. |
 | 10–19 | D | D | | | | | | | Revision 13. Flag return and exit decision. Price verification remains open. |
-| 20–29 | D | D | | | | | | | [Revision 15 decision](#content-decision-for-levels-20-to-29). Default and exceptions checked. Stopped for owner review. |
-| 30–39 | D |  | | | | | | | Draft. Check how a new player takes and defends the first base. |
+| 20–29 | D | D | | | | | | | [Revision 15 decision](#content-decision-for-levels-20-to-29). Default and exceptions checked. |
+| 30–39 | D | D | | | | | | | [Revision 16 decision](#content-decision-for-levels-30-to-39). Base defense, carrier route and XP decision checked. Stopped for owner review. |
 | 40–49 | D |  | | | | | | | Draft. Check when the faction switch is worthwhile. |
 | 50–59 | D |  | | | | | | | Draft. Resolve the level 51 objective mismatch. |
 | 60 | D |  | | | | | | | Draft. Recheck the retry exercise and previous saved tasks. |

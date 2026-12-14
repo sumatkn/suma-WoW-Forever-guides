@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — Horde Rogue Content pass for levels 30–39 (2026-12-14)
+
+- Added a first defense at Camp or Ruins, a response to a lost destination and separate solo and partner instructions for Darkspear Islands.
+- Connected Rogue training, coatings, finishing moves and Blind to the fight. Gave the revised tasks distinct saved keys for this bracket.
+- Compared the level 38 rings, distinguished two mark turn-ins and worked through a level 39 XP decision. Checked the automatic recommendation against the available games.
+- Recorded the Content decision and stopped for owner review. Later chapters remain drafts.
+
 ## Unreleased — Horde Rogue Content pass for levels 20–29 (2026-12-14)
 
 - Explained how to resume the Poisons chain, recover from a failed solo attempt, make the first coating and defend Farm with or without poison.

@@ -850,12 +850,12 @@
     [
       30,
       39,
-      "Secure a base for your flag carrier",
+      "Hold Camp so your team can bring the flag home",
       "Darkspear Islands",
-      "Train Kidney Shot and Disarm Trap. Queue for Darkspear Islands. Stay with a group heading to a base before going after the flag.",
-      "Quest from Grom’gol in Stranglethorn Vale. On the road, pick a fight only if you have a way back to cover. Try staying within Kick range as an enemy caster moves.",
-      "Aim for the ring at Honored if you need health. Spend time on the Revered mace only if you can use it and will keep it.",
-      "Protect a base until your carrier scores|At 34, delay a pursuer with Blind|At 38, compare both rings and your main hand"
+      "Train Kidney Shot and Disarm Trap, then queue for one game of Darkspear Islands. Defend Camp in the southwest.",
+      "If the queue is slow, quest near Grom’gol Base Camp in Stranglethorn Vale. At 39, skip questing while you wait if the experience would end your stay.",
+      "At 38, aim for Honored and buy Insurgent’s Band if you often die before your second stun. If you survive comfortably, favor Agility.",
+      "Hold Camp or Ruins until the Horde owns it|From 34, keep a second pursuer out of the fight with Blind|From 38, decide whether to stay for Insurgent’s Band"
     ],
     [
       40,
@@ -1143,7 +1143,21 @@
     "https://www.wowhead.com/forever/spell=14278/ghostly-strike",
     "https://www.wowhead.com/forever/spell=1329283/shank",
     "https://www.wowhead.com/forever/spell=2836/detect-traps",
-    "https://www.wowhead.com/forever/spell=13976/initiative?rank=3"
+    "https://www.wowhead.com/forever/spell=13976/initiative?rank=3",
+    "https://news.blizzard.com/en-gb/article/24307308/battle-for-the-darkspear-islands-in-world-of-warcraft-forever",
+    "https://foreverdb.net/guide/battleground-strategies",
+    "https://wowforeverinfo.com/guides/darkspear-islands/",
+    "https://www.curseforge.com/wow/addons/battleground-map-forever",
+    "https://www.wowhead.com/forever/npc=265684/darkspear-islands-battlemaster",
+    "https://www.wowhead.com/forever/npc=263570/creeg-bothunk",
+    "https://www.wowhead.com/forever/quest=98887/conflict-at-darkspear-islands",
+    "https://www.foreverdb.app/en/forever/quests/98887/conflict-at-darkspear-islands",
+    "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/overview-pve-dps",
+    "https://www.wowhead.com/forever/changes/talents/rogue/boot-knife",
+    "https://www.wowhead.com/forever/changes/spellbook/rogue/disarm-trap",
+    "https://www.wowhead.com/forever/changes/talents/rogue/premeditation",
+    "https://www.wowhead.com/forever/spell=1329286/boot-knife",
+    "https://foreverdb.net/npc/263570-creeg-bothunk"
   ],
   "train": {
     "1": "Stealth, Sinister Strike, Eviscerate",
@@ -1471,7 +1485,7 @@
   "turnins": [
     "In the 10–19 bracket, check Quell the Silverwing Usurpers with Captain Shatterskull at Mor’shan Base Camp or Battle of Warsong Gulch with a Horde Warbringer. Check the XP reward before turning in marks. A flag capture’s Honor award is separate from reputation.",
     "At Hammerfall, ask Deathstalker Mortis about Cut Arathor Supply Lines. Quest 8162 starts at 20 and lists a win, one mark, 200 reputation and 2,000 XP. Its objective text mentions a crate. Match the item request in your quest log and avoid assuming these are repeat rewards.",
-    "Horde Warbringer • check the Conflict at Darkspear Islands quest. The level 30 version lists three marks for 100 rep.",
+    "A win normally gives three marks and a loss gives one. For Conflict at Darkspear Islands (levels 30–39), bring three Darkspear Islands Marks of Honor to a Horde Warbringer. Check whether your version offers 150 or 100 reputation with the Darkspear Raiders.",
     "In Alterac Valley, take 20 Armor Scraps to Smith Regzar in Frostwolf Village (49.5, 82.7) for Enemy Booty. Look for More Booty! on later visits. Turn them in before leaving. At 20 minutes the long-match bonus applies. Holding mines and graveyards at the end helps reputation."
   ],
   "matchups": [
@@ -1538,7 +1552,7 @@
     "At 10, visit your Rogue trainer and equip your second weapon. Queue for Warsong Gulch and help return the Horde flag.",
     "At 20, visit Shenthul in Orgrimmar (43.1, 53.5). Start The Shattered Salute to learn Poisons through the Horde quest chain, then try Arathi Basin.",
     "Plan your longest Arathi Basin session at 29, after training your level 28 skills. Stay for a useful upgrade if you are close, especially a belt at Honored. If you already have a good belt, skip the long grind for boots and keep leveling. At 30, train Kidney Shot and Disarm Trap, then try Darkspear Islands.",
-    "At 39, stay for a ring you can reach soon or for more games with your group. At 40, check your rank progress and return to Arathi Basin. You keep your Raiders reputation.",
+    "Stay for the ring if you can earn it soon and still have time to wear it. Otherwise, finish your planned games and move on. You keep your Darkspear Raiders reputation. At 40, check your rank limit in the PvP tab and queue for Arathi Basin.",
     "Stay at 49 for a useful reward you can reach in a few matches. If the grind is long, keep leveling. Train Kidney Shot Rank 2 at 50. Alterac Valley opens at 51.",
     "At 59, play your planned small-map matches first. If Frostwolf reputation is your only remaining goal, go ahead and level. The same ring and queue are available at 60.",
     "Queue for the faction that supplies your chosen slot. If your priority is Rank Points, choose a smaller map with an active queue. Check the PvP tab after the match and restock before the next one."
@@ -2124,7 +2138,7 @@
     [
       [
         272062,
-        "Keep this in the second slot for its resistances. Against physical openers, the level 38 Talisman absorbs 442–538 for up to 15 seconds."
+        "Use the Seal against spells. For physical attacks, the level 38 Defiler’s Talisman absorbs 442–538 damage for up to 15 seconds."
       ],
       [
         20187,
@@ -2673,7 +2687,22 @@
     "https://www.wowhead.com/forever/spell=14278/ghostly-strike": "Wowhead • Ghostly Strike and its seven-second follow-up",
     "https://www.wowhead.com/forever/spell=1329283/shank": "Wowhead • Shank Rank 1",
     "https://www.wowhead.com/forever/spell=2836/detect-traps": "Wowhead • Detect Traps at level 24",
-    "https://www.wowhead.com/forever/spell=13976/initiative?rank=3": "Wowhead • Initiative and extra combo points"
+    "https://www.wowhead.com/forever/spell=13976/initiative?rank=3": "Wowhead • Initiative and extra combo points",
+    "https://news.blizzard.com/en-gb/article/24307308/battle-for-the-darkspear-islands-in-world-of-warcraft-forever": "Blizzard • Where to queue and how to score on Darkspear Islands",
+    "https://foreverdb.net/guide/battleground-strategies": "ForeverDB • Darkspear Islands map positions",
+    "https://wowforeverinfo.com/guides/darkspear-islands/": "WoW Forever Info • Horde start and routes to Camp and Ruins",
+    "https://www.curseforge.com/wow/addons/battleground-map-forever": "Battleground Map Forever • Assault and defense indicators",
+    "https://www.wowhead.com/forever/npc=265684/darkspear-islands-battlemaster": "Wowhead • Darkspear Islands Battlemaster",
+    "https://www.wowhead.com/forever/npc=263570/creeg-bothunk": "Wowhead • Creeg Bothunk, Darkspear Raiders Quartermaster",
+    "https://www.wowhead.com/forever/quest=98887/conflict-at-darkspear-islands": "Wowhead • Conflict at Darkspear Islands, 150 reputation",
+    "https://www.foreverdb.app/en/forever/quests/98887/conflict-at-darkspear-islands": "ForeverDB • Quest 98887, XP and the Undercity Warbringer",
+    "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/overview-pve-dps": "Wowhead • Initiative changes in Forever",
+    "https://www.wowhead.com/forever/changes/talents/rogue/boot-knife": "Wowhead • Boot Knife and Shank",
+    "https://www.wowhead.com/forever/changes/spellbook/rogue/disarm-trap": "Wowhead • Disarm Trap range and cast time",
+    "https://www.wowhead.com/forever/quest=98888": "Wowhead • Conflict at Darkspear Islands, 100 reputation",
+    "https://www.wowhead.com/forever/changes/talents/rogue/premeditation": "Wowhead • Premeditation and its two combo points",
+    "https://www.wowhead.com/forever/spell=1329286/boot-knife": "Wowhead • Boot Knife at five ranks",
+    "https://foreverdb.net/npc/263570-creeg-bothunk": "ForeverDB • Creeg Bothunk on the Merchant Coast"
   },
   "poisons": [
     [
@@ -2833,85 +2862,101 @@
     "3": {
       "goal": 2,
       "job": "Darkspear Islands",
-      "brief": "Secure a base for your flag carrier",
-      "title": "Bring the middle flag home",
-      "queue": "Take the portal at the Darkspear Raiders’ base on the Merchant Coast, north of Ratchet in the Barrens. If you are already in a capital, ask a guard for the battlemasters and choose Darkspear Islands.",
-      "aim": "Each of the four bases earns points over time. Your team also scores by taking the middle flag to a base it controls. Start with the nearby base your team is moving toward. Stay there until another defender can cover it.",
+      "brief": "Hold Camp so your team can bring the flag home",
+      "title": "From the Horde start to your first defense",
+      "queue": "Find the Darkspear Islands Battlemaster in Orgrimmar’s Valley of Honor (79, 30.5) or near the Undercity throne room (57, 91). In the Barrens, use the Darkspear Raiders’ portal north of Ratchet on the Merchant Coast.",
+      "aim": "Guard a base before chasing the middle flag. Every base the Horde holds earns points and gives your flag carrier a place to score. The more bases you hold, the faster you reach the winning score of 2,000.",
       "stages": [
         [
           30,
-          "Train Kidney Shot and Disarm Trap. Queue for Darkspear Islands. Stay with a group heading to a base before going after the flag."
+          "Train Kidney Shot and Disarm Trap, then queue for one game of Darkspear Islands. Defend Camp in the southwest."
+        ],
+        [
+          31,
+          "Guard Camp on Darkspear Islands. When the enemy attacks, call for help before you open from Stealth."
         ],
         [
           32,
-          "If healing keeps saving the enemy, put Wound Poison on your main hand. Attack the player receiving the heals. Keep Kick for the healer."
+          "If your target keeps getting healed, try Wound Poison on your main hand. Stay on the player receiving the heals."
         ],
         [
           33,
-          "Compare the Raiders’ resistance trinket with your second trinket. Keep the Greater Insignia equipped if you have it."
+          "If spells keep killing you at Camp, check your Darkspear Raiders standing for the Friendly trinket. Otherwise save your gold."
         ],
         [
           34,
-          "Train Blind and bring Blinding Powder. Practice stopping a pursuer without damaging them while your carrier runs past."
+          "Check that you have Blind and Blinding Powder. Stop the second pursuer while your flag carrier runs to a friendly base."
         ],
         [
           36,
-          "Train the new Rupture rank. Bleed a player you intend to keep attacking and leave the one you plan to Blind alone."
+          "Train the new Rupture rank. Bleed the enemy you plan to keep fighting and leave the other one free of damage for Blind."
         ],
         [
           38,
-          "Compare the two level 38 rings. Take the extra Stamina if you are dying early. Check your main hand before buying a new one."
+          "Compare your weaker ring with Insurgent’s Band. If you are close to Honored and need the health, queue for Darkspear Islands."
         ],
         [
           39,
-          "Finish your planned Islands games before accepting quest XP. Continue to 40 if the next reward would take longer to earn than you expect to wear it."
+          "Save quest turn-ins for after your Darkspear Islands games. Check how much experience you can still earn before 40."
         ]
       ],
       "steps": [
         [
-          "Take a base with your group.",
-          "Stay in Stealth between the flag and the nearest approach. If your team already owns a base, check for incoming enemies before leaving to meet your carrier."
+          "Check the map.",
+          "The two bases near the Horde start are Camp in the southwest and Ruins in the southeast. Go to Camp unless several teammates are already on the way and Ruins is empty. In that case, cover Ruins."
         ],
         [
-          "Call the destination.",
-          "Pick the nearest friendly base with defenders. Tell the carrier which route is clear. If your team loses it, call another friendly base or help retake one."
+          "Claim the base.",
+          "Right-click the banner if it offers a capture. Stay still until the action finishes. If a teammate starts first or the banner is unavailable, stay close and guard the approach. An assault is only the start. Wait until the map shows the Horde owns the base."
         ],
         [
-          "Delay the closest pursuer.",
-          "Use Cheap Shot, then Kidney Shot if the carrier still needs time. Turn back with your teammate once the gap opens. Stay to defend the delivery point after the score."
+          "Stop the first attack.",
+          "Watch the path from the middle. Report the number and destination in battleground chat, for example “Two coming to Camp.” Hit whoever tries to take the banner. If the Alliance starts an assault, use the banner to defend as soon as it becomes available."
+        ],
+        [
+          "Guide the carrier.",
+          "When a teammate takes the middle flag, check the map again. If Camp is ours and clear, call “Bring flag to Camp.” If it falls, direct the carrier to Ruins if we still hold it, or another friendly base. If we hold none, regroup and take one first."
         ]
       ],
-      "solo": "When no one is carrying, protect a lightly guarded base. If several enemies are waiting in the middle, report them and watch the path back to your base.",
-      "pair": "Have one player take the flag and the Rogue scout ahead. If two enemies chase, stop the closer one while your partner keeps running toward the friendly base.",
-      "enemy": "Healer and escort",
-      "opponent": "Use Kick on a heal. Stop an escort facing you with Gouge. Ask teammates to leave that player alone until your carrier is clear.",
-      "field": "Quest from Grom’gol in Stranglethorn Vale. On the road, pick a fight only if you have a way back to cover. Try staying within Kick range as an enemy caster moves.",
+      "solo": "If you are the only defender, stay by the banner. Let a wounded attacker run. A second enemy may be waiting for you to leave.",
+      "pair": "One player guards the banner. The other scouts toward the middle, calls out pursuers and stops the nearest one. Fall back together as the carrier passes.",
+      "enemy": "A healer follows the attackers",
+      "opponent": "Kick a heal if the caster is in reach. If following the healer would leave the banner open, stay on the attacker at the base.",
+      "field": "If the queue is slow, quest near Grom’gol Base Camp in Stranglethorn Vale. At 39, skip questing while you wait if the experience would end your stay.",
       "rewards": [
         [
           33,
           272062,
           "Friendly",
-          "Use it against repeated spell damage. Leave it at the vendor if you mostly die to melee."
+          "If spells keep killing you, use this in your second trinket slot for 7 Stamina and resistances. Against physical attacks, keep your Defiler’s Talisman."
         ],
         [
           38,
           272066,
           "Honored",
-          "Choose 11 Stamina and 12 Attack Power if you need to survive the opening attack. The level 38 Legionnaire’s Band is the offensive alternative at Honored with Warsong Outriders. Wear both if two slots need help."
+          "You get 11 Stamina and 12 Attack Power. If your weaker ring is already close, skip the purchase."
         ],
         [
           38,
           272093,
           "Revered",
-          "Choose this main-hand mace for hard individual strikes if you have trained maces and have an off hand. Keep a main-hand dagger if you rely on Ambush or Backstab."
+          "Consider the 57–107 damage at 2.80 speed only if you already use maces and have a separate off hand. Keep a main-hand dagger for Ambush or Backstab."
         ]
       ],
-      "exit": "At 39, stay for a ring you can reach soon or for more games with your group. At 40, check your rank progress and return to Arathi Basin. You keep your Raiders reputation.",
+      "exit": "Stay for the ring if you can earn it soon and still have time to wear it. Otherwise, finish your planned games and move on. You keep your Darkspear Raiders reputation. At 40, check your rank limit in the PvP tab and queue for Arathi Basin.",
       "checkLevels": [
         30,
         34,
         38
-      ]
+      ],
+      "buyTitle": "What to buy from the Darkspear Raiders",
+      "taskKeys": [
+        "islandsHoldSouth",
+        "islandsBlindSecond",
+        "islandsRingDecision"
+      ],
+      "reputation": "Plan your longest session for 39, when you can use the level 38 gear and your latest abilities. There is no XP lock. Check your experience bar after each game.",
+      "xpExample": "Suppose you need 100 reputation for the ring and 1,200 XP to reach 40. If the turn-in offers 150 reputation and 1,500 XP, you would unlock the ring for purchase just as you leave the bracket. Play your remaining games first."
     },
     "4": {
       "goal": 1,

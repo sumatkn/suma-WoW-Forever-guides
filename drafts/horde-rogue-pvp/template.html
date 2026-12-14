@@ -324,7 +324,7 @@ function showWarsong(level,stage,has,points,order,when){
 function showCampaign(c,L,idx,points,order,when,has,unlock,alt){
  const lo=D.chapters[idx][0],hi=D.chapters[idx][1],fold=(name,body)=>`<details class=ready><summary>${name}</summary>${body}</details>`
  const list=steps=>`<ol class=steps>${steps.map(([label,body])=>`<li><b>${label}</b> ${body}</li>`).join('')}</ol>`
- const quest=idx===2,finish=L===60,standings=c.goal,stage=c.stages.filter(([n])=>n<=L).at(-1)
+ const quest=idx===2,islands=idx===3,finish=L===60,standings=c.goal,stage=c.stages.filter(([n])=>n<=L).at(-1)
  const objective=$('goal').value
  const job=idx===5&&L>=51&&objective==='3'?c.variants[0]:idx===5&&L>=51&&['rank','1'].includes(objective)?c:c.variants?.filter(v=>v.level<=L).at(-1)||c
  const advice=idx===5&&L>=51&&objective==='3'?c.stages[1][1]:idx===5&&L>=51&&['rank','1'].includes(objective)?'Defend Farm in Arathi Basin. Check the PvP tab for rank progress and The Defilers in your Reputation panel.':stage[1]
@@ -337,14 +337,14 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt){
  ${L===hi&&!finish?`<p><b>Staying at ${L}?</b> Play your matches before quest turn-ins. Forever has no XP lock. Check the XP bar before you hand in marks.</p>`:''}
  <div class=tabs>${prefix}<a href="#train">Training</a><a href="#fight">In the match</a><a href="#purchases">What to buy</a></div>`)
  const checklist=D.chapters[idx][7].split('|').map((task,i)=>{
-  const k='c'+idx+i
-  if(L<c.checkLevels[i])return `<p class=muted>${quest?'<b>Later</b> · ':''}${task}</p>`
+  const k=islands?c.taskKeys[i]:'c'+idx+i
+  if(L<c.checkLevels[i])return `<p class=muted>${quest||islands?'<b>Later</b> · ':''}${task}</p>`
   return `<label class=check><input type=checkbox ${state[k]?'checked':''} data-key="${k}" onchange="state[this.dataset.key]=this.checked;save()"> ${task}</label>`
  }).sort((a,b)=>Number(b.startsWith('<label'))-Number(a.startsWith('<label'))).join('')
  const now=order[points-1][0],rank=order.slice(0,points).filter(([n])=>n===now).length
  set('plan',`<div class=ey>This session</div>${checklist}<hr><b>${points} points · ${builds[alt][0]}${finish?' · '+builds[alt][1].split('/').join(' / '):''}</b>
  ${quest?'<p>Report an attack and stop one capture. If Farm stays red until help arrives, you did your job.</p>':''}
- <p>${quest?'Latest talent':'Latest'} · ${now} ${rank}/${order.filter(([n])=>n===now).length}<br><a href="#tal">${points<51?'Next · '+order[points][0]+' at '+when(points+1):'Review your full build'}</a></p>`)
+ <p>${quest||islands?'Latest talent':'Latest'} · ${now} ${rank}/${order.filter(([n])=>n===now).length}<br><a href="#tal">${points<51?'Next · '+order[points][0]+' at '+when(points+1):'Review your full build'}</a></p>`)
  if(num('rank')>=7)$('plan').insertAdjacentHTML('beforeend','<p><b>Blood Guard</b> · For a group defending one spot, compare the Horde Battle Standard at Brave Stonehide (5g). '+V.stonehide.standard.description+'</p>')
  const training=ns=>ns.map(n=>`<div class=wsTrain><b>Level ${n}</b><div>${D.train[n]}</div></div>`).join('')
  if(quest){
@@ -361,6 +361,21 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt){
    ${lesson}
    ${L<=21?'<h3>Your first coating</h3>'+recipe:fold('How to learn and make Crippling Poison',recipe)}
    <p class=practice><b>Before the gates open,</b> check your off hand for Crippling Poison. If the quest is unfinished, defend without poison. Save Sprint to reach the flag.</p>`)
+ }else if(islands){
+  const tower=D.campaign[2]
+  const powder=L>=34?' Bring Blinding Powder for Blind.'+(L>=36?' Make it with Fadeleaf.':''):''
+  const wound=L>=32?' If your target keeps getting healed, apply Wound Poison to your main hand. Repeated hits can reduce the healing that player receives.':''
+  const costs=`<p>At Rekkul in Orgrimmar (42.2, 49.6), five Flash Powders cost 1s 25c before discounts. Check Reagent Economy if you have it.</p>
+   ${L>=32?'<p>For each Wound Poison, combine one Essence of Pain, one Deathweed and one Leaded Vial. Five doses cost 17s 50c in materials at listed prices. Budget another 1g 30s to learn the recipe.</p>':''}
+   ${L>=34?'<p>Blinding Powder training is listed at 1g 40s. One Fadeleaf makes a batch. Use your own herb or check the Auction House.</p>':''}`
+  set('train',`<div class=ey>Before you queue</div><h2>${L===last?'Train at '+last:'Check your level '+last+' skills'}</h2>
+   <p>${locationText(D.wsgLesson.trainers[city])}</p>${training([last])}
+   ${next?`<p>Next visit at ${next} · ${D.train[next]}</p>`:''}
+   ${fold('All trainer visits from 30 to 39',training(active))}
+   <p>Pack bandages, a healing potion and Flash Powder for Vanish.${powder}</p>
+   <p>Coat your off hand with Crippling Poison to slow a pursuer.${wound} If you still need Poisons, use your stuns to defend the base today.</p>
+   ${fold('Reagents and training costs',costs)}
+   <div id=poisonChain>${fold('Still need Poisons? Follow the Horde quest chain',list(tower.chain)+`<p>${tower.coating}</p><p>${tower.supplies}</p>`)}</div>`)
  }else{
  const kit=`<p><b>Bring</b> bandages and a healing potion${L>=22?', Flash Powder for Vanish':''}${L>=34?' and Blinding Powder for Blind':''}. Check coatings after a weapon swap. If you own Reagent Economy, check the spell tooltip before buying vendor reagents.</p>`
  const poisons=list(D.poisons)+`<p class=practice><b>Your first coating.</b> ${D.coating}</p><p>${D.supplies}</p>`
@@ -379,6 +394,7 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt){
  const builder=has('Hemorrhage')?'Hemorrhage':'Sinister Strike'
  const initiative=order.slice(0,points).filter(([n])=>n==='Initiative').length
  const combo=[],tactics=[]
+ let extraTactics=''
  if(quest){
   combo.push('Start in Stealth if you can. If an enemy is already taking the flag, hit them immediately.')
   if(has('Premeditation'))combo.push('Use Premeditation for two combo points on your target.')
@@ -395,6 +411,19 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt){
   if(L>=24)tactics.push('<b>Short on Energy?</b> Shank hits with your off hand. It costs 5 Energy and gives 15 back. At 70 Energy you end at 80 before natural recovery. Use it after spending Energy so the extra 10 fits.')
   if(has('Hemorrhage'))tactics.push('Use Hemorrhage in place of Sinister Strike. Against a durable target, follow with Rupture. Avoid bleeds on anyone you intend to stop with Gouge because damage ends it.')
   if(has('Preparation'))tactics.push('Use Preparation after spending Sprint or Vanish if a second use will help you stop another capture.')
+ }else if(islands){
+  combo.push('From Stealth, use Premeditation for two combo points. Cheap Shot stuns the same enemy and adds two more. With Initiative 3/3 you get the fifth point.')
+  combo.push('<b>Give your carrier time.</b> Let Energy recover. Save 25 Energy for Kidney Shot and use it just before Cheap Shot ends. If Eviscerate can finish the enemy immediately, use it instead.')
+  tactics.push(`<b>Already in combat?</b> Use ${builder} to build points for Kidney Shot. Stun early if the pursuer is about to reach your carrier. Return to the banner once your teammate is clear.`)
+  if(L>=34)tactics.push('<b>Two pursuers?</b> Stun the closer one. Use Blind on the other if they are within 10 yards and taking no damage. Tell teammates to leave them alone. A single hit or bleed breaks Blind. Without powder, use Gouge on an enemy facing you and stop attacking them.')
+  tactics.push('<b>Trap on the route?</b> If the carrier is close, warn them to go around it. If you have time, approach in Stealth and cast Disarm Trap from five yards away. Allow two seconds.')
+  const shank=has('Boot Knife')?' Use Shank at three points or fewer. '+(L>=unlock('Boot Knife')+4?'Boot Knife 5/5 adds two points and cuts the next finisher’s cost by 10 Energy.':'Boot Knife can add two points. Check your total before attacking again.'):''
+  const extras=['If you have an off hand, Shank costs 5 Energy and returns 15. Use it after spending Energy so the extra 10 fits.'+shank,
+   'Once clear of area damage and bleeds, use Vanish to set up another Cheap Shot.']
+  if(has('Preparation'))extras.push('If a second Sprint or Vanish would save the base, use Preparation to make it available again.')
+  if(has('Improved Sprint')&&L>=unlock('Improved Sprint')+1)extras.push('With Improved Sprint 2/2, save Sprint to escape a root or slow.')
+  if(has('Death Mark'))extras.push('Against an enemy you can keep attacking for six seconds, apply Rupture, rebuild combo points and use Death Mark. Choose Kidney Shot if the carrier needs help now.')
+  extraTactics=fold('Shank, Vanish and follow-up attacks',extras.map(line=>`<p>${line}</p>`).join(''))
  }else{
  const opening=L>=26?'Open with Cheap Shot from Stealth to stun your target. Let Energy recover while they are stunned.':'From Stealth, use Ambush from behind with a main-hand dagger. Otherwise start with Sinister Strike.'
  combo.push(has('Premeditation')?'Use Premeditation from Stealth on your chosen target for two combo points.':'',opening,
@@ -412,23 +441,28 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt){
  }
  set('fight',`<div class=ey>${job.job}</div><h2>${job.title||'Keep the Farm flag red'}</h2>${list(job.steps)}
  <div class="grid two options"><div><b>Playing solo</b><p>${job.solo}</p></div><div><b>With a partner</b><p>${job.pair}</p></div></div>
- <h3>${quest?'How to fight at level ':'What to press at '}${L}</h3><p>${combo.filter(Boolean).join(' ')}</p>${tactics.map(p=>`<p>${p}</p>`).join('')}
+ <h3>${quest?'How to fight at level ':islands?'Stop a pursuer at level ':'What to press at '}${L}</h3><p>${combo.filter(Boolean).join(' ')}</p>${tactics.map(p=>`<p>${p}</p>`).join('')}${extraTactics}
  <p class=practice><b>${job.enemy}.</b> ${job.opponent}${idx===2&&L>=24?' Detect Traps is passive. If you spot a trap, go around it and warn your partner.':''}</p>
  <p><a href="#opponents">Find advice for another opponent</a></p>
  ${fold('Playing as '+race,`<p>${D.races[race]}</p>`)}
  ${fold('Between matches',`<p>${job.field}</p>${finish?'':`<p>For quest enemies, use Ambush with a dagger or start with ${builder}. Spend points on Eviscerate for a quick finish or Slice and Dice if you can keep attacking.</p>`}`)}`)
  const reward=([n,id,g,reason])=>`<div class=wsTrain><b>${n>L?'From ':''}Level ${n}</b><div>${itemReference(id)} · ${g}<p>${reason}</p></div></div>`
+ const ringComparison=islands?`<p><b>Honored with Warsong Outriders?</b> At 38, ${itemReference(19512)} gives 8 Agility, 8 Strength and 5 Stamina. Choose it for damage. Insurgent’s Band gives 6 more Stamina. Wear both if they improve both slots.</p>`:''
+ const ringAndMace=islands?reward(c.rewards[1])+ringComparison+reward(c.rewards[2]):''
+ const offers=islands?reward(c.rewards[0])+(L<38?fold('Compare the level 38 rings and main-hand mace',ringAndMace):ringAndMace):c.rewards.map(reward).join('')
  set('purchases',`<div class=ey>${D.factions[standings][0]} · ${names[stand(standings)]} in your ledger</div>
  <h2>${c.buyTitle||'Spend only where you notice a weakness'}</h2>
  ${quest?`<p>${c.reputation}</p>
  <p>${L<28?'<b>Until 28,</b> use quest rewards and a weapon you have trained. ':''}Favor Stamina if you die before help arrives. Otherwise, take Agility for damage and dodge. Keep a main-hand dagger for Ambush.</p>
  <p>At 28, take the Talisman if physical attacks are your biggest problem. Otherwise, save for the Chain Girdle if your belt is weak. Keep ${itemReference(274444)} equipped if you have it. It can break a stun or root. Use the other trinket slot for the Talisman.</p>`:`<p>${D.chapters[idx][6]}</p>`}
- ${quest&&L<28?fold('Plan ahead for level 28 · trinket, belts and boots',c.rewards.map(reward).join('')):c.rewards.map(reward).join('')}
+ ${islands?`<p>Keep ${itemReference(274444)} equipped if you have it. Use the other trinket slot for protection against spells or physical attacks.</p>`:''}
+ ${quest&&L<28?fold('Plan ahead for level 28 · trinket, belts and boots',offers):offers}
  ${finish?`<h3>From blue armor to epic armor</h3><p>At Lady Palanseer in Orgrimmar’s Hall of Legends, keep the blue piece for the slot you want to upgrade. You need it and the matching Premier Emboldened Seal. Check Rank 8 for wrists and belt, 9 for feet, 10 for hands, 12 for legs and shoulders, and 13 for head and chest.</p><p>At Rank 14, compare ${itemReference(272596)} for a dagger opening with ${itemReference(272452)} for a sword build. Check your trained weapon skill before spending. <button type=button onclick="showArmor()">Compare costs and marks</button></p>`:''}
  <p><b>${D.factions[standings][2]}</b> · ${D.factions[standings][3]}. Tap an item for its source and price.</p>
  <div class=tabs><a href="#kit">Compare all 17 slots</a><a href="#gear">Vendor equipment</a><a href="#priority">Estimate matches</a></div>
- <h3>${quest?'Your last matches at 29':finish?'Your next session':'When to move on'}</h3>
- ${quest?`<p>${c.xpExample}</p>`:''}<p>${c.exit}</p>
+ <h3>${quest?'Your last matches at 29':islands?'Your last matches at 39':finish?'Your next session':'When to move on'}</h3>
+ ${islands?`<p>${c.reputation}</p><p>${D.turnins[2]} Find the Warbringer in Orgrimmar (80.5, 30.5) or Undercity (58, 97.7).</p>`:''}
+ ${quest||islands?`<p>${c.xpExample}</p>`:''}<p>${c.exit}</p>
  ${finish?'<a href="#levelGuide">Review your next match ↑</a>':`<button onclick="choose(${hi+1});$('levelGuide').scrollIntoView()">Continue to level ${hi+1} →</button>`}`)
 }
 function render(){
@@ -495,7 +529,11 @@ if(idx===2&&f===1&&s<t){
  else if(!explicit)advice+=t===1?' Aim for Friendly first. Buy the Talisman only if you need protection from physical attacks.':t===2?' The Chain Girdle is my pick for a weak belt slot. Skip it if your current belt is close.':' Pursue the boots only if you need the speed and are close to Revered. Otherwise, keep leveling.'
 }
 if(f===3&&L>=51)advice+=' The same queue continues at 60. Use the smaller maps for Rank Points.';
-if(f===2&&s===2&&!explicit)advice+=' Aim for the mace only if you want a trained main-hand mace. Otherwise, keep leveling.';
+if(idx===3&&f===2&&s<t){
+ if(available&&runs&&available<=runs)advice+=' At this pace you would reach 40 before you could use that reward here. Play the matches you want and keep your standing for later.'
+ else if(!explicit)advice+=t===2?' Aim for Insurgent’s Band if you need the health. If your ring is comparable, keep leveling.':' Only pursue the mace if you have trained maces and intend to replace your main hand. Otherwise, keep leveling.'
+}
+if(idx!==3&&f===2&&s===2&&!explicit)advice+=' Aim for the mace only if you want a trained main-hand mace. Otherwise, keep leveling.';
 if(L===60&&!explicit)advice+=' This is a long-term goal for legs and bracers. Choose a different faction if those slots are already strong.';
 }
 $('targetRep').disabled=!explicit;
