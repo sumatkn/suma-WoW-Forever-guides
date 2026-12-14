@@ -1,10 +1,50 @@
 # Horde Rogue PvP • action list
 
-**Revision 16 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
+**Revision 17 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
 
 ## Review checkpoint
 
-**Stopped for owner review after levels 30–39.** The Content decision below is the only new acceptance. No section is active. The sentence directing the reader to Arathi Basin at 40 ends this lesson. Later chapters retain their draft status. Publication remains on hold.
+**Stopped for owner review after levels 40–49.** Only the 40–49 Content entry advanced. No section is active. The last sentence names the level 50 training visit and next match. The next chapter remains a draft. Publication is on hold.
+
+## Content decision for levels 40 to 49
+
+**Expected result.** A solo Horde Rogue at 40 with the all-round build, no Talented ranks, no assumed reputation and blank planner fields can protect Farm against two attackers. The reader can decide what to pursue if rank stalls and when to switch from The Defilers to the Darkspear Raiders.
+
+| Content check | Observed result in the compiled lesson |
+|---|---|
+| Purpose | Keep Farm earning resources through the second attack or reclaim it. Success is a solid red map icon and a clear approach. |
+| Context | Farm is close to the Horde start. Arathi Basin offers a chance to check rank progress and build reputation toward the level 48 belt. |
+| Recommendation | Train Stealth Rank 3 and Eviscerate Rank 6, note Rank Points and the weekly cap, play one Basin match and compare the total. |
+| Reasoning | A player who chases the first attacker can lose the flag to the second. Switching to the player taking Farm takes priority even with five combo points on the other target. |
+| Prerequisites | The page names trainers, the two city battlemasters, the Hammerfall portal, powders and weapon coatings. Wound Poison III appears at 48. The reminder for Death Mark Rank 2 also requires the talent. |
+| Execution | Call the attack, hit the player taking the flag and use Blind on a second enemy free of ongoing damage. If red turns half blue, complete the defensive action before the 60 seconds expire. If it turns solid blue, regroup and retake the base. |
+| Alternatives | Use Gouge without powder if the opponent faces you. With a partner, split flag and road duties. Skip the optional Revantusk elite quest without a group. If rank stalls, check reputation and gear needs. |
+| Completion | At 48, prioritize the Friendly Talisman against physical damage or the Honored belt for a weak waist. Compare movement speed before pursuing the boots. A good belt, a use for the gloves and a short remaining climb to Exalted justify switching maps. |
+| Transition | Save the longer session for 49. With 2,000 XP left, a displayed 6,100 XP reward ends the stay. Finish the games first. At 50, train Kidney Shot Rank 2 and recheck rank after another Basin match. |
+
+### Evidence and limits for 40–49
+
+- Read the built route with optional controls untouched and extra sections closed. Checked direct entry at 44 for all four races, the no-group option at 46 and equipment choices at 48–49. At 44, Shank Rank 2 takes 70 Energy to 90 before natural recovery. Rank 1 leaves 80. At 48, the all-round weights score the level 38 belt at 21.10 and the level 48 belt at 26.90 before Armor. These are editorial comparisons. No best-in-slot finding is implied.
+- Used the planner at 49. Ten matches needed for the belt with four or ten left before 50 warned against expecting to wear it in this bracket. Twelve left two to use it. For the gloves, 300 Raiders reputation at 100 per match takes three games. With one left, continue after leveling. With three or four left, the planner still waits until 50 for equipment. With the Islands XP rate blank, no Basin rate carries over.
+- Ran `python3 build.py --check` and [`node farm.cjs`](farm.cjs) in this directory. All 180 combinations of ten levels, three builds and six Talented settings passed the focused script checks. Verified ten generated text outputs, local navigation and item references. Only chapter index 4 and supporting references changed in the authoring data.
+- Training Shank Rank 2 still uses `c41`. The revised defense and reward decisions have their own keys. Supplied values for older `c40` and `c42` tasks did not complete them. The new values restored the matching tasks. Other brackets retain their existing keys.
+- The script uses a minimal document. Chromium was unavailable. Layout, real browser persistence and live gameplay remain unverified. Check the level-specific rank limit, exact turn-in availability, XP adjustments and vendor discounts during the relevant later passes. The level shown for the Rune is the quest entry level. Its equipment requirement still needs a live tooltip check.
+
+### Sources for the 40–49 decisions
+
+- [Blizzard on Rank Points and Honor](https://worldofwarcraft.blizzard.com/en-us/news/24303316) and [Wowhead on Arathi Basin](https://www.wowhead.com/forever/guide/pvp/arathi-basin-overview-guide) cover progression and base rules. [A player report on Blizzard’s forum](https://us.forums.blizzard.com/en/wow/t/pvp-rank-5-characters-not-receiving-rank-points-after-cap-increase/2419525) and [Wowhead currency comments](https://www.wowhead.com/forever/currency=3468/rank-points) describe Rank 5. The guide treats that ceiling as reported and asks the reader to check their own result.
+- [ForeverDB training](https://foreverdb.net/guide/leveling-rogue), [Shank Rank 2](https://www.wowhead.com/forever/spell=1329549/shank), [Death Mark Rank 2](https://www.wowhead.com/forever/spell=1325756/death-mark), [poison recipes](https://foreverdb.net/class/Rogue/poisons) and [Wound Poison III](https://www.wowhead.com/forever/spell=13229/wound-poison-iii) support the level checks.
+- The [Defilers](../../data/pvp/horde-defilers.json) and [Darkspear Raiders](../../data/pvp/horde-darkspear.json) captures supply comparisons. The [Raider Gloves listing](https://www.wowhead.com/forever/item=272100/raider-gloves) agrees on level and standing. Its price differs from the capture, so use the character’s purchase window. See [the Rune quest](https://www.wowhead.com/forever/quest=7862), [observed positions](https://foreverdb.net/fr/quest/7862-job-opening-guard-captain-of-revantusk-village) and [the conditional XP example](https://www.foreverdb.app/en/forever/quests/7862/job-opening-guard-captain-of-revantusk-village).
+- Compare [8437](https://www.wowhead.com/forever/quest=8437/conquering-arathi-basin) and [8441](https://www.wowhead.com/forever/quest=8441/conquering-arathi-basin) for the Basin with [98889](https://www.wowhead.com/forever/quest=98889/conflict-at-darkspear-islands) and [98890](https://www.wowhead.com/forever/quest=98890/conflict-at-darkspear-islands) for the Islands. Neither payout is used as a default match rate.
+
+**Disposition** — Accepted for Content only. Await owner review.
+
+### Revision 17 fingerprints
+
+- horde-rogue-pvp.html SHA-256 `22ed628274451d885167aafb6172cd629c1d76c3df3b35b2b16cedd78540840e`
+- guide.json SHA-256 `13d648d66cd0bc4ea5a62565ee45fd8642c9c670c922625df30a87f09201758d`
+- template.html SHA-256 `705453dc489d9ea05ae6af09dc023503fa213fc8a25c7b32ffa7404706c46ab8`
+- farm.cjs SHA-256 `347fc360d805da73573c9a3280ecbd0ce1fbcfcbffc7ae2e031f36627b4f4478`
 
 ## Content decision for levels 30 to 39
 
@@ -145,8 +185,8 @@ D means done for that pass only. Blank means pending in this reassessment. A mar
 | 1–9 | D | D | | | | | | | Revision 12. First fight and handoff to Warsong Gulch. |
 | 10–19 | D | D | | | | | | | Revision 13. Flag return and exit decision. Price verification remains open. |
 | 20–29 | D | D | | | | | | | [Revision 15 decision](#content-decision-for-levels-20-to-29). Default and exceptions checked. |
-| 30–39 | D | D | | | | | | | [Revision 16 decision](#content-decision-for-levels-30-to-39). Base defense, carrier route and XP decision checked. Stopped for owner review. |
-| 40–49 | D |  | | | | | | | Draft. Check when the faction switch is worthwhile. |
+| 30–39 | D | D | | | | | | | [Revision 16 decision](#content-decision-for-levels-30-to-39). Base defense, carrier route and XP decision checked. |
+| 40–49 | D | D | | | | | | | [Revision 17 decision](#content-decision-for-levels-40-to-49). Farm, rank, faction switch and XP checked. Stopped for owner review. |
 | 50–59 | D |  | | | | | | | Draft. Resolve the level 51 objective mismatch. |
 | 60 | D |  | | | | | | | Draft. Recheck the retry exercise and previous saved tasks. |
 | Builds, training and opponents | D |  | | | | | | | Draft. Check which learned skills change a decision. |

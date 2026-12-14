@@ -860,12 +860,12 @@
     [
       40,
       49,
-      "Hold the base after the first attack",
+      "Defend Farm through a second attack",
       "Arathi Basin",
-      "Check your Rank Points and current cap in the PvP tab. Start in Arathi Basin. Defend Farm or Blacksmith and save one way to stop a second attacker.",
-      "While questing in Tanaris, watch the roads east of Gadgetzan. Fight away from neutral guards. If another opponent appears, use the same habit as at Farm and check your escape before chasing.",
-      "Start with the level 48 belt. If your slot is already strong, check the boots or switch to the Islands for the level 50 gloves.",
-      "Compare Rank Points before and after a match|At 44, train Shank Rank 2|At 48, compare a belt upgrade with the level 50 gloves"
+      "Train Stealth Rank 3 and Eviscerate Rank 6. Note your Rank Points, play one Arathi Basin match and guard Farm.",
+      "For a short queue, restock near your trainer. For a longer wait, quest near Gadgetzan in Tanaris. At 49, pause questing if you want more games before 50.",
+      "Aim for Honored with The Defilers if you need a belt. Prioritize the Friendly Talisman if physical damage keeps killing you. Skip a long grind for gear you will soon replace.",
+      "Keep Farm red through a second attack or reclaim it|At 44, train Shank Rank 2|At 48, choose a reward or decide to keep leveling"
     ],
     [
       50,
@@ -1157,7 +1157,24 @@
     "https://www.wowhead.com/forever/changes/spellbook/rogue/disarm-trap",
     "https://www.wowhead.com/forever/changes/talents/rogue/premeditation",
     "https://www.wowhead.com/forever/spell=1329286/boot-knife",
-    "https://foreverdb.net/npc/263570-creeg-bothunk"
+    "https://foreverdb.net/npc/263570-creeg-bothunk",
+    "https://us.forums.blizzard.com/en/wow/t/pvp-rank-5-characters-not-receiving-rank-points-after-cap-increase/2419525",
+    "https://www.wowhead.com/forever/currency=3468/rank-points",
+    "https://www.reddit.com/r/wowforever/comments/1xyfxa6/pvp_rank_4_and_above_require_a_minimum_character/",
+    "https://www.wowhead.com/forever/spell=1325756/death-mark",
+    "https://www.wowhead.com/forever/item=10920/wound-poison-ii",
+    "https://www.wowhead.com/forever/item=19120/rune-of-the-guard-captain",
+    "https://foreverdb.net/fr/quest/7862-job-opening-guard-captain-of-revantusk-village",
+    "https://www.foreverdb.app/en/forever/quests/7862/job-opening-guard-captain-of-revantusk-village",
+    "https://www.wowhead.com/forever/item=272100/raider-gloves",
+    "https://www.wowhead.com/forever/item=20193/defilers-leather-girdle",
+    "https://www.wowhead.com/forever/quest=8437/conquering-arathi-basin",
+    "https://www.wowhead.com/forever/quest=8441/conquering-arathi-basin",
+    "https://www.wowhead.com/forever/quest=98889/conflict-at-darkspear-islands",
+    "https://www.wowhead.com/forever/quest=98890/conflict-at-darkspear-islands",
+    "https://www.wowhead.com/forever/spell=8643/kidney-shot",
+    "https://www.wowhead.com/forever/spell=13229/wound-poison-iii",
+    "https://www.wowhead.com/forever/npc=3334/rekkul"
   ],
   "train": {
     "1": "Stealth, Sinister Strike, Eviscerate",
@@ -1553,7 +1570,7 @@
     "At 20, visit Shenthul in Orgrimmar (43.1, 53.5). Start The Shattered Salute to learn Poisons through the Horde quest chain, then try Arathi Basin.",
     "Plan your longest Arathi Basin session at 29, after training your level 28 skills. Stay for a useful upgrade if you are close, especially a belt at Honored. If you already have a good belt, skip the long grind for boots and keep leveling. At 30, train Kidney Shot and Disarm Trap, then try Darkspear Islands.",
     "Stay for the ring if you can earn it soon and still have time to wear it. Otherwise, finish your planned games and move on. You keep your Darkspear Raiders reputation. At 40, check your rank limit in the PvP tab and queue for Arathi Basin.",
-    "Stay at 49 for a useful reward you can reach in a few matches. If the grind is long, keep leveling. Train Kidney Shot Rank 2 at 50. Alterac Valley opens at 51.",
+    "Move on if the next purchase is still far away. At 50, train Kidney Shot Rank 2 and check your Rank Points after another Arathi Basin match.",
     "At 59, play your planned small-map matches first. If Frostwolf reputation is your only remaining goal, go ahead and level. The same ring and queue are available at 60.",
     "Queue for the faction that supplies your chosen slot. If your priority is Rank Points, choose a smaller map with an active queue. Check the PvP tab after the match and restock before the next one."
   ],
@@ -2156,11 +2173,11 @@
       ],
       [
         21115,
-        "Use for 568–692 physical absorption when you need to survive the opener. Keep the Rune for hit and AP."
+        "Use this to absorb physical damage. For hit chance and Attack Power, use Rune of the Guard Captain instead."
       ],
       [
         20193,
-        "At Honored this adds 1% crit. Check it before committing to Revered for the boots."
+        "Compared with the level 38 Leather Girdle, gain 1% critical strike chance and 2 Stamina for 10 less Attack Power."
       ],
       [
         15084,
@@ -2702,7 +2719,24 @@
     "https://www.wowhead.com/forever/quest=98888": "Wowhead • Conflict at Darkspear Islands, 100 reputation",
     "https://www.wowhead.com/forever/changes/talents/rogue/premeditation": "Wowhead • Premeditation and its two combo points",
     "https://www.wowhead.com/forever/spell=1329286/boot-knife": "Wowhead • Boot Knife at five ranks",
-    "https://foreverdb.net/npc/263570-creeg-bothunk": "ForeverDB • Creeg Bothunk on the Merchant Coast"
+    "https://foreverdb.net/npc/263570-creeg-bothunk": "ForeverDB • Creeg Bothunk on the Merchant Coast",
+    "https://us.forums.blizzard.com/en/wow/t/pvp-rank-5-characters-not-receiving-rank-points-after-cap-increase/2419525": "Player report • Rank 5 in the 40–49 bracket",
+    "https://www.wowhead.com/forever/currency=3468/rank-points": "Wowhead • Rank Points and player reports of level limits",
+    "https://www.reddit.com/r/wowforever/comments/1xyfxa6/pvp_rank_4_and_above_require_a_minimum_character/": "Player discussion • Rank progress at level 40",
+    "https://www.wowhead.com/forever/spell=1325756/death-mark": "Wowhead • Death Mark Rank 2 at level 48",
+    "https://www.wowhead.com/forever/item=10920/wound-poison-ii": "Wowhead • Wound Poison II from level 40",
+    "https://www.wowhead.com/forever/item=19120/rune-of-the-guard-captain": "Wowhead • Rune of the Guard Captain effects",
+    "https://foreverdb.net/fr/quest/7862-job-opening-guard-captain-of-revantusk-village": "ForeverDB • Revantusk notice and observed Vilebranch locations",
+    "https://www.foreverdb.app/en/forever/quests/7862/job-opening-guard-captain-of-revantusk-village": "ForeverDB • Revantusk quest entry, objectives and XP",
+    "https://www.wowhead.com/forever/item=272100/raider-gloves": "Wowhead • Level 50 leather Raider Gloves",
+    "https://www.wowhead.com/forever/item=20193/defilers-leather-girdle": "Wowhead • Level 48 Defiler’s Leather Girdle",
+    "https://www.wowhead.com/forever/quest=8437/conquering-arathi-basin": "Wowhead • Conquering Arathi Basin, level 40 and 150 reputation",
+    "https://www.wowhead.com/forever/quest=8441/conquering-arathi-basin": "Wowhead • Conquering Arathi Basin, level 40 and 100 reputation",
+    "https://www.wowhead.com/forever/quest=98889/conflict-at-darkspear-islands": "Wowhead • Conflict at Darkspear Islands, level 40 and 150 reputation",
+    "https://www.wowhead.com/forever/quest=98890/conflict-at-darkspear-islands": "Wowhead • Conflict at Darkspear Islands, level 40 and 100 reputation",
+    "https://www.wowhead.com/forever/spell=8643/kidney-shot": "Wowhead • Kidney Shot Rank 2 at the next training visit",
+    "https://www.wowhead.com/forever/spell=13229/wound-poison-iii": "Wowhead • Wound Poison III recipe at level 48",
+    "https://www.wowhead.com/forever/npc=3334/rekkul": "Wowhead • Rekkul and poison reagents in Orgrimmar"
   },
   "poisons": [
     [
@@ -2961,86 +2995,128 @@
     "4": {
       "goal": 1,
       "job": "Arathi Basin",
-      "brief": "Hold the base after the first attack",
-      "title": "Keep a second attacker off the flag",
-      "queue": "Join Arathi Basin through Deze Snowbane in Orgrimmar (79.6, 29.6) or the Hammerfall portal (73.7, 29.3).",
-      "aim": "Check Rank Points in the PvP tab before queuing. If you can progress, compare your total after the first match. If capped, keep playing for The Defilers or level between games. The next belt is available at 48.",
+      "brief": "Defend Farm through a second attack",
+      "title": "Two enemies arrive at Farm. Who do you stop?",
+      "queue": "Ask Deze Snowbane in Orgrimmar’s Valley of Honor (79.6, 29.6) or Sir Malory Wheeler in the Undercity throne room (61.2, 92.4). In Arathi Highlands, use the Hammerfall portal (73.7, 29.3).",
+      "aim": "Start in Arathi Basin. Farm is the closest base to the Horde start. Defend it to earn resources for your team while building reputation with The Defilers for the level 48 belt.",
       "stages": [
         [
           40,
-          "Check your Rank Points and current cap in the PvP tab. Start in Arathi Basin. Defend Farm or Blacksmith and save one way to stop a second attacker."
+          "Train Stealth Rank 3 and Eviscerate Rank 6. Note your Rank Points, play one Arathi Basin match and guard Farm."
         ],
         [
           42,
-          "Upgrade Vanish and Kick. Hold Kick for a heal and keep Vanish for the next attacker at the flag."
+          "Upgrade Kick and Vanish. At Farm, interrupt the spell that would keep you from reaching the flag."
         ],
         [
           44,
-          "Train Shank Rank 2. Spend some Energy first. It costs 5 and gives 25 back, twice the net gain of Rank 1."
+          "Train Shank Rank 2. Try it at 70 Energy and watch how much you recover before your next attack."
         ],
         [
           46,
-          "Upgrade Gouge. If a group is forming for Revantusk Village, check the Rune of the Guard Captain. Otherwise keep working toward the level 48 belt in Arathi Basin."
+          "Train Gouge Rank 4. If a group is heading to Jintha’Alor, check the Call to Arms! notice in Revantusk Village. Otherwise keep defending Farm."
         ],
         [
           48,
-          "At Honored, compare the Defiler’s Leather Girdle with your belt. If your belt is strong and you’re close to Exalted with the Darkspear Raiders, play the Islands for the level 50 gloves."
+          "Check the trainer for Wound Poison III. Compare your belt with the Honored Defiler’s Leather Girdle before choosing your next battleground."
         ],
         [
           49,
-          "Finish your Arathi Basin matches before quest turn-ins. Switch to Darkspear Islands if you can finish Exalted soon and will wear the level 50 gloves."
+          "Play your longer battleground session before turning in quests. Check the XP bar before spending marks."
         ]
       ],
       "steps": [
         [
-          "Call the first attack.",
-          "Stay near your flag in Stealth. Report where the attackers are coming from and how many you see. If a player heads away from the base, let them go."
+          "Guard the flag.",
+          "Go to Farm. If the map icon is gray, right-click the flag and stand still for 10 seconds. If a teammate starts first, cover them. Defend for 60 seconds while the icon is half red. Solid red means Farm is earning resources."
         ],
         [
-          "Keep an answer for the next attempt.",
-          "Hit the player taking the flag. If they are alone and you can win with a stun, save Blind for the next player. If they use a trinket to break your stun, tell your partner."
+          "Call for help early.",
+          "Stay in Stealth within striking distance of the flag. If you see two riders from Blacksmith, type “Farm, two from Blacksmith” in battleground chat. Let the first rider go if they try to draw you down the road."
         ],
         [
-          "Look back at the flag.",
-          "Break off the chase as soon as another enemy appears. If they are already taking the base, hit them immediately. If they have yet to reach the flag, Blind can keep them away until help arrives."
+          "Hit the player taking Farm.",
+          "Any damage interrupts a capture. If the second attacker starts taking the flag while you fight the first, switch targets and hit them immediately. Use Hemorrhage if you are in melee range. Do it even if you have five combo points on the first enemy."
+        ],
+        [
+          "Recover a contested base.",
+          "If solid red turns half blue, right-click the flag and finish the 10-second action before the enemy’s 60 seconds expire. Have a teammate cover you if possible. That restores Farm immediately. If it turns solid blue, regroup, take it back and defend for the full minute."
         ]
       ],
-      "solo": "Stand where you can see both the road and the flag. If both enemies attack, use Evasion against melee pressure. Do not disappear with Vanish for so long that you give up the base.",
-      "pair": "One player stays by the flag. The other scouts toward Blacksmith. If enemies leave another base undefended, report it before deciding who can move.",
-      "enemy": "Mage",
-      "opponent": "Save Sprint for the gap after Blink. If a Polymorph would leave the flag open, use Kick on that cast. Keep the Greater Insignia available if you cannot get close enough to interrupt.",
-      "field": "While questing in Tanaris, watch the roads east of Gadgetzan. Fight away from neutral guards. If another opponent appears, use the same habit as at Farm and check your escape before chasing.",
+      "solo": "Against two melee attackers, use Evasion and keep both in sight. If you use Vanish, stay close enough to strike the next player who touches the flag.",
+      "pair": "One player watches the flag. The other delays the second enemy on the Blacksmith road. Return as soon as the guard calls. Hold until the map shows solid red and the road is clear.",
+      "enemy": "Facing a Mage",
+      "opponent": "Kick Polymorph while the Mage is casting it. If they use Blink to lure you away, stay by the flag. Save Sprint to get back if you are caught out.",
+      "field": "For a short queue, restock near your trainer. For a longer wait, quest near Gadgetzan in Tanaris. At 49, pause questing if you want more games before 50.",
       "rewards": [
         [
-          46,
-          19120,
-          "Optional group quest",
-          "At Revantusk Village in the Hinterlands, check the Call to Arms! notice for Job Opening: Guard Captain of Revantusk Village. Join a group for the elite quest, then return to Primal Torntusk. Level 46 is the quest minimum. Check the reward tooltip before planning to equip it."
+          48,
+          21115,
+          "Friendly",
+          "Choose this if melee attackers kill you before help arrives. Use it before a burst of physical damage. It absorbs 568–692 for up to 15 seconds. Replace an older Talisman in the same slot."
         ],
         [
           48,
           20193,
           "Honored",
-          "Take the belt for 1% critical strike chance, 20 Attack Power and 6 Stamina if it improves a weak slot."
+          "Buy this first if your belt is weak. Compared with the level 38 Leather Girdle, it adds 1% critical strike chance and 2 Stamina but costs you 10 Attack Power. If gold is tight, keep the old belt for now."
         ],
         [
           48,
           20189,
           "Revered",
-          "Buy the boots if closing gaps matters and you lack a comparable speed bonus. Keep your current pair if the next upgrade is near."
+          "Take these if you keep arriving too late to stop a capture. The level 38 boots already increase movement speed. Keep them if you are far from Revered."
         ],
         [
           50,
           272100,
           "Darkspear Raiders · Exalted",
-          "Check Creeg Bothunk north of Ratchet (65.0, 34.6). Plan ahead only if you expect to wear these gloves for several levels."
+          "The leather gloves give 23 Agility, 10 Strength and 12 Stamina. You can earn the reputation now and equip them at 50. Buy them from Creeg Bothunk on the Merchant Coast north of Ratchet in the Barrens (65.0, 34.6)."
+        ],
+        [
+          46,
+          19120,
+          "Optional elite group quest",
+          "Use this for 0.7% hit and 14 Attack Power. The Attack Power triples in Forest and Grassland. If you have no group, skip the quest and keep your current trinket."
         ]
       ],
-      "exit": "Stay at 49 for a useful reward you can reach in a few matches. If the grind is long, keep leveling. Train Kidney Shot Rank 2 at 50. Alterac Valley opens at 51.",
+      "exit": "Move on if the next purchase is still far away. At 50, train Kidney Shot Rank 2 and check your Rank Points after another Arathi Basin match.",
       "checkLevels": [
         40,
         44,
         48
+      ],
+      "rankCheck": "Open the Character pane and select Player vs. Player. Note your Rank Points and weekly cap. Check again after one match. If your total rises, keep playing for rank. If it stays flat, check The Defilers in the Reputation panel. Play for a useful reward or level between games.",
+      "rankNote": "Players have seen Rank Points stop at Rank 5 even when the weekly cap was higher. One unchanged result cannot tell you why. Check again after leveling before committing another session to rank.",
+      "buyTitle": "Which reward is worth another match?",
+      "rune": "In Revantusk Village in the Hinterlands, read the Call to Arms! notice (79.0, 79.0) and accept <i>Job Opening: Guard Captain of Revantusk Village</i>. Go with a group to Jintha’Alor. Check your log for 20 of each Vilebranch enemy listed below. Return to Primal Torntusk in the village (78.2, 81.3). Level 46 lets you start the quest. Check the reward tooltip before equipping it.",
+      "targets": [
+        [
+          "Berserker",
+          "64.0, 68.9"
+        ],
+        [
+          "Shadow Hunter",
+          "64.1, 74.0"
+        ],
+        [
+          "Blood Drinker",
+          "60.8, 71.9"
+        ],
+        [
+          "Soul Eater",
+          "60.4, 71.5"
+        ]
+      ],
+      "switch": "Switch if your belt is good enough, you plan to wear Raider Gloves at 50 and you are close to Exalted. With 300 reputation left and an average of 100 per game, plan for three games. Count only rewards you will actually claim before leveling. If you have time for one game, you can finish later.",
+      "alternate": "Queue at a Darkspear Islands Battlemaster near the other battlemasters or use the Raiders’ portal north of Ratchet. Protect Camp or Ruins so the middle flag has a friendly destination. If both are lost, help take a base first.",
+      "reputation": "Save your longest session for 49, when you can wear the level 48 gear. There is no XP lock. Check your experience bar after each match and before turning in quests.",
+      "turnin": "Bring three marks from the same map to a Horde Warbringer in Orgrimmar (80.5, 30.5) or Undercity (58, 97.7). Look for <i>Conquering Arathi Basin</i> or <i>Conflict at Darkspear Islands</i>. Check which offer you have. Each quest has versions that award 150 or 100 reputation with its own faction.",
+      "xpExample": "Compare the XP on each offer with what you need to reach 50. An offer showing no XP leaves your experience bar alone. If you have 2,000 XP left and the Revantusk quest shows 6,100 XP, save that quest until after your last game.",
+      "taskKeys": [
+        "farmSecondAttack",
+        "c41",
+        "farmGearDecision"
       ]
     },
     "5": {

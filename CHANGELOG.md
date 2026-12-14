@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — Horde Rogue Content pass for levels 40–49 (2026-12-14)
+
+- Explained how to check rank progress after a match, defend Farm against two attackers and recover the flag.
+- Updated Shank and poison advice by level, added conditional Death Mark training and expanded the optional Revantusk group quest.
+- Compared the level 48 belts and explained when to switch factions for Raider Gloves. Corrected the planner so it never budgets games to wear those gloves before 50.
+- Recorded the nine Content checks and stopped for review. No later chapter or pass advanced.
+
 ## Unreleased — Horde Rogue Content pass for levels 30–39 (2026-12-14)
 
 - Added a first defense at Camp or Ruins, a response to a lost destination and separate solo and partner instructions for Darkspear Islands.
