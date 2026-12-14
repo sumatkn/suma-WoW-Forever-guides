@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — Horde Rogue levels 10–19 (2026-12-13)
+
+- Added the first Warsong Gulch flag return, city trainer and queue directions, level-specific combat choices and an optional Ratchet detour.
+- Recommended the Greater Insignia at Grunt and explained both recorded prices. Unified the level 18 jewelry choice across the guide. Automatic reputation advice now stops at Honored for this bracket.
+- Added the level 19 XP example, mark quest records, a level 20 handoff and [Warsong checks](drafts/horde-rogue-pvp/warsong.cjs). Rebuilt the offline draft.
+
 ## Unreleased — Horde Rogue levels 1–9 (2026-12-13)
 
 - Added level-specific practice from the first Sinister Strike through Gouge, Evasion and the first Warsong Gulch flag return. Added trainer and battlemaster directions and a route without a dagger.

@@ -771,7 +771,7 @@
       "Kelm Hargunth",
       "The Barrens • Mor’shan Rampart 46.6, 8.4",
       "Start at 10. At 18 compare Honored jewelry and Revered weapons. Friendly offers Rune of Duty at 20 and 40. Exalted unlocks leather bracers at 40, 50 and 60, plus pants at 60.",
-      "Hide along the enemy return path. Let their escort pass, intercept the carrier and call the exit. When both flags are out, keep a return team together."
+      "Watch the exits from your base and call the flag carrier’s route. If both teams have a flag, help recover yours so your carrier can score."
     ],
     [
       "The Defilers",
@@ -830,12 +830,12 @@
     [
       10,
       19,
-      "Own the return lane",
-      "10 for practice · 12 for Kick · 18–19 for wins",
-      "At 10, use Sap on an escort who is out of combat. At 12, use Kick to interrupt a heal. At 14, use Garrote on the enemy you intend to keep attacking. A bleed can break Gouge early, so choose a different target for it. At 18, Poised saves 10 Energy on your next ability when you are out of combat at full Energy.",
-      "Queue Warsong from Orgrimmar or the northern Barrens. Quest around the Crossroads while leveling. At 19, pause those quests if you want more games here. Wait until the enemy carrier commits to tunnel or ramp before spending Sprint. Before level 20, rely on teammates for slows.",
-      "Aim for Grunt first. Reserve 1g and 5,250 Honor for the Greater Insignia, then check Outriders Honored jewelry at 18. A Deadmines trip for the 19 sword makes sense with a ready group or a long stay.",
-      "Reach Grunt or check the rank cap|Compare both level 18 rewards|Return a flag with your team"
+      "Return the Horde flag",
+      "Warsong Gulch",
+      "Train Sap and Sprint. Help the teammates chasing your flag instead of fighting alone in midfield.",
+      "Watch your base’s tunnel and ramp. Report the route the enemy takes, then use Sprint to close the gap.",
+      "Save for the Greater Insignia of the Horde first. At 18, buy Warsong Outriders gear only if it fills a weak slot. Keep enough for training at 20.",
+      "Check progress toward Grunt|Compare my rings and necklace with the level 18 rewards|Help return the Horde flag"
     ],
     [
       20,
@@ -1087,7 +1087,25 @@
     "https://www.wowhead.com/forever/changes/spellbook/rogue/eviscerate",
     "https://www.wowhead.com/forever/changes/spellbook/rogue/pick-pocket",
     "https://www.wowhead.com/forever/spell=6770/sap",
-    "https://statrat.info/classes/rogue/levelling/"
+    "https://statrat.info/classes/rogue/levelling/",
+    "https://worldofwarcraft.blizzard.com/en-us/news/24303316",
+    "https://www.wowhead.com/forever/item=274444/greater-insignia-of-the-horde",
+    "https://foreverdb.net/npc/12793-brave-stonehide",
+    "https://www.wowhead.com/forever/spell=1766/kick",
+    "https://www.wowhead.com/forever/changes/spellbook/rogue/garrote",
+    "https://www.wowhead.com/forever/changes/talents/rogue/dirty-deeds",
+    "https://www.wowhead.com/forever/changes/spellbook/rogue/expose-armor",
+    "https://www.wowhead.com/forever/spell=1966/feint",
+    "https://www.wowhead.com/forever/changes/spellbook/rogue/ambush",
+    "https://foreverdb.net/quest-chain/plundering-the-plunderers",
+    "https://foreverdb.net/npc/15350-horde-warbringer",
+    "https://foreverdb.net/quest-chain/deep-cover",
+    "https://www.wowhead.com/forever/quest=8295",
+    "https://www.wowhead.com/forever/quest=8368",
+    "https://www.wowhead.com/forever/quest=8389",
+    "https://foreverdb.net/npc/3401-shenthul",
+    "https://foreverdb.net/guide/deathknell",
+    "https://www.wowhead.com/forever/spell=674/dual-wield"
   ],
   "train": {
     "1": "Stealth, Sinister Strike, Eviscerate",
@@ -1095,10 +1113,10 @@
     "6": "Gouge, Sinister Strike Rank 2",
     "8": "Evasion, Eviscerate Rank 2",
     "10": "Sap, Sprint, Dual Wield, Slice and Dice",
-    "12": "Kick, Backstab",
-    "14": "Garrote, Expose Armor, Sinister Strike",
-    "16": "Pick Lock, Eviscerate",
-    "18": "Ambush, Poised, Gouge",
+    "12": "Kick and Backstab Rank 2",
+    "14": "Garrote, Expose Armor and Sinister Strike Rank 3",
+    "16": "Eviscerate Rank 3 and Feint",
+    "18": "Ambush, Poised and Gouge Rank 2",
     "20": "Stealth, Rupture, Backstab • start poison chain",
     "22": "Vanish (carry Flash Powder), Distract, Garrote, Sinister Strike",
     "24": "Shank Rank 1 (5 Energy spent, 15 gained), Detect Traps, Eviscerate",
@@ -1413,14 +1431,14 @@
     ]
   ],
   "turnins": [
-    "Captain Shatterskull • Mor’shan Base Camp. Quell the Silverwing Usurpers lists a win and one mark. The level 60 record shows 200 rep. The December hotfix increased flag capture Honor to 180. Keep this out of the reputation field.",
+    "In the 10–19 bracket, check Quell the Silverwing Usurpers with Captain Shatterskull at Mor’shan Base Camp or Battle of Warsong Gulch with a Horde Warbringer. Check the XP reward before turning in marks. A flag capture’s Honor award is separate from reputation.",
     "Deathstalker Mortis • Hammerfall. Cut Arathor Supply Lines lists a win and one mark. The 30 version shows 200 rep and 2,750 XP.",
     "Horde Warbringer • check the Conflict at Darkspear Islands quest. The level 30 version lists three marks for 100 rep.",
     "Inside Valley, return Armor Scraps before leaving. Objective credit is team-wide. Prioritize towers and graveyards over rushing the general. The long-match bonus starts at 20 minutes. Hold graveyards and mines through the finish."
   ],
   "matchups": [
     "If a second enemy joins in, use Gouge on the one you want to leave alone. Damage from you or a partner will break the effect.",
-    "Against a healer, stay close through the fake cast. Use Kick on the next heal. Against melee, Evasion buys time to reposition.",
+    "Against melee opponents, use Evasion before you run low on health. From 12, keep 25 Energy ready to interrupt a heal with Kick.",
     "Against a Hunter, use Detect Traps from 24. Approach from the side and save Sprint for separation. Use Gouge to buy time if the pet is controlled.",
     "Against a healer and guard, Blind the clean target after 34. Stop damage on that target. Against a Rogue keep Garrote on the kill target to interfere with resets.",
     "Against a Mage, save Sprint for the gap after Blink. Interrupt the control cast when it would expose your carrier. Save the insignia for control that costs an objective.",
@@ -1480,7 +1498,7 @@
   ],
   "exits": [
     "At 10, visit your Rogue trainer and equip your second weapon. Queue for Warsong Gulch and help return the Horde flag.",
-    "At 19, stay for a Revered weapon only if you plan to use it for several more matches. Otherwise, continue to 20 for Poisons and Arathi Basin.",
+    "At 20, visit Shenthul in Orgrimmar (43.1, 53.5). Start The Shattered Salute to learn Poisons through the Horde quest chain, then try Arathi Basin.",
     "Finish the poison quest before pushing 30. Leave once your belt is covered unless the boots are within reach.",
     "Do not delay 40 solely for a 38 upgrade. Keep the standing and buy the next version later. Check the rank limit in the PvP panel at 40.",
     "Cross to 50 for Kidney Shot rank 2 and the Raiders gloves if Exalted. Valley starts one level later.",
@@ -2048,7 +2066,7 @@
     [
       [
         20429,
-        "If both jewelry slots are empty, start with the Band for 4 Strength and 4 Agility. The Medallion gives 6 Agility and the same Stamina. Both cost 2g each."
+        "At Honored, fill the weaker slot. If both are empty and you can afford one item, take the Band. If your rings are already good, choose the Scout’s Medallion instead."
       ]
     ],
     [
@@ -2226,8 +2244,8 @@
         0,
         "Help return your flag. Call the enemy carrier’s route and use Sap on a separated escort before combat.",
         2,
-        20442,
-        "Take the medallion if your neck slot is empty. If you are still far from Honored and want Poisons, go on to 20 and earn the rest later."
+        20429,
+        "Choose the Band if both slots are empty, or Scout’s Medallion if your rings are stronger. Move on to Poisons at 20 if Honored is still far away."
       ],
       [
         29,
@@ -2264,7 +2282,7 @@
     ],
     "entry": [
       "Pick one enemy away from the others. Use Sinister Strike to build combo points and spend them with Eviscerate. You’ll practice timing your attacks before entering Warsong Gulch at 10.",
-      "Queue for Warsong Gulch. Follow your flag’s return team and call the enemy carrier’s route before you attack. Save Sprint until you know which exit the carrier is taking.",
+      "Train Sap and Sprint, then queue for Warsong Gulch. Help your teammates return the Horde flag so your side can score.",
       "Learn Poisons before your first Arathi Basin match. Crippling Poison slows a fleeing enemy, giving you more time to protect a base. Follow the quest steps below, then defend a flag.",
       "Queue for Darkspear Islands. Help secure a base so your team has somewhere to deliver the middle flag. Once you have a base, intercept pursuers on the return route.",
       "Open the PvP panel to check your rank progress. Start in Arathi Basin to defend a base and earn reputation with The Defilers. Switch to Darkspear Islands if you are close to Exalted and want the level 50 gloves.",
@@ -2421,5 +2439,159 @@
       "Use Evasion early enough to benefit from extra dodges. Try to finish one enemy before you have to deal with the other.",
       "Check your spare weapon now. At level 10, you can equip both weapons and join your team in a flag return."
     ]
+  },
+  "wsgLesson": {
+    "stages": [
+      [
+        10,
+        "Learn the flag return",
+        "Train Sap and Sprint. Check Dual Wield and equip a second weapon, then queue for Warsong Gulch. Report which way the enemy takes your flag and join the chase.",
+        "In Warsong Gulch, your team can only score while the Horde flag is home. Learn to recover it with a teammate before trying to carry the Alliance flag yourself."
+      ],
+      [
+        12,
+        "Interrupt the carrier’s healer",
+        "Train Kick. If a healer follows the enemy carrying your flag, stay close enough to interrupt a heal. Keep 25 Energy in reserve.",
+        "If the enemy flag carrier has a healer, follow the healer while your teammates chase the carrier. A well-timed Kick can stop the heal that would have saved them."
+      ],
+      [
+        14,
+        "Choose who to attack",
+        "Train Garrote. Use it on the carrier for damage over time. If you plan to Sap or Gouge the escort, ask your team to leave that player alone.",
+        "Pick one enemy to damage and another to delay. If your partner is attacking the carrier, leave the escort free of bleeds so Gouge can keep them out of the fight."
+      ],
+      [
+        16,
+        "Finish a weakened carrier",
+        "Train Eviscerate Rank 3. Spend your combo points while you are still in reach. Between matches, prepare your lockpicking for the Poisons quests.",
+        "Stay close to the carrier as their health drops. If they are about to get out of reach, use Eviscerate now, even with fewer than five combo points."
+      ],
+      [
+        18,
+        "Choose your opening attack",
+        "Train Ambush, Poised and Gouge Rank 2. Check the Warsong Outriders rewards for an upgrade, then practice your opening attack.",
+        "Look at your main hand before you queue. With a dagger, practice opening with Ambush. With a sword, lead with Sinister Strike if you might need to stop the same enemy with Gouge."
+      ],
+      [
+        19,
+        "Stay for another match or level up?",
+        "Play your planned Warsong Gulch matches before turning in any quests. Stay for a reward you can use soon. Otherwise, continue to 20 for Poisons and Arathi Basin.",
+        "Staying at 19 for Warsong Outriders reputation? Check your XP bar first. If you are close to 20, save the marks from your next match until you’re ready to level."
+      ]
+    ],
+    "training": [
+      [
+        10,
+        "Put Sap on your Stealth bar and keep Sprint within reach for a chase. Equip a second weapon you know how to use. Spend combo points on Slice and Dice during long fights and on Eviscerate for a quick finish."
+      ],
+      [
+        12,
+        "Learn Kick first. Use it in melee range while the enemy is casting. Backstab Rank 2 helps when you can get behind an opponent with a main-hand dagger."
+      ],
+      [
+        14,
+        "Upgrade Sinister Strike. Garrote opens from Stealth and leaves a bleed. Use Expose Armor when several teammates can keep hitting a durable carrier. Save the points for Eviscerate if the carrier is nearly down."
+      ],
+      [
+        16,
+        "Upgrade Eviscerate first. Feint reduces the threat you draw from creatures in a group fight. It won’t make an enemy player stop targeting you."
+      ],
+      [
+        18,
+        "Upgrade Gouge. Ambush gives you immediate damage from Stealth with a main-hand dagger. With Poised, your next ability costs 10 less Energy if you are out of combat at full Energy. Using Sap first spends that saving."
+      ]
+    ],
+    "lock": "Ask Shenthul in Orgrimmar (43.1, 53.5) about Zando’zan. Follow Wrenix of Ratchet to Wrenix the Wretched in the Barrens (63.1, 36.4). For Plundering the Plunderers, collect Thieves’ Tools and an E.C.A.C. from Wrenix’s Gizmotronic Apparatus. Practice Pick Lock before starting the Poisons quests at 20.",
+    "steps": [
+      [
+        "Watch your exits.",
+        "Start in Stealth near your flag room. Watch the tunnel through the base and the ramp outside. If an enemy picks up your flag, tell your team which way they went. Try “/bg Our flag leaving tunnel, one escort.”"
+      ],
+      [
+        "Separate the escort.",
+        "Save Sprint until you know which way the carrier is going. From Stealth, Sap a humanoid escort who is still out of combat. Sap keeps you in Stealth, but any damage wakes the escort. If they’re already fighting, skip Sap and keep up with your team."
+      ],
+      [
+        "Return the flag.",
+        "Attack the enemy carrying your flag. As their health drops, close in so you can right-click the Horde flag the moment they drop it. Once you or a teammate returns it, your own carrier can score."
+      ]
+    ],
+    "solo": "If you are alone against several enemies, report their route and wait for help where they are headed. You can change the fight without winning a duel.",
+    "duo": "With a partner, agree who will stop the escort and who will attack the carrier. If you use Gouge, wait until the escort faces you. Have your partner keep attacks on the carrier.",
+    "defense": "If your flag is safe, escort your own carrier. Use Gouge on a pursuer facing you, then move on. Chasing that player gives up the time you just bought.",
+    "kick": "Keep 25 Energy for Kick. Stay within melee range and wait for a heal to start. If the healer cancels it, save Kick for the next cast.",
+    "beforeKick": "Until level 12, ask a teammate to interrupt heals. If a healer faces you and no one is damaging them, use Gouge to give your team time to finish the carrier.",
+    "opener": "Use Sinister Strike from any side. If the carrier runs past you and you have a main-hand dagger, use Backstab from behind. Spend combo points with Eviscerate before the carrier gets away.",
+    "bleed": "Use Garrote on a target you plan to keep attacking. Each tick of the bleed can break Gouge. If you need to delay that enemy instead, skip Garrote.",
+    "ambush": "With a main-hand dagger, open from Stealth behind the carrier with Ambush for immediate damage. Without a dagger, use Garrote if a bleed is safe or Sinister Strike if you may need Gouge. Build combo points with Sinister Strike and spend them on Eviscerate before the carrier gets away.",
+    "between": "While leveling, quest near the Crossroads between queues. Save your longer Warsong Gulch session for 19, when you have the full set of abilities for this bracket.",
+    "rank": "Open the PvP tab in your character pane. Rank Points advance your rank. Honor pays for gear. If you reach the current Rank Points cap, you can still earn Honor and reputation.",
+    "trinket": "Equip the trinket and put it on your action bar. If a stun or root keeps you from reaching a dropped flag, use it. Save the five-minute cooldown if a teammate already has the return covered.",
+    "reputation": "Check Warsong Outriders standing in the Reputation panel. Favor Warsong Gulch during its Call to Arms event for bonus objective reputation. Aim for Honored if you have a weak ring or necklace. Your reputation carries over when you level.",
+    "marks": [
+      {
+        "name": "Quell the Silverwing Usurpers",
+        "where": "Captain Shatterskull at Mor’shan Base Camp in the northern Barrens",
+        "condition": "Win a match and bring 1 mark.",
+        "offers": [
+          [
+            8295,
+            1050,
+            200
+          ]
+        ]
+      },
+      {
+        "name": "Battle of Warsong Gulch",
+        "where": "Horde Warbringer, for example in Orgrimmar’s Valley of Honor (80.5, 30.5)",
+        "condition": "Bring 3 marks.",
+        "offers": [
+          [
+            8368,
+            730,
+            150
+          ],
+          [
+            8389,
+            730,
+            100
+          ]
+        ]
+      }
+    ],
+    "stay": "Aim for your longest Warsong session at 19, when you have the most abilities in this bracket. Stay if you enjoy the matches or are close to a reward you’ll use here. Pause questing and leave room for unexpected XP.",
+    "leave": "If your gear is already good or you are far from the next useful reward, level up. You can keep earning Warsong Outriders reputation in the next bracket.",
+    "references": {
+      "https://worldofwarcraft.blizzard.com/en-us/news/24303316": "Blizzard • Honor, rank and the PvP panel",
+      "https://www.wowhead.com/forever/item=274444/greater-insignia-of-the-horde": "Wowhead • Greater Insignia of the Horde",
+      "https://foreverdb.net/npc/12793-brave-stonehide": "ForeverDB • Brave Stonehide prices",
+      "https://www.wowhead.com/forever/spell=1766/kick": "Wowhead • Kick Rank 1",
+      "https://www.wowhead.com/forever/changes/spellbook/rogue/garrote": "Wowhead • Garrote",
+      "https://www.wowhead.com/forever/changes/talents/rogue/dirty-deeds": "Wowhead • Dirty Deeds",
+      "https://www.wowhead.com/forever/changes/spellbook/rogue/expose-armor": "Wowhead • Expose Armor",
+      "https://www.wowhead.com/forever/spell=1966/feint": "Wowhead • Feint",
+      "https://www.wowhead.com/forever/changes/spellbook/rogue/ambush": "Wowhead • Ambush",
+      "https://foreverdb.net/quest-chain/plundering-the-plunderers": "ForeverDB • Wrenix and lockpicking",
+      "https://foreverdb.net/npc/15350-horde-warbringer": "ForeverDB • Horde Warbringer",
+      "https://foreverdb.net/quest-chain/deep-cover": "ForeverDB • Shenthul and the Poisons chain",
+      "https://www.wowhead.com/forever/quest=8295": "Wowhead • Quell the Silverwing Usurpers (8295)",
+      "https://www.wowhead.com/forever/quest=8368": "Wowhead • Battle of Warsong Gulch (8368)",
+      "https://www.wowhead.com/forever/quest=8389": "Wowhead • Battle of Warsong Gulch (8389)",
+      "https://foreverdb.net/npc/3401-shenthul": "ForeverDB • Shenthul and the Horde Rogue quests",
+      "https://foreverdb.net/guide/deathknell": "ForeverDB • Carolyn Ward in Undercity",
+      "https://www.wowhead.com/forever/spell=674/dual-wield": "Wowhead • Dual Wield"
+    },
+    "trainers": {
+      "Orgrimmar": [
+        "Shenthul",
+        "Orgrimmar",
+        "43.1, 53.5"
+      ],
+      "Undercity": [
+        "Carolyn Ward",
+        "Undercity",
+        "83.8, 71.5"
+      ]
+    }
   }
 }

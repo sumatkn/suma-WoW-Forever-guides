@@ -13,7 +13,16 @@
       "iconId": 133453,
       "binding": "Binds when picked up • Unique-Equipped",
       "cooldownSeconds": 300,
-      "sellCopper": 3750
+      "sellCopper": 3750,
+      "database": {
+        "copper": 15000,
+        "honor": 5250,
+        "checked": "2026-12-13",
+        "sources": [
+          "https://www.wowhead.com/forever/item=274444/greater-insignia-of-the-horde",
+          "https://foreverdb.net/npc/12793-brave-stonehide"
+        ]
+      }
     },
     "other": [
       [

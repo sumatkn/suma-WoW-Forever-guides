@@ -1,10 +1,19 @@
 # Horde Rogue PvP • action list
 
-**Revision 12 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
+**Revision 13 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
 
 ## Next action
 
-**Pass 2, levels 10–19.** Start with one Warsong Gulch flag return at 10. Separate that task from Kick at 12, the later openers and the optional reputation session at 19. Explain when to buy the Greater Insignia and when to skip jewelry. At 19 compare the remaining XP and the reward before recommending another match or a turn-in. Forever has no XP lock. Finish with the level 20 Poisons handoff. Use the [content checks](../../docs/PRODUCTION.md#content-acceptance).
+**Pass 2, levels 20–29.** Start with Shenthul. Walk a new Horde Rogue through the Poisons quests and both Hinott steps. Check what to bring, where to practice Pick Lock if needed and what to do when questing solo. Apply the first poison choice to defending a base in Arathi Basin. Keep Cheap Shot out of earlier instructions until 26. Use the [content checks](../../docs/PRODUCTION.md#content-acceptance).
+
+## Levels 10–19 check • revision 13
+
+- With no entries in the planner, the first Warsong Gulch job is to report the route, separate the escort and return the Horde flag. Solo players call for help. Partners agree who will delay the escort. The city trainer and battlemaster follow the chosen starting route.
+- Checked Kick at 12, Garrote at 14, Eviscerate Rank 3 and the Ratchet detour at 16, then Ambush, Poised and Gouge Rank 2 at 18. Show the Garrote positioning exception only when the selected build has Dirty Deeds. Check both dagger and sword instructions.
+- Save Honor for the Greater Insignia at Grunt. The [vendor record](../../data/pvp/horde-hall-of-legends.json) preserves the 1g screenshot and the 1g 50s database figure. Both include 5,250 Honor. Verify the price on another character before attributing the difference to discounts. At Honored, fill a weak slot. The ring wins a tie by 0.20 under the all-round weights. Pursuing Revered is optional.
+- At 19, play planned matches before handing in marks. With 600 XP left, either 730 XP turn-in reaches 20. [8368](https://www.wowhead.com/forever/quest=8368) and [8389](https://www.wowhead.com/forever/quest=8389) list different reputation gains. Check the live sequence, repeat offers, XP and holiday awards on the Accuracy pass. No scripted reputation rate feeds the planner.
+- Ran [Warsong scenarios](warsong.cjs), [starter](starter.cjs), [fundamentals](fundamentals.cjs) and [regression checks](check.cjs) against the rebuilt offline HTML. Reviewed the route, training, combat, purchases and XP decision at phone and desktop sizes. Corrected an early jewelry reminder and checked the original saved task keys. Verified both directions across brackets, all four race selections, explicit and automatic reputation goals, item dialogs and saved rank. The sweep covered 1,080 level/build/Legacy combinations and 131 catalog entries. Live play and release review remain open.
+- HTML SHA-256 `8DEAA867E6E9FE5E635F8D7AA4D7B65C4FE8955AE2952EBC4547B24DE508DBF4`.
 
 ## Levels 1–9 check • revision 12
 
@@ -30,7 +39,7 @@ D means done for that pass only. Blank means pending in this reassessment. A mar
 |---|---|---|---|---|---|---|---|---|---|
 | Start here and fundamentals | D | D | | | | | | | Level 1, 20 and saved 59 passed. See the checks above. |
 | 1–9 | D | D | | | | | | | Starting fight, Gouge exercise and first queue checked. See revision 12 above. |
-| 10–19 | D | | | | | | | | Split first return, rank goal and optional level 18 purchase. |
+| 10–19 | D | D | | | | | | | First return, training, Grunt purchase, Honored rewards and level 19 XP decision checked. See revision 13 above. |
 | 20–29 | D | | | | | | | | Both Hinott steps present. The checklist now says 26. Check the complete quest and preparation sequence. |
 | 30–39 | D | | | | | | | | Replace the three-map checklist with a base and flag objective. |
 | 40–49 | D | | | | | | | | Reconcile Basin advice with Islands suggestion. Explain the rank check and Shank Rank 2. |
