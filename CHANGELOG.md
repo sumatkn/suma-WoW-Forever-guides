@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — Horde Rogue levels 1–9 (2026-12-13)
+
+- Added level-specific practice from the first Sinister Strike through Gouge, Evasion and the first Warsong Gulch flag return. Added trainer and battlemaster directions and a route without a dagger.
+- Corrected Gouge timing and the guidance for players who want to stay in a bracket. Forever has no XP lock.
+- Added [starter checks](drafts/horde-rogue-pvp/starter.cjs) and rebuilt the standalone draft.
+
 ## Unreleased — Horde Rogue PvP fundamentals (2026-12-13)
 
 - Added the level-aware opening, recommended 19/0/32 build, two alternatives, gear weights and a worked level 38 ring comparison.
