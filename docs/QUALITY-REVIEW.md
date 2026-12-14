@@ -21,7 +21,13 @@ For each criterion record Pass, Fail, or Not applicable (with rationale); if a n
 | Information design | Logical sequence, actionable quick reference, appropriate components, concise language, easy scanning and navigation, no unnecessary duplication or clutter. |
 | Thematic and visual quality | Correct relevant faction/race/class/subject identity, cohesive Warcraft-inspired styling, consistent semantic colors, readable contrast, spacing and hierarchy; no clipping, overlap or illegible text. |
 | Function and accessibility | Relevant controls, links, persistence, tooltip hover/focus/tap, keyboard, mobile, offline and fallback behavior actually work as specified; test results recorded. |
-| End-user value | Finished guide is usable in gameplay without avoidable follow-up research; reasonable reader can understand what to do, where, when and why. |
+| End-user value | Follow the [content checks](PRODUCTION.md#content-acceptance) using the rendered guide. The player can choose a practical route, act, recognize completion and continue without avoidable follow-up research. |
+
+### Reader walkthrough
+
+Record the starting conditions, the section and the action the text leads the reader to take. Start fresh with optional tools untouched. For guides that allow direct entry, repeat from a later decision. Check that the reader can explain the default, prerequisites, reason, stopping condition and next step in their own words. Check game names and unexplained shorthand where each route begins.
+
+Then change a relevant condition. Follow one alternative and, where present, test whether the planner explains what changed and why. If a widget contradicts the written recommendation, hides a prerequisite or requires the reader to invent their own route, log the defect under the applicable rubric criterion. Apply the existing severity and correction rules.
 
 ## Iterative correction procedure
 1. Generate candidate and complete ordinary data, build and rendered-artifact verification.
