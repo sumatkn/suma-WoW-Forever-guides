@@ -2,13 +2,13 @@
 
 ## Guide workflow and active branch
 
-**Active branch** — `guide/horde-rogue-pvp`. Revision 11 of the [Horde Rogue PvP draft](dist/horde-rogue-pvp.html) opens with general and situational talent builds, gear decisions, stat weights and battleground reputation stops. The [action list](drafts/horde-rogue-pvp/ACTION-LIST.md) records the completed opening, [Foundation](drafts/horde-rogue-pvp/FOUNDATION.md) and remaining checks. Publication remains on hold.
+**Active branch** — `guide/horde-rogue-pvp`. Revision 12 of the [Horde Rogue PvP draft](dist/horde-rogue-pvp.html) completes the Content pass for levels 1–9. The practice sequence, race-specific trainers, equipment preparation and first Warsong Gulch job appear before the optional planner. The guide now states that Forever has no XP lock. The [action list](drafts/horde-rogue-pvp/ACTION-LIST.md) records the tested revision. Publication remains on hold.
 
-**Next** — Pass 2, levels 1–9. Teach the first fight, stopping attacks after Gouge and the transition to level 10. Include a path without a dagger. Defer detailed mechanics, vendor verification and final review to their scheduled passes.
+**Next** — Pass 2, levels 10–19. Teach the first flag return, then separate training and rank purchases from the optional level 19 reputation session. Test entry at 10 and the decision to move on at 19.
 
 **Development strategy** — The [eight passes](docs/PRODUCTION.md#layered-guide-development) now require a written default, [content checks](docs/PRODUCTION.md#content-acceptance), [clear terminology](docs/GUIDE-STANDARD.md#content-voice) and a [reader walkthrough](docs/QUALITY-REVIEW.md#reader-walkthrough). Reuse the [checklist](docs/GUIDE-CHECKLIST.md) or the existing guide tracker.
 
-**Validation** — Rebuilt the standalone guide and checked for stale output. Offline Chrome checks passed at 360 and 1280 px for the new opening, build and gear comparisons, five bracket stops, saved character and vendor panels. The existing sweep passed 1,080 combinations and 131 catalog dialogs. See the action list for the artifact digest. Live XP behavior and the relative value of the stat weights remain unverified.
+**Validation** — Rebuilt the standalone guide and checked for stale output. Offline Chrome tests at 360 and 1280 px passed for levels 1–9, the four Horde starts, saved choices, talent timing and the handoff to 10. The existing sweep covered 1,080 build combinations and 131 catalog dialogs. See the action list for the digest. The remaining brackets, live checks and release review are still open.
 
 ## Earlier Rogue implementation and tests
 
