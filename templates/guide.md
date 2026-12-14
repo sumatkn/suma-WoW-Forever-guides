@@ -10,7 +10,7 @@ Version: [version] | Data checked: [date or unknown] | Build: [or unknown]
 [Draft label only in development previews; published guides contain reasonably substantiated information.]
 
 ## Quick reference
-[Top targets, requirements, route preference, concise rationale.]
+[Name the reader and objective. Give a first action, prerequisites, a practical default and its reason. Explain the condition that changes the choice. The reader can proceed with optional tools untouched.]
 
 ## Shopping and preparation
 [Separate cost breakdown table: required categories and subtotal, optional categories and subtotal, full vendor-only base cost.]
