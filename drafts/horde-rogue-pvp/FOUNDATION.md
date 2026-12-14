@@ -4,6 +4,12 @@
 
 [Current action list](ACTION-LIST.md) · [Development process](../../docs/PRODUCTION.md#layered-guide-development) · [Reviewed HTML](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/dist/horde-rogue-pvp.html)
 
+## Fundamentals added in revision 11
+
+Open with the next action for the current level and three decisions that apply throughout the guide. Recommend one general PvP build before explaining situational alternatives. Teach gear selection with a choice of builds, suggested stat weights and a worked comparison. Then recommend when to play battlegrounds for reputation and how to decide when to leave. Keep ordinary leveling available throughout.
+
+For longer sessions, plan around levels 19, 29, 39, 49 and 59 on the smaller maps. Explain the difference between the practical advantage of trained abilities and the objective bonus from Call to Arms. Teach players to watch experience gains, defer XP-paying turn-ins while staying in a bracket, and move on when the reward would have little use. Explain why Alterac Valley is different. The original findings below describe revision 10. See the [current handoff](ACTION-LIST.md) for implementation and testing.
+
 ## Who the guide is for
 
 A Horde Rogue in WoW: Forever should be able to enter at any level from 1 to 60, prepare for the next fight, choose a battleground, contribute to an objective and decide whether to pursue a reward or keep leveling.
