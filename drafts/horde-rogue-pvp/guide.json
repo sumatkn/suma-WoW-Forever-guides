@@ -820,12 +820,12 @@
     [
       1,
       9,
-      "Build the opener",
-      "No battleground yet",
-      "Use Sinister Strike and finish with Eviscerate. After learning Gouge at 6, stop auto-attacking to keep the enemy incapacitated. Let Energy recover, move behind the target and use Backstab if you have a dagger equipped.",
-      "Quest in your starting area. Orc and Troll can stage in Razor Hill, Undead in Brill. Windshapers should finish their Horde introduction on Zephras. Head for a capital before your first queue.",
-      "Save your money for training. Compare weapon damage first. Keep a dagger and a second one-hander for level 10.",
-      "Learn Gouge and stop auto-attacking|Prepare two weapons|Locate a battlemaster"
+      "From your first fight to Warsong Gulch",
+      "Levels 1–9",
+      "Practice on isolated enemies while you quest. Learn to choose when to start a fight, when to pause and when to finish it.",
+      "Visit the nearest Rogue trainer as you level. Check your spellbook before paying for a new rank.",
+      "Save your coins for training. Keep a usable one-handed weapon for your off hand at 10. You can start with quest rewards.",
+      "Let Gouge last until you choose to attack|Set aside a second weapon for level 10|Find the Warsong Gulch battlemaster"
     ],
     [
       10,
@@ -1075,13 +1075,25 @@
     "https://foreverdb.net/item/272684-premier-high-warlords-quickblade",
     "https://foreverdb.net/class/Rogue/subtlety?ht=talents&lvl=60&t=1260df.30530021201-3200002-0322232313211011",
     "https://us.forums.blizzard.com/en/wow/t/wow-forever-twink-battlegrounds/2445001",
-    "https://us.forums.blizzard.com/en/wow/t/allow-players-to-disable-xp-gain/2442539"
+    "https://us.forums.blizzard.com/en/wow/t/allow-players-to-disable-xp-gain/2442539",
+    "https://foreverdb.net/guide/leveling-rogue",
+    "https://foreverdb.net/guide/orc-rogue",
+    "https://foreverdb.net/guide/troll-rogue",
+    "https://foreverdb.net/guide/undead-rogue",
+    "https://foreverdb.net/guide/windshaper-skyborne-rogue",
+    "https://www.wowhead.com/forever/changes/spellbook/rogue/backstab",
+    "https://www.wowhead.com/forever/changes/spellbook/rogue/gouge",
+    "https://www.wowhead.com/forever/changes/spellbook/rogue/evasion",
+    "https://www.wowhead.com/forever/changes/spellbook/rogue/eviscerate",
+    "https://www.wowhead.com/forever/changes/spellbook/rogue/pick-pocket",
+    "https://www.wowhead.com/forever/spell=6770/sap",
+    "https://statrat.info/classes/rogue/levelling/"
   ],
   "train": {
     "1": "Stealth, Sinister Strike, Eviscerate",
-    "4": "Pick Pocket and Backstab (dagger)",
-    "6": "Gouge and Sinister Strike",
-    "8": "Evasion and Eviscerate",
+    "4": "Backstab (main-hand dagger), Pick Pocket",
+    "6": "Gouge, Sinister Strike Rank 2",
+    "8": "Evasion, Eviscerate Rank 2",
     "10": "Sap, Sprint, Dual Wield, Slice and Dice",
     "12": "Kick, Backstab",
     "14": "Garrote, Expose Armor, Sinister Strike",
@@ -1407,7 +1419,7 @@
     "Inside Valley, return Armor Scraps before leaving. Objective credit is team-wide. Prioritize towers and graveyards over rushing the general. The long-match bonus starts at 20 minutes. Hold graveyards and mines through the finish."
   ],
   "matchups": [
-    "Use the first levels to practice turning off auto-attack after Gouge.",
+    "If a second enemy joins in, use Gouge on the one you want to leave alone. Damage from you or a partner will break the effect.",
     "Against a healer, stay close through the fake cast. Use Kick on the next heal. Against melee, Evasion buys time to reposition.",
     "Against a Hunter, use Detect Traps from 24. Approach from the side and save Sprint for separation. Use Gouge to buy time if the pet is controlled.",
     "Against a healer and guard, Blind the clean target after 34. Stop damage on that target. Against a Rogue keep Garrote on the kill target to interfere with resets.",
@@ -1467,7 +1479,7 @@
     ]
   ],
   "exits": [
-    "Arrive at 10 with a second usable weapon and money to train.",
+    "At 10, visit your Rogue trainer and equip your second weapon. Queue for Warsong Gulch and help return the Horde flag.",
     "At 19, stay for a Revered weapon only if you plan to use it for several more matches. Otherwise, continue to 20 for Poisons and Arathi Basin.",
     "Finish the poison quest before pushing 30. Leave once your belt is covered unless the boots are within reach.",
     "Do not delay 40 solely for a 38 upgrade. Keep the standing and buy the next version later. Check the rank limit in the PvP panel at 40.",
@@ -2251,13 +2263,163 @@
       ]
     ],
     "entry": [
-      "Quest in your starting area. Use Sinister Strike to build combo points, then spend them with Eviscerate. At level 6, learn Gouge and practice stopping your attacks so the enemy stays incapacitated. Train Sap and Sprint at 10, then queue for Warsong Gulch.",
+      "Pick one enemy away from the others. Use Sinister Strike to build combo points and spend them with Eviscerate. You’ll practice timing your attacks before entering Warsong Gulch at 10.",
       "Queue for Warsong Gulch. Follow your flag’s return team and call the enemy carrier’s route before you attack. Save Sprint until you know which exit the carrier is taking.",
       "Learn Poisons before your first Arathi Basin match. Crippling Poison slows a fleeing enemy, giving you more time to protect a base. Follow the quest steps below, then defend a flag.",
       "Queue for Darkspear Islands. Help secure a base so your team has somewhere to deliver the middle flag. Once you have a base, intercept pursuers on the return route.",
       "Open the PvP panel to check your rank progress. Start in Arathi Basin to defend a base and earn reputation with The Defilers. Switch to Darkspear Islands if you are close to Exalted and want the level 50 gloves.",
       "Queue for Arathi Basin. Alterac Valley opens at 51.",
       "Start with a flag return in Warsong Gulch. If you lose the carrier, decide whether you used Sprint too early or spent too long stunned. Try one change on the next return before buying gear."
+    ]
+  },
+  "starter": {
+    "stages": [
+      [
+        1,
+        3,
+        "Get ready for Warsong Gulch",
+        "train"
+      ],
+      [
+        4,
+        5,
+        "Choose an opening attack",
+        "daggerLesson",
+        "Train Backstab and Pick Pocket. Try Backstab from behind if you have a main-hand dagger. Otherwise, open with Sinister Strike."
+      ],
+      [
+        6,
+        7,
+        "Practice Gouge and repositioning",
+        "fight",
+        "Train Gouge and Sinister Strike Rank 2. Practice letting your Energy recover after Gouge stops your attacks. Then choose when to strike again."
+      ],
+      [
+        8,
+        8,
+        "Use Evasion early",
+        "evasionLesson",
+        "Train Evasion and Eviscerate Rank 2. When two melee enemies attack you, use Evasion early so you can dodge more of their attacks while you finish one."
+      ],
+      [
+        9,
+        9,
+        "Get ready to queue",
+        "kit",
+        "Set aside a second usable weapon and save money for your trainer. At 10, you’ll be able to join Warsong Gulch and help return the Horde flag."
+      ]
+    ],
+    "locations": {
+      "Durotar": {
+        "zone": "Durotar",
+        "first": [
+          "Rwag",
+          "Valley of Trials",
+          "41.3, 68.1"
+        ],
+        "town": [
+          "Kaplak",
+          "Razor Hill",
+          "52.0, 43.6"
+        ],
+        "city": "Orgrimmar"
+      },
+      "Tirisfal": {
+        "zone": "Tirisfal Glades",
+        "first": [
+          "David Trias",
+          "Deathknell",
+          "32.5, 65.6"
+        ],
+        "town": [
+          "Marion Call",
+          "Brill",
+          "61.7, 52.1"
+        ],
+        "city": "Undercity"
+      },
+      "Zephras": {
+        "zone": "Zephras Isle",
+        "first": [
+          "Akeri Duskblade",
+          "Thendal Village",
+          "43.8, 24.4"
+        ],
+        "town": [
+          "Miriaan Mistblade",
+          "Shen’dar Village",
+          "43.2, 43.3"
+        ],
+        "city": "Orgrimmar",
+        "extra": "Finish the Horde introduction on Zephras Isle. Visit the battlemaster once you reach the mainland, even if you’re already past 10."
+      }
+    },
+    "races": {
+      "Orc": "Durotar",
+      "Troll": "Durotar",
+      "Undead": "Tirisfal",
+      "Windshaper": "Zephras"
+    },
+    "queue": {
+      "Orgrimmar": [
+        "Brakgul Deathbringer",
+        "Valley of Honor",
+        "79.6, 30.6"
+      ],
+      "Undercity": [
+        "Kurden Bloodclaw",
+        "throne room",
+        "54.8, 95.0"
+      ],
+      "Thunder Bluff": [
+        "Kergul Bloodaxe",
+        "Hunter Rise",
+        "57.0, 77.6"
+      ]
+    },
+    "basics": [
+      "Check your spellbook for Stealth, Sinister Strike and Eviscerate. Put all three on your action bar. Approach one enemy from behind in Stealth. Wait for nearby enemies to move away before you attack.",
+      "Use Sinister Strike. Each hit with this ability adds a combo point to your target. Your Energy refills on its own. Let your normal attacks continue while you wait for enough Energy to strike again.",
+      "Try two Sinister Strikes, then use Eviscerate at 35 Energy. This finishing move spends your combo points. More points mean more damage, but one point may be enough to finish a weakened enemy. Spend it before the enemy dies."
+    ],
+    "dagger": "Train Backstab and Pick Pocket at 4. Check which weapon you hold in your main hand. Before attacking, try Pick Pocket from Stealth on a humanoid.",
+    "firstDagger": "With a dagger in your main hand, approach from behind in Stealth and open with Backstab. Once the enemy turns, switch to Sinister Strike.",
+    "noDagger": "Open with Sinister Strike. You can use it from any side. Save your coins for training and try Backstab when you find a dagger.",
+    "gouge": [
+      "At level 6, train Gouge and Sinister Strike Rank 2. Find an enemy away from other players. Let it turn to face you, wait for a full Energy bar and use Gouge.",
+      "Gouge costs 45 Energy and stops your auto-attack. Leave the attack button alone. You have up to four seconds to move or recover Energy. Any damage ends the pause, so ask a partner to hold their attacks too.",
+      "Watch your Energy. If you start at 100, Gouge leaves you with 55 before regeneration."
+    ],
+    "followDagger": "Backstab costs 60 Energy. Step behind the enemy while you recover the last 5 Energy, then use Backstab. If the enemy turns first, switch to Sinister Strike.",
+    "followOther": "Use the pause to recover Energy or move away from another enemy. When you’re ready to attack, use Sinister Strike. You can stay in front.",
+    "check": "Try it twice. First, let Gouge expire without dealing damage. Then repeat and choose the moment to attack. If it breaks early, check for another hit from you or a teammate.",
+    "evasion": "Train Evasion and Eviscerate Rank 2. If a second melee enemy joins in, use Evasion while you still have enough health to finish the weaker one. It helps you dodge incoming attacks. If you can’t finish either enemy safely, use that time to get away.",
+    "pack": "Before you sell your quest rewards, set aside a second weapon you can use in your off hand. Look for “One-Hand” or “Off Hand” on the tooltip. A “Main Hand” weapon won’t fit there. Keep a dagger in your main hand if you plan to use Backstab.",
+    "trainTen": "At 10, visit the Rogue trainer for Sap, Sprint and Slice and Dice. Check that you know Dual Wield and equip your second weapon. Put Sap and Sprint on your action bar before joining the queue.",
+    "firstGame": "Follow your teammates as they chase the player carrying the Horde flag. Call out the route as soon as you see it. “Our flag is going up the ramp” tells your team where to intercept. Save Sprint until you know which way to run.",
+    "sap": "From Stealth, use Sap on an enemy escort who is still out of combat. Leave that player alone so damage doesn’t break Sap. If the escort is already fighting, skip Sap and stay with the chase.",
+    "returnFlag": "When the carrier drops the Horde flag, right-click it to send it home. If a teammate reaches it first, keep the enemy away while they return it.",
+    "references": {
+      "https://foreverdb.net/guide/leveling-rogue": "ForeverDB • Energy and trainer ranks",
+      "https://foreverdb.net/guide/orc-rogue": "ForeverDB • Orc trainers",
+      "https://foreverdb.net/guide/troll-rogue": "ForeverDB • Troll trainers",
+      "https://foreverdb.net/guide/undead-rogue": "ForeverDB • Undead trainers",
+      "https://foreverdb.net/guide/windshaper-skyborne-rogue": "ForeverDB • Windshaper Skyborne trainers",
+      "https://www.wowhead.com/forever/changes/spellbook/rogue/backstab": "Wowhead • Backstab",
+      "https://www.wowhead.com/forever/changes/spellbook/rogue/gouge": "Wowhead • Gouge",
+      "https://www.wowhead.com/forever/changes/spellbook/rogue/evasion": "Wowhead • Evasion",
+      "https://www.wowhead.com/forever/changes/spellbook/rogue/eviscerate": "Wowhead • Eviscerate",
+      "https://www.wowhead.com/forever/changes/spellbook/rogue/pick-pocket": "Wowhead • Pick Pocket",
+      "https://www.wowhead.com/forever/spell=6770/sap": "Wowhead • Sap Rank 1",
+      "https://statrat.info/classes/rogue/levelling/": "StatRat • Level 10 equipment"
+    },
+    "why": "In Warsong Gulch, a few seconds can give your teammate time to reach the flag. Practice creating that pause now, while a missed attack costs you little.",
+    "levelBenefits": [
+      "As you quest, pick a lone enemy. Practice spending your combo points before it dies. You’ll use that timing when a flag carrier is one hit away from dropping your flag.",
+      "Compare your first attack from behind with the next one after your target turns. Learn when to switch attacks instead of chasing the enemy’s back.",
+      "Let an enemy face you, then interrupt its attacks. Your goal is to move and recover Energy before you deliberately end the pause.",
+      "Use Evasion early enough to benefit from extra dodges. Try to finish one enemy before you have to deal with the other.",
+      "Check your spare weapon now. At level 10, you can equip both weapons and join your team in a flag return."
     ]
   }
 }
