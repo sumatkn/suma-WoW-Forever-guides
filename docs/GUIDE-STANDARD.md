@@ -62,6 +62,16 @@ Shopping lists use compact gold coin price controls listing only applicable repu
 Shopping lists use stable item IDs, derived totals and locally saved state, with copy remaining and explicit reset. No hidden state tracking or telemetry. Calculators show formula/units and valid ranges. Charts must be readable offline and without color alone; static data should remain usable without JS. Prefer HTML/CSS/SVG and native controls; no external CDNs.
 
 ## Content voice
+
+Write for the stated reader, including the returning player who may know a different edition. Apply the [instructional checks](PRODUCTION.md#content-acceptance) to new work and revisions.
+
+- Begin each decision with a practical recommendation and the reason to follow it. Give the exception where it changes the action. If the choice depends on circumstances, name those circumstances.
+- Use complete, natural sentences for instructions. Short labels work in tables and controls. Keep the explanation proportional to the decision. Give a worked example for a difficult choice and avoid repeating obvious steps.
+- Use the exact Forever names of abilities, items, quests, NPCs, factions, locations and systems. Check the relevant edition and rank. Label author-created builds and categories by purpose. Do not imply that an editorial label is a game term.
+- Explain unfamiliar mechanics and abbreviations at first use, including when a player can enter a guide midway. Prefer the action to shorthand. Name the interface panel before giving a default key. Explain the consequence of a mistake.
+- Use descriptive headings. Keep implementation notes, unresolved research tasks, test results and editorial scoring out of player-facing prose. Show necessary conditions and supported caveats where the player makes the decision.
+
+For example, replace “Keep your Gouge target clean” with “If you need Gouge to keep an enemy out of the fight, stop attacking them and avoid applying bleeds. The next damage tick can break Gouge early.”
 Direct, concise and practical. Start with useful decisions, then evidence. Aesthetics may use thematic titles, but primary headings remain descriptive. Avoid unsupported superlatives. Use concise source links and last-checked dates; do not display internal evidence classifications or speculative callouts. Omit weakly supported claims. For a supported entry with a specific non-blocking uncertainty, use an amber exclamation-point marker with a short hover/focus/tap note and optional source link, rather than cluttering the main table. Keep essential gameplay conditions inline. Retain genuine estimates, supported alternatives and material gameplay conditions. Wowhead is the primary reference; synthesize original guide text and credit sources.
 
 ## Comparison charts and informational controls
