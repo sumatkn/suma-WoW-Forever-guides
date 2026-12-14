@@ -1,10 +1,51 @@
 # Horde Rogue PvP • action list
 
-**Revision 17 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
+**Revision 18 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
 
 ## Review checkpoint
 
-**Stopped for owner review after levels 40–49.** Only the 40–49 Content entry advanced. No section is active. The last sentence names the level 50 training visit and next match. The next chapter remains a draft. Publication is on hold.
+**Stopped for owner review after levels 50–59.** The owner accepted the Content recommendation through 49. Only the 50–59 Content entry advanced in revision 18. No section is active. Level 60 and all later passes remain open. Publication is on hold.
+
+## Content decision for levels 50 to 59
+
+**Expected result.** A solo Horde Rogue entering at 50 with the all-round build, no Talented ranks, no assumed standing and the planner blank can decide which match to play, what to do there and when to move on. Choosing a different goal at 51 must change the entire lesson, including the checklist.
+
+| Content check | Observed result in the compiled lesson |
+|---|---|
+| Purpose | Earn rank or faction rewards while saving the last smaller battleground sessions for 59. |
+| Context | The first match at 50 tests whether Rank Points are rising. At 51, Alterac Valley opens in a shared 51–60 queue. It awards Honor and Frostwolf Clan reputation without match Rank Points. |
+| Recommendation | Train Kidney Shot Rank 2 and Crippling Poison II, note Rank Points and defend Farm in Arathi Basin. At 51 follow a group into Stonehearth Bunker. Stay in the Basin for rank. |
+| Reasoning | A Rogue at the low end of the Valley bracket can protect a teammate taking the flag. Burning an Alliance bunker removes a Marshal from the final fight. A solo duel on the stairs can leave the flag open. |
+| Prerequisites | Each route names a queue location. Training covers the current visit, off-hand slow, anti-healing poison, powder and recovery of the Horde poison quest. At 56, Wound Poison IV appears for every build. Death Mark Rank 3 requires the talent. |
+| Execution | Go upstairs, complete the 10-second action or guard the player taking it, interrupt attempts to reclaim the flag and stay until the four-minute timer ends. If the Alliance retakes it, clear the room and restart. Return 20 Armor Scraps to Smith Regzar when passing Frostwolf Village. |
+| Alternatives | If outleveled, help retake Iceblood Tower or return to the Basin. A partner covers the stairs. Without powder, use Gouge against a facing enemy. Warsong Outriders leads to a flag return, Darkspear Raiders to a safe delivery and Rank Points to a Farm defense and rank check. |
+| Completion | At Honored with Frostwolf Clan, compare the neck at 55 before paying for the Exalted ring. Keep the Shadowhide boots if replacing them would lose the two-piece bonus. At 58, count the Defilers pair’s 5 Stamina bonus once. |
+| Transition | Finish the smaller maps at 59 while the level 58 gear is usable. With 2,000 XP remaining, a displayed 6,400 XP quest ends the stay. There is no XP lock. If only Frostwolf reputation remains, level when ready. |
+
+### Evidence and limits for 50–59
+
+- Read the compiled default with the planner blank and optional sections closed. Exposed the Honored neck recommendation before 55. A Neutral player at 59 now sees the Honored belt goal first. After Honored, the next target is the Revered boots. The gear comparison explains when to keep the existing boots. No best-in-slot claim is implied.
+- Switching from Rank Points to Frostwolf at 51 changes the opening, queue, task list, tactics, shopping advice and estimate together. Choosing Frostwolf at 50 gives a temporary Farm assignment and retains the choice at 51. At 59, a deliberate Frostwolf choice keeps the Valley lesson. With separate saved values, the unchanged talent check retains `c52`. Old `c50` and `c51` values cannot complete the new tasks.
+- Checked the level 55 Shadowhide pair at 13,850 Honor plus ten marks each from the Basin and Islands. One Sergeant back piece raises the total to 18,350 Honor, twenty Basin marks and ten Islands marks. With only the Walkers and Mantle equipped, changing boots costs the 40 Attack Power set bonus and three seconds of Sprint. The level 58 Defilers pair gives 28 Stamina including the bonus. Verify the vendor icons and actual discounts before buying.
+- At 59 with 1,000 reputation left and 100 per game, four or ten games before 60 both warn against counting on the reward in this bracket. Twelve leave two to use it. A Revered Frostwolf target identifies Glacial Blade as a level 60 purchase. At Exalted from Neutral the estimate shows 42,000 reputation and Don Julio’s Band. Blank rates give no match count.
+- Ran `python3 build.py --check` and [`node valley.cjs`](valley.cjs) against the rebuilt HTML. The 1,080 combinations here cover **only** ten levels, three builds, six Talented settings and six goal options. Additional checks covered four race choices, switching within one session, saved task inputs, level gates, item links and the XP examples. Only the 50–59 chapter data changed, apart from appended references.
+- These are a reading review and script checks with a minimal document. Chromium was unavailable. Desktop and mobile layout, actual browser persistence and live gameplay remain unverified. Treat Rank 7 before 60 as a player report. Confirm the current quest version, XP, reputation and rank behavior in game. Later verification and publication review remain open.
+
+### Sources for the 50–59 decisions
+
+- [Blizzard on the 20-minute threshold](https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/567), [Wowhead on the Valley](https://www.wowhead.com/forever/guide/pvp/alterac-valley-overview-guide), [PvP ranking](https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards) and the [ForeverDB map](https://foreverdb.net/pvp/battleground/alterac-valley) cover objectives, rewards and locations. [Enemy Booty](https://www.wowhead.com/forever/quest=7224/enemy-booty) and [More Booty!](https://www.wowhead.com/forever/quest=6741/more-booty) are separate offers.
+- [Training schedule](https://foreverdb.net/guide/leveling-rogue), [Crippling Poison II](https://www.wowhead.com/forever/spell=3421/crippling-poison-ii), [Wound Poison IV](https://www.wowhead.com/forever/spell=13230/wound-poison-iv), [Death Mark Rank 3](https://www.wowhead.com/forever/spell=1325757/death-mark) and [Cold Blood](https://www.wowhead.com/forever/spell=14177/cold-blood) inform the level and talent checks.
+- [Frostwolf](../../data/pvp/horde-frostwolf.json), [Hall of Legends](../../data/pvp/horde-hall-of-legends.json), [Defilers](../../data/pvp/horde-defilers.json), [Outriders](../../data/pvp/horde-warsong.json) and [Raiders](../../data/pvp/horde-darkspear.json) records supply the player captures. See [Walkers](https://www.wowhead.com/forever/item=272608/premier-shadowhide-walkers), [Leather Boots](https://www.wowhead.com/forever/item=20186/defilers-leather-boots) and [Don Julio’s Band](https://www.wowhead.com/forever/item=19325/don-julios-band).
+- The guide links both reputation offers for [Arathi Basin](https://www.wowhead.com/forever/quest=8438/conquering-arathi-basin) (8438, 8442), [Warsong Gulch](https://www.wowhead.com/forever/quest=8434/battle-of-warsong-gulch) (8429, 8434) and [Darkspear Islands](https://www.wowhead.com/forever/quest=98892/conflict-at-darkspear-islands) (98891, 98892). Check the offered quest before surrendering marks reserved for gear.
+
+**Disposition** — Accepted for Content only. Await owner review.
+
+### Revision 18 fingerprints
+
+- horde-rogue-pvp.html SHA-256 `8d69031e05a2c1b4b5ef3737b243934d10159545eb8512d3a28e0161f8bae23c`
+- guide.json SHA-256 `4a68ff5e3b6fb3d74912f1d93122af4979486bc922689ca4e993c1fa4090fedb`
+- template.html SHA-256 `415838db7221628014d0d6c967032c026216da96aee2eba91f30aea9be2b8b86`
+- valley.cjs SHA-256 `793a7b666af20e50459055deb4b2732e434d1ddec4b7b7a1b42eebe66aecb4d6`
 
 ## Content decision for levels 40 to 49
 
@@ -122,7 +163,7 @@
 Restored the revision 13 acceptance baseline. All eleven Foundation entries and the first three Content entries retain their evidence. Reopened eight Content entries before reviewing 20–29 and cleared 26 unsupported completions across Mechanics, Accuracy and Optimization. The other chapters remain drafts. The following open items belong to separate reviews.
 
 - Check bracket-specific stat priorities and practical gear options. Existing build weights span every bracket. No best-in-slot claim has been established.
-- At 51, choosing Rank Points directs the player to Farm while the checklist still asks about Frostwolf standing. Reconcile before approving that section.
+- Resolved in [revision 18](#content-decision-for-levels-50-to-59). At 51, choosing Rank Points now directs both the lesson and checklist to Farm. Other faction goals have matching tasks.
 - Saved tasks changed meaning after revision 13. For example, the old build completion key `c60` now checks off a flag return. Verify migration of changed tasks and preservation of unchanged ones before accepting persistence.
 - Final offline desktop and mobile checks remain unverified. The previous successful script checks are useful technical evidence only.
 
@@ -186,8 +227,8 @@ D means done for that pass only. Blank means pending in this reassessment. A mar
 | 10–19 | D | D | | | | | | | Revision 13. Flag return and exit decision. Price verification remains open. |
 | 20–29 | D | D | | | | | | | [Revision 15 decision](#content-decision-for-levels-20-to-29). Default and exceptions checked. |
 | 30–39 | D | D | | | | | | | [Revision 16 decision](#content-decision-for-levels-30-to-39). Base defense, carrier route and XP decision checked. |
-| 40–49 | D | D | | | | | | | [Revision 17 decision](#content-decision-for-levels-40-to-49). Farm, rank, faction switch and XP checked. Stopped for owner review. |
-| 50–59 | D |  | | | | | | | Draft. Resolve the level 51 objective mismatch. |
+| 40–49 | D | D | | | | | | | [Revision 17 decision](#content-decision-for-levels-40-to-49). Farm, rank, faction switch and XP checked. |
+| 50–59 | D | D | | | | | | | [Revision 18 decision](#content-decision-for-levels-50-to-59). Level 51 goal, Valley defense, gear and XP checked. Stopped for owner review. |
 | 60 | D |  | | | | | | | Draft. Recheck the retry exercise and previous saved tasks. |
 | Builds, training and opponents | D |  | | | | | | | Draft. Check which learned skills change a decision. |
 | Maps, vendors and equipment | D |  | | | | | | | Draft. Verify acquisition advice and price exceptions. |

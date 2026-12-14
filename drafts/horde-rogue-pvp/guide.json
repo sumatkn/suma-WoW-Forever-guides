@@ -870,12 +870,12 @@
     [
       50,
       59,
-      "Play for rank in Arathi Basin",
+      "Keep Farm earning resources",
       "Arathi Basin",
-      "Train Kidney Shot Rank 2 and Ambush Rank 5. Play Arathi Basin. Check Raider Gloves if you’re already Exalted with the Darkspear Raiders. Alterac Valley opens at 51.",
-      "Quest in the Burning Steppes between matches. Scout the approaches to Blackrock Mountain with your group. Avoid chasing opponents into an arriving party.",
-      "Keep the Greater Insignia. Compare the level 55 neck, then look at a back piece. At 58 compare both Defilers pieces together.",
-      "At 51, check Frostwolf Clan standing|At 58, compare the belt and boots together|Check the next talent or review the completed build"
+      "Train Kidney Shot Rank 2 and Crippling Poison II. Queue Arathi Basin and guard Farm.",
+      "If you want XP, quest with your group in the Burning Steppes between matches. If you want more time at 59, skip the quest circuit and watch your XP bar after each game.",
+      "Keep the Greater Insignia of the Horde. Choose upgrades by the slot you need and the standing you already have.",
+      "Arathi Basin · keep Farm red until help arrives|Check The Defilers in the Reputation panel|Check the next talent or review the completed build"
     ],
     [
       60,
@@ -1174,7 +1174,21 @@
     "https://www.wowhead.com/forever/quest=98890/conflict-at-darkspear-islands",
     "https://www.wowhead.com/forever/spell=8643/kidney-shot",
     "https://www.wowhead.com/forever/spell=13229/wound-poison-iii",
-    "https://www.wowhead.com/forever/npc=3334/rekkul"
+    "https://www.wowhead.com/forever/npc=3334/rekkul",
+    "https://foreverdb.net/pvp/battleground/alterac-valley",
+    "https://www.wowhead.com/forever/spell=3421/crippling-poison-ii",
+    "https://www.wowhead.com/forever/spell=13230/wound-poison-iv",
+    "https://www.wowhead.com/forever/spell=1325757/death-mark",
+    "https://www.wowhead.com/forever/quest=6741/more-booty",
+    "https://www.wowhead.com/forever/item=19095/frostwolf-legionnaires-pendant",
+    "https://www.wowhead.com/forever/item=272608/premier-shadowhide-walkers",
+    "https://www.wowhead.com/forever/item=20186/defilers-leather-boots",
+    "https://www.wowhead.com/forever/quest=8429/battle-of-warsong-gulch",
+    "https://www.wowhead.com/forever/quest=8434/battle-of-warsong-gulch",
+    "https://www.wowhead.com/forever/quest=8438/conquering-arathi-basin",
+    "https://www.wowhead.com/forever/quest=8442/conquering-arathi-basin",
+    "https://www.wowhead.com/forever/quest=98891/conflict-at-darkspear-islands",
+    "https://www.wowhead.com/forever/quest=98892/conflict-at-darkspear-islands"
   ],
   "train": {
     "1": "Stealth, Sinister Strike, Eviscerate",
@@ -1571,7 +1585,7 @@
     "Plan your longest Arathi Basin session at 29, after training your level 28 skills. Stay for a useful upgrade if you are close, especially a belt at Honored. If you already have a good belt, skip the long grind for boots and keep leveling. At 30, train Kidney Shot and Disarm Trap, then try Darkspear Islands.",
     "Stay for the ring if you can earn it soon and still have time to wear it. Otherwise, finish your planned games and move on. You keep your Darkspear Raiders reputation. At 40, check your rank limit in the PvP tab and queue for Arathi Basin.",
     "Move on if the next purchase is still far away. At 50, train Kidney Shot Rank 2 and check your Rank Points after another Arathi Basin match.",
-    "At 59, play your planned small-map matches first. If Frostwolf reputation is your only remaining goal, go ahead and level. The same ring and queue are available at 60.",
+    "If all you still want is Frostwolf reputation, level up when ready. You can keep earning it in the same queue at 60.",
     "Queue for the faction that supplies your chosen slot. If your priority is Rank Points, choose a smaller map with an active queue. Check the PvP tab after the match and restock before the next one."
   ],
   "vendors": {
@@ -2203,7 +2217,7 @@
       ],
       [
         20072,
-        "At 58 this absorbs 693–847. Replace the earlier Talisman in the second slot. Keep the Insignia for control breaks."
+        "At 58, use this to absorb 693–847 physical damage. Keep the Greater Insignia of the Horde in the other slot to break a stun or root."
       ],
       [
         19324,
@@ -2736,7 +2750,21 @@
     "https://www.wowhead.com/forever/quest=98890/conflict-at-darkspear-islands": "Wowhead • Conflict at Darkspear Islands, level 40 and 100 reputation",
     "https://www.wowhead.com/forever/spell=8643/kidney-shot": "Wowhead • Kidney Shot Rank 2 at the next training visit",
     "https://www.wowhead.com/forever/spell=13229/wound-poison-iii": "Wowhead • Wound Poison III recipe at level 48",
-    "https://www.wowhead.com/forever/npc=3334/rekkul": "Wowhead • Rekkul and poison reagents in Orgrimmar"
+    "https://www.wowhead.com/forever/npc=3334/rekkul": "Wowhead • Rekkul and poison reagents in Orgrimmar",
+    "https://foreverdb.net/pvp/battleground/alterac-valley": "ForeverDB • Alterac Valley bunker and tower coordinates",
+    "https://www.wowhead.com/forever/spell=3421/crippling-poison-ii": "Wowhead • Crippling Poison II at 50",
+    "https://www.wowhead.com/forever/spell=13230/wound-poison-iv": "Wowhead • Wound Poison IV at 56",
+    "https://www.wowhead.com/forever/spell=1325757/death-mark": "Wowhead • Death Mark Rank 3 at 56",
+    "https://www.wowhead.com/forever/quest=6741/more-booty": "Wowhead • More Booty! and the repeat scrap requirement",
+    "https://www.wowhead.com/forever/item=19095/frostwolf-legionnaires-pendant": "Wowhead • Frostwolf Legionnaire’s Pendant at Honored",
+    "https://www.wowhead.com/forever/item=272608/premier-shadowhide-walkers": "Wowhead • Premier Shadowhide Walkers and Champion’s Vestments",
+    "https://www.wowhead.com/forever/item=20186/defilers-leather-boots": "Wowhead • Defiler’s Leather Boots at 58",
+    "https://www.wowhead.com/forever/quest=8429/battle-of-warsong-gulch": "Wowhead • Battle of Warsong Gulch, 150 reputation offer for 50–59",
+    "https://www.wowhead.com/forever/quest=8434/battle-of-warsong-gulch": "Wowhead • Battle of Warsong Gulch, 100 reputation offer for 50–59",
+    "https://www.wowhead.com/forever/quest=8438/conquering-arathi-basin": "Wowhead • Conquering Arathi Basin, 150 reputation offer for 50–59",
+    "https://www.wowhead.com/forever/quest=8442/conquering-arathi-basin": "Wowhead • Conquering Arathi Basin, 100 reputation offer for 50–59",
+    "https://www.wowhead.com/forever/quest=98891/conflict-at-darkspear-islands": "Wowhead • Conflict at Darkspear Islands, 150 reputation offer for 50–59",
+    "https://www.wowhead.com/forever/quest=98892/conflict-at-darkspear-islands": "Wowhead • Conflict at Darkspear Islands, 100 reputation offer for 50–59"
   },
   "poisons": [
     [
@@ -3120,160 +3148,276 @@
       ]
     },
     "5": {
-      "job": "Arathi Basin",
-      "brief": "Play for rank in Arathi Basin",
-      "title": "Keep the road to Farm open",
-      "queue": "Use Deze Snowbane in Orgrimmar (79.6, 29.6) or the Hammerfall portal (73.7, 29.3).",
-      "aim": "Earn Rank Points and Defilers reputation here. From 51, choose Alterac Valley for Frostwolf reputation. The Valley awards Honor but no Rank Points.",
-      "steps": [
-        [
-          "Count the defenders.",
-          "If Farm is empty, stay by its flag. Otherwise scout toward Blacksmith and report anyone riding past you."
-        ],
-        [
-          "Protect the path back.",
-          "Step between a pursuer and the teammate coming to reinforce Farm. Stun the pursuer and return to the flag."
-        ],
-        [
-          "Watch the objective.",
-          "Hit a player attempting to take the flag. Keep Kick for a heal. If the rest of your team arrives, call which road is clear before you leave."
-        ]
-      ],
-      "solo": "Stay by the flag when attackers back away. Time spent chasing a kill gives another enemy an opening.",
-      "pair": "One player guards the flag. The other rides just far enough to warn of the next attack.",
-      "enemy": "Enemy healer",
-      "opponent": "Use Wound Poison on the enemy taking the heals. Save Kick for a cast that would keep them alive.",
-      "field": "Quest in the Burning Steppes between matches. Scout the approaches to Blackrock Mountain with your group. Avoid chasing opponents into an arriving party.",
-      "goal": 3,
-      "checkLevels": [
-        51,
-        58,
-        50
-      ],
-      "variants": [
+      "routes": [
         {
-          "level": 51,
-          "job": "Alterac Valley",
-          "brief": "Hold a bunker for Frostwolf reputation",
-          "title": "Stay until the bunker burns",
-          "queue": "Speak to Kartra Bloodsnarl in Orgrimmar (79.6, 31.0) or Grizzle Halfmane in Undercity (56.6, 86.6). The Frostwolf portal is in Alterac Mountains (63.4, 59.2).",
-          "aim": "Levels 51–60 share this match. Join a group attacking an Alliance bunker. Earn Frostwolf reputation and Honor here. For Rank Points, choose Arathi Basin and defend Farm instead.",
+          "start": "Queue Warsong Gulch. Watch the tunnel and help return the Horde flag.",
+          "brief": "Give your carrier a chance to score",
+          "aim": "Earn Warsong Outriders reputation. When both teams have a flag, your carrier needs the Horde flag back before they can score.",
+          "queue": "Use the Warsong Gulch battlemaster in a Horde capital or the portal at Mor’shan Base Camp in the northern Barrens (47.3, 8.2).",
+          "title": "Someone took our flag. Where do you go?",
           "steps": [
             [
-              "Follow a group inside.",
-              "At Stonehearth or Icewing Bunker, approach in Stealth. Right-click the flag for a 10-second capture if nobody else is doing it. If a teammate starts, protect them."
+              "Call the exit.",
+              "Watch the tunnel and ramp from Stealth. Tell your team “Our flag leaving tunnel, one escort.” Run to meet them at the exit."
             ],
             [
-              "Guard the flag.",
-              "Report incoming defenders. Hit anyone trying to reclaim the flag and stay until the bunker burns. On defense, help recapture a contested Horde tower before it burns."
+              "Stop the carrier.",
+              "If you can reach the carrier, stun them so your team can catch up. If an escort is healing, save Kick for the heal. If the enemy gets away, report their direction and regroup ahead of them."
             ],
             [
-              "Use the return trip.",
-              "Loot Armor Scraps. If you pass Frostwolf Village with 20 scraps, see Smith Regzar (49.5, 82.7) for Enemy Booty or More Booty! before leaving the match. In games lasting at least 20 minutes, holding mines and graveyards at the end helps reputation."
+              "Return the flag.",
+              "Right-click the dropped Horde flag before an enemy picks it up. Tell your carrier when it is home. If you carry the Alliance flag yourself, stay with your escort and avoid Vanish."
             ]
           ],
-          "solo": "At the low end of the bracket, stay close to friendly players. Call enemy numbers and interrupt a capture. If level 60 opponents repeatedly kill you on arrival, try the smaller maps until 58.",
-          "pair": "One teammate watches the stairs. The other stays by the flag. When defenders come in together, delay one and attack the other as a pair.",
-          "enemy": "A higher-level opponent",
-          "opponent": "If you cannot win the duel, stop the next capture and retreat toward your group. Keep Blind available for the second defender.",
-          "field": "Quest in the Burning Steppes between matches. Scout the approaches to Blackrock Mountain with your group. Avoid chasing opponents into an arriving party."
+          "solo": "Watch the exit your teammates left open. If the flag is safe, meet your returning carrier and stun the closest pursuer.",
+          "pair": "One of you stops the carrier. The other interrupts the healer and stands ready to return the flag.",
+          "enemy": "An escort starts casting Polymorph",
+          "opponent": "Kick it if you are in reach. Otherwise step behind the tunnel wall to break line of sight.",
+          "tasks": [
+            [
+              "returnHorde50",
+              "Warsong Gulch · call the exit and help return our flag"
+            ],
+            [
+              "outriders50",
+              "Check Warsong Outriders reputation after the match"
+            ]
+          ],
+          "buyTitle": "Check your weaker ring first",
+          "picks": [
+            19510
+          ],
+          "turnin": "Battle of Warsong Gulch",
+          "job": "Warsong Gulch",
+          "field": "If you want XP, quest with your group in the Burning Steppes between matches. If you want more time at 59, skip the quest circuit and watch your XP bar after each game.",
+          "lead": "Target the Honored ring at 58 if you need damage. Skip the grind if you already have two strong rings."
         },
         {
-          "job": "Arathi Basin",
-          "brief": "Finish your smaller battlegrounds at 59",
-          "title": "Keep the road to Farm open",
-          "queue": "Use Deze Snowbane in Orgrimmar (79.6, 29.6) or the Hammerfall portal (73.7, 29.3).",
-          "aim": "Warsong Gulch, Arathi Basin and Darkspear Islands move you into separate level 60 games when you level. Finish those matches first. Frostwolf reputation can wait because the Valley keeps the same bracket.",
+          "start": "Queue Arathi Basin and guard Farm.",
+          "brief": "Keep Farm earning resources",
+          "aim": "Defend Farm, the base nearest the Horde start, to earn resources while you work on Rank Points and reputation with The Defilers.",
+          "queue": "Ask Deze Snowbane in Orgrimmar’s Valley of Honor (79.6, 29.6) or Sir Malory Wheeler in the Undercity throne room (61.2, 92.4). In Arathi Highlands, use the Hammerfall portal (73.7, 29.3).",
+          "title": "Stop the capture before taking a kill",
           "steps": [
             [
-              "Count the defenders.",
-              "If Farm is empty, stay by its flag. Otherwise scout toward Blacksmith and report anyone riding past you."
+              "Take Farm.",
+              "If the flag is gray, right-click it and stay still for 10 seconds. If a teammate clicks first, cover them. Guard the flag for 60 seconds until the map icon turns solid red."
             ],
             [
-              "Protect the path back.",
-              "Step between a pursuer and the teammate coming to reinforce Farm. Stun the pursuer and return to the flag."
+              "Call the attack.",
+              "Try “Farm, two from Blacksmith.” Hit anyone taking the flag immediately, even if your first opponent is nearly dead. Stay close enough to stop the next attempt."
             ],
             [
-              "Watch the objective.",
-              "Hit a player attempting to take the flag. Keep Kick for a heal. If the rest of your team arrives, call which road is clear before you leave."
+              "Read the map.",
+              "If solid red turns half blue, clear the flag and finish the 10-second action before the 60 seconds expire. Farm returns to Horde control immediately. If it turns solid blue, regroup and assault it together."
             ]
           ],
-          "solo": "Stay by the flag when attackers back away. Time spent chasing a kill gives another enemy an opening.",
-          "pair": "One player guards the flag. The other rides just far enough to warn of the next attack.",
-          "enemy": "Enemy healer",
-          "opponent": "Use Wound Poison on the enemy taking the heals. Save Kick for a cast that would keep them alive.",
-          "field": "Quest in the Burning Steppes between matches. Scout the approaches to Blackrock Mountain with your group. Avoid chasing opponents into an arriving party.",
-          "level": 59
+          "solo": "Stay within reach of the flag. If another defender is already there, watch the Blacksmith road from Stealth.",
+          "pair": "One of you hits the player at the flag. The other delays reinforcements and interrupts heals.",
+          "enemy": "A healer keeps the attacker alive",
+          "opponent": "Use Wound Poison on the attacker. Save Kick for the heal and return to the flag.",
+          "tasks": [
+            [
+              "farm50",
+              "Arathi Basin · keep Farm red until help arrives"
+            ],
+            [
+              "defilers50",
+              "Check The Defilers in the Reputation panel"
+            ]
+          ],
+          "buyTitle": "Choose between survival and a stronger belt",
+          "picks": [
+            20072,
+            20190,
+            20186
+          ],
+          "turnin": "Conquering Arathi Basin",
+          "job": "Arathi Basin",
+          "field": "If you want XP, quest with your group in the Burning Steppes between matches. If you want more time at 59, skip the quest circuit and watch your XP bar after each game.",
+          "lead": "Aim for the Honored Leather Girdle at 58. If you die to physical attacks before help arrives, get the Friendly Talisman first."
+        },
+        {
+          "start": "Queue Darkspear Islands. Hold Camp for the flag carrier.",
+          "brief": "Give the flag carrier a safe base",
+          "aim": "Work toward Darkspear Raiders rewards while protecting a place to deliver the middle flag. A carrier needs a base your team owns.",
+          "queue": "Find the Darkspear Islands Battlemaster in Orgrimmar’s Valley of Honor (79, 30.5) or near the Undercity throne room (57, 91). In the Barrens, use the Darkspear Raiders’ portal north of Ratchet on the Merchant Coast.",
+          "title": "Call the delivery before you leave the banner",
+          "steps": [
+            [
+              "Secure a base.",
+              "Start at Camp in the southwest. Cover Ruins in the southeast if Camp has enough defenders. Use the banner when available, then guard it until the map confirms Horde ownership."
+            ],
+            [
+              "Call a safe route.",
+              "When a teammate picks up the middle flag, check your banner. Call “Camp clear, bring flag” only if it is ours and safe. If Camp falls, direct the carrier to another friendly base. If none remain, regroup to take one."
+            ],
+            [
+              "Protect the handoff.",
+              "Hit anyone trying to take your banner. If a teammate covers it, stun the nearest pursuer, then return to the base after the delivery."
+            ]
+          ],
+          "solo": "When you are the only defender, stay at the banner. Warn the carrier if enemies arrive.",
+          "pair": "One of you guards the base while the other meets the carrier on the path from the middle.",
+          "enemy": "A Hunter traps the path",
+          "opponent": "Call the detour immediately. Disarm Trap from Stealth only when you have time.",
+          "tasks": [
+            [
+              "base50",
+              "Darkspear Islands · hold a base and call a safe delivery"
+            ],
+            [
+              "raiders50",
+              "Check Darkspear Raiders reputation after the match"
+            ]
+          ],
+          "buyTitle": "Check your gloves now and your rings at 58",
+          "picks": [
+            272100,
+            272064
+          ],
+          "turnin": "Conflict at Darkspear Islands",
+          "job": "Darkspear Islands",
+          "field": "If you want XP, quest with your group in the Burning Steppes between matches. If you want more time at 59, skip the quest circuit and watch your XP bar after each game.",
+          "lead": "Already Exalted? Compare Raider Gloves now. Otherwise aim for the Honored ring at 58 if you need health."
+        },
+        {
+          "start": "Join Alterac Valley for Frostwolf Clan reputation. Guard the flag inside an Alliance bunker.",
+          "brief": "Hold an Alliance bunker until it burns",
+          "aim": "Levels 51–60 share this queue. You earn Honor and Frostwolf Clan reputation here. The match gives no Rank Points. Choose Arathi Basin for rank. A destroyed bunker removes a Marshal guarding Vanndar Stormpike, the Alliance general your team must defeat.",
+          "queue": "Speak to Kartra Bloodsnarl in Orgrimmar (79.6, 31.0) or Grizzle Halfmane in Undercity (56.6, 86.6). The Frostwolf portal is in Alterac Mountains (63.4, 59.2).",
+          "title": "Guard the flag at Stonehearth Bunker",
+          "steps": [
+            [
+              "Climb to the flag.",
+              "Follow your group into Stonehearth Bunker (52.8, 44.1). At the top, right-click the flag and stay still for 10 seconds. Damage interrupts you. If someone else starts, guard them."
+            ],
+            [
+              "Hold for four minutes.",
+              "The timer starts when the assault succeeds. Call “Two coming up the stairs at Stonehearth bunker.” Hit anyone trying to retake the flag. If they succeed, clear the room and start the assault again."
+            ],
+            [
+              "Move after it burns.",
+              "Once destroyed, the bunker stays down. Rejoin your group toward Icewing Bunker (50.5, 30.7) if it is still standing. On defense, use the flag atop a contested Iceblood Tower (48.5, 58.3) for 10 uninterrupted seconds before it burns."
+            ]
+          ],
+          "solo": "If level 60 defenders keep killing you on the stairs, help teammates retake Iceblood Tower. If your group has scattered, play Arathi Basin until you have better gear.",
+          "pair": "One player reports enemies on the stairs. The other watches the flag. Take turns guarding and clicking if the first attempt fails.",
+          "enemy": "A higher-level defender runs past you",
+          "opponent": "If a stun misses, strike the defender as they try to reclaim the flag. Save Kick for spells.",
+          "tasks": [
+            [
+              "bunker50",
+              "Alterac Valley · help burn a bunker or save a tower"
+            ],
+            [
+              "frostwolf50",
+              "Check Frostwolf Clan reputation after the match"
+            ]
+          ],
+          "buyTitle": "Aim for Honored before chasing the ring",
+          "picks": [
+            19095,
+            19325
+          ],
+          "job": "Alterac Valley",
+          "field": "If you want XP, quest with your group in the Burning Steppes between matches. If you want more time at 59, skip the quest circuit and watch your XP bar after each game.",
+          "lead": "Aim for Honored by 55. Check the Frostwolf Legionnaire’s Pendant first if you need a better neck. Switch to Arathi Basin if your gear is solid and you need Rank Points."
         }
       ],
       "stages": [
         [
           50,
-          "Train Kidney Shot Rank 2 and Ambush Rank 5. Play Arathi Basin. Check Raider Gloves if you’re already Exalted with the Darkspear Raiders. Alterac Valley opens at 51."
+          "Train Kidney Shot Rank 2 and Crippling Poison II."
         ],
         [
           51,
-          "Join Alterac Valley for Frostwolf reputation. Help hold a bunker until it burns. For Rank Points, play Arathi Basin instead."
+          ""
         ],
         [
           52,
-          "Upgrade Backstab and Rupture. Stay with your team in Alterac Valley and stop attempts to recapture a bunker."
+          "Train Backstab Rank 7 and Rupture Rank 5."
         ],
         [
           54,
-          "Upgrade Garrote and Sinister Strike. Check how close you are to Honored with Frostwolf Clan before shopping at 55."
+          "Train Garrote Rank 6 and Sinister Strike Rank 8."
         ],
         [
           55,
-          "Compare one weak slot with the Frostwolf Honored rewards before spending Honor at the Hall of Legends. Continue in Alterac Valley for the ring."
+          "Check your weakest slot before spending Honor."
         ],
         [
           56,
-          "Train Eviscerate Rank 8. If your Frostwolf gear covers your weak slots, choose Arathi Basin for Rank Points or keep working toward the Exalted ring."
+          "Train Eviscerate Rank 8 and Wound Poison IV."
         ],
         [
           58,
-          "Upgrade Sprint, Kick and Ambush. Check the Defilers belt and boots together, then decide which smaller battleground to finish at 59."
+          "Train Sprint Rank 3 and Kick Rank 4."
         ],
         [
           59,
-          "Finish your Warsong Gulch, Arathi Basin or Darkspear Islands games before leveling. Start with Arathi Basin for The Defilers. You can keep earning Frostwolf Clan reputation in Alterac Valley at 60."
+          "Play your remaining matches before turning in quests."
         ]
       ],
-      "buyTitle": "Spend for the slot you’ll keep",
+      "rankCheck": "Note your Rank Points and the weekly cap in the PvP tab before one match. Compare afterward. If the number rises, keep playing for rank. If it stalls, check the cap and play for reputation or keep leveling. Players report a Rank 7 limit before 60.",
+      "scraps": "Loot Armor Scraps from defeated enemies. If you pass Frostwolf Village with 20, take them to Smith Regzar (49.5, 82.7) for Enemy Booty, then More Booty! on later visits. Scraps disappear when you leave. Stay at a contested flag until relieved.",
+      "longGame": "If the game lasts at least 20 minutes, graveyards and mines your team holds at the end grant bonus reputation. Defend one on your route if the fight comes to you.",
+      "checkLevels": [
+        50,
+        50,
+        50
+      ],
       "rewards": [
         [
           50,
           272100,
           "Darkspear Raiders · Exalted",
-          "Buy these from Creeg Bothunk north of Ratchet if already eligible. Skip a long grind if your gloves are strong."
+          "Take the leather gloves for 23 Agility, 10 Strength and 12 Stamina if you already qualify. If Exalted is far away, aim for the ring instead."
         ],
         [
           55,
           19095,
           "Frostwolf Clan · Honored",
-          "15 Stamina and 18 Attack Power make this my first neck check. Compare the Honored cloak and belt if your neck is strong."
-        ],
-        [
-          55,
-          272578,
-          "Rank 3 · Sergeant",
-          "At Brave Stonehide choose the Cloak for damage or the Cape for 8 more Stamina. If your back is covered, keep your marks. Check Lady Palanseer’s Walkers and Mantle for a longer Sprint and 40 Attack Power together."
+          "If your neck is weak, take 15 Stamina and 18 Attack Power for an observed 7g 16s 48c. If it is strong, compare the cloak or belt and save your Honor."
         ],
         [
           55,
           19325,
           "Frostwolf Clan · Exalted",
-          "The ring has 1% hit and 1% critical strike chance. The observed price is 75g 55s. Budget for it only if you will wear it at 60."
+          "The ring gives 1% hit and 1% critical strike chance. At an observed 75g 55s, pursue it only if you plan to wear it at 60."
+        ],
+        [
+          58,
+          19510,
+          "Warsong Outriders · Honored",
+          "Use its 11 Agility, 12 Strength and 8 Stamina for damage. If you die before your second stun, compare the 16 Stamina on Insurgent’s Band from the Darkspear Raiders."
+        ],
+        [
+          58,
+          272064,
+          "Darkspear Raiders · Honored",
+          "Take 16 Stamina and 17 Attack Power if you need health. If you already survive the first attack, compare Legionnaire’s Band from the Warsong Outriders."
+        ],
+        [
+          58,
+          20072,
+          "The Defilers · Friendly",
+          "If physical attacks kill you early, use this in your second trinket slot. Activate it before the burst to absorb 693–847 physical damage over 15 seconds."
+        ],
+        [
+          58,
+          20190,
+          "The Defilers · Honored",
+          "For a weak belt, take 34 Attack Power, 1% critical strike chance and 7 Stamina."
         ],
         [
           58,
           20186,
           "The Defilers · Revered",
-          "Pair with the level 58 Leather Girdle at Honored for 5 extra Stamina. Rutherford Twing is at Hammerfall (73.4, 29.8). Check the pair before replacing either piece."
+          "Choose these for constant run speed. The boots and belt give 7 + 16 + 5 = 28 Stamina together, counting the set bonus once."
         ]
       ],
-      "exit": "At 59, play your planned small-map matches first. If Frostwolf reputation is your only remaining goal, go ahead and level. The same ring and queue are available at 60."
+      "exit": "If all you still want is Frostwolf reputation, level up when ready. You can keep earning it in the same queue at 60."
     },
     "6": {
       "job": "Warsong Gulch",

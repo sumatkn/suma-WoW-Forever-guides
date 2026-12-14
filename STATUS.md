@@ -2,11 +2,11 @@
 
 ## Guide workflow and active branch
 
-**Stopped for owner review after levels 40–49.** Revision 17 of the [Horde Rogue PvP guide](dist/horde-rogue-pvp.html) is on `guide/horde-rogue-pvp`. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) records eleven Foundation decisions and six Content decisions through level 49. No section is active. All later passes remain open. Publication is on hold.
+**Stopped for owner review after levels 50–59.** Revision 18 of the [Horde Rogue PvP guide](dist/horde-rogue-pvp.html) is on `guide/horde-rogue-pvp`. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) records eleven Foundation decisions and seven Content decisions through level 59. No section is active. Level 60 and all later passes remain open. Publication is on hold.
 
-The [40–49 decision](drafts/horde-rogue-pvp/ACTION-LIST.md#content-decision-for-levels-40-to-49) records all nine checks, direct entry, alternatives, references and digests. The build check and [180 focused script combinations](drafts/horde-rogue-pvp/farm.cjs) passed. Confirm the reported Rank 5 limit and actual mark offers in game. Layout and real browser storage remain unverified.
+The [50–59 decision](drafts/horde-rogue-pvp/ACTION-LIST.md#content-decision-for-levels-50-to-59) records all nine checks, goal changes, saved tasks, equipment choices, evidence and digests. The build check and [1,080 combinations within 50–59](drafts/horde-rogue-pvp/valley.cjs) passed. Verify Rank 7, quest offers and vendor currencies in game. Browser layout and persistence remain unverified.
 
-**Next action** — Review the 40–49 decision with the owner. Preserve the later drafts and outstanding issues until further direction.
+**Next action** — Review the 50–59 decision with the owner. Keep level 60 and all other drafts on hold.
 
 Follow the [section decision procedure](docs/PRODUCTION.md#section-decisions). The previous 1,080 script combinations and 131 catalog targets covered selected behaviors. They did not establish instructional coverage or final browser compatibility. See the tracker for remaining defects and historical results.
 

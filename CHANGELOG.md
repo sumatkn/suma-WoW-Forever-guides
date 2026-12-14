@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — Horde Rogue Content pass for levels 50–59 (2026-12-14)
+
+- Aligned the lesson, checklist, equipment and optional planner with each battleground goal. Protected changed tasks from older saved values.
+- Explained when to defend Farm, how to hold a bunker and how to finish smaller battlegrounds before XP takes the character to 60.
+- Added poison upgrades and conditional talent advice. Compared the Frostwolf neck, Shadowhide set, rank back pieces and Defilers boots without spending the same marks twice.
+- Recorded the nine Content checks and the focused 50–59 tests. Stopped for owner review before level 60.
+
 ## Unreleased — Horde Rogue Content pass for levels 40–49 (2026-12-14)
 
 - Explained how to check rank progress after a match, defend Farm against two attackers and recover the flag.
