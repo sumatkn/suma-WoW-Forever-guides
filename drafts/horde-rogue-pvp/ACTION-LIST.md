@@ -1,12 +1,46 @@
 # Horde Rogue PvP • action list
 
-**Revision 19 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
+**Revision 20 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
 
 ## Review checkpoint
 
-**Active · Content, level 60 only.** Seven Content decisions stand. The 50–59 correction is accepted. Keep later sections and passes on hold.
+**Stopped for owner review after level 60.** Eleven Foundation decisions and eight Content decisions stand. No section is active. Next, when authorized, review Builds, training and opponents. Leave Mechanics and the remaining passes pending.
 
-A solo Rogue arriving at 60 should know what to check before queuing, how to retry a failed flag return and when to save Honor. Read with the default build and blank planner, then check the Grunt purchase exception and a saved goal from 59. Ensure older task keys cannot imply new accomplishments. Stop for assessment after this section.
+## Content decision for level 60
+
+**Revision 20 · 14 December 2026.** A solo Horde Rogue arriving directly at 60 with All-round PvP, zero Talented ranks, no assumed reputation or rank and blank planner inputs should know what to check, what to try and when to save Honor. This supersedes the revision 14 draft requirement to win a flag return before any purchase.
+
+| Reader check | Observed in the compiled guide |
+|---|---|
+| Purpose and context | Help bring the Horde flag home so the team can score. A chase lets the player distinguish a missed interrupt or late Sprint from a gear problem. |
+| Recommendation and reasoning | Check rank, Honor and trinkets. Below Grunt, play Warsong Gulch for Rank Points. At Grunt, prioritize the Greater Insignia if a stun would otherwise prevent the return. Keep a suitable trinket already owned. |
+| Prerequisites | The route names Brave Stonehide, the battlemaster and the trainer. Check poisons, powders and the applicable level 60 skills. Wizzik Dustfizz offers separate Field of Honor quests. No quest or planner estimate is required for practice. |
+| Execution | Call the exit, stun the carrier as help arrives and right-click the dropped flag. If a heal saves the carrier, stay near the healer with 25 Energy for Kick on the next attempt. |
+| Alternatives | If timing fixes the problem, keep the gear. If Sprint still runs out, compare the Walkers against current speed and set bonuses. At Rank 9 the seal alone costs 1,500 Honor. Buying both costs 9,000 Honor plus ten Darkspear Islands marks at the recorded prices. |
+| Completion and transition | A teammate can make the return. After a failed attempt, check whether the change got you there or stopped the heal. Stay for rank while points rise. At the cap choose one usable reward or stop. Exalted is optional. |
+
+### Evidence and limits for level 60
+
+- Rebuilt the offline HTML and passed the stale check. Compared both the authoring data and the embedded data with revision 19. Only level 60 entries and appended sources changed. The [existing script](route-logic.cjs) passed its 1,080 cases and 131 dialog checks. These checks confer no other pass decisions.
+- [Level 60 browser checks](level60-browser.cjs) passed offline in Chrome at 1280 and 360 pixels. Read the compiled default, inspected the rendered lesson, combat and purchase panels, and checked the Grunt exception, a build without Death Mark, the seal budget and return to Automatic. The [existing campaign check](campaign.cjs) passed at both widths after opening collapsed combat notes before checking their text. The earlier check missed Vanish at 50 and Death Mark at 35.
+- The new regression covers two specific failures. A Frostwolf Exalted goal carried from 59 previously surfaced Don Rodrigo’s Band at 60 solely because it required a higher level. The planner now offers Don Julio’s Band for a weak ring and explains why the Warsong exercise stays separate. The old positional keys `c60`, `c61` and `c62` each had different meanings in revisions 13 and 14. Leave them unread. The three revised tasks start clear, and a new check, two armor selections and the saved goal survived reload.
+- No live character or purchase was used. Confirm the Insignia gold price, applicable discounts, active quest and upgrade exchange in game during Accuracy. The [deferred findings](#deferred-findings) retain the other open checks.
+
+### Evidence used for the level 60 decisions
+
+Forever sources checked 14 December 2026. The suggested first purchase, chase and stopping rule are editorial choices.
+
+- [Blizzard on rank rewards and seasonal tasks](https://news.blizzard.com/en-us/article/24303316/how-pvp-progression-in-world-of-warcraft-forever-works) and [Wowhead on battlegrounds and Field of Honor](https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards). [Wizzik Dustfizz](https://www.wowhead.com/forever/npc=267525/wizzik-dustfizz), [duels](https://www.wowhead.com/forever/quest=96912/field-of-honor-week-1) and [Warsong matches](https://www.wowhead.com/forever/quest=96913/field-of-honor-week-2).
+- [Warsong flag rules](https://www.wowhead.com/forever/guide/pvp/warsong-gulch-overview-guide), [Kick](https://www.wowhead.com/forever/spell=1766/kick), [Rogue spell ranks](https://www.wowhead.com/forever/gear-planner/rogue) and [Death Mark Rank 4](https://www.wowhead.com/forever/spell=1325758/death-mark).
+- [Greater Insignia](https://www.wowhead.com/forever/item=274444/greater-insignia-of-the-horde) and [Brave Stonehide](https://foreverdb.net/npc/12793-brave-stonehide). The [December 13 capture record](../../data/pvp/horde-hall-of-legends.json) showed 1g and ForeverDB lists 1g 50s. Both indicate 5,250 Honor. [Walkers](https://www.wowhead.com/forever/item=272608/premier-shadowhide-walkers), [Feet Seal rank](https://www.wowhead.com/forever/item=275243/premier-emboldened-feet-seal) and [seal cost](https://foreverdb.net/item/275243-premier-emboldened-feet-seal) support the example. [Frostwolf vendor evidence](../../data/pvp/horde-frostwolf.json) distinguishes the two rings.
+
+**Disposition** — Accepted for Content only. Await owner review.
+
+### Revision 20 fingerprints
+
+- horde-rogue-pvp.html SHA-256 `04889508e152210115d1a32ba081a63df56976021047293098efe8c0411a3f21`
+- guide.json SHA-256 `9a75db694e2a30597751d91fb4b49a01c1634837eb6c201156ef195000661492`
+- template.html SHA-256 `038215190bd5def8a8c9571ee285f76e9c13aca803b3689ea142a75a5915b458`
 
 ## Deferred findings
 
@@ -16,7 +50,7 @@ This is the current list for the reassessment. Earlier records preserve observat
 |---|---|
 | Content · Builds, training and opponents | Follow a new skill from trainer to the first fight where it changes a decision. Check the default and a build that lacks that skill. |
 | Content · Maps, vendors and equipment | Start from a weak slot. Trace the named seller, requirements, cost and a fallback if the player cannot buy it. |
-| Content · Planner, weights and sources | At 40, choosing Outriders changes the estimate while the lesson stays at Farm. At 50 the selection changes the lesson. Follow saved goals across brackets, explain or reconcile differences and confirm that Automatic restores the written recommendation. |
+| Content · Planner, weights and sources | At 40, choosing Outriders changes the estimate while the lesson stays at Farm. At 50 the selection changes the lesson. At 60 the planner labels the saved goal separately from the exercise. Follow saved goals across brackets, explain or reconcile differences and confirm that Automatic restores the written recommendation. |
 | Content · whole guide | After the last section, trace 1–60 without a planner and repeat affected transitions with saved settings. Resolve conflicting advice and identify outstanding blockers before Mechanics. |
 | Mechanics | Validate talent prerequisites, Legacy timing, skill and poison interactions, hit and rating assumptions, combo points and gear calculations for the level in question. |
 | Accuracy | Verify current trainer requirements, rank limits, map and event rewards, quest offers and mark turn-ins. Reconcile observed and listed prices including Greater Insignia, Mindfang, Warsong costs, mark icons and seller-specific discounts. Keep unconfirmed amounts out of required totals. |
@@ -183,7 +217,7 @@ Restored the revision 13 acceptance baseline. All eleven Foundation entries and 
 
 - Check bracket-specific stat priorities and practical gear options. Existing build weights span every bracket. No best-in-slot claim has been established.
 - Resolved in revision 18 and [rechecked in revision 19](#content-decision-for-levels-50-to-59). At 51, choosing Rank Points now directs both the lesson and checklist to Farm. Other faction goals have matching tasks.
-- Saved tasks changed meaning after revision 13. For example, the old build completion key `c60` now checks off a flag return. Verify migration of changed tasks and preservation of unchanged ones before accepting persistence.
+- [Resolved for level 60 in revision 20](#evidence-and-limits-for-level-60). The old build completion key `c60` could mark a flag return done. Preserve this example when checking other saved tasks during QA.
 - Final offline desktop and mobile checks remain unverified. The previous successful script checks are useful technical evidence only.
 
 ## Historical draft and test notes • revision 14
@@ -248,7 +282,7 @@ D means done for that pass only. Blank means pending in this reassessment. A mar
 | 30–39 | D | D | | | | | | | [Revision 16 decision](#content-decision-for-levels-30-to-39). Base defense, carrier route and XP decision checked. |
 | 40–49 | D | D | | | | | | | [Revision 17 decision](#content-decision-for-levels-40-to-49). Farm, rank, faction switch and XP checked. |
 | 50–59 | D | D | | | | | | | [Revision 19 correction](#content-decision-for-levels-50-to-59). Basin default, optional Valley, quest gate and exit checked. Owner reviewed. |
-| 60 | D | A | | | | | | | [Active check](#review-checkpoint). |
+| 60 | D | D | | | | | | | [Revision 20 decision](#content-decision-for-level-60). First purchase, flag return, one change and saved tasks checked. |
 | Builds, training and opponents | D |  | | | | | | | Draft. Check which learned skills change a decision. |
 | Maps, vendors and equipment | D |  | | | | | | | Draft. Verify acquisition advice and price exceptions. |
 | Planner, weights and sources | D |  | | | | | | | Draft. Check recommendations against the written defaults. |

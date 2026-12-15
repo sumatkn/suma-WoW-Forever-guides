@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — Horde Rogue level 60 Content (2026-12-14)
+
+- Added a first-session recommendation at 60. Explained the Insignia purchase, Field of Honor, a flag return retry and when to save Honor. Compared the Walkers and Feet Seal using the recorded costs.
+- Replaced ambiguous level 60 task keys and kept the Rogue ring visible for a saved Frostwolf Exalted goal.
+- Added targeted offline checks and repaired the campaign test to open the relevant combat notes before reading them. Stopped for review with eight Content decisions.
+
 ## Unreleased — Content procedure and handoff (2026-12-14)
 
 - Defined when to stop research, when to add a regression case and how to check the full route before Mechanics. Centralized deferred findings in the guide tracker.

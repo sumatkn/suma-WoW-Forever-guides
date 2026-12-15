@@ -880,12 +880,12 @@
     [
       60,
       60,
-      "Win one flag return before you buy gear",
+      "Get the Horde flag back in Warsong Gulch",
       "Warsong Gulch",
-      "Start with a flag return in Warsong Gulch. Call the exit, delay the escort and right-click the dropped Horde flag. If the carrier escapes, change one thing on the next chase.",
-      "In world PvP, scout the dungeon approach for your group. Report numbers and direction before you attack. After a battleground, review unused cooldowns and replenish your powders.",
-      "Keep your strongest level 58 pieces. Decide which slot you need from the last match, then compare a reputation reward with your current gear and rank options.",
-      "Help return the Horde flag|Change one thing and try again|Compare one weak slot before buying"
+      "Check your rank and Honor in the Player vs. Player tab. If you need a way to break a stun, make the Insignia your first purchase at Grunt. Practice a flag return in Warsong Gulch.",
+      "Before the next queue, replace used powders and check your poisons. If you are traveling with a group, scout the dungeon entrance from Stealth and report enemy numbers before your group approaches.",
+      "Keep your best level 58 gear. Prioritize the Greater Insignia of the Horde at Grunt if you lack a way to break a stun. After that, replace one piece only if it solves a problem you saw in a match.",
+      "Check your rank and whether you need the Insignia|Help return the flag or try one change on the next chase|Choose one upgrade or decide to save your Honor"
     ]
   ],
   "talents": [
@@ -1195,7 +1195,15 @@
     "https://www.wowhead.com/forever/quest=8272/hero-of-the-frostwolf",
     "https://www.wowhead.com/forever/quest=8443/conquering-arathi-basin",
     "https://www.wowhead.com/forever/quest=96915/field-of-honor-week-4",
-    "https://foreverdb.net/guide/pvp-guide"
+    "https://foreverdb.net/guide/pvp-guide",
+    "https://news.blizzard.com/en-us/article/24303316/how-pvp-progression-in-world-of-warcraft-forever-works",
+    "https://www.wowhead.com/forever/npc=267525/wizzik-dustfizz",
+    "https://www.wowhead.com/forever/quest=96912/field-of-honor-week-1",
+    "https://www.wowhead.com/forever/quest=96913/field-of-honor-week-2",
+    "https://www.wowhead.com/forever/spell=1325758/death-mark",
+    "https://www.wowhead.com/forever/gear-planner/rogue",
+    "https://www.wowhead.com/forever/item=275243/premier-emboldened-feet-seal",
+    "https://foreverdb.net/item/275243-premier-emboldened-feet-seal"
   ],
   "train": {
     "1": "Stealth, Sinister Strike, Eviscerate",
@@ -1227,7 +1235,7 @@
     "54": "Garrote Rank 6 and Sinister Strike Rank 8",
     "56": "Eviscerate Rank 8 and Expose Armor Rank 5",
     "58": "Kick Rank 4, Sprint Rank 3 and Ambush Rank 6",
-    "60": "Review Stealth Rank 4, Gouge Rank 5, Rupture Rank 6, Feint Rank 5 and your highest Backstab rank. Check for Eviscerate Rank 9 in your spellbook. If missing, look for Manual of Eviscerate IX from Blackhand Assassins. Keep using Rank 8 until you learn it."
+    "60": "Train Stealth Rank 4 and Gouge Rank 5 first. Check Rupture Rank 6, Feint Rank 5 and your available Backstab ranks. Manual of Eviscerate IX teaches Rank 9. Keep using Rank 8 until you learn it."
   },
   "legacy": {
     "name": "Talented",
@@ -1533,7 +1541,7 @@
     "Use Kick on a heal. Stop an escort facing you with Gouge. Ask teammates to leave that player alone until your carrier is clear.",
     "Save Sprint for the gap after Blink. If a Polymorph would leave the flag open, use Kick on that cast. Keep the Greater Insignia available if you cannot get close enough to interrupt.",
     "Use Wound Poison on the enemy taking the heals. Save Kick for a cast that would keep them alive.",
-    "Keep the guard free of bleeds for Blind. If the healer uses a trinket on the first stun, call it so your partner can time the next one."
+    "If both enemies are in reach, Blind the escort while you interrupt the healer. Choose someone taking no damage and tell your team to leave them alone. A bleed or a stray hit breaks Blind."
   ],
   "referencePrices": {
     "19325": 755555,
@@ -1593,7 +1601,7 @@
     "Stay for the ring if you can earn it soon and still have time to wear it. Otherwise, finish your planned games and move on. You keep your Darkspear Raiders reputation. At 40, check your rank limit in the PvP tab and queue for Arathi Basin.",
     "Move on if the next purchase is still far away. At 50, train Kidney Shot Rank 2 and check your Rank Points after another Arathi Basin match.",
     "Stay at 59 while a reward from the smaller maps is worth the time and you have XP to spare. Level up once you have it, the next upgrade is too small to justify the grind, or only Frostwolf reputation remains. If rank is your priority and you stall at the reported Rank 7 limit, move on. The Field of Honor quests open at 60.",
-    "Queue for the faction that supplies your chosen slot. If your priority is Rank Points, choose a smaller map with an active queue. Check the PvP tab after the match and restock before the next one."
+    "Keep playing Warsong Gulch while you need Rank Points and your total is rising. Check the PvP tab after each match. At the current cap, switch to the map that supplies your next upgrade or finish for the day. Skip the reputation grind if the reward would sit in your bags."
   ],
   "vendors": {
     "observed": "2026-12-13",
@@ -2254,7 +2262,7 @@
       ],
       [
         20072,
-        "Against physical pressure, replace the Rune with this shield trinket. Keep the Insignia available for control."
+        "If physical attacks kill you before help arrives, replace the Rune with this shield trinket. Keep the Insignia in the other slot to break a stun or root near the flag."
       ],
       [
         19589,
@@ -2778,7 +2786,15 @@
     "https://www.wowhead.com/forever/quest=8272/hero-of-the-frostwolf": "Wowhead • Hero of the Frostwolf follow-up",
     "https://www.wowhead.com/forever/quest=8443/conquering-arathi-basin": "Wowhead • Conquering Arathi Basin, 100 reputation offer at 60",
     "https://www.wowhead.com/forever/quest=96915/field-of-honor-week-4": "Wowhead • Field of Honor level requirement and Rank Points",
-    "https://foreverdb.net/guide/pvp-guide": "ForeverDB • Battleground entry and the difference between Honor and Rank Points"
+    "https://foreverdb.net/guide/pvp-guide": "ForeverDB • Battleground entry and the difference between Honor and Rank Points",
+    "https://news.blizzard.com/en-us/article/24303316/how-pvp-progression-in-world-of-warcraft-forever-works": "Blizzard • Rank rewards, the PvP tab and seasonal tasks",
+    "https://www.wowhead.com/forever/npc=267525/wizzik-dustfizz": "Wowhead • Wizzik Dustfizz in Tanaris",
+    "https://www.wowhead.com/forever/quest=96912/field-of-honor-week-1": "Wowhead • Field of Honor, Week 1 duel objective",
+    "https://www.wowhead.com/forever/quest=96913/field-of-honor-week-2": "Wowhead • Field of Honor, Week 2 Warsong Gulch objective",
+    "https://www.wowhead.com/forever/spell=1325758/death-mark": "Wowhead • Death Mark Rank 4 at level 60",
+    "https://www.wowhead.com/forever/gear-planner/rogue": "Wowhead • Rogue spell ranks at 60",
+    "https://www.wowhead.com/forever/item=275243/premier-emboldened-feet-seal": "Wowhead • Premier Emboldened Feet Seal at Centurion",
+    "https://foreverdb.net/item/275243-premier-emboldened-feet-seal": "ForeverDB • Lady Palanseer and the Feet Seal price"
   },
   "poisons": [
     [
@@ -3440,69 +3456,76 @@
     },
     "6": {
       "job": "Warsong Gulch",
-      "brief": "Win one flag return before you buy gear",
-      "title": "Try one change on the next chase",
+      "brief": "Get the Horde flag back in Warsong Gulch",
+      "title": "What stopped the flag return?",
       "goal": 0,
       "checkLevels": [
         60,
         60,
         60
       ],
-      "aim": "Join teammates chasing the enemy carrying your flag. Watch how that player gets away. On the next attempt, change one thing so you can tell whether it helped.",
+      "aim": "Your team can score only when its flag is home. Start with Warsong Gulch because a single chase can tell you whether you need better timing, help from a teammate or a gear upgrade.",
       "queue": "Brakgul Deathbringer in Orgrimmar (79.6, 30.6) or Kurden Bloodclaw in Undercity (54.8, 95.0). The Warsong Outriders portal is in the Barrens (47.3, 8.2).",
       "stages": [
         [
           60,
-          "Start with a flag return in Warsong Gulch. Call the exit, delay the escort and right-click the dropped Horde flag. If the carrier escapes, change one thing on the next chase."
+          "Check your rank and Honor in the Player vs. Player tab. If you need a way to break a stun, make the Insignia your first purchase at Grunt. Practice a flag return in Warsong Gulch."
         ]
       ],
       "steps": [
         [
-          "Make the first attempt.",
-          "Call the exit and number of escorts. Sap one who is out of combat, or Blind one who has no damage ticking. Stay on the carrier. Move close enough to right-click the dropped flag immediately."
+          "Call the route.",
+          "If the carrier leaves through the tunnel with two escorts, tell your team “Tunnel, two escorts.” Move ahead to the exit. Wait for help if you are outnumbered."
         ],
         [
-          "Identify what cost you the return.",
-          "If you lost contact, save Sprint until the carrier turns up the ramp or leaves the tunnel. If a stun stopped you at the flag, keep the Greater Insignia ready. If a late heal saved the carrier, hold 25 Energy for Kick."
+          "Stop the carrier.",
+          "Stun the carrier as your teammates arrive. If a healer is free to cast, interrupt the heal with Kick. Stay close and right-click the dropped Horde flag before the enemy picks it up again."
         ],
         [
-          "Repeat the chase.",
-          "Try the one adjustment you chose. Did you reach the carrier, stop the heal or click the flag? If you still die before you can act, try a higher-Stamina piece or a defensive trinket before starting a reputation grind."
+          "Try one change.",
+          "Lost ground? Save Sprint for the tunnel exit. Missed a heal? Stay in melee range of the healer with 25 Energy for Kick. Stunned beside the flag? Save your Insignia for that moment. Try just that change on the next chase."
         ]
       ],
-      "solo": "Report the carrier’s route and wait ahead of them for your team. Against a large escort, delaying one player in a narrow passage can do more than chasing the carrier alone.",
-      "pair": "One player stays with the carrier. The other marks the healer and calls when the heal is interrupted. Decide who will click the dropped flag before it falls.",
-      "enemy": "Healer with a guard",
-      "opponent": "Keep the guard free of bleeds for Blind. If the healer uses a trinket on the first stun, call it so your partner can time the next one.",
-      "field": "In world PvP, scout the dungeon approach for your group. Report numbers and direction before you attack. After a battleground, review unused cooldowns and replenish your powders.",
-      "buyTitle": "Choose one slot to improve",
+      "solo": "Watch the tunnel or ramp from Stealth. If the enemy has your flag, report the route before attacking. If your flag is safe, help your carrier get home.",
+      "pair": "Agree who will click the flag. One of you stays on the carrier. The other watches the healer and calls the interrupt so you do not both use Kick.",
+      "enemy": "Healer with an escort",
+      "opponent": "If both enemies are in reach, Blind the escort while you interrupt the healer. Choose someone taking no damage and tell your team to leave them alone. A bleed or a stray hit breaks Blind.",
+      "field": "Before the next queue, replace used powders and check your poisons. If you are traveling with a group, scout the dungeon entrance from Stealth and report enemy numbers before your group approaches.",
+      "buyTitle": "Spend Honor only if gear would change the chase",
       "rewards": [
         [
           60,
           22740,
           "Warsong Outriders · Exalted",
-          "Continue Warsong for legs or bracers if either slot is weak. Spend elsewhere if your current pair is close."
+          "For weak legs, continue in Warsong Gulch. Compare 27 Stamina, 28 Agility and 1% critical strike with your pants and any set bonus you would lose. Visit Kelm Hargunth at Mor’shan Rampart in the Barrens (46.6, 8.4)."
         ],
         [
           60,
           272105,
           "Darkspear Raiders · Exalted",
-          "Play Darkspear Islands for shoulders or gloves. Creeg Bothunk is north of Ratchet (65.0, 34.6). These shoulders carry their own crit bonus."
+          "For shoulders with 1% critical strike on their own, play Darkspear Islands. Check gloves here too. Creeg Bothunk is north of Ratchet in the Barrens (65.0, 34.6)."
         ],
         [
           60,
           20194,
           "The Defilers · Exalted",
-          "Rutherford Twing at Hammerfall (73.4, 29.8) sells these. With both level 58 Defilers pieces, the third piece gives 1% melee crit. Compare the three slots together."
+          "If you wear the level 58 Defiler’s Leather Girdle and Boots, these shoulders complete the set for 1% melee critical strike. Play Arathi Basin and visit Rutherford Twing at Hammerfall in Arathi Highlands (73.4, 29.8)."
         ],
         [
           55,
           19325,
           "Frostwolf Clan · Exalted",
-          "If a ring is weak, see Jekyll Flandring in Alterac Mountains (62.8, 59.6). Keep the level 58 rings if the cost or standing is out of reach."
+          "For a weak ring, play Alterac Valley. Levels 51–60 still play together. Valley matches award no Rank Points. The ring gives 1% hit and 1% critical strike. Check the price with Jekyll Flandring in Alterac Mountains (62.8, 59.6) before committing to Exalted."
         ]
       ],
-      "exit": "Queue for the faction that supplies your chosen slot. If your priority is Rank Points, choose a smaller map with an active queue. Check the PvP tab after the match and restock before the next one."
+      "exit": "Keep playing Warsong Gulch while you need Rank Points and your total is rising. Check the PvP tab after each match. At the current cap, switch to the map that supplies your next upgrade or finish for the day. Skip the reputation grind if the reward would sit in your bags.",
+      "season": "Visit Wizzik Dustfizz in Gadgetzan, Tanaris (51.8, 27.2) for quests that award Honor and Rank Points. Earlier weeks remain available. Follow the objective he offers. Week 1 asks for ten duel wins. If you have Week 2, complete three Warsong Gulch matches. You can practice flag returns without the quest.",
+      "success": "You succeeded if you or a teammate returned the flag. If the carrier escaped, check whether your change got you to the carrier or stopped the heal. If it did, keep it. If you arrived alone again, wait for help next time and save your Honor.",
+      "taskKeys": [
+        "insigniaCheck60",
+        "chaseReview60",
+        "purchaseDecision60"
+      ]
     }
   },
   "opponents": [

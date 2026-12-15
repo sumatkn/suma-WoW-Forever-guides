@@ -28,6 +28,8 @@ const {pathToFileURL}=require('node:url');
      check($('purchases').compareDocumentPosition($('priority'))&Node.DOCUMENT_POSITION_FOLLOWING,'route after tool');
      const map=n<30?'Arathi Basin':n<40?'Darkspear Islands':n<60?'Arathi Basin':'Warsong Gulch';
      check(text('next').includes(map)&&text('route').toLowerCase().includes(map.toLowerCase()),'map '+map);
+     // Later chapters teach follow-up abilities in a collapsed combat note.
+     if(n>=50) $('fight').querySelector('details:not([open]) > summary').click();
      for(const [skill,at] of [['Vanish',22],['Shank',24],['Cheap Shot',26],['Kidney Shot',30],['Blind',34],['Death Mark',40],['Rank 2 costs',44]]){
       check(text('fight').includes(skill)===(n>=at),skill)
      }
@@ -46,7 +48,12 @@ const {pathToFileURL}=require('node:url');
    await choose(26);
    assert.match(await read('fight'),/Preparation/);assert.match(await read('fight'),/Cheap Shot/);
    await pick('build',1);assert.doesNotMatch(await read('fight'),/Hemorrhage/);await pick('build',0);
-   await choose(35);assert.match(await read('fight'),/Death Mark/);await pick('legacy',0);assert.doesNotMatch(await read('fight'),/Death Mark/);
+   const readFollowUp=async()=>{
+    await by('fight').locator('summary').filter({hasText:'Shank, Vanish and follow-up attacks'}).click();
+    return read('fight');
+   };
+   await choose(35);assert.match(await readFollowUp(),/Death Mark/);
+   await pick('legacy',0);assert.doesNotMatch(await readFollowUp(),/Death Mark/);
    await choose(38);await shot('fight');await choose(39);await by('purchases').getByRole('button',{name:'Continue to level 40'}).click();
    assert.match(await read('next'),/Arathi Basin.*Honored/s);await choose(44);await shot('fight');
    await choose(51);await pick('goal','rank');

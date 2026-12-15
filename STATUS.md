@@ -2,9 +2,11 @@
 
 ## Guide workflow and active branch
 
-**Content in progress · level 60 only.** The [Horde Rogue PvP tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) records eleven Foundation and seven Content decisions on `guide/horde-rogue-pvp`. The [50–59 correction](drafts/horde-rogue-pvp/ACTION-LIST.md#content-decision-for-levels-50-to-59) stands. [Revision 19](dist/horde-rogue-pvp.html) is the last checked HTML.
+**Stopped for owner review after level 60.** [Revision 20 of the Horde Rogue PvP guide](dist/horde-rogue-pvp.html) is on `guide/horde-rogue-pvp`. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) records eleven Foundation and eight Content decisions. No section is active. Publication remains on hold.
 
-Apply the [Content procedure](docs/PRODUCTION.md#keep-content-focused) and consult the [deferred findings](drafts/horde-rogue-pvp/ACTION-LIST.md#deferred-findings). The next check is a fresh level 60 session, the Grunt purchase exception and a saved goal from 59. Check old task meanings before recording the decision. Stop for owner assessment. Publication stays on hold.
+The [level 60 decision](drafts/horde-rogue-pvp/ACTION-LIST.md#content-decision-for-level-60) covers the first purchase at Grunt, a flag return, a retry and the choice to save Honor. Older task keys no longer tick different goals. A saved Frostwolf Exalted target keeps the Rogue ring at 60. Build, stale check, route script and both the focused and campaign browser checks passed offline at the recorded widths. In-game prices, discounts and quest availability remain open.
+
+**Next action** — After owner review, assess Builds, training and opponents for Content. Trace one new skill into a fight and compare a build without it. Follow the [Content procedure](docs/PRODUCTION.md#keep-content-focused) and [deferred findings](drafts/horde-rogue-pvp/ACTION-LIST.md#deferred-findings). Complete the three remaining sections and the whole-route review before Mechanics.
 
 ## Earlier Rogue implementation and tests
 
