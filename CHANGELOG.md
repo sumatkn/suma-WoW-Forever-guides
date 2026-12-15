@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — Horde Rogue builds, training and opponents (2026-12-15)
+
+- Show the current and next talent with the actual rank limit. Distinguish the two Improved Sprint ranks and correct the Blood Splatter advice.
+- Connect trainer visits to combat decisions and nine class matchups. Keep the selected opponent open when comparing builds and give the reader a route back to the objective.
+- Added focused browser checks for talent and trainer timing. [Revision 23](drafts/horde-rogue-pvp/ACTION-LIST.md#builds-training-and-opponents) stops before Maps, vendors and equipment.
+
 ## Unreleased — Horde Rogue saved goals (2026-12-15)
 
 - Ended reputation instructions when an eligible target is met at 50–59. Show the seller, reward and required level. Preserved the level 50 wait for Alterac Valley.

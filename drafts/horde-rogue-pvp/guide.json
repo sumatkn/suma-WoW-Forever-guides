@@ -898,7 +898,7 @@
     [
       "Opportunity",
       2,
-      "Strengthen Backstab, Ambush and Garrote."
+      "Improves Backstab, Ambush and Garrote as you learn them."
     ],
     [
       "Camouflage",
@@ -908,47 +908,47 @@
     [
       "Dirty Deeds",
       2,
-      "Cheaper Garrote and Cheap Shot. Garrote loses its rear requirement."
+      "Once trained, Cheap Shot and Garrote cost less Energy. You can use Garrote from the front while in Stealth."
     ],
     [
       "Premeditation",
       1,
-      "Two points before opening. Add or spend them within 20 seconds."
+      "From Stealth, start with two combo points. Add to them or spend them within 20 seconds."
     ],
     [
       "Serrated Blades",
       3,
-      "Armor penetration and stronger Rupture."
+      "Your attacks ignore some armor and Rupture deals more damage."
     ],
     [
       "Initiative",
       1,
-      "Extra opener points."
+      "Check your combo points after opening. At 3/3, Ambush, Garrote and Cheap Shot give one extra point."
     ],
     [
       "Ghostly Strike",
       1,
-      "Dodge window and a follow-up Ambush or Garrote outside Stealth within 7 seconds."
+      "Use it when a melee attacker turns on you. You have seven seconds to use Ambush or Garrote outside Stealth."
     ],
     [
       "Initiative",
       2,
-      "At 3/3, Ambush, Garrote and Cheap Shot add one extra combo point."
+      "Check your combo points after opening. At 3/3, Ambush, Garrote and Cheap Shot give one extra point."
     ],
     [
       "Elusiveness",
       2,
-      "More frequent Vanish and Blind once trained."
+      "Once trained, Vanish and Blind are ready again sooner."
     ],
     [
       "Hemorrhage",
       1,
-      "Replace Sinister Strike as your regular builder. Amplify your Garrote and Rupture by 40% for 15 seconds."
+      "Use Hemorrhage instead of Sinister Strike to build combo points. It also increases your Garrote and Rupture damage by 40% for 15 seconds."
     ],
     [
       "Preparation",
       1,
-      "Reset spent Rogue cooldowns. Check Vanish and Sprint first."
+      "Use it after spending Sprint or Vanish when another use would save the objective."
     ],
     [
       "Heightened Senses",
@@ -958,12 +958,12 @@
     [
       "Dirty Tricks",
       1,
-      "Spend less Energy on Sap and Blind."
+      "Save Energy on Sap and Blind. At 2/2 they cost half as much."
     ],
     [
       "Boot Knife",
       5,
-      "At 5/5 Shank adds two points and discounts your next finisher by 10 Energy."
+      "Use Shank at three combo points or fewer. At 5/5 it adds two points and reduces the cost of your next finishing move by 10 Energy."
     ],
     [
       "Death Mark",
@@ -973,54 +973,54 @@
     [
       "Dirty Tricks",
       1,
-      "At 2/2, Sap and Blind cost half their normal Energy."
+      "Save Energy on Sap and Blind. At 2/2 they cost half as much."
     ]
   ],
   "ass": [
     [
       "Malice",
       5,
-      "Crit for attacks and poisons."
+      "Your attacks and poisons have a better chance to land a critical strike."
     ],
     [
       "Improved Gouge",
       3,
-      "Extend your reset by 1.5 seconds."
+      "At 3/3, Gouge lasts 1.5 seconds longer. Stop attacking so the effect lasts."
     ],
     [
       "Ruthlessness",
       2,
-      "Sometimes start with a point after a finisher."
+      "Check for a new combo point after a finishing move before using another attack."
     ],
     [
       "Vigor",
       2,
-      "Pool ten extra Energy before contact."
+      "Let Energy fill before opening. At 2/2 you can store 10 more Energy."
     ],
     [
       "Lethality",
       2,
-      "Raise critical damage on Hemorrhage and other builders."
+      "Critical strikes with Hemorrhage and Sinister Strike deal more damage."
     ],
     [
       "Blood Splatter",
       1,
-      "Use with Eviscerate or Ambush. It does not affect Hemorrhage."
+      "Your Garrote and Rupture last longer. Keep bleeds off anyone you need to hold with Gouge or Blind."
     ],
     [
       "Cold Blood",
       1,
-      "Pair with Eviscerate or Ambush. Hemorrhage is excluded."
+      "Activate Cold Blood before Eviscerate or Ambush. It cannot improve Hemorrhage."
     ],
     [
       "Ruthlessness",
       1,
-      "Complete 3/3."
+      "Check for a new combo point after a finishing move before using another attack."
     ],
     [
       "Improved Poisons",
       2,
-      "Improve application frequency and preserve charges."
+      "Your poisons apply more often and have a chance to preserve a charge."
     ]
   ],
   "races": {
@@ -1205,7 +1205,24 @@
     "https://www.wowhead.com/forever/gear-planner/rogue",
     "https://www.wowhead.com/forever/item=275243/premier-emboldened-feet-seal",
     "https://foreverdb.net/item/275243-premier-emboldened-feet-seal",
-    "https://us.forums.blizzard.com/en/wow/t/blizzard-needs-to-re-evulate-ranking-points/2431924"
+    "https://us.forums.blizzard.com/en/wow/t/blizzard-needs-to-re-evulate-ranking-points/2431924",
+    "https://www.wowhead.com/forever/spell=2983/sprint",
+    "https://www.wowhead.com/forever/changes/talents/rogue/improved-sprint",
+    "https://www.wowhead.com/forever/spell=13743/improved-sprint",
+    "https://www.wowhead.com/forever/spell=10230/frost-nova",
+    "https://www.wowhead.com/forever/changes/talents/rogue/efficient-strikes",
+    "https://www.wowhead.com/forever/changes/talents/rogue/preparation",
+    "https://www.wowhead.com/forever/changes/talents/rogue/precision",
+    "https://www.wowhead.com/forever/spell=14057/opportunity",
+    "https://www.wowhead.com/forever/spell=14113/improved-poisons",
+    "https://www.wowhead.com/forever/changes/talents/rogue/blood-splatter",
+    "https://www.wowhead.com/forever/spell=1329256/blood-splatter",
+    "https://www.wowhead.com/forever/spell=13741/improved-gouge",
+    "https://www.wowhead.com/forever/changes/talents/rogue/coup-de-grace",
+    "https://www.wowhead.com/forever/changes/talents/rogue/lethality",
+    "https://www.wowhead.com/forever/changes/talents/rogue/ruthlessness",
+    "https://www.wowhead.com/forever/changes/talents/rogue/vigor",
+    "https://www.wowhead.com/forever/changes/talents/rogue/serrated-blades"
   ],
   "train": {
     "1": "Stealth, Sinister Strike, Eviscerate",
@@ -1578,22 +1595,22 @@
     [
       "Efficient Strikes",
       2,
-      "Save 5 Energy per builder at full rank."
+      "Sinister Strike costs 3 less Energy at 1/2 and 5 less at 2/2. The same savings apply once you learn Hemorrhage."
     ],
     [
       "Coup de Grace",
       3,
-      "Increase Eviscerate damage."
+      "Eviscerate deals more damage. Use it if you can finish the attacker now."
     ],
     [
       "Improved Sprint",
       2,
-      "At full rank Sprint clears movement impairing effects."
+      "Activate Sprint to clear roots and slows. The chance is 50% at 1/2 and 100% at 2/2."
     ],
     [
       "Precision",
       2,
-      "Two points add 2% melee hit. Count it once."
+      "Each point gives 1% melee hit. Count it once when you compare gear."
     ]
   ],
   "exits": [
@@ -2273,17 +2290,17 @@
       [
         "All-round PvP",
         "19/0/32",
-        "Put your first 32 points into Subtlety. Start with three ranks of Master of Deception to make it harder for enemies to spot you in Stealth. Hemorrhage builds combo points for finishing moves. Preparation lets you use Sprint or Vanish a second time, which can turn a missed interception into a flag return. Finish with 19 points in Assassination."
+        "Start with three points in Master of Deception so you can get close in Stealth. Spend your first 32 points in Subtlety. Preparation lets you use Sprint or Vanish a second time to save a flag. Finish in Assassination for stronger finishing attacks."
       ],
       [
         "Questing",
         "16/3/32",
-        "If you spend more time questing than fighting players, take two ranks of Efficient Strikes first. Sinister Strike and Hemorrhage cost 5 less Energy per use. You get Hemorrhage and Preparation two levels later than on the all-round route. A full Combat route has an advantage when you spend most of the session fighting groups of creatures with Blade Flurry. For frequent battlegrounds, keep this short Combat opening so you still get Preparation."
+        "Take two points in Efficient Strikes first if you spend most of your time questing. You save 5 Energy per Sinister Strike or Hemorrhage at full rank. You wait two extra levels for Hemorrhage and Preparation. Keep All-round PvP if a second Sprint matters more."
       ],
       [
         "Flag pursuit",
         "16/9/26",
-        "If roots and slows repeatedly keep you from reaching the flag carrier, choose this route for Improved Sprint. At full rank, activating Sprint removes those effects. You keep the first 25 Subtlety points from the all-round route but give up Boot Knife and Death Mark. Improved Sprint reaches its second rank at 42 with no Legacy investment. At low levels, save Sprint until the enemy moves away."
+        "Consider this if you keep losing the carrier to roots or slows even when you save Sprint. You keep Preparation but give up Boot Knife and Death Mark for Improved Sprint and Precision. You need both ranks of Improved Sprint to count on clearing a root."
       ]
     ],
     "weights": [
@@ -2790,7 +2807,25 @@
     "https://www.wowhead.com/forever/item=275243/premier-emboldened-feet-seal": "Wowhead • Premier Emboldened Feet Seal at Centurion",
     "https://foreverdb.net/item/275243-premier-emboldened-feet-seal": "ForeverDB • Lady Palanseer and the Feet Seal price",
     "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards": "Wowhead • Battlegrounds, Rank Points and Call to Arms",
-    "https://us.forums.blizzard.com/en/wow/t/blizzard-needs-to-re-evulate-ranking-points/2431924": "Player report • Rank Points in Arathi Basin and Warsong Gulch"
+    "https://us.forums.blizzard.com/en/wow/t/blizzard-needs-to-re-evulate-ranking-points/2431924": "Player report • Rank Points in Arathi Basin and Warsong Gulch",
+    "https://www.wowhead.com/forever/spell=2983/sprint": "Wowhead • Sprint from level 10",
+    "https://www.wowhead.com/forever/changes/talents/rogue/improved-sprint": "Wowhead • Improved Sprint at one point",
+    "https://www.wowhead.com/forever/spell=13743/improved-sprint": "Wowhead • Improved Sprint at two points",
+    "https://www.wowhead.com/forever/spell=10230/frost-nova": "Wowhead • Frost Nova and roots",
+    "https://www.wowhead.com/forever/changes/talents/rogue/efficient-strikes": "Wowhead • Efficient Strikes and the two attacks it discounts",
+    "https://www.wowhead.com/forever/changes/talents/rogue/preparation": "Wowhead • Preparation and Rogue cooldowns",
+    "https://www.wowhead.com/forever/changes/talents/rogue/precision": "Wowhead • Precision ranks",
+    "https://www.wowhead.com/forever/spell=14057/opportunity": "Wowhead • Opportunity ranks",
+    "https://www.wowhead.com/forever/spell=14113/improved-poisons": "Wowhead • Improved Poisons ranks",
+    "https://www.wowhead.com/forever/spell=1856": "Wowhead • Vanish, Flash Powder and movement effects",
+    "https://www.wowhead.com/forever/changes/talents/rogue/blood-splatter": "Wowhead • Blood Splatter and longer bleeds",
+    "https://www.wowhead.com/forever/spell=1329256/blood-splatter": "Wowhead • Blood Splatter spell and talent values",
+    "https://www.wowhead.com/forever/spell=13741/improved-gouge": "Wowhead • Improved Gouge rank values",
+    "https://www.wowhead.com/forever/changes/talents/rogue/coup-de-grace": "Wowhead • Coup de Grace and finishing moves",
+    "https://www.wowhead.com/forever/changes/talents/rogue/lethality": "Wowhead • Lethality and critical damage",
+    "https://www.wowhead.com/forever/changes/talents/rogue/ruthlessness": "Wowhead • Ruthlessness after a finishing move",
+    "https://www.wowhead.com/forever/changes/talents/rogue/vigor": "Wowhead • Vigor and maximum Energy",
+    "https://www.wowhead.com/forever/changes/talents/rogue/serrated-blades": "Wowhead • Serrated Blades and Rupture"
   },
   "poisons": [
     [
@@ -3536,60 +3571,198 @@
       ]
     }
   },
-  "opponents": [
-    [
-      "Warrior",
-      "Use Evasion while you still have health. If they turn to follow you, Gouge and move back toward your team.",
-      26,
-      "Use Cheap Shot to stop a Warrior chasing your carrier. Use Evasion once the stun ends if they turn on you."
+  "opponents": {
+    "Warrior": [
+      [
+        10,
+        "If a Warrior turns on you, use Evasion while you still have health. Gouge when they face you, stop attacking and move back toward help."
+      ],
+      [
+        26,
+        "From Stealth, use Cheap Shot on the Warrior chasing your teammate. If the Warrior turns on you after the stun, use Evasion and fall back together."
+      ],
+      [
+        30,
+        "From Stealth, use Premeditation and Cheap Shot on the same Warrior. If your teammate still needs time, spend 25 Energy on Kidney Shot as Cheap Shot ends. More combo points extend the stun."
+      ]
     ],
-    [
-      "Paladin",
-      "Save Gouge for a heal if the Paladin faces you and no one is hitting them.",
-      12,
-      "Kick a heal. If the Paladin becomes immune, turn to the flag or another enemy and save your next stun."
+    "Paladin": [
+      [
+        10,
+        "If the Paladin faces you and nobody is damaging them, use Gouge during a heal. Leave them alone while your team catches up."
+      ],
+      [
+        12,
+        "Stay close and Kick a heal while the Paladin is casting. If the Paladin becomes immune, save your stun and turn back to the flag."
+      ]
     ],
-    [
-      "Hunter",
-      "Approach from the side. Use Sprint when the Hunter starts to pull away. A pet can still interrupt a bandage.",
-      24,
-      "Look for revealed traps before crossing the flag room. Keep Sprint for the gap after the Hunter gets away."
+    "Hunter": [
+      [
+        10,
+        "Approach from the side. Save Sprint until the Hunter pulls away. If the pet follows, get behind your teammates before trying to bandage."
+      ],
+      [
+        24,
+        "Watch for traps revealed by Detect Traps. Call out the trap and go around it if the carrier is already moving. Keep Sprint for the gap."
+      ],
+      [
+        30,
+        "Call out a trap in the carrier’s path. If you have time, use Disarm Trap from Stealth. If the carrier is already near it, show them a way around instead."
+      ]
     ],
-    [
-      "Rogue",
-      "Watch the flag from an angle. If the other Rogue attacks first, use Evasion after you can act.",
-      14,
-      "Use Garrote on a Rogue you intend to chase. Leave them free of bleeds if you need Gouge to hold them in place."
+    "Rogue": [
+      [
+        10,
+        "Watch the flag from an angle. If a Rogue opens on you, call for help and use Evasion once you can act. Stay close enough to interrupt a capture."
+      ],
+      [
+        14,
+        "If you spot the other Rogue first, use Garrote only if you intend to keep attacking. The bleed will break Gouge."
+      ]
     ],
-    [
-      "Priest",
-      "Try Gouge if the Priest faces you. Ask a teammate to cover healing casts.",
-      12,
-      "Stand close enough to Kick a heal. If the Priest fears you, use your escape only when the delay threatens the objective."
+    "Priest": [
+      [
+        10,
+        "Ask a teammate to interrupt the next heal. If the Priest faces you and is taking no damage, Gouge during the cast and stop attacking."
+      ],
+      [
+        12,
+        "Get into melee range and keep 25 Energy for Kick. Wait for the heal to start. If the Priest cancels the cast, keep Kick ready. Once the heal is interrupted, help your team finish the return."
+      ]
     ],
-    [
-      "Shaman",
-      "If a Shaman starts casting from the edge of a fight, move close while your teammate attacks the carrier.",
-      12,
-      "Hold Kick for a heal on the flag carrier. If the Shaman runs, check your flag before you chase."
+    "Shaman": [
+      [
+        10,
+        "If the Shaman starts healing from the edge of the fight, call them out. Stay on the flag if nobody can take your place."
+      ],
+      [
+        12,
+        "When a teammate can cover the flag, move into melee range and Kick a heal. If the Shaman runs, return to the flag before the next attack."
+      ]
     ],
-    [
-      "Mage",
-      "Save Sprint until after the Mage opens a gap. Avoid fighting on top of teammates if they are being hit by area spells.",
-      12,
-      "Save Sprint for Blink and Kick for Polymorph when a cast would leave your flag exposed."
+    "Mage": [
+      [
+        10,
+        "Stay near the flag. If the Mage opens a gap, use Sprint only when you can move and still reach the objective."
+      ],
+      [
+        12,
+        "Keep 25 Energy to Kick Polymorph in melee range. If the Mage uses Blink to draw you away from the flag, let them go."
+      ]
     ],
-    [
-      "Warlock",
-      "Delay the Warlock and let your carrier pass. Their pet can still attack while the Warlock is unable to act.",
-      22,
-      "Interrupt Fear with Kick. Check for damage ticking on you before spending Vanish."
+    "Warlock": [
+      [
+        10,
+        "Delay the Warlock while your teammate passes. Watch the pet even if the Warlock cannot act. Get clear before using a bandage."
+      ],
+      [
+        12,
+        "Kick Fear while the Warlock is casting it. Watch the pet while your teammate moves past."
+      ],
+      [
+        22,
+        "Kick Fear in melee range. Check for damage still ticking on you before using Vanish. If you have the flag, stay visible and ask for cover."
+      ]
     ],
-    [
-      "Druid",
-      "Report where the Druid is heading. Save Sprint for the moment they pull ahead.",
-      26,
-      "Use Cheap Shot while your team catches up. If the Druid changes form and casts a heal, use Kick."
+    "Druid": [
+      [
+        10,
+        "Call out the Druid’s direction. Cut across their route instead of following from behind. Save Sprint until you know which exit they took."
+      ],
+      [
+        12,
+        "Call out the exit and intercept the Druid. If they stop to cast a heal, close to melee range and Kick it."
+      ],
+      [
+        26,
+        "Call out the exit and intercept from Stealth with Cheap Shot. If the Druid changes form and starts casting a heal, Kick it. Stay with the carrier if the Druid is only an escort."
+      ]
     ]
-  ]
+  },
+  "trainingFocus": {
+    "20": [
+      "Rogue",
+      "Learn Stealth Rank 2 before defending Farm. Use Rupture only on an enemy you intend to keep attacking. A bleed ends Gouge."
+    ],
+    "22": [
+      "Mage",
+      "Put Vanish on your bar and carry Flash Powder. Once the flag is safe, step clear of area damage and check for bleeds before hiding again."
+    ],
+    "24": [
+      "Hunter",
+      "Check that you have an off hand for Shank. Use it after spending Energy. Detect Traps is passive, so watch the ground on the way back to the flag."
+    ],
+    "26": [
+      "Warrior",
+      "Put Cheap Shot on your Stealth bar. Stun a pursuer before they reach a teammate. If a capture has already started, hit the attacker immediately."
+    ],
+    "28": [
+      "Priest",
+      "Check Sap Rank 2 before the next defense. Use it on an out-of-combat humanoid escort from Stealth. Ask your partner to leave that target alone."
+    ],
+    "30": [
+      "Warrior",
+      "Learn Kidney Shot first and put it beside Eviscerate. Keep 25 Energy and at least one combo point on the pursuer. Use the stun to let your carrier get away."
+    ],
+    "32": [
+      "Priest",
+      "Check Gouge Rank 3. If the second attacker faces you, use Gouge and stop attacking while your teammate gets clear."
+    ],
+    "34": [
+      "Mage",
+      "Learn Blind and bring Blinding Powder for a second pursuer. Sprint Rank 2 improves your chase. Only the Improved Sprint talent adds a chance to clear a root when you use Sprint."
+    ],
+    "36": [
+      "Rogue",
+      "Upgrade Backstab if you attack from behind with a main-hand dagger. Leave a second attacker free of Rupture so Blind can last."
+    ],
+    "38": [
+      "Warrior",
+      "Check Garrote Rank 4 if you plan to keep pressure on one target. Open with Cheap Shot instead if a pursuer is about to reach your carrier."
+    ],
+    "40": [
+      "Rogue",
+      "Check Stealth Rank 3 before watching Farm. Remain close enough to hit an enemy who starts taking the flag."
+    ],
+    "42": [
+      "Mage",
+      "Check Kick Rank 3 and Vanish Rank 2. Stay within melee range to stop Polymorph. Your talent points determine what Sprint does against a root."
+    ],
+    "44": [
+      "Warrior",
+      "Train Shank Rank 2. With an off hand equipped, use it after spending Energy so you have room for the 25 it restores."
+    ],
+    "46": [
+      "Paladin",
+      "Upgrade Gouge for a second enemy. If your team is hitting the healer, use Kick during a heal instead."
+    ],
+    "48": [
+      "Priest",
+      "Check Sap Rank 3. If the healer is already in combat, save 25 Energy for Kick instead."
+    ],
+    "50": [
+      "Warrior",
+      "Learn Kidney Shot Rank 2 first. A longer stun gives help more time to arrive. If the enemy is taking the flag, hit them immediately."
+    ],
+    "52": [
+      "Druid",
+      "Use Backstab Rank 7 if you can get behind the runner with a main-hand dagger. If they are getting away, spend your points on Kidney Shot."
+    ],
+    "54": [
+      "Rogue",
+      "Check Garrote Rank 6. Use it on the enemy you will keep attacking. Choose Cheap Shot instead if you need to stop them immediately."
+    ],
+    "56": [
+      "Warrior",
+      "Upgrade Eviscerate. Spend your points on damage if that will finish the attacker, or on Kidney Shot if you need time for help to arrive."
+    ],
+    "58": [
+      "Mage",
+      "Check Kick Rank 4 and Sprint Rank 3. Keep 25 Energy for a cast that would take you out of the fight. Save Sprint for the gap after the caster moves."
+    ],
+    "60": [
+      "Priest",
+      "If a heal saved the carrier last time, stay close to the healer and reserve 25 Energy for Kick."
+    ]
+  }
 }

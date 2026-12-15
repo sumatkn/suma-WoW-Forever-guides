@@ -1,6 +1,51 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 const {pathToFileURL}=require('node:url');
+
+// A trainer skill stays at its level even when the talent route or Legacy setting changes.
+async function checkTraining({by,read,choose,pick}){
+ assert.match(await read('breaks'),/wait until level 10/);
+ await choose(29);
+ await by('vsWarrior').locator('summary').click();
+ assert.doesNotMatch(await read('vsWarrior'),/Kidney Shot/);
+ await by('vsWarrior').locator('summary').click();
+ await choose(30);
+ assert.match(await read('train'),/Kidney Shot Rank 1.*25 Energy/s);
+ await by('train').locator('a[href="#vsWarrior"]').click();
+ await by('vsWarrior').locator('p').waitFor({state:'visible'});
+ assert.match(await read('vsWarrior'),/Kidney Shot.*Hemorrhage/s);
+ await pick('build',1);
+ assert.ok(await by('vsWarrior').locator('p').isVisible());
+ assert.match(await read('vsWarrior'),/Kidney Shot.*Sinister Strike/s);
+ assert.match(await read('fight'),/Sinister Strike/);
+ await choose(32);
+ assert.match(await read('vsWarrior'),/Hemorrhage/);
+ // The first point in Improved Sprint used to look like a guaranteed escape.
+ await pick('build',2);
+ await by('vsMage').locator('summary').click();
+ await choose(40);
+ assert.match(await read('vsMage'),/ordinary Sprint/);
+ await choose(41);
+ assert.match(await read('vsMage'),/1\/2.*50%/);
+ assert.match(await read('breaks'),/1\/2 at 41, 2\/2 at 42/);
+ await choose(42);
+ assert.match(await read('vsMage'),/2\/2.*after Frost Nova/);
+ await choose(44);
+ assert.match(await read('plan'),/Precision 2\/3/);
+ await pick('legacy',5);
+ await choose(37);
+ assert.match(await read('vsMage'),/2\/2.*after Frost Nova/);
+ assert.match(await read('train'),/Check your level 36 skills/);
+ await pick('build',0);
+ assert.match(await read('vsMage'),/ordinary Sprint/);
+ await pick('legacy',0);
+ await choose(56);
+ assert.match(await read('summary'),/Blood Splatter.*Garrote and Rupture/s);
+ await choose(60);
+ assert.match(await read('plan'),/Improved Poisons 2\/5/);
+ await choose(1);
+}
+
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||undefined,args:['--disable-gpu']});
  try{
@@ -13,6 +58,7 @@ const {pathToFileURL}=require('node:url');
    const shot=async id=>by(id).screenshot({path:'campaign-'+id+'-'+await by('level').inputValue()+'-'+width+'.png'});
    const pick=(id,v)=>by(id).selectOption(String(v));
    const put=async(id,v)=>{await by(id).fill(String(v));await by(id).blur()};
+   await checkTraining({by,read,choose,pick});
    await choose(19);await by('wsExit').getByRole('button',{name:'Continue to level 20'}).click();
    assert.equal(await by('level').inputValue(),'20');
    assert.match(await read('train'),/Shenthul.*Tide Razor.*twice.*Fizzule.*Pick Pocket.*Silixiz.*Gallywix.*Cache.*Hinott.*second quest.*Crippling Poison/s);

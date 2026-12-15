@@ -1,10 +1,40 @@
 # Horde Rogue PvP • action list
 
-**Revision 22 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
+**Revision 23 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
 
 ## Review checkpoint
 
-**Stopped for owner review.** All 11 Foundation decisions and 8 of 11 Content decisions are recorded in the [section tracker](#section-tracker). No section is active. Builds, training and opponents comes next after approval. Three sections and a whole-guide Content review remain before Mechanics. All six later passes and the release review remain open.
+**Stopped for owner review.** All 11 Foundation decisions and 9 of 11 Content decisions are recorded in the [section tracker](#section-tracker). No section is active. Maps, vendors and equipment is next after approval. Two Content sections and the whole-guide review remain before Mechanics. All six later passes and the release review remain open.
+
+## Builds, training and opponents
+
+**Revision 23 · 15 December 2026 · Accepted for Content.** A returning Rogue can spend the next point, train a skill and use it in a fight. The planned check was to follow Kidney Shot from the trainer to a Warrior pursuit, then change the talent route against a Mage. The [compiled guide](../../dist/horde-rogue-pvp.html) kept the trained skill at the same level and changed the tactics where the builds diverged.
+
+| Reader check | Observed in the guide |
+|---|---|
+| Purpose and context | A Rogue protecting a carrier needs to know when to spend combo points on a stun and when to stop chasing. The training links open a specific opponent and offer a way back to the fight. |
+| Default and reasoning | With optional inputs blank, All-round PvP starts in Subtlety at 10. Master of Deception helps the Rogue approach unseen. Preparation later gives a second chance to intercept. The current point, next point and full order agree. |
+| Prerequisites and execution | Entering at 30 as an Orc, take Hemorrhage, visit Shenthul in Orgrimmar (43.1, 53.5) and learn Kidney Shot Rank 1. An Undead entry showed Carolyn Ward in Undercity. Against a Warrior from Stealth, use Premeditation and Cheap Shot on the same enemy. If the carrier needs more time, keep 25 Energy and spend at least one combo point on Kidney Shot as Cheap Shot ends. |
+| Alternatives | In combat at 30, All-round builds points with Hemorrhage. Questing uses Sinister Strike until 32. Both can train Kidney Shot at 30. With no Talented ranks, Flag pursuit showed ordinary Sprint at 40, a 50% root break at 41 and reliable removal at 42. All-round still needed cover or a separate escape. With Talented 5 the two talent ranks moved to 36 and 37. The level 37 training panel still showed the level 36 visit. |
+| Completion and transition | Once the teammate gets clear, return to the objective. If timing solves the problem, keep the build. A returning player can stop at the displayed point and check training. At the 51-point cap the guide stops assigning points, including after an early finish at 55. |
+
+**Corrections.** The first Improved Sprint point previously appeared beside the single-point milestones. Both ranks now have separate levels. The displayed maximum comes from the [talent rules](talent-rules.json), so Precision ends at 2/3 and Improved Poisons at 2/5 on the applicable routes. Blood Splatter now explains longer bleeds and when to avoid them. This supersedes its old Eviscerate and Ambush tip. The [deferred findings](#deferred-findings) retain the timing question.
+
+**Evidence.** Checked the Forever records for [Kick](https://www.wowhead.com/forever/spell=1766/kick), [Kidney Shot](https://www.wowhead.com/forever/spell=408/kidney-shot), [Hemorrhage](https://www.wowhead.com/forever/changes/talents/rogue/hemorrhage), [Vanish](https://www.wowhead.com/forever/spell=1856) and Improved Sprint [at one point](https://www.wowhead.com/forever/changes/talents/rogue/improved-sprint) and [at two](https://www.wowhead.com/forever/spell=13743/improved-sprint). The guide retains the existing point orders and the player-supplied Talented assumptions.
+
+### Verification and limits for revision 23
+
+- Rebuilt the standalone HTML. Stale check, [route simulation](route-logic.cjs), [campaign](campaign.cjs), [smoke](check.cjs), [50–59](valley-browser.cjs) and [60](level60-browser.cjs) tests passed. Level 60 passed with screenshots off and on. Added focused campaign regressions for skill timing, build changes, partial ranks, Blood Splatter and the trainer link.
+- Compared all 51 points in order and ten unaffected panels against revision 22 across 1,080 combinations. No differences. The simulation also checked 131 item previews.
+- Inspected the rendered training, talent and opponent panels offline in Chromium at 360 and 1280 pixels. At each width, 192 sampled combinations across three builds and both ends of the Talented setting passed link, skill availability and width checks. Verified the Priest lesson before and after Kick, build selection, an open opponent changing with the route, reload, return links and the early talent cap.
+- Touch was emulated. No physical device, live character, trainer transaction or match was tested. This decision covers Content for this section only.
+
+### Revision 23 fingerprints
+
+- horde-rogue-pvp.html SHA-256 `ce7efac16e8aae7745ca11992936934ad254d13a7c815431aaf61e9e6c4b1d2e`
+- guide.json SHA-256 `6e4aed00ed5e4eb7478e8221379c500e55ea0a81f9191f95b9573a7ff362fe92`
+- template.html SHA-256 `ea4cad074225161ca26f40b8dd3a6059a0a28d6e5be14ee1e8d075a5b5bdd168`
+- talent-rules.json SHA-256 `992e8426dd3ddd34a76f5ac9f10c80e517bdc72790a47d7270ded5d980eff689`
 
 ## Saved goals from 50 to 60
 
@@ -111,12 +141,12 @@ This is the current list for the reassessment. Earlier records preserve observat
 
 | Revisit during | Affected decision and check to close |
 |---|---|
-| Content · Builds, training and opponents | Follow a new skill from trainer to the first fight where it changes a decision. Check the default and a build that lacks that skill. |
 | Content · Maps, vendors and equipment | Start from a weak slot. Trace the named seller, requirements, cost and a fallback if the player cannot buy it. |
 | Content · Planner, weights and sources | At 40, choosing Outriders changes the estimate while the lesson stays at Farm. At 50 the selection changes the lesson. At 60 the planner labels the saved goal separately from the exercise. Follow saved goals across brackets, explain or reconcile differences and confirm that Automatic restores the written recommendation. |
 | Content · whole guide | After the last section, trace 1–60 without a planner and repeat affected transitions with saved settings. Resolve conflicting advice and identify outstanding blockers before Mechanics. |
 | Mechanics | Validate talent prerequisites, Legacy timing, skill and poison interactions, hit and rating assumptions, combo points and gear calculations for the level in question. |
 | Accuracy | Verify current trainer requirements, rank limits, map and event rewards, quest offers and mark turn-ins. Reconcile observed and listed prices including Greater Insignia, Mindfang, Warsong costs, mark icons and seller-specific discounts. Keep unconfirmed amounts out of required totals. |
+| Accuracy · Blood Splatter | The [Forever talent page](https://www.wowhead.com/forever/changes/talents/rogue/blood-splatter) and [spell record](https://www.wowhead.com/forever/spell=1329256/blood-splatter) agree on longer Rupture and Garrote but display different durations. Compare the current in-game talent tooltip and effect durations before and after taking it on an otherwise unchanged Rogue. Until then, avoid a timed bleed sequence based on this talent. |
 | Accuracy · Call to Arms | Checked 15 December 2026. [Blizzard’s Rank Points section](https://news.blizzard.com/en-us/article/24303316/how-pvp-progression-in-world-of-warcraft-forever-works) describes a holiday-week boost. [Wowhead Forever’s Call to Arms section](https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards) reports bonus objective Honor and reputation with unchanged Rank Points. A [player report](https://us.forums.blizzard.com/en/wow/t/blizzard-needs-to-re-evulate-ranking-points/2431924) describes differing payouts across two maps. Both displays now qualify the 150/35 figures. Check whether both sources describe the same event. Prefer current, specific Blizzard guidance. If unresolved, compare dated PvP-tab changes below cap for the same map, bracket and result in ordinary and event weeks, excluding quests and turn-ins. Keep Honor, reputation and Rank Points separate. No multiplier assumed. |
 | Accuracy · shared records | Match material claims to dated sources and affected fields. Resolve duplicate Legacy and vendor definitions and ten overlapping item IDs in the draft against the shared inputs. Check generated item facts and build precedence before removing any fallback. |
 | Optimization | Compare credible build alternatives and practical equipment per bracket, including set changes, off-hand restrictions, enchants and raid competition at 60. Keep weights editorial until supported by comparisons. |
@@ -297,7 +327,7 @@ The notes below describe [revision 14](https://github.com/sumatkn/suma-WoW-Forev
 | 40–49 | Check rank progress, protect Farm and compare the Honored belt against a switch for level 50 gloves. The 39 → 40 default moves from the Islands to the Basin. Shank Rank 2 at 44 leaves 90 Energy from 70 before regeneration. |
 | 50–59 | At 50 start in Arathi Basin. At 51 the default switches to a Frostwolf bunker. Rank Points keep the Farm lesson. Separate Honored gear and Shadowhide at 55 from the level 58 Defilers pair. At 59 finish the smaller battlegrounds first. |
 | 60 | Return the flag, identify one reason the chase failed and change one thing for the next attempt. Compare one weak slot, check the matching armor and seal, then compare rank and faction alternatives. |
-| Builds, training and opponents | Compared all-round, questing and flag pursuit schedules. Checked prerequisites, the five-point opening, powders and the different Talented timings. Nine opponent lessons, solo and partner choices and revised racial tips accompany the route. |
+| Builds, training and opponents | [Revision 23](#builds-training-and-opponents) supersedes this draft. Compared all-round, questing and flag pursuit schedules. Checked prerequisites, the five-point opening, powders and the different Talented timings. Nine opponent lessons, solo and partner choices and revised racial tips accompany the route. |
 | Maps, vendors and equipment | Checked 12 loadouts of 17 slots for level, duplicates and slot types including hand restrictions. Compared the four observed faction price lists with the separate Shadowhide and seal budget. Mantle and Walkers together cost 13,850 Honor, 10 Arathi Basin marks and 10 Darkspear Islands marks. |
 | Planner, weights and sources | Checked standing changes, custom goals, rank versus Valley, budget totals and the XP example. From 1,000 remaining at 100 per game, ten games are needed. With 600 XP left at 150 per game only four fit. The level and map changes now restore the correct inputs. Editorial weights are starting preferences. Source search covers 108 distinct links. |
 
@@ -349,7 +379,7 @@ D means done for that pass only. Blank means pending in this reassessment. A mar
 | 40–49 | D | D | | | | | | | [Revision 17 decision](#content-decision-for-levels-40-to-49). Farm, rank, faction switch and XP checked. |
 | 50–59 | D | D | | | | | | | [Default and route choices](#content-decision-for-levels-50-to-59). [Revision 22](#saved-goals-from-50-to-60) checked completed goals, level requirements and the transition to 60. |
 | 60 | D | D | | | | | | | [Default, purchases and navigation](#level-60-correction-and-reassessment). [Revision 22](#saved-goals-from-50-to-60) checked optional practice and saved progress. |
-| Builds, training and opponents | D |  | | | | | | | Draft. Check which learned skills change a decision. |
+| Builds, training and opponents | D | D | | | | | | | [Revision 23](#builds-training-and-opponents). Trainer to fight, direct entry, build changes and partial ranks checked. |
 | Maps, vendors and equipment | D |  | | | | | | | Draft. Verify acquisition advice and price exceptions. |
 | Planner, weights and sources | D |  | | | | | | | Draft. Check recommendations against the written defaults. |
 

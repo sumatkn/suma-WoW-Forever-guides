@@ -5,6 +5,15 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent
 data = json.loads((root / "guide.json").read_text(encoding="utf8"))
+rules = json.loads((root / "talent-rules.json").read_text(encoding="utf8"))
+data["talentCaps"] = {name: cap for tree in rules["trees"] for name, (_, cap) in tree.items()}
+for group in ("talents", "ass", "mobility"):
+    assert all(name in data["talentCaps"] for name, _, _ in data[group])
+assert set(data["trainingFocus"]) == {n for n in data["train"] if int(n) >= 20}
+assert all(enemy in data["opponents"] for enemy, _ in data["trainingFocus"].values())
+for responses in data["opponents"].values():
+    levels = [level for level, _ in responses]
+    assert levels[0] == 10 and levels == sorted(set(levels))
 data["legacy"] = json.loads((root.parents[1] / "data/legacy/talented.json").read_text(encoding="utf8"))
 data["vendors"] = json.loads((root.parents[1] / "data/pvp/horde-hall-of-legends.json").read_text(encoding="utf8"))
 data["defilers"] = json.loads((root.parents[1] / "data/pvp/horde-defilers.json").read_text(encoding="utf8"))

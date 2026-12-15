@@ -34,7 +34,7 @@
 <div class="grid two primers">
 <div><h3>Which talents should I take?</h3>
 <p><b>Start with All-round PvP · 19/0/32.</b> Spend your first three points on Master of Deception in Subtlety. Enemies have a harder time spotting you, so you can choose when to attack. Later, Preparation gives you another Sprint to catch a flag carrier or another Vanish to escape.</p>
-<details id=buildAdvice><summary>Talent order and two alternatives</summary><p>The numbers show final points in Assassination, Combat and Subtlety, in that order. Start in Subtlety for the all-round build. With no Legacy perks, put your first point in at 10. On the all-round route, take Hemorrhage at 30 and Preparation at 31.</p><div id=buildChoices></div><p>Check your spent points before switching. Changing the preview here does not reset your in-game talents. <a href="#tal">See your current point order</a>.</p></details></div>
+<details id=buildAdvice><summary>Talent order and two alternatives</summary><p>The numbers show final points in Assassination, Combat and Subtlety, in that order. Start in Subtlety for the all-round build. With no Legacy perks, put your first point in at 10. On the all-round route, take Hemorrhage at 30 and Preparation at 31.</p><div id=buildChoices></div><p>Selecting a route changes the advice in this guide and saves the choice in this browser. Your in-game talents stay as they are. <a href="#tal">See your current point order</a>.</p></details></div>
 <div><h3>How should I choose gear?</h3>
 <p><b>Start with Agility and Stamina.</b> Agility helps you deal damage and dodge attacks. If you die in the first stun, favor Stamina. Keep a way to break disabling effects even when another trinket scores higher.</p>
 <details id=stats><summary>Stat weights and a worked gear comparison</summary><div id=weights></div><p id=statTip></p><a href="#kit">Compare equipment for your bracket</a></details></div>
@@ -51,11 +51,11 @@
 <p><a href="#priority">Estimate matches for a specific goal</a> or <a href="#character">go to your level</a>.</p></details>
 </div></section>
 <div id=character><div class="flex introHead"><h2>Your level and build</h2><a href="#fundamentals">↑ Fundamentals</a></div>
-<p class=settingsNote>Choose your current level to see what to train and where to play. The default needs no Legacy points. If you unlock Talented, first spend five in Well Rested. Each Talented rank costs one more point, up to ten points in all. Enter only the ranks you own. Your race selects nearby trainers, a battlemaster and racial advice. Your build changes the talent order and gear weights.</p><div class="flex tools"><label><span>Character level</span><input id=level type=number min=1 max=60 value=1></label><label><span>Talented rank</span><select id=legacy><option value="0">0 / 5</option><option value="1">1 / 5</option><option value="2">2 / 5</option><option value="3">3 / 5</option><option value="4">4 / 5</option><option value="5">5 / 5</option></select></label><label><span>Horde race</span><select id=race><option>Orc</option><option>Undead</option><option>Troll</option><option value="Windshaper">Windshaper Skyborne</option></select></label><label><span>Talent route</span><select id=build></select></label></div>
+<p class=settingsNote>Choose your current level to see what to train and where to play. The default needs no Legacy points. If you unlock Talented, first spend five in Well Rested. Each Talented rank costs one more point, up to ten points in all. Enter only the ranks you own. Your race selects nearby trainers, a battlemaster and racial advice. Start with All-round PvP. The selected route changes talent order, combat advice and gear weights. This guide remembers your choices here and cannot read your character.</p><div class="flex tools"><label><span>Character level</span><input id=level type=number min=1 max=60 value=1></label><label><span>Talented rank</span><select id=legacy><option value="0">0 / 5</option><option value="1">1 / 5</option><option value="2">2 / 5</option><option value="3">3 / 5</option><option value="4">4 / 5</option><option value="5">5 / 5</option></select></label><label><span>Horde race</span><select id=race><option>Orc</option><option>Undead</option><option>Troll</option><option value="Windshaper">Windshaper Skyborne</option></select></label><label><span>Talent route</span><select id=build></select></label></div>
 <small>Select a bracket to see its first level. Use the level buttons to plan a later visit.</small><nav id=brackets aria-label="Level brackets"></nav><div id=edge class=flex></div><div class=tabs><a href=#bgAdvice>Battleground goals</a><a id=trainJump href=#train>Training</a><a id=fightJump href=#fight>Combat</a><span id=wsLinks hidden><a href="#wsRewards">Rank and gear</a><a href="#wsExit">Marks and XP</a></span><a id=buyJump hidden href="#purchases">Purchases</a><a id=kitJump href=#kit>Loadouts</a><a href=#gear>Gear</a><a href=#priority>Session planner</a><a href=#rep>Reputation</a><a href=#tal>Talent order</a><a href=#stats>Stat weights</a><a id=matchJump href="#opponents" hidden>Opponents</a><a href=#raceNotes>Racials</a><a href=#sources>Sources</a></div></div>
 <section class="grid hero" id="levelGuide"><div id=route></div><div id=plan></div></section><div id=starterPath hidden></div><div id=warsongPath hidden><section id=wsRewards></section><section id=wsExit></section></div><div id=campaignPath hidden><section id=purchases></section></div><section id=priority><div class=ey>Optional session planner</div><h2>Estimate your next reward</h2><p>Use this if you want to pursue a particular faction or PvP rank. Automatic follows the chapter’s first reputation goal. Your saved standing can move it to the next reward. It cannot see your equipment. <span id="goalHelp">A faction selection estimates your chosen goal independently of the main lesson.</span></p><p id=xpAdvice>Leave experience (XP) blank for a reputation goal alone. To estimate how many matches you have left, enter your remaining XP and the average XP you actually gain per game, including only the turn-ins you plan to make. With 1,000 reputation left and an average of 100 per game, plan for about ten matches. If 600 XP separates you from the next bracket and you earn 150 XP each match, you’ll leave after about four. Wait on a short-lived upgrade. These are example numbers. Leave unknown rates blank. The planner saves remaining XP for each level and average XP for each battleground in that bracket. Update your remaining XP after you play.</p><div class="flex tools"><label><span>Goal</span><select id=goal><option value=auto>Automatic · chapter goal</option><option value=rank>Rank Points</option><option value=0>Warsong Outriders</option><option value=1>The Defilers</option><option value=2>Darkspear Raiders</option><option value=3>Frostwolf Clan</option></select></label><label><span>Target standing</span><select id=targetRep><option value=0>Next reward</option><option value=1>Friendly</option><option value=2>Honored</option><option value=3>Revered</option><option value=4>Exalted</option></select></label><label><span>XP until next bracket</span><input type=number min=0 id=xp placeholder="Optional"></label><label><span>Average XP / match</span><input type=number min=0 id=avg placeholder="Optional"></label></div><div id=next></div><a href=#rep>Edit standing and rep per match ↓</a></section><section id=train></section>
 <noscript>Enable JavaScript to calculate bracket routes and gear in this offline guide. Start Warsong at 10, Basin at 20, Islands at 30 and optional Alterac Valley at 51.</noscript>
-<section id=tal><div class=ey>Assassination / Combat / Subtlety</div><h2>Your talent order</h2><div id=summary></div><progress id=bar max=51></progress><div id=breaks></div><details><summary>Full allocation order and individual ranks</summary><div id=order></div></details></section>
+<section id=tal tabindex="-1"><div class=ey>Assassination / Combat / Subtlety</div><h2>Your talent order</h2><div id=summary></div><progress id=bar max=51 aria-label="Talent points on this route"></progress><div id=breaks></div><details><summary>Full allocation order and individual ranks</summary><div id=order></div></details></section>
 
 <section id=kit></section><section id=gear><div class=ey>Quartermaster • equipment options</div><h2>Gear for this bracket</h2><p id=shopping></p><div class=flex><label><span>Show items</span><select id=filter><option>Bracket targets</option><option>All levels</option><option>Meets current filters</option></select></label><label><span>Engineering skill</span><input id=eng type=number min=0 max=300 value=0></label><label><span>Horde PvP rank</span><select id=rank><option value=0>Below Grunt</option><option value=2>Grunt · 2</option><option value=3>Sergeant · 3</option><option value=4>Senior Sergeant · 4</option><option value=5>First Sergeant · 5</option><option value=6>Stone Guard · 6</option><option value=7>Blood Guard · 7</option><option value=8>Legionnaire · 8</option><option value=9>Centurion · 9</option><option value=10>Champion · 10</option><option value=11>Lieutenant General · 11</option><option value=12>General · 12</option><option value=13>Warlord · 13</option><option value=14>High Warlord</option></select></label></div><p class=muted>Catalog of upgrades and alternatives. Tap an item or its gold coin for the price and source. Use the four shopping lists below to budget. You can select a future reward before you qualify. The marked level and standing still apply. Stats show the main tradeoffs. Filters check level, standing, rank and Engineering. Check your currency balance and weapon training separately.</p><details><summary>Warsong Gulch • Kelm Hargunth • shopping list</summary><div id=wsg></div></details><details><summary>Darkspear Islands • Creeg Bothunk • shopping list</summary><div id=raiderShop></div></details><details><summary>Arathi Basin • Rutherford Twing • shopping list</summary><p>At Friendly, buy the highest Defiler’s Talisman you can equip if physical burst is a problem. Only one Talisman of Battle can be equipped. At Honored, check the level 28 Chain Girdle. It is leather and gives 1 more Stamina at the same attack power as the listed Leather Girdle. The Leather Girdle gives 30 more Armor. At Revered, Chain Greaves trade 30 Armor for 1 Agility versus Leather Boots at 28. Both increase run speed. Higher Chain tiers are mail. At 58, the Leather pair adds 5 Stamina together. Add the Exalted shoulders at 60 for 1% melee crit.</p><div id=twing></div></details><details><summary>Alterac Valley • Jekyll Flandring • shopping list</summary><p>At 55, compare the three Honored pieces against your weakest slots. At Exalted, choose Don Julio’s Band for melee. You cannot wear it with Don Rodrigo’s Band. The Lobotomizer is available five levels before Glacial Blade, but requires higher reputation.</p><div id=frostList></div></details><div id=vendorPanel></div><div id=loot></div><small>⚠ Prices are reference amounts for one item. Check the vendor for discounts and currencies. Missing prices are unknown. No auction estimate is assumed.</small></section>
 <section id=rep><div class=ey>Four reputations • separate progress</div><h2>Reputation ledger</h2><p>Exalted with Outriders, Defilers and Frostwolf each awards a Legacy point on first challenge completion. From Neutral, budget 3,000 to Friendly, 9,000 total to Honored, 21,000 to Revered and 42,000 to Exalted.</p><p>Enter progress <b>within</b> your standing. At Friendly 5,000 / 6,000, select Friendly and type 5000. Changing standing clears the old progress. To estimate matches, enter reputation gained over a typical session divided by matches played. Include turn-ins only if you intend to repeat them. Keep separate observations for regular and Call to Arms games.</p><details><summary>Calculate a rate from your matches</summary><p>Use one map and one event type per sample. Exclude one-time quest rewards. Include the time you spent in queue.</p><div class="flex tools"><label><span>Map</span><select id=sampleMap><option value=0>Warsong</option><option value=1>Basin</option><option value=2>Islands</option><option value=3>Valley</option></select></label><label><span>Session</span><select id=sampleType><option>Regular</option><option>Call to Arms</option></select></label><label><span>Games</span><input id=games type=number min=1></label><label><span>Total rep</span><input id=gained type=number min=0></label><label><span>Minutes</span><input id=minutes type=number min=1></label><button onclick="recordRate()">Save rate</button></div><p id=rateMsg role=status></p><div id=rates></div></details><div id=factions class="grid two"></div></section>
@@ -78,7 +78,7 @@ function itemReference(id){
  return '<button type="button" class="item" aria-controls="tip" aria-expanded="false" onclick="preview('+i+',false,this)">['+D.items[i][4]+']</button>';
 }
 function jumpToLevel(n){choose(n);$('character').scrollIntoView({block:'start'})}
-function pickBuild(i){$('build').value=i;$('build').onchange();$('tal').scrollIntoView({block:'start'})}
+function pickBuild(i){$('build').value=i;$('build').onchange();$('tal').focus({preventScroll:true});$('tal').scrollIntoView({block:'start'})}
 set('buildChoices',builds.map(([label,split,reason],i)=>'<div class=row><b>'+label+' · '+split+'</b><p>'+reason+'</p><button type=button onclick="pickBuild('+i+')">Show '+label+' talents</button></div>').join(''));
 set('stops',basics.stops.map(([level,f,job,r,id,why])=>'<div class=row><div class=tiny><button type=button onclick="jumpToLevel('+level+')" aria-label="Show level '+level+'">Lv '+level+'</button></div><span><b>'+D.factions[f][1]+' · '+D.factions[f][0]+'</b><p>'+job+'</p><p>'+names[r]+' · '+itemReference(id)+' — '+why+'</p></span></div>').join(''));
 function renderWeights(alt){
@@ -333,11 +333,12 @@ function showWarsong(level,stage,has,points,order,when){
  set('plan',`<div class=ey>This session</div><p>${currentTip}</p>
  <!-- Keep each checkbox tied to its original saved goal. -->
  ${check(2,checks[2])}${check(0,checks[0])}${level>=18?check(1,checks[1]):''}
- <hr><b>${points} ${points===1?'point':'points'} · ${builds[num('build')][0]}</b><p>Latest · ${order[points-1][0]}<br><a href="#tal">Next · ${order[points][0]} at ${when(points+1)}</a></p>`)
+ <hr><b>${points} ${points===1?'point':'points'} · ${builds[num('build')][0]}</b><p>Latest · ${pointLabel(order,points)}<br><a href="#tal">Next · ${order[points][0]} at ${when(points+1)}</a></p>`)
  const earlier=active.slice(0,-1)
  set('train',`<div class=ey>Before you queue</div><h2>${level===last[0]?'Visit your Rogue trainer':'Check your spellbook'}</h2>
  <p>${locationText(w.trainers[city])}</p>
  ${row(last)}
+ <div class=tabs><a href="#vsPriest">Stop a Priest’s heal</a><a href="#tal">Check your talents</a><a href="#fight">Practice in Warsong</a></div>
  ${level>=16?`<p class="practice"><b>Prepare for Poisons.</b> ${w.lock}</p>`:''}
  ${earlier.length?fold("Catching up? Check earlier training",earlier.map(row).join('')):''}
  ${later.length?fold("Later training in this bracket",later.map(row).join('')):''}
@@ -351,6 +352,7 @@ function showWarsong(level,stage,has,points,order,when){
  <h3>What to press at level ${level}</h3><p>${talent}${attack}</p>
  ${level>=14?`<p>${garrote} ${w.bleed}</p>`:''}
  <p><b>Against a healer.</b> ${level>=12?w.kick:w.beforeKick}</p>
+ <p><a href="#opponents">Find advice for another opponent</a></p>
  <p class="practice"><b>Flag back at base?</b> ${w.defense}</p>
  ${fold('Between matches',`<p>${level===19?'Pause questing if you want more games at 19. Check your XP bar before handing in any marks.':w.between}</p><p>${level>=18?'With a main-hand dagger, start from behind with Ambush. ':''}Use Sinister Strike to build combo points. Spend them on Eviscerate to finish one enemy or Slice and Dice if you can keep attacking through the next fight.</p>`)}`)
  const gap=rep<2?thresholds[2]-thresholds[rep]-num('p0'):0
@@ -453,14 +455,17 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt,fifty,completed){
   if(L<c.checkLevels[i])return `<p class=muted>${quest||islands||farm?'<b>Later</b> · ':''}${task}</p>`
   return `<label class=check><input type=checkbox ${state[k]?'checked':''} data-key="${k}" onchange="state[this.dataset.key]=this.checked;save()"> ${task}</label>`
  }).sort((a,b)=>Number(b.startsWith('<label'))-Number(a.startsWith('<label'))).join('')
- const now=order[points-1][0],rank=order.slice(0,points).filter(([n])=>n===now).length
+ const latestPoint=pointLabel(order,points)
  const session=completed?`<div class=ey>What next?</div>
   <p>${finish?'You can finish here. Practice a flag return only if you want to work on timing or teamwork.':L===59?'Level to 60 when you’re ready. If you want another game at 59, check your XP before turning in quests.':'Keep leveling. You can return to the battleground for practice or marks.'}</p>
   ${fold('Optional '+job.job+' checklist',checklist)}`:`<div class=ey>This session</div>${checklist}`
  set('plan',`${session}<hr><b>${points} points · ${builds[alt][0]}${finish?' · '+builds[alt][1].split('/').join(' / '):''}</b>
  ${quest?'<p>Report an attack and stop one capture. If Farm stays red until help arrives, you did your job.</p>':''}
- <p>${quest||islands||farm||fifty||finish?'Latest talent':'Latest'} · ${now} ${rank}/${order.filter(([n])=>n===now).length}<br><a href="#tal">${points<51?'Next · '+order[points][0]+' at '+when(points+1):'Review your full build'}</a></p>`)
+ <p>${quest||islands||farm||fifty||finish?'Latest talent':'Latest'} · ${latestPoint}<br><a href="#tal">${points<51?'Next · '+order[points][0]+' at '+when(points+1):'Review your full build'}</a></p>`)
  if(!farm&&num('rank')>=7)$('plan').insertAdjacentHTML('beforeend','<p><b>Blood Guard</b> · For a group defending one spot, compare the Horde Battle Standard at Brave Stonehide (5g). '+V.stonehide.standard.description+'</p>')
+ const [enemy,tip]=D.trainingFocus[last]
+ const focus=`<p class=practice>${tip}</p>
+  <div class=tabs><a href="#vs${enemy}">Against a ${enemy}</a><a href="#tal">Check your talents</a><a href="#fight">${completed?'Optional practice':'Try it in combat'}</a></div>`
  const training=ns=>ns.map(n=>`<div class=wsTrain><b>Level ${n}</b><div>${D.train[n]}</div></div>`).join('')
  if(quest){
   const chain=list(c.chain)
@@ -469,7 +474,7 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt,fifty,completed){
   const recipe=`<p>${c.coating}</p><p>${c.supplies}</p>`
   const trainer=D.wsgLesson.trainers[L<=21?'Orgrimmar':city]
   set('train',`<div class=ey>Before you queue</div><h2>${L===last?'Train at '+last:'Check your level '+last+' skills'}</h2>
-   <p>${locationText(trainer)}</p>${training([last])}
+   <p>${locationText(trainer)}</p>${training([last])}${focus}
    ${next?`<p>Next visit at ${next} · ${D.train[next]}</p>`:''}
    ${fold('All trainer visits from 20 to 29',training(active))}
    <p>Pack bandages and a healing potion.${L>=22?' Bring Flash Powder for Vanish. Rekkul in Orgrimmar (42.2, 49.6) lists it at 25c each.':''}</p>
@@ -484,7 +489,7 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt,fifty,completed){
    ${L>=32?'<p>For each Wound Poison, combine one Essence of Pain, one Deathweed and one Leaded Vial. Five doses cost 17s 50c in materials at listed prices. Budget another 1g 30s to learn the recipe.</p>':''}
    ${L>=34?'<p>Blinding Powder training is listed at 1g 40s. One Fadeleaf makes a batch. Use your own herb or check the Auction House.</p>':''}`
   set('train',`<div class=ey>Before you queue</div><h2>${L===last?'Train at '+last:'Check your level '+last+' skills'}</h2>
-   <p>${locationText(D.wsgLesson.trainers[city])}</p>${training([last])}
+   <p>${locationText(D.wsgLesson.trainers[city])}</p>${training([last])}${focus}
    ${next?`<p>Next visit at ${next} · ${D.train[next]}</p>`:''}
    ${fold('All trainer visits from 30 to 39',training(active))}
    <p>Pack bandages, a healing potion and Flash Powder for Vanish.${powder}</p>
@@ -498,7 +503,7 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt,fifty,completed){
    '<p>Wound Poison II takes one Essence of Pain, two Deathweed and one Leaded Vial per dose. At listed prices, five doses cost 22s 50c in materials. Training is separate.</p>'}`
   const mark=has('Death Mark')&&L>=48?'<p>Ask your Rogue trainer for Death Mark Rank 2.</p>':''
   set('train',`<div class=ey>Before you queue</div><h2>${L===last?'Train at '+last:'Check your level '+last+' skills'}</h2>
-   <p>${locationText(D.wsgLesson.trainers[city])}</p>${training([last])}${mark}
+   <p>${locationText(D.wsgLesson.trainers[city])}</p>${training([last])}${mark}${focus}
    ${next?`<p>Next visit at ${next} · ${D.train[next]}</p>`:''}
    ${fold('All trainer visits from 40 to 49',training(active))}
    <p>Bring bandages, a healing potion, Flash Powder for Vanish and Blinding Powder for Blind.</p>
@@ -509,7 +514,7 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt,fifty,completed){
   const tower=D.campaign[2],wound=L>=56?'IV':'III'
   const doses=`<p>For one dose of Crippling Poison II, buy 3 Essence of Agony and 1 Crystal Vial. Wound Poison ${wound} takes ${L>=56?2:1} Essence of Agony, 2 Deathweed and 1 Crystal Vial. Check Rekkul in Orgrimmar (42.2, 49.6). One Fadeleaf makes a batch of Blinding Powder.</p>`
   set('train',`<div class=ey>Before you queue</div><h2>${L===last?'Train at '+last:'Check your level '+last+' skills'}</h2>
-   <p>${locationText(D.wsgLesson.trainers[city])}</p>${training([last])}
+   <p>${locationText(D.wsgLesson.trainers[city])}</p>${training([last])}${focus}
    ${L>=56&&has('Death Mark')?'<p>Death Mark Rank 3 is available at 56. Train it if you have not yet learned it.</p>':''}
    ${next?`<p>Next visit at ${next} · ${D.train[next]}</p>`:''}
    <p>Use Crippling Poison II on your off hand. Each strike with it has a 30% chance to slow movement by 70% for 12 seconds. Against healing, use Wound Poison ${wound} on your main hand. If gold is tight, keep the previous rank. Without Poisons, rely on stuns and direct hits.</p>
@@ -519,7 +524,7 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt,fifty,completed){
  }else if(finish){
   const tower=D.campaign[2]
   set('train',`<div class=ey>Before you queue</div><h2>Train at 60</h2>
-   <p>${locationText(D.wsgLesson.trainers[city])}</p><p>${D.train[60]}${has('Death Mark')?' Check Death Mark Rank 4 with your trainer.':''}</p>
+   <p>${locationText(D.wsgLesson.trainers[city])}</p><p>${D.train[60]}${has('Death Mark')?' Check Death Mark Rank 4 with your trainer.':''}</p>${focus}
    <p>Use Crippling Poison II on your off hand to slow the carrier. Against healers, add Wound Poison IV to your main hand. Without Poisons, rely on stuns and direct hits.</p>
    <p>Bring bandages, a healing potion, Flash Powder for Vanish and Blinding Powder for Blind. Reapply poisons after changing weapons if needed.</p>
    <div id=poisonChain>${fold('Still need Poisons? Follow the Horde quest chain',list(tower.chain)+`<p>${tower.coating}</p><p>${tower.supplies}</p>`)}</div>`)
@@ -703,10 +708,82 @@ function showCampaign(c,L,idx,points,order,when,has,unlock,alt,fifty,completed){
  ${quest||islands||farm?`<p>${c.xpExample}</p>`:''}<p>${c.exit}</p>
  <button onclick="choose(${hi+1});$('levelGuide').scrollIntoView()">Continue to level ${hi+1} →</button>`)
 }
+const treeNames=['Assassination','Combat','Subtlety']
+const talentNotes=new Map([...D.talents,...D.ass,...D.mobility].map(([name,,note])=>[name,note]))
+function rankAt(order,count){
+ return order.slice(0,count).filter(([n])=>n===order[count-1][0]).length
+}
+function pointLabel(order,count){
+ const name=order[count-1][0]
+ return name+' '+rankAt(order,count)+'/'+D.talentCaps[name]
+}
+function talentNote(name,spent){
+ if(name==='Initiative'&&spent<3)return 'An opener can add an extra combo point. Check how many you got before using a finishing move.'
+ if(name==='Improved Sprint')return spent===1?'Sprint has a 50% chance to remove a root or slow. Have a backup plan.':'Use Sprint after a root or slow lands to remove it and close the gap.'
+ return talentNotes.get(name)
+}
+function showTalents(L,alt,rank,points,order,tot,when,unlock){
+ const [name,split,reason]=builds[alt]
+ const cost=rank?D.legacy.required+rank:0
+ const latest=order[points-1],next=order[points]
+ const first=when(1),last=when(order.length)
+ const current=points&&L<=last
+  ?`<b>Point ${points} · ${treeNames[latest[1]]}</b><br>Take ${pointLabel(order,points)}. ${talentNote(latest[0],rankAt(order,points))}`
+  :points?`This route uses its last point at ${last}. Check your spellbook for trainer upgrades.`:'Practice your opening attack until your first talent point.'
+ const step=next?`At ${when(points+1)}, take ${pointLabel(order,points+1)} in ${treeNames[next[1]]}.`:'All 51 points are allocated on this route.'
+ const sprint=unlock('Improved Sprint')
+ const timings=['Premeditation','Hemorrhage','Preparation','Improved Sprint','Death Mark','Cold Blood']
+  .filter(n=>Number.isFinite(unlock(n))).map(n=>n==='Improved Sprint'
+   ?`Improved Sprint 1/2 at ${sprint}, 2/2 at ${sprint+1}`:n+' at '+unlock(n))
+ set('summary',`<b>${name} · ${split}</b>
+  <p class=practice>${current}<br>${step}</p>
+  <p>At level ${L} · ${tot[0]} Assassination, ${tot[1]} Combat, ${tot[2]} Subtlety.</p>
+  <p>${reason}</p>
+  <div class=tabs><a href="#${L<10?'plan':'train'}">Check training</a><a href="#${L<6?'train':'fight'}">Use it in a fight</a><a href="#buildAdvice">Compare all three builds</a></div>
+  <p><b>${cost} minimum Legacy points for this selection</b><br>${rank?'Spend five in Well Rested first, then one per Talented rank.':'Leave Talented at zero unless you own the perk.'} You earn 51 class points from level ${first} to ${last}. Talented moves the points earlier. Trainer skills keep their usual levels.</p>`)
+ $('bar').value=points
+ set('breaks',`<p class=gold>${timings.join(' · ')}</p>
+  <p>${points?'If you’re catching up, stop at point '+points+'.':'Preview the order now and wait until level '+first+' to spend your first point.'} A rank of 2/5 means two of five possible ranks. If your talents differ, check the reset cost at your Rogue trainer before switching.</p>`)
+ // Keep consecutive ranks together, splitting at the selected level and bracket edges.
+ const taken={}
+ const bracket=n=>D.chapters.findIndex(c=>when(n)<=c[1])
+ let rows=''
+ for(let j=0;j<order.length;){
+  const [talent,tree]=order[j],start=j,firstRank=(taken[talent]||0)+1
+  do{j++}while(j<order.length&&order[j][0]===talent&&(j<points)===(start<points)&&bracket(j+1)===bracket(start+1))
+  const endRank=firstRank+j-start-1
+  taken[talent]=endRank
+  const status=j<=points?'planned by now':start===points?'next':'later'
+  rows+=`<div class=row><b class=tiny>${when(start+1)}${j>start+1?'–'+when(j):''}</b><div class=wide><span class="${j<=points?'yes':start===points?'gold':''}">${talent} · ${firstRank===endRank?firstRank:firstRank+'–'+endRank}</span><br><small>${treeNames[tree]} · ${status} · ${endRank}/${D.talentCaps[talent]}</small></div><small class="last wide">${talentNote(talent,endRank)}</small></div>`
+ }
+ set('order',rows)
+}
+function showOpponents(L,alt,has,unlock){
+ $('matchJump').hidden=$('opponents').hidden=L<10
+ if(L<10){set('opponents','');return}
+ const builder=has('Hemorrhage')?'Hemorrhage':'Sinister Strike'
+ const sprint=unlock('Improved Sprint')
+ const root=L>sprint?'With Improved Sprint 2/2, use Sprint after Frost Nova roots you. Head back to the flag.':
+  L===sprint?'Improved Sprint 1/2 gives Sprint a 50% chance to clear Frost Nova. If you stay rooted, call for cover.':
+  'If Frost Nova roots you, call for cover. Save ordinary Sprint until you can move again.'
+ const expanded=new Set([...$('opponents').querySelectorAll('details[open]')].map(el=>el.id))
+ const answers=Object.entries(D.opponents).map(([name,stages])=>{
+  let line=stages.filter(([level])=>level<=L).at(-1)[1]
+  if(name==='Warrior'&&L>=30)line+=` Already fighting? Use ${builder} to build points on that Warrior. Stun with one or more points if waiting for five would cost your teammate the lead. Once they are clear, return to the objective.`
+  if(name==='Mage')line+=' '+root+(L>=22&&L<=sprint?' If you need to move immediately and are not carrying a flag, Vanish can break the root. Keep Flash Powder ready.':'')
+  if(name==='Rogue'&&L>=14)line+=' '+(has('Dirty Deeds')?'With Dirty Deeds, use Garrote from Stealth even if they face you.':'Get behind them in Stealth to use Garrote.')+' Stay within reach of the flag.'
+  return `<details id="vs${name}"${expanded.has('vs'+name)?' open':''}><summary>${name}</summary><p>${line}</p></details>`
+ }).join('')
+ set('opponents',`<div class=ey>Level ${L} · ${builds[alt][0]}</div><h2>When you face another class</h2>
+ <p>Pick the enemy who stopped you. Try one change with the skills you have trained. If you protect the flag or get your teammate clear, let the enemy go.</p>
+ ${answers}
+ <p>Keep your build if a change of timing works. ${alt!==2?'If roots repeatedly cost you the flag, <a href="#buildAdvice">compare Flag pursuit</a> before paying to reset talents.':L>sprint?'If Sprint is unavailable when you get rooted, save it for that moment next time.':'Until level '+(sprint+1)+', ask a teammate to cover the flag if you get rooted.'}</p>
+ <div class=tabs><a href="#fight">Return to the fight</a><a href="#train">Check training</a><a href="#levelGuide">Return to level ${L}</a></div>`)
+}
 function render(){
  if(previewPanel.open)closePreview(false)
 let L=Math.min(60,Math.max(1,Math.floor(num('level'))))||1;$('level').value=state.level=L;
-let idx=D.chapters.findIndex(c=>L<=c[1]),[lo,hi,title,windowText,steps,where,gear,checks]=D.chapters[idx],rank=num('legacy'),alt=num('build'),points=Math.min(51,Math.max(0,L-9+rank)),order=[],tot=[0,0,0],taken={};
+let idx=D.chapters.findIndex(c=>L<=c[1]),[lo,hi,title,windowText,steps,where,gear,checks]=D.chapters[idx],rank=num('legacy'),alt=num('build'),points=Math.min(51,Math.max(0,L-9+rank)),order=[],tot=[0,0,0];
 const fifty=idx===5?fiftyRoute(L,$('goal').value):null
 $('xpAdvice').hidden=L===60
 set('goalHelp',L===60?'At 60, Automatic estimates how far you are from Exalted with Warsong Outriders. Choose a faction and a fixed standing to track a specific reward. Next reward advances automatically as your standing rises. The flag exercise stays in Warsong Gulch. Leave the rate blank until you know your average reputation per game. XP no longer applies.':fifty?'At levels 50–59, your goal changes the lesson above. A fixed standing stays complete once reached. Next reward advances as your standing rises. Choose Automatic to follow the chapter again.':'A faction selection estimates your chosen goal independently of the main lesson.')
@@ -736,14 +813,8 @@ D.factions.slice(0,4).forEach(([name,m],i)=>{let s=stand(i),gap=thresholds[s+1]-
 set('loot',D.items.map(([l,f,r,id,n,slot,stats,c],i)=>{let req=id===4368?100:id===4381?140:0,ready=num('eng')>=req&&L>=l&&(f<4?stand(f)>=r:f===4?num('rank')>=needed(id):f===6?num('rank')===14:true),include=l>=lo&&l<=hi||id===ins.id&&hi>=10||idx===6&&l>=55;
 if($('filter').selectedIndex===0&&!include||$('filter').selectedIndex===2&&!ready)return '';
 return `<div class=row><div class=tiny><span class=pill>${f===4?'R'+needed(id):'Lv '+l}</span><br><small>${slot}</small></div><div class=wide><button class="item ${r===4||f===6||id===2244?'epic':''}" aria-controls="tip" aria-expanded="false" onclick="preview(${i},false,this)">[${n}]</button>${c||D.referencePrices[id]?'<button class=coin aria-label="Vendor price for '+n+'" aria-controls="tip" aria-expanded="false" onclick="preview('+i+',true,this)">◉</button>':''}<br><small>${stats}</small>${f===6?'<br><b>'+weaponCost+'</b>':f===4?'<br><b>'+costFor(id)+'</b>':''}</div><div class=last>${f===5?'Quest, craft or drop':D.factions[f][0]}<br><small class="${ready?'yes':'warn'}">${r?names[r]+' · ':''}${ready?'Meets filters':num('eng')<req?'Engineering '+req:L<l?'Level '+l+' needed':f===4?'Reach Rank '+needed(id):f===6?'Reach Rank 14':'Raise standing'}</small></div></div>`}).join('')||'<p>Use quest gear and save for training. Choose All levels to preview later rewards.</p>');
-set('summary','<b>'+builds[alt][0]+' · '+builds[alt][1]+'</b><p>'+builds[alt][2]+'</p><p>Start spending points at level '+(10-rank)+' and finish at '+when(51)+'. Each Talented rank moves the schedule one level earlier. You still get 51 points, and trainer abilities keep their normal level requirements.</p>');
-$('bar').value=points;
-set('breaks','<p class=gold>'+['Premeditation','Hemorrhage','Preparation','Improved Sprint','Death Mark','Cold Blood'].filter(n=>order.some(x=>x[0]===n)).map(n=>n+' '+when(1+order.findIndex(x=>x[0]===n))).join('　·　')+'</p>');
-let rows='';for(let j=0;j<51;){let [n,k]=order[j],start=j,first=(taken[n]||0)+1;while(j<51&&order[j][0]===n&&when(j+1)<=hi&&(when(j+1)<lo)===(when(start+1)<lo)&&(j<points)===(start<points))j++;if(j===start){do{j++}while(j<51&&order[j][0]===n)}taken[n]=first+j-start-1;let note=[...D.talents,...D.ass,...D.mobility].filter(a=>a[0]===n).at(first>1?-1:0)?.[2]|| (k===1&&n==='Efficient Strikes'?'Lower builder costs.':'Boost Eviscerate and Death Mark.');if(n==='Initiative'&&taken[n]<3)note='Extra opener points.';if(first===1&&taken[n]===3&&n==='Initiative')note='Guarantee the extra opener point.';
-rows+=`<div class=row><b class=tiny>${when(start+1)}${j>start+1?'–'+when(j):''}</b><div class=wide><span class="${j<=points?'yes':start===points?'gold':''}">${n} · ${first===taken[n]?first:first+'–'+taken[n]}</span><br><small>${['Assassination','Combat','Subtlety'][k]} · ${j<=points?'allocated':start===points?'next':'later'}</small></div><small class="last wide">${note}</small></div>`}
-set('order',rows);
-$('summary').insertAdjacentHTML('beforeend','<p><a href="#buildAdvice">Compare all three builds</a>. '+(alt===2?'Both ranks of Improved Sprint are ready at level '+when(33)+'. ':'')+'If you already spent points differently, check the reset cost with your trainer.</p>');
-
+const unlock=n=>order.some(a=>a[0]===n)?when(order.findIndex(a=>a[0]===n)+1):Infinity,has=n=>L>=unlock(n)
+showTalents(L,alt,rank,points,order,tot,when,unlock)
 renderWeights(alt);
 
 set('races',Object.entries(D.races).sort(([a],[b])=>Number(b===$('race').value)-Number(a===$('race').value)).map(([n,t])=>'<p><b>'+n+(n===$('race').value?' • selected':'')+'</b>　'+t+'</p>').join(''));
@@ -823,14 +894,6 @@ $('targetRep').disabled=!explicit||!!fifty?.locked;
 $('xp').disabled=$('avg').disabled=L<10||L===60||goal==='rank'||pick===3||!!fifty?.locked;
 set('next','<p>'+advice+'</p>');
 set('edge',L<10?'<span class=muted>Practice at level</span>'+[1,4,6,8,9].map(n=>'<button type=button aria-pressed="'+(n===L)+'" onclick="choose('+n+')">'+n+'</button>').join('')+'<span class=muted>Selected level '+L+'</span>':idx===1||D.campaign[idx]&&L<60?'<span class=muted>Level</span>'+(D.campaign[idx]||D.wsgLesson).stages.map(([n])=>'<button type=button aria-pressed="'+(n===L)+'" onclick="choose('+n+')">'+n+'</button>').join('')+'<span class=muted>Selected level '+L+'</span>':L===60?'<span class=gold>Level 60 • full build</span>':'<button onclick="choose('+lo+')">Entry • '+lo+'</button><button onclick="choose('+hi+')">Last level • '+hi+'</button><span class=muted>Selected level '+L+'</span>');
-let unlock=n=>order.some(a=>a[0]===n)?when(order.findIndex(a=>a[0]===n)+1):Infinity,has=n=>L>=unlock(n);
-
-
-let setup=rank?D.legacy.required+rank:0;
-$('summary').insertAdjacentHTML('afterbegin','<p><b>'+setup+' minimum Legacy points for this selection</b><br>'+(rank?'Spend five in Well Rested first, then one per Talented rank. If you buy another rank, update the setting and fill any missing talents from the top.':'You can follow this route without spending Legacy points. Leave Talented at zero unless you already have the perk.')+'</p>');
-$('breaks').insertAdjacentHTML('afterbegin','<p><b>At level '+L+'</b> · '+tot[0]+' Assassination, '+tot[1]+' Combat, '+tot[2]+' Subtlety. '+(points<51?'At '+when(points+1)+', add one point to '+order[points][0]+'.':'All 51 points are allocated.')+'</p>');
-
-
 set('statTip',[
  'Use quest rewards. Keep a dagger for Backstab if you have one. Save money for training.',
  'At 18, fill an empty jewelry slot before chasing Revered. Against melee, favor Stamina if you die before using Evasion.',
@@ -843,12 +906,7 @@ set('statTip',[
 $('statTip').insertAdjacentHTML('beforeend',L===60?'<br><b>Level 60 against level 60</b>　Use 5% total Hit for special attacks as a community estimate against an equal-level player with normal defense and a trained weapon. It does not prevent dodges or parries. '+(alt===2?'Precision 2/3 supplies 2%, leaving 3% before other bonuses.':'These talents provide no Precision. Account for existing hit before buying more.')+' This does not cap dual-wield auto-attacks.':' The percentage weights are provisional while leveling. Use the percentages on your character sheet at your current level.');
 if(idx===1)showWarsong(L,stage,has,points,order,when);
 else if(idx>1)showCampaign(D.campaign[idx],L,idx,points,order,when,has,unlock,alt,fifty,completed);
-$('matchJump').hidden=$('opponents').hidden=L<10;
-if(L>=10)set('opponents','<div class=ey>At level '+L+'</div><h2>When you face another class</h2><p>Pick the opponent who stopped your last attempt. Try one change before switching your build.</p>'+D.opponents.map(([name,base,min,late])=>'<details><summary>'+name+'</summary><p>'+(L>=min?late:base)+'</p></details>').join(''));
-
-
-
-
+showOpponents(L,alt,has,unlock)
 if(idx<2)$('purchases').innerHTML='';
 function pickItem(v){
  if(typeof v==='string')return '<small>'+v+'</small>';
@@ -877,7 +935,7 @@ function swaps(){
  return '<h3>When to switch</h3>'+rows.map(([id,why])=>'<p>'+pickItem(id)+'<br>'+why+'</p>').join('')+pairs+(hi>=55?'<p><b>Prefer longer Sprint?</b> Pair the Shadowhide Walkers and Mantle for 3 extra seconds of Sprint and 40 AP from the set. With both Shadowhide pieces equipped, the Defilers Girdle alone gives no set bonus. <button onclick="showArmor()">Armor prices</button></p>':'')
 }
 if(idx)set('kit','<div class=ey>At level '+hi+' • compare all 17 positions</div><h2>What to wear</h2><p>Use the leveling column for gear you have or can get easily. Save longer grinds for a bracket you plan to stay in. Highlighted requirements use your current settings. Tap for the source. Keep a stronger current piece. These are non-raid options. The longer route prioritizes faction rewards. Use an item’s source and requirements to decide if the time is worthwhile. A repeated piece means keep it.</p><div class=row><b class=tiny>Slot</b><b>Leveling</b><b>Long stay</b></div>'+D.slots.map((s,i)=>'<div class=row><small class=tiny>'+s+'</small><div>'+pickItem(D.shortcuts[idx][i])+'</div><div>'+pickItem(D.kits[idx][i])+'</div></div>').join('')+swaps()+'<p><b>Weapon swap</b>　A slow sword or mace favors a high regular strike. Put the dagger in the main hand for Ambush or Backstab. If swapping a main-hand-only mace, pack a separate off-hand. Use a compatible one-hander in the other slot. Once Shank is trained, compare off-hand damage alongside speed. Train the weapon type before a match.</p><p><b>Optional Engineering</b> · Compare '+itemReference(4368)+' at 100 and '+itemReference(4381)+' at 140. The Recombobulator has ten charges. Use it to free a teammate from Polymorph. Keep your current equipment if you would need to change professions for these items.</p>');
-else showLesson(L,stage,order[points][0],when(points+1),points,points?order[points-1][0]:'');
+else showLesson(L,stage,order[points][0],when(points+1),points,points?pointLabel(order,points):'');
 }
 function filterSources(q){for(const link of $('links').children)link.hidden=!link.textContent.toLowerCase().includes(q.trim().toLowerCase())}
 set('links',D.sources.map((u,i)=>'<p><a href="'+u+'" target=_blank rel=noopener>'+(D.references[u]||starter.references[u]||D.wsgLesson.references[u]||['Wowhead • PvP rules and vendors','Wowhead • Legacy','Talented point budget','Rogue talent ranks','Hemorrhage PvP archetype','Shank','Hemorrhage','Early trainer levels','Later trainer levels','Horde Rogue quests','Racials','Darkspear inventory','Defilers and standing thresholds','Warsong vendor','Basin vendor','Valley vendor','Islands vendor','Warsong rewards','Basin rewards','Valley objectives','Poised','Hinott • travel','Hinott • Poisons','Vanish','Blind','Wound Poison','Flying Tiger Goggles','Minor Recombobulator','Minor Speed','Warsong turn-in','Basin turn-in','Islands turn-in','Revantusk quest','Brave Stonehide','Trainer milestones','PvP builds and hit target','Warsong base prices','Frostwolf base prices','Stonehide map','Blizzard hotfixes','Hemorrhage prerequisite','Rank 14 mark types','Rank 14 weapon costs','Quickblade cost','ForeverDB • Subtlety talent effects','Player report • staying at level 19','Player discussion • XP from mark turn-ins'][i])+' ↗</a></p>').join(''));
