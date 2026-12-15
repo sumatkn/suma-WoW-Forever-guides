@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — Content procedure and handoff (2026-12-14)
+
+- Defined when to stop research, when to add a regression case and how to check the full route before Mechanics. Centralized deferred findings in the guide tracker.
+- Marked the old Alterac Valley default as superseded and aligned preview instructions with the existing activation rule.
+- Recorded the accepted 50–59 correction and opened only the level 60 Content check.
+
 ## Unreleased — Horde Rogue 50–59 Content correction (2026-12-14)
 
 - Kept Arathi Basin as the default throughout 50–59. Explained when to switch for marks, jewelry or Frostwolf reputation.

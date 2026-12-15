@@ -33,6 +33,8 @@ Use the [nine questions](PRODUCTION.md#content-acceptance) as editing prompts. R
 - [ ] Tell the reader when to stop and where to go next.
 - [ ] Check game names, build labels, first-use definitions and natural prose against [content voice](GUIDE-STANDARD.md#content-voice).
 - [ ] Read without optional tools. Then try a relevant exception and check that any tool explains its inputs, limitations and effect on the recommendation.
+- [ ] Name the player action at stake before researching. Keep existing tests and tie any extra coverage to a specific risk or failure.
+- [ ] Label superseded instructions and link to the current decision. Retain the earlier evidence.
 
 ## Record before moving on
 
@@ -45,10 +47,16 @@ Keep one short record per section and pass in the working tracker. Reuse the fie
 - [ ] Distinguish script results, browser checks and in-game observations. Check the meaning of saved choices when revised.
 - [ ] Update only the reviewed cell. Record uncertainties, keep blockers visible and stop at any requested review boundary.
 
-## Open questions
+## Open questions and deferred findings
 
-| Section | Question | What decision could change? | Blocker or deferred? | Fallback or revisit trigger |
+Keep one list for the whole guide. Link to evidence or an existing issue when recording a finding.
+
+| Section | Question | What decision could change? | Blocker or deferred, and which pass? | Fallback and check to close |
 |---|---|---|---|---|
+
+## Before Mechanics
+
+- [ ] Review the [whole Content route](PRODUCTION.md#keep-content-focused) once all sections are accounted for. Record the blank-input walkthrough, saved-choice transitions, conflicts, blockers and disposition separately from individual section results.
 
 ## Handoff
 

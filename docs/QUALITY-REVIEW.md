@@ -20,7 +20,7 @@ For each criterion record Pass, Fail, or Not applicable (with rationale); if a n
 | Internal consistency | All displayed values, tables, charts, shopping lists, totals, tooltips, item names, costs and text agree with each other and canonical data. Required vs optional and quantities are clear. |
 | Information design | Logical sequence, actionable quick reference, appropriate components, concise language, easy scanning and navigation, no unnecessary duplication or clutter. |
 | Thematic and visual quality | Correct relevant faction/race/class/subject identity, cohesive Warcraft-inspired styling, consistent semantic colors, readable contrast, spacing and hierarchy; no clipping, overlap or illegible text. |
-| Function and accessibility | Relevant controls, links, persistence, tooltip hover/focus/tap, keyboard, mobile, offline and fallback behavior actually work as specified; test results recorded. |
+| Function and accessibility | Test controls, links, saved state, keyboard, mobile, offline and fallback behavior. Verify the [preview rule](TOOLTIPS.md#superseding-interaction-approval-2026-12-01) with click, tap, Enter and Space. Hover and focus alone must leave previews unchanged. Record results. |
 | End-user value | Follow the [content checks](PRODUCTION.md#content-acceptance) using the rendered guide. The player can choose a practical route, act, recognize completion and continue without avoidable follow-up research. |
 
 ### Reader walkthrough

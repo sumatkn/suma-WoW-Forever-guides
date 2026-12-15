@@ -14,7 +14,7 @@ Proposed defaults:
 - Character access: do not assume maximum character level, epic mount, flight paths, high-level assistance, large bankroll or existing materials. State actual level/rank/zone/mob/travel gates; offer accessible alternatives or defer high-risk stages until feasible. Primary routes can have stated access requirements.
 - Efficiency: minimize practical time and effort toward objective; use available evidence, then consider reliability, travel, cost and access. For crafting, prefer economical reliable material/skill-up routes unless speed explicitly overrides cost. Avoid unnecessary expenditures, but no invented budget cap; separate mandatory spend from optional purchases. Auction House shortcut is optional unless the request explicitly permits a purchase-dependent route.
 - Prices: verified vendor purchase prices displayed in minimal gold coin tooltips listing applicable reputation standings and their corresponding purchase prices; separate verified trainer/other fixed fees. Do not publish Auction House or realm-market price estimates by default. List quantities and acquisition sources for non-vendor materials; optional player-entered prices only on explicit request, never persisted as canonical facts. Vendor-only totals must be labeled and exclude unpriced materials. See [PRICING.md](PRICING.md).
-- Presentation: choose independent thematic layers in the owner-defined order faction, class, race, content (activity/objective/location heritage) from scope and subject, grounding visual/lore choices in Wowhead, Warcraft Wiki and Petopia Forever; adapt layout and section order to the request, apply reusable components only where relevant. Mage Fishing & Cooking is a guide-specific visual reference, not the default palette or format of other guides. Offline interactive HTML by default, with compact source references and Wowhead entity links, local hover/tap tooltips and scoped evidence notes.
+- Presentation: choose independent thematic layers in the owner-defined order faction, class, race, content (activity/objective/location heritage) from scope and subject, grounding visual/lore choices in Wowhead, Warcraft Wiki and Petopia Forever; adapt layout and section order to the request, apply reusable components only where relevant. Mage Fishing & Cooking is a guide-specific visual reference, not the default palette or format of other guides. Offline interactive HTML by default, with compact source references and Wowhead entity links, local tooltips activated by click, tap, Enter or Space and scoped evidence notes.
 - Ask only if a consequential essential detail cannot be resolved with a reasonable default, clearly stated assumption, or conditional route. Do not ask the player to supply routine research data.
 
 ## Optimization rubric
@@ -53,12 +53,22 @@ Before starting the next section, add a short dated or revision-specific record 
 - Preserve useful drafts and prior evidence. Reopen affected cells when a change invalidates the evidence. Recheck saved choices by meaning when an existing task changes. Separate prior results from checks on the current artifact. Keep unrelated findings in the action list.
 - A section decision does not certify release. Complete the [final review](QUALITY-REVIEW.md) on the exact release candidate.
 
+### Keep Content focused
+
+Before looking anything up, finish the sentence “If the answer changes, the player will …”. Verify what could change that action, its prerequisites or the fallback. Stop when the reader can act safely on the evidence. Assign deeper rules and calculations to Mechanics, field verification to Accuracy and comparative ranking to Optimization. Keep an essential unresolved step blocked.
+
+Read the compiled default with optional inputs blank. Try the exception most likely to change the advice and check direct entry where relevant. Keep existing regression tests. Expand them during Content only for a specific failure or risk introduced by the change. Record the reason for any expansion. Leave broad coverage to QA and retain the release review.
+
+Keep one list of deferred findings per guide. For each, identify the affected decision, the pass that will resolve it and the check that will close it. Refer back to the entry instead of copying it across handoffs. When a recommendation changes, label the earlier guidance as superseded where a reader could mistake it for current advice. Link to the replacement and keep the original evidence.
+
+Once all Content sections are accounted for, follow the whole route with optional fields blank. Then revisit transitions affected by a saved choice. Check names, prerequisites, competing recommendations, stop conditions and open blockers. Record the result before starting Mechanics. Reopen only decisions whose evidence no longer holds. Respect the agreed review boundary.
+
 ### Passes and exit criteria
 
 | Pass | Work | Ready to move on when |
 |---|---|---|
 | 1. Foundation | Specify the reader, prior knowledge, outcome and default route. Map current content, gaps and dependencies in reading order. | Every requested outcome has a home. A reader can trace the proposed route from entry to completion without configuring optional tools. |
-| 2. Content | Write one section at a time in player order. Apply the [content checks](#content-acceptance) to decisions and transitions. | The default route works in prose. Each applicable section passes a reader check. Mark an unresolved essential step blocked, then continue independent work. |
+| 2. Content | Write one section at a time in player order. Apply the [content checks](#content-acceptance) to decisions and transitions. | The default route works in prose. Each applicable section passes a reader check and the [whole route has been reviewed](#keep-content-focused). Mark an unresolved essential step blocked, then continue independent work. |
 | 3. Mechanics | Check the rules and calculations behind each decision. | Each material recommendation has a defensible rationale and its assumptions are recorded. |
 | 4. Accuracy | Check edition, patch, ranks, eligibility, prices and sources as applicable. | Material claims have evidence, a supported fallback or an explicit blocker. |
 | 5. Optimization | Compare realistic alternatives for the stated objective. | A practical default and the conditions that change it are clear. |

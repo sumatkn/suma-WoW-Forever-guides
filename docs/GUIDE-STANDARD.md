@@ -85,7 +85,7 @@ Apply approved COMPONENTS.md sections 7–8. Quest requirements and objective se
 Apply [QUALITY-REVIEW.md](QUALITY-REVIEW.md) after the generated guide is verified. Judge the actual reader experience against the original request, not just conformity to the template. Correct omissions, inconsistency, visual or functional defects, and unnecessary clutter before publication readiness.
 
 ## Entity tooltips and evidence notes
-Apply [the tooltip specification](TOOLTIPS.md) throughout guide types. All item names use [Exact Item Name] in rarity color without underline, open the local item tooltip on hover/focus/click/tap, and have a small Wowhead icon/link to the exact Forever item record at the bottom of the preview. Other supported entities expose their exact records and relevant previews. See COMPONENTS.md and TOOLTIPS.md. Provide keyboard and touch interaction, offline fallback and a clear route to the source. Distinguish evidence notes from game quest icons and do not use color alone.
+Apply [the tooltip specification](TOOLTIPS.md) throughout guide types. All item names use [Exact Item Name] in rarity color without underline, open the local item tooltip by click, tap, Enter or Space under the [preview rule](TOOLTIPS.md#superseding-interaction-approval-2026-12-01), and have a small Wowhead icon/link to the exact Forever item record at the bottom of the preview. Other supported entities expose their exact records and relevant previews. See COMPONENTS.md and TOOLTIPS.md. Provide keyboard and touch interaction, offline fallback and a clear route to the source. Distinguish evidence notes from game quest icons and do not use color alone.
 
 
 ## Binding Mage reference

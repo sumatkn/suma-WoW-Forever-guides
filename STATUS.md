@@ -2,13 +2,9 @@
 
 ## Guide workflow and active branch
 
-**Stopped for owner review after the 50–59 correction.** Revision 19 of the [Horde Rogue PvP guide](dist/horde-rogue-pvp.html) is on `guide/horde-rogue-pvp`. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) still records eleven Foundation and seven Content decisions. Only the existing 50–59 decision was reopened and reassessed. No section is active. Publication is on hold.
+**Content in progress · level 60 only.** The [Horde Rogue PvP tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) records eleven Foundation and seven Content decisions on `guide/horde-rogue-pvp`. The [50–59 correction](drafts/horde-rogue-pvp/ACTION-LIST.md#content-decision-for-levels-50-to-59) stands. [Revision 19](dist/horde-rogue-pvp.html) is the last checked HTML.
 
-The [revised decision](drafts/horde-rogue-pvp/ACTION-LIST.md#content-decision-for-levels-50-to-59) keeps Arathi Basin as the default, separates optional Valley entry at 51 from the Horde battle quest at 58 and gives criteria for leaving at 59. The build check, [1,080 scoped combinations](drafts/horde-rogue-pvp/valley.cjs) and [offline Chrome checks at 1280 and 360 pixels](drafts/horde-rogue-pvp/valley-browser.cjs) passed. In-game rank limits, vendor costs and specific quest offers remain unverified.
-
-**Next action** — Review the corrected 50–59 recommendation with the owner. Keep level 60 and later passes on hold until requested.
-
-Follow the [section decision procedure](docs/PRODUCTION.md#section-decisions). The previous 1,080 script combinations and 131 catalog targets covered selected behaviors. They did not establish instructional coverage or final browser compatibility. See the tracker for remaining defects and historical results.
+Apply the [Content procedure](docs/PRODUCTION.md#keep-content-focused) and consult the [deferred findings](drafts/horde-rogue-pvp/ACTION-LIST.md#deferred-findings). The next check is a fresh level 60 session, the Grunt purchase exception and a saved goal from 59. Check old task meanings before recording the decision. Stop for owner assessment. Publication stays on hold.
 
 ## Earlier Rogue implementation and tests
 

@@ -4,7 +4,26 @@
 
 ## Review checkpoint
 
-**Stopped for owner review after the 50–59 correction.** Only the 50–59 Content decision was reopened and reassessed. Seven Content decisions stand. No section is active. The level 60 draft and later passes remain on hold.
+**Active · Content, level 60 only.** Seven Content decisions stand. The 50–59 correction is accepted. Keep later sections and passes on hold.
+
+A solo Rogue arriving at 60 should know what to check before queuing, how to retry a failed flag return and when to save Honor. Read with the default build and blank planner, then check the Grunt purchase exception and a saved goal from 59. Ensure older task keys cannot imply new accomplishments. Stop for assessment after this section.
+
+## Deferred findings
+
+This is the current list for the reassessment. Earlier records preserve observations and test cases. Close a row with evidence in the corresponding section decision. Publication remains on hold.
+
+| Revisit during | Affected decision and check to close |
+|---|---|
+| Content · Builds, training and opponents | Follow a new skill from trainer to the first fight where it changes a decision. Check the default and a build that lacks that skill. |
+| Content · Maps, vendors and equipment | Start from a weak slot. Trace the named seller, requirements, cost and a fallback if the player cannot buy it. |
+| Content · Planner, weights and sources | At 40, choosing Outriders changes the estimate while the lesson stays at Farm. At 50 the selection changes the lesson. Follow saved goals across brackets, explain or reconcile differences and confirm that Automatic restores the written recommendation. |
+| Content · whole guide | After the last section, trace 1–60 without a planner and repeat affected transitions with saved settings. Resolve conflicting advice and identify outstanding blockers before Mechanics. |
+| Mechanics | Validate talent prerequisites, Legacy timing, skill and poison interactions, hit and rating assumptions, combo points and gear calculations for the level in question. |
+| Accuracy | Verify current trainer requirements, rank limits, map and event rewards, quest offers and mark turn-ins. Reconcile observed and listed prices including Greater Insignia, Mindfang, Warsong costs, mark icons and seller-specific discounts. Keep unconfirmed amounts out of required totals. |
+| Accuracy · shared records | Match material claims to dated sources and affected fields. Resolve duplicate Legacy and vendor definitions and ten overlapping item IDs in the draft against the shared inputs. Check generated item facts and build precedence before removing any fallback. |
+| Optimization | Compare credible build alternatives and practical equipment per bracket, including set changes, off-hand restrictions, enchants and raid competition at 60. Keep weights editorial until supported by comparisons. |
+| Presentation and QA | Review actual desktop and mobile layouts, source access, offline behavior, keyboard and touch, dismissal and saved state across sections. Verify deliberate activation under the [preview rule](../../docs/TOOLTIPS.md#superseding-interaction-approval-2026-12-01). Retain the [existing regression cases](#keep-these-regression-cases). |
+| Polish and release | Confirm shared release integration and repeat the [mandatory review](../../docs/QUALITY-REVIEW.md) on the exact candidate. Publication requires separate approval. |
 
 ## Content decision for levels 50 to 59
 
@@ -160,7 +179,7 @@
 
 ## Reassessment of revision 14
 
-Restored the revision 13 acceptance baseline. All eleven Foundation entries and the first three Content entries retain their evidence. Reopened eight Content entries before reviewing 20–29 and cleared 26 unsupported completions across Mechanics, Accuracy and Optimization. The other chapters remain drafts. The following open items belong to separate reviews.
+Restored the revision 13 acceptance baseline. All eleven Foundation entries and the first three Content entries retain their evidence. Reopened eight Content entries before reviewing 20–29 and cleared 26 unsupported completions across Mechanics, Accuracy and Optimization. The other chapters remain drafts. The following entries describe revision 14. See the [current deferred findings](#deferred-findings) and section decisions for their disposition.
 
 - Check bracket-specific stat priorities and practical gear options. Existing build weights span every bracket. No best-in-slot claim has been established.
 - Resolved in revision 18 and [rechecked in revision 19](#content-decision-for-levels-50-to-59). At 51, choosing Rank Points now directs both the lesson and checklist to Farm. Other faction goals have matching tasks.
@@ -228,8 +247,8 @@ D means done for that pass only. Blank means pending in this reassessment. A mar
 | 20–29 | D | D | | | | | | | [Revision 15 decision](#content-decision-for-levels-20-to-29). Default and exceptions checked. |
 | 30–39 | D | D | | | | | | | [Revision 16 decision](#content-decision-for-levels-30-to-39). Base defense, carrier route and XP decision checked. |
 | 40–49 | D | D | | | | | | | [Revision 17 decision](#content-decision-for-levels-40-to-49). Farm, rank, faction switch and XP checked. |
-| 50–59 | D | D | | | | | | | [Revision 19 correction](#content-decision-for-levels-50-to-59). Basin default, optional Valley, quest gate and exit checked. Stopped for owner review. |
-| 60 | D |  | | | | | | | Draft. Recheck the retry exercise and previous saved tasks. |
+| 50–59 | D | D | | | | | | | [Revision 19 correction](#content-decision-for-levels-50-to-59). Basin default, optional Valley, quest gate and exit checked. Owner reviewed. |
+| 60 | D | A | | | | | | | [Active check](#review-checkpoint). |
 | Builds, training and opponents | D |  | | | | | | | Draft. Check which learned skills change a decision. |
 | Maps, vendors and equipment | D |  | | | | | | | Draft. Verify acquisition advice and price exceptions. |
 | Planner, weights and sources | D |  | | | | | | | Draft. Check recommendations against the written defaults. |
