@@ -1,10 +1,10 @@
-# Project status • 14 December 2026
+# Project status • 15 December 2026
 
 ## Guide workflow and active branch
 
-**Stopped for owner review after the level 60 reassessment.** [Revision 21 of the Horde Rogue PvP guide](dist/horde-rogue-pvp.html) is on `guide/horde-rogue-pvp`. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) records eleven Foundation and eight Content decisions. No section is active. Publication remains on hold.
+**Stopped for owner review.** [Revision 22 of the Horde Rogue PvP guide](dist/horde-rogue-pvp.html) is on `guide/horde-rogue-pvp`. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) records 11 Foundation and 8 Content decisions. No section is active. Publication remains on hold.
 
-The [level 60 reassessment](drafts/horde-rogue-pvp/ACTION-LIST.md#level-60-correction-and-reassessment) covers the default flag return and spending decision, completed faction goals, both gear tiers, armor navigation and preview behavior. Build, stale check, route simulation and offline browser checks passed. The [deferred findings](drafts/horde-rogue-pvp/ACTION-LIST.md#deferred-findings) include the Call to Arms Rank Points discrepancy, live prices and discounts.
+The [saved-goal reassessment](drafts/horde-rogue-pvp/ACTION-LIST.md#saved-goals-from-50-to-60) covers completed reputation goals, level requirements and optional Warsong practice at 60. Build and stale checks, 1,080 route cases, 131 previews and offline browser tests passed. All 240 fixed-goal combinations per width agreed at 360 and 1280 pixels. Both Rank Point displays now qualify the payout figures. The [deferred findings](drafts/horde-rogue-pvp/ACTION-LIST.md#deferred-findings) retain the Call to Arms discrepancy, live prices and discounts.
 
 **Next action** — After owner review, assess Builds, training and opponents for Content. Trace one new skill into a fight and compare a build without it. Follow the [Content procedure](docs/PRODUCTION.md#keep-content-focused). Complete the three remaining sections and the whole-route review before Mechanics.
 

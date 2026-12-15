@@ -1,7 +1,8 @@
 {
   "id": "horde-rogue-pvp",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "edition": "WoW: Forever",
+  "rankPayoutNote": "Wowhead lists 150 Rank Points for a win and 35 for a loss. Actual gains can differ. Check your PvP tab before and after a match, especially during Call to Arms.",
   "scope": "Horde • Rogue • PvP 1–60 • solo queue and small groups • existing Legacy ranks optional • practical slot targets, no boosting assumed",
   "items": [
     [
@@ -1203,7 +1204,8 @@
     "https://www.wowhead.com/forever/spell=1325758/death-mark",
     "https://www.wowhead.com/forever/gear-planner/rogue",
     "https://www.wowhead.com/forever/item=275243/premier-emboldened-feet-seal",
-    "https://foreverdb.net/item/275243-premier-emboldened-feet-seal"
+    "https://foreverdb.net/item/275243-premier-emboldened-feet-seal",
+    "https://us.forums.blizzard.com/en/wow/t/blizzard-needs-to-re-evulate-ranking-points/2431924"
   ],
   "train": {
     "1": "Stealth, Sinister Strike, Eviscerate",
@@ -2779,14 +2781,16 @@
     "https://www.wowhead.com/forever/quest=8443/conquering-arathi-basin": "Wowhead • Conquering Arathi Basin, 100 reputation offer at 60",
     "https://www.wowhead.com/forever/quest=96915/field-of-honor-week-4": "Wowhead • Field of Honor level requirement and Rank Points",
     "https://foreverdb.net/guide/pvp-guide": "ForeverDB • Battleground entry and the difference between Honor and Rank Points",
-    "https://news.blizzard.com/en-us/article/24303316/how-pvp-progression-in-world-of-warcraft-forever-works": "Blizzard • Rank rewards, the PvP tab and seasonal tasks",
+    "https://news.blizzard.com/en-us/article/24303316/how-pvp-progression-in-world-of-warcraft-forever-works": "Blizzard • Rank Points during holiday weeks, rank rewards and seasonal tasks",
     "https://www.wowhead.com/forever/npc=267525/wizzik-dustfizz": "Wowhead • Wizzik Dustfizz in Tanaris",
     "https://www.wowhead.com/forever/quest=96912/field-of-honor-week-1": "Wowhead • Field of Honor, Week 1 duel objective",
     "https://www.wowhead.com/forever/quest=96913/field-of-honor-week-2": "Wowhead • Field of Honor, Week 2 Warsong Gulch objective",
     "https://www.wowhead.com/forever/spell=1325758/death-mark": "Wowhead • Death Mark Rank 4 at level 60",
     "https://www.wowhead.com/forever/gear-planner/rogue": "Wowhead • Rogue spell ranks at 60",
     "https://www.wowhead.com/forever/item=275243/premier-emboldened-feet-seal": "Wowhead • Premier Emboldened Feet Seal at Centurion",
-    "https://foreverdb.net/item/275243-premier-emboldened-feet-seal": "ForeverDB • Lady Palanseer and the Feet Seal price"
+    "https://foreverdb.net/item/275243-premier-emboldened-feet-seal": "ForeverDB • Lady Palanseer and the Feet Seal price",
+    "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards": "Wowhead • Battlegrounds, Rank Points and Call to Arms",
+    "https://us.forums.blizzard.com/en/wow/t/blizzard-needs-to-re-evulate-ranking-points/2431924": "Player report • Rank Points in Arathi Basin and Warsong Gulch"
   },
   "poisons": [
     [

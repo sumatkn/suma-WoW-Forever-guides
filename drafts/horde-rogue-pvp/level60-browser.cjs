@@ -37,7 +37,22 @@ const assert=require('node:assert/strict')
    await page.keyboard.press('Escape')
    assert.ok(await el('tip').isHidden())
    const activate=button=>width===360?button.tap():button.click()
-   const outside=()=>width===360?page.touchscreen.tap(4,4):page.mouse.click(4,4)
+   // Screenshots scroll the page. The top corner can hit a bracket button on touch.
+   const outside=async()=>{
+    const point=await page.evaluate(()=>{
+     const controls=[...document.querySelectorAll('dialog[open],button,a,input,select,label,summary,textarea')]
+      .filter(node=>node.checkVisibility()&&(!node.closest('dialog')||node.matches('dialog[open]')))
+      .flatMap(node=>Array.from(node.getClientRects()))
+     for(let y=innerHeight-14;y>=14;y-=12){
+      for(const x of [innerWidth/2,innerWidth/6,5*innerWidth/6]){
+       if(controls.every(r=>x<r.left-20||x>r.right+20||y<r.top-20||y>r.bottom+20))return {x,y}
+      }
+     }
+    })
+    assert.ok(point,'No clear area outside the preview')
+    if(width===360)await page.touchscreen.tap(point.x,point.y)
+    else await page.mouse.click(point.x,point.y)
+   }
    assert.ok(await trinket.evaluate(b=>document.activeElement===b))
    await trinket.press('Space')
    assert.equal(await trinket.getAttribute('aria-expanded'),'true')
@@ -45,6 +60,8 @@ const assert=require('node:assert/strict')
    assert.ok(await el('tip').isVisible())
    await outside()
    assert.ok(await el('tip').isHidden())
+   assert.equal(await el('level').inputValue(),'60')
+   assert.equal(await el('rank').inputValue(),'2')
    assert.equal(await trinket.getAttribute('aria-expanded'),'false')
    await activate(trinket)
    assert.ok(await el('tip').isVisible())
@@ -116,13 +133,19 @@ const assert=require('node:assert/strict')
    assert.equal(await cart.locator('output').innerText(),'9,000 Honor · 10 Darkspear Islands marks')
    assert.match(await read('next'),/42,000 reputation remaining/)
    const completed=async(seller,standing='Exalted')=>{
-    for(const part of ['firstAction','route','next','purchases']){
+    for(const part of ['firstAction','route','next','purchases','shopping']){
      const text=await read(part)
      assert.match(text,/target met/i,part)
      assert.doesNotMatch(text,/queue for .* first|reputation remaining|About [0-9,]+ matches|Play .* for .*reputation/i,part)
     }
     assert.ok((await read('firstAction')).includes(standing+' target met'))
     assert.ok((await read('next')).includes(seller))
+    assert.match(await el('route').locator('h2').innerText(),/target met/)
+    assert.ok((await read('route')).includes(seller))
+    assert.match(await read('route'),/Optional Warsong Gulch flag return/)
+    assert.match(await read('plan'),/Optional Warsong Gulch checklist/)
+    assert.doesNotMatch(await read('plan'),/Help return the flag/)
+    assert.equal(await el('plan').locator('details[open]').count(),0)
    }
    await pick('s3',3)
    for(const [id,value] of [['p3','20800'],['r3','100']]){
@@ -133,11 +156,17 @@ const assert=require('node:assert/strict')
    await pick('s3',4)
    await page.reload()
    await completed('Jekyll Flandring')
+   assert.match(await read('route'),/Level 60 · Alterac Valley/i)
    assert.match(await read('next'),/Don Julio/)
    assert.doesNotMatch(await read('next'),/Don Rodrigo/)
+   await el('plan').locator('summary').click()
+   assert.ok(await page.locator('#plan [data-key="chaseReview60"]').isVisible())
+   assert.deepEqual(await checked(),['chaseReview60'])
    await pick('goal','auto')
    assert.doesNotMatch(await read('route'),/Planner goal/)
    assert.match(await read('next'),/Optional Warsong rewards/)
+   assert.match(await read('plan'),/Help return the flag/)
+   assert.deepEqual(await checked(),['chaseReview60'])
    await pick('goal',0)
    await pick('targetRep',2)
    for(const standing of [2,3]){

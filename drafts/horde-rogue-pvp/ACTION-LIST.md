@@ -1,12 +1,42 @@
 # Horde Rogue PvP • action list
 
-**Revision 21 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
+**Revision 22 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
 
 ## Review checkpoint
 
-**Stopped for owner review after the level 60 correction.** Eleven Foundation and eight Content decisions are complete. No section is active. Builds, training and opponents is next after review. The other two Content sections and the whole-route review remain pending. No later pass has been accepted.
+**Stopped for owner review.** All 11 Foundation decisions and 8 of 11 Content decisions are recorded in the [section tracker](#section-tracker). No section is active. Builds, training and opponents comes next after approval. Three sections and a whole-guide Content review remain before Mechanics. All six later passes and the release review remain open.
+
+## Saved goals from 50 to 60
+
+**Revision 22 · 15 December 2026 · Accepted for Content.** This recheck covers the end of a reputation goal and the transition to 60. The other decisions for [50–59](#content-decision-for-levels-50-to-59) and [60](#level-60-correction-and-reassessment) still apply.
+
+**What the player needs.** With a saved standing, decide whether another match earns anything toward the selected reward. At 59, revision 21 could say “Target met” while the first instruction still sent the player to Alterac Valley for reputation. A completed goal should lead to the seller, the required level and a decision to buy or save.
+
+| Player decision | Observed result in the compiled guide |
+|---|---|
+| Where do I start with blank inputs? | With All-round PvP and zero Talented ranks, defend Farm in Arathi Basin for marks and rank progress. A Frostwolf selection at 50 waits for 51. Finish desired smaller-map games at 59 before gaining XP. At 60, check rank, Honor and trinkets, then practice a Warsong flag return. |
+| Is another match useful? | Frostwolf Exalted from Neutral showed 42,000 remaining. With 20,800 into Revered and 100 per match, the estimate fell to two matches. At Exalted the estimate and reputation instructions ended, including after reload. The lesson, planner and shopping advice agreed. |
+| Can I use the reward yet? | At 51, wait until 55 to compare Don Julio’s Band. At 59, check Jekyll Flandring and keep the gold if the gain is small. The bracers and gloves use the level 50 versions until 60. The Defilers comparison waits for the level 60 cloak or shoulders. A standing with no listed Rogue reward says so. |
+| What if my priorities change? | A fixed Warsong Honored goal stayed complete at Revered. Next reward advanced to Exalted. Rank Points remained separate. The catalog retains Mindfang and Rune of Perfection. The Rogue comparison favors the Defilers armor and Rune of Duty. |
+| Can I stop at 60? | Yes. Continuing from 59 with Frostwolf complete showed Alterac Valley and the vendor first. The Warsong exercise and checklist opened only on request. Saved checks survived switching goals and reloading. With all four factions Exalted the guide explicitly ends the reputation grind. |
+
+**Rank Points.** Both displays attribute the 150/35 figures to Wowhead and ask the player to compare PvP-tab totals. The [Call to Arms discrepancy](#deferred-findings) remains open. No event multiplier enters the recommendation.
+
+### Verification and limits for revision 22
+
+- Rebuilt the [standalone draft](../../dist/horde-rogue-pvp.html) and passed the stale check. [Route checks](route-logic.cjs) covered 1,080 combinations and 131 previews. [Campaign](campaign.cjs), [smoke](check.cjs), [50–59](valley-browser.cjs) and [level 60](level60-browser.cjs) tests passed offline. The outside tap now avoids controls and asserts that level and rank remain unchanged. The level 60 test passed with screenshots both off and on.
+- In Chromium 158 at 360 and 1280 pixels, inspected the rendered handoff and checked each of the four factions, four fixed targets and five standings at 51, 59 and 60. All 240 cases per width agreed on completion, including 120 met or exceeded targets. Compared 16 default panels at each level from 1 through 59 against revision 21. No text changed in those panels.
+- Touch was emulated. Live payouts, vendor prices, discounts and physical devices remain unverified. This review covers the two affected Content decisions only.
+
+### Revision 22 fingerprints
+
+- horde-rogue-pvp.html SHA-256 `d1947cf76a18501381dfb4bae6a34e4ce7dd23e36bde507b81b5a45ea6f7ed46`
+- guide.json SHA-256 `3cdb189852b225eef53119f7f58f7befb466ff269b2084017cedb4005eb581ef`
+- template.html SHA-256 `3500223351b0cd9e65640572a9679420fc376bfcaac67e78d22174ba51d32f92`
 
 ## Level 60 correction and reassessment
+
+See [revision 22](#saved-goals-from-50-to-60) for the updated completed-goal display and optional checklist.
 
 **Revision 21 · 14 December 2026 · Accepted for Content only.** Reopened level 60 because a saved, completed reputation goal could still send the player back to the battleground. The first action, lesson, spending advice and planner now use the same completion decision. This supersedes the [revision 20 decision](#content-decision-for-level-60). Its source record still applies.
 
@@ -39,7 +69,7 @@ Touch was emulated. No live purchases, discounts, match payouts or physical devi
 
 ## Content decision for level 60
 
-**Historical decision.** See the [revision 21 reassessment](#level-60-correction-and-reassessment) for the current result.
+**Historical decision.** See the [revision 21 reassessment](#level-60-correction-and-reassessment) and [revision 22](#saved-goals-from-50-to-60) for the current result.
 
 **Revision 20 · 14 December 2026.** A solo Horde Rogue arriving directly at 60 with All-round PvP, zero Talented ranks, no assumed reputation or rank and blank planner inputs should know what to check, what to try and when to save Honor. This supersedes the revision 14 draft requirement to win a flag return before any purchase.
 
@@ -87,13 +117,15 @@ This is the current list for the reassessment. Earlier records preserve observat
 | Content · whole guide | After the last section, trace 1–60 without a planner and repeat affected transitions with saved settings. Resolve conflicting advice and identify outstanding blockers before Mechanics. |
 | Mechanics | Validate talent prerequisites, Legacy timing, skill and poison interactions, hit and rating assumptions, combo points and gear calculations for the level in question. |
 | Accuracy | Verify current trainer requirements, rank limits, map and event rewards, quest offers and mark turn-ins. Reconcile observed and listed prices including Greater Insignia, Mindfang, Warsong costs, mark icons and seller-specific discounts. Keep unconfirmed amounts out of required totals. |
-| Accuracy · Call to Arms | Checked 14 December 2026. [Blizzard’s Rank Points section](https://news.blizzard.com/en-us/article/24303316/how-pvp-progression-in-world-of-warcraft-forever-works) describes a holiday-week boost. [Wowhead Forever’s Call to Arms section](https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards) reports bonus objective Honor and reputation with unchanged Rank Points. Check whether the same event is meant. Revisit the earlier rank planner wording about event bonuses. Prefer current, specific Blizzard guidance. If unresolved, compare dated PvP-tab changes below cap for the same map, bracket and result in ordinary and event weeks, excluding quests and turn-ins. Keep Honor, reputation and Rank Points separate. No multiplier assumed. |
+| Accuracy · Call to Arms | Checked 15 December 2026. [Blizzard’s Rank Points section](https://news.blizzard.com/en-us/article/24303316/how-pvp-progression-in-world-of-warcraft-forever-works) describes a holiday-week boost. [Wowhead Forever’s Call to Arms section](https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards) reports bonus objective Honor and reputation with unchanged Rank Points. A [player report](https://us.forums.blizzard.com/en/wow/t/blizzard-needs-to-re-evulate-ranking-points/2431924) describes differing payouts across two maps. Both displays now qualify the 150/35 figures. Check whether both sources describe the same event. Prefer current, specific Blizzard guidance. If unresolved, compare dated PvP-tab changes below cap for the same map, bracket and result in ordinary and event weeks, excluding quests and turn-ins. Keep Honor, reputation and Rank Points separate. No multiplier assumed. |
 | Accuracy · shared records | Match material claims to dated sources and affected fields. Resolve duplicate Legacy and vendor definitions and ten overlapping item IDs in the draft against the shared inputs. Check generated item facts and build precedence before removing any fallback. |
 | Optimization | Compare credible build alternatives and practical equipment per bracket, including set changes, off-hand restrictions, enchants and raid competition at 60. Keep weights editorial until supported by comparisons. |
 | Presentation and QA | Review actual desktop and mobile layouts, source access, offline behavior, keyboard and touch, dismissal and saved state across sections. Verify deliberate activation under the [preview rule](../../docs/TOOLTIPS.md#superseding-interaction-approval-2026-12-01). Retain the [existing regression cases](#keep-these-regression-cases). |
 | Polish and release | Confirm shared release integration and repeat the [mandatory review](../../docs/QUALITY-REVIEW.md) on the exact candidate. Publication requires separate approval. |
 
 ## Content decision for levels 50 to 59
+
+See [revision 22](#saved-goals-from-50-to-60) for the updated advice after reaching a saved standing.
 
 **Revision 19 · Targeted correction.** This replaces revision 18’s automatic switch to Alterac Valley at 51. The [earlier decision and test record](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/03344661a767f61d4c0a8be138fa6e5e431bb405/drafts/horde-rogue-pvp/ACTION-LIST.md#content-decision-for-levels-50-to-59) remain available for comparison.
 
@@ -315,8 +347,8 @@ D means done for that pass only. Blank means pending in this reassessment. A mar
 | 20–29 | D | D | | | | | | | [Revision 15 decision](#content-decision-for-levels-20-to-29). Default and exceptions checked. |
 | 30–39 | D | D | | | | | | | [Revision 16 decision](#content-decision-for-levels-30-to-39). Base defense, carrier route and XP decision checked. |
 | 40–49 | D | D | | | | | | | [Revision 17 decision](#content-decision-for-levels-40-to-49). Farm, rank, faction switch and XP checked. |
-| 50–59 | D | D | | | | | | | [Revision 19 correction](#content-decision-for-levels-50-to-59). Basin default, optional Valley, quest gate and exit checked. Owner reviewed. |
-| 60 | D | D | | | | | | | [Revision 21 reassessment](#level-60-correction-and-reassessment). Default, completed goals, gear tiers, armor jump and preview behavior checked. |
+| 50–59 | D | D | | | | | | | [Default and route choices](#content-decision-for-levels-50-to-59). [Revision 22](#saved-goals-from-50-to-60) checked completed goals, level requirements and the transition to 60. |
+| 60 | D | D | | | | | | | [Default, purchases and navigation](#level-60-correction-and-reassessment). [Revision 22](#saved-goals-from-50-to-60) checked optional practice and saved progress. |
 | Builds, training and opponents | D |  | | | | | | | Draft. Check which learned skills change a decision. |
 | Maps, vendors and equipment | D |  | | | | | | | Draft. Verify acquisition advice and price exceptions. |
 | Planner, weights and sources | D |  | | | | | | | Draft. Check recommendations against the written defaults. |

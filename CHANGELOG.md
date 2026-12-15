@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — Horde Rogue saved goals (2026-12-15)
+
+- Ended reputation instructions when an eligible target is met at 50–59. Show the seller, reward and required level. Preserved the level 50 wait for Alterac Valley.
+- Kept completed goals visible at 60. Made the Warsong exercise and checklist optional and retained saved checks.
+- Qualified Wowhead’s Rank Point figures in both displays. Left the holiday bonus open for Accuracy.
+- Corrected the mobile outside-tap test and added saved-goal and handoff checks. [Revision 22](drafts/horde-rogue-pvp/ACTION-LIST.md#saved-goals-from-50-to-60) stops before Builds, training and opponents.
+
 ## Unreleased — Horde Rogue level 60 reassessment (2026-12-14)
 
 - Routed completed level 60 reputation goals to the seller and reward. Kept the Warsong exercise optional for players who have met their target.
