@@ -73,6 +73,11 @@ for index, chapter in enumerate(data["chapters"][2:], 2):
     assert len(section["checkLevels"]) == len(chapter[7].split("|"))
     for level, key, *_ in section["rewards"]:
         assert items[key][0] == level, (key, level)
+for lower, upper, reason in data["campaign"]["6"]["upgrades"]:
+    before, after = items[lower], items[upper]
+    assert (before[0], after[0]) == (50, 60) and reason.strip()
+    assert before[1:3] == after[1:3] and before[4:6] == after[4:6]
+    assert before[7] > 0 and after[7] > 0 and upper in data["kits"][6]
 assert set(data["references"]).issubset(data["sources"])
 assert len(set(data["sources"])) == len(data["sources"])
 template = (root / "template.html").read_text(encoding="utf8")

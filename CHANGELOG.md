@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — Horde Rogue level 60 reassessment (2026-12-14)
+
+- Routed completed level 60 reputation goals to the seller and reward. Kept the Warsong exercise optional for players who have met their target.
+- Separated level 50 and 60 bracers and gloves by item, stats and observed price. Linked the armor example directly to the Walkers, Feet Seal and saved total.
+- Reconciled evidence notes and Classic fallback guidance with deliberate activation. Updated item and price previews to support direct switching, keyboard use and outside dismissal.
+- Added focused regressions and a progress check for sections with changing advice. Recorded the Call to Arms discrepancy for Accuracy. [Revision 21](drafts/horde-rogue-pvp/ACTION-LIST.md#level-60-correction-and-reassessment) stops before Builds, training and opponents.
+
 ## Unreleased — Horde Rogue level 60 Content (2026-12-14)
 
 - Added a first-session recommendation at 60. Explained the Insignia purchase, Field of Honor, a flag return retry and when to save Honor. Compared the Walkers and Feet Seal using the recorded costs.

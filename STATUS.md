@@ -2,11 +2,11 @@
 
 ## Guide workflow and active branch
 
-**Stopped for owner review after level 60.** [Revision 20 of the Horde Rogue PvP guide](dist/horde-rogue-pvp.html) is on `guide/horde-rogue-pvp`. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) records eleven Foundation and eight Content decisions. No section is active. Publication remains on hold.
+**Stopped for owner review after the level 60 reassessment.** [Revision 21 of the Horde Rogue PvP guide](dist/horde-rogue-pvp.html) is on `guide/horde-rogue-pvp`. The [tracker](drafts/horde-rogue-pvp/ACTION-LIST.md#section-tracker) records eleven Foundation and eight Content decisions. No section is active. Publication remains on hold.
 
-The [level 60 decision](drafts/horde-rogue-pvp/ACTION-LIST.md#content-decision-for-level-60) covers the first purchase at Grunt, a flag return, a retry and the choice to save Honor. Older task keys no longer tick different goals. A saved Frostwolf Exalted target keeps the Rogue ring at 60. Build, stale check, route script and both the focused and campaign browser checks passed offline at the recorded widths. In-game prices, discounts and quest availability remain open.
+The [level 60 reassessment](drafts/horde-rogue-pvp/ACTION-LIST.md#level-60-correction-and-reassessment) covers the default flag return and spending decision, completed faction goals, both gear tiers, armor navigation and preview behavior. Build, stale check, route simulation and offline browser checks passed. The [deferred findings](drafts/horde-rogue-pvp/ACTION-LIST.md#deferred-findings) include the Call to Arms Rank Points discrepancy, live prices and discounts.
 
-**Next action** — After owner review, assess Builds, training and opponents for Content. Trace one new skill into a fight and compare a build without it. Follow the [Content procedure](docs/PRODUCTION.md#keep-content-focused) and [deferred findings](drafts/horde-rogue-pvp/ACTION-LIST.md#deferred-findings). Complete the three remaining sections and the whole-route review before Mechanics.
+**Next action** — After owner review, assess Builds, training and opponents for Content. Trace one new skill into a fight and compare a build without it. Follow the [Content procedure](docs/PRODUCTION.md#keep-content-focused). Complete the three remaining sections and the whole-route review before Mechanics.
 
 ## Earlier Rogue implementation and tests
 

@@ -2263,14 +2263,6 @@
       [
         20072,
         "If physical attacks kill you before help arrives, replace the Rune with this shield trinket. Keep the Insignia in the other slot to break a stun or root near the flag."
-      ],
-      [
-        19589,
-        "If wearing the level 50 pair, the level 60 upgrade adds 2 Strength, 2 Agility, 1 Stamina and 11 Armor."
-      ],
-      [
-        272100,
-        "Keep the level 50 gloves if gold is tight. Upgrading adds 4 Agility, 1 Strength, 3 Stamina and 15 Armor."
       ]
     ]
   ],
@@ -3497,25 +3489,25 @@
           60,
           22740,
           "Warsong Outriders · Exalted",
-          "For weak legs, continue in Warsong Gulch. Compare 27 Stamina, 28 Agility and 1% critical strike with your pants and any set bonus you would lose. Visit Kelm Hargunth at Mor’shan Rampart in the Barrens (46.6, 8.4)."
+          "Compare 27 Stamina, 28 Agility and 1% critical strike with your pants and any set bonus you would lose. Visit Kelm Hargunth at Mor’shan Rampart in the Barrens (46.6, 8.4)."
         ],
         [
           60,
           272105,
           "Darkspear Raiders · Exalted",
-          "For shoulders with 1% critical strike on their own, play Darkspear Islands. Check gloves here too. Creeg Bothunk is north of Ratchet in the Barrens (65.0, 34.6)."
+          "These shoulders give 1% critical strike on their own. Check the gloves too. Creeg Bothunk is north of Ratchet in the Barrens (65.0, 34.6)."
         ],
         [
           60,
           20194,
           "The Defilers · Exalted",
-          "If you wear the level 58 Defiler’s Leather Girdle and Boots, these shoulders complete the set for 1% melee critical strike. Play Arathi Basin and visit Rutherford Twing at Hammerfall in Arathi Highlands (73.4, 29.8)."
+          "With the level 58 Defiler’s Leather Girdle and Boots, these shoulders complete the set for 1% melee critical strike. Visit Rutherford Twing at Hammerfall in Arathi Highlands (73.4, 29.8)."
         ],
         [
           55,
           19325,
           "Frostwolf Clan · Exalted",
-          "For a weak ring, play Alterac Valley. Levels 51–60 still play together. Valley matches award no Rank Points. The ring gives 1% hit and 1% critical strike. Check the price with Jekyll Flandring in Alterac Mountains (62.8, 59.6) before committing to Exalted."
+          "The ring gives 1% hit and 1% critical strike. Check the price with Jekyll Flandring in Alterac Mountains (62.8, 59.6). Levels 51–60 play together in Alterac Valley. Matches there award no Rank Points."
         ]
       ],
       "exit": "Keep playing Warsong Gulch while you need Rank Points and your total is rising. Check the PvP tab after each match. At the current cap, switch to the map that supplies your next upgrade or finish for the day. Skip the reputation grind if the reward would sit in your bags.",
@@ -3525,6 +3517,18 @@
         "insigniaCheck60",
         "chaseReview60",
         "purchaseDecision60"
+      ],
+      "upgrades": [
+        [
+          19589,
+          19587,
+          "The level 60 bracers add 2 Strength, 2 Agility, 1 Stamina and 11 Armor. If you mainly need Stamina, keep the level 50 pair. Spend the gold on a larger upgrade."
+        ],
+        [
+          272100,
+          272099,
+          "The level 60 gloves add 4 Agility, 1 Strength, 3 Stamina and 15 Armor. Keep the level 50 pair if you need the gold for training."
+        ]
       ]
     }
   },

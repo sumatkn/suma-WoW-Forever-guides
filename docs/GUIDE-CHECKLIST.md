@@ -33,6 +33,7 @@ Use the [nine questions](PRODUCTION.md#content-acceptance) as editing prompts. R
 - [ ] Tell the reader when to stop and where to go next.
 - [ ] Check game names, build labels, first-use definitions and natural prose against [content voice](GUIDE-STANDARD.md#content-voice).
 - [ ] Read without optional tools. Then try a relevant exception and check that any tool explains its inputs, limitations and effect on the recommendation.
+- [ ] If progress changes the advice, check the same goal before starting, partway through and after completion. Confirm that the reader knows when to stop and what to do next. Distinguish a completed fixed goal from an automatically advancing target.
 - [ ] Name the player action at stake before researching. Keep existing tests and tie any extra coverage to a specific risk or failure.
 - [ ] Label superseded instructions and link to the current decision. Retain the earlier evidence.
 

@@ -1,12 +1,45 @@
 # Horde Rogue PvP • action list
 
-**Revision 20 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
+**Revision 21 · Publication on hold.** The [revision 10 Foundation reassessment](FOUNDATION.md) remains the baseline. The [current HTML](../../dist/horde-rogue-pvp.html) opens with Rogue PvP fundamentals. [Review](REVIEW.md) and [content audit](CONTENT-QA.md) describe revision 1. The [revision 6 action list](https://github.com/sumatkn/suma-WoW-Forever-guides/blob/89b0928d492c848a860612503f5a1dc345aef4cb/drafts/horde-rogue-pvp/ACTION-LIST.md) preserves the earlier implementation and test record.
 
 ## Review checkpoint
 
-**Stopped for owner review after level 60.** Eleven Foundation decisions and eight Content decisions stand. No section is active. Next, when authorized, review Builds, training and opponents. Leave Mechanics and the remaining passes pending.
+**Stopped for owner review after the level 60 correction.** Eleven Foundation and eight Content decisions are complete. No section is active. Builds, training and opponents is next after review. The other two Content sections and the whole-route review remain pending. No later pass has been accepted.
+
+## Level 60 correction and reassessment
+
+**Revision 21 · 14 December 2026 · Accepted for Content only.** Reopened level 60 because a saved, completed reputation goal could still send the player back to the battleground. The first action, lesson, spending advice and planner now use the same completion decision. This supersedes the [revision 20 decision](#content-decision-for-level-60). Its source record still applies.
+
+| Reader check | Result in the compiled guide |
+|---|---|
+| Purpose and context | A solo Horde Rogue at 60 can help return the Horde flag and decide whether to spend Honor. One chase gives a reason to change timing, ask for help or replace gear. |
+| Recommendation and reasoning | Entering directly with All-round PvP, no Talented ranks and blank inputs, check rank, Honor and trinkets. Practice a Warsong Gulch flag return. A stun that prevents the return justifies prioritizing the Greater Insignia at Grunt. A late Sprint alone does not. |
+| Prerequisites and execution | Below Grunt, save Honor and earn Rank Points. The lesson names Brave Stonehide, shows 5,250 Honor and flags the gold price difference. It gives queue locations, training and supplies. Call the carrier’s exit, wait for help, stun and right-click the dropped flag. If a heal saved the carrier, save 25 Energy for Kick and try again. |
+| Alternatives | Keep the current boots if better timing solves the chase. If Sprint still ends too soon, compare constant speed and set losses with the Walkers. At Rank 9, buy just the Feet Seal if the Walkers are owned. Compare both levels of the bracers and gloves before spending gold. |
+| Completion and transition | A teammate’s return counts. After a failed return, check whether the change got you there or stopped the heal. A completed standing leads to the vendor. Compare the reward, keep the gold if the upgrade is marginal and stop. Pursue rank separately while below the cap. |
+
+### What changed the decision
+
+- **Saved progress.** Carrying Frostwolf Clan with an Exalted target from 59 to 60 showed 42,000 reputation remaining from Neutral. At 20,800 into Revered and 100 per match, the estimate fell to two games. At Exalted, including after reload, the guide directed the player to Jekyll Flandring and Don Julio’s Band. It stopped suggesting another Valley match for that target. A fixed Warsong Honored goal stayed complete at Revered. Next reward advanced, and Automatic stopped at Exalted. All four vendors, the all-Exalted state and the separate Rank Points goal were checked.
+- **Two purchases with identical names.** The level 50 and 60 [Forest Stalker’s Bracers](../../data/pvp/horde-warsong.json) and [Raider Gloves](../../data/pvp/horde-darkspear.json) now have separate level labels, stats, observed prices and exact item links. Checked both previews in each pair. The cost shown is the entire item price. The stat changes describe the gain over the lower tier.
+- **Armor navigation.** The jump focuses the Walkers with the Feet Seal and total visible. All 16 choices appear once. The seal costs 1,500 Honor, shows a rank warning at 8 and clears it at 9. Both pieces total 9,000 Honor and ten Darkspear Islands marks. Reopening the panel after reload preserved both choices and the total.
+- **Interaction.** Aligned the evidence and fallback instructions with the [preview rule](../../docs/TOOLTIPS.md#superseding-interaction-approval-2026-12-01). The focused tests cover accidental hover or focus activation, deliberate activation, switching items, same-control dismissal, outside click or tap, Close, Escape and keyboard focus return.
+
+### Verification and limits for revision 21
+
+Rebuilt and checked the generated HTML. [Focused](level60-browser.cjs), [campaign](campaign.cjs) and [50–59](valley-browser.cjs) checks passed offline in Chrome at 1280 and 360 pixels. The new cases cover the reported failures and the risks of moving inputs and changing the shared preview. The [route simulation](route-logic.cjs) passed 1,080 combinations and 131 preview records. The [browser smoke test](check.cjs) also passed. Compared default lesson, planner, training, combat, purchase and equipment text against revision 20 at every level below 60. No differences were found in the compared panels.
+
+Touch was emulated. No live purchases, discounts, match payouts or physical devices were verified. See [deferred findings](#deferred-findings). These checks do not approve another section or the release.
+
+### Revision 21 fingerprints
+
+- horde-rogue-pvp.html SHA-256 `804fa2be0045260663851cbd5d29a0ca0e1940a2d40c446e11100ed8af9bc62f`
+- guide.json SHA-256 `4166b49e9ef420f8864a123e2169e9f5c96758232c18c5554cee09bb7334959a`
+- template.html SHA-256 `3bbd8acbe4fb518024267ff7f7b3c2569e49f4ccd09bf72adba50489eeaa9705`
 
 ## Content decision for level 60
+
+**Historical decision.** See the [revision 21 reassessment](#level-60-correction-and-reassessment) for the current result.
 
 **Revision 20 · 14 December 2026.** A solo Horde Rogue arriving directly at 60 with All-round PvP, zero Talented ranks, no assumed reputation or rank and blank planner inputs should know what to check, what to try and when to save Honor. This supersedes the revision 14 draft requirement to win a flag return before any purchase.
 
@@ -34,7 +67,7 @@ Forever sources checked 14 December 2026. The suggested first purchase, chase an
 - [Warsong flag rules](https://www.wowhead.com/forever/guide/pvp/warsong-gulch-overview-guide), [Kick](https://www.wowhead.com/forever/spell=1766/kick), [Rogue spell ranks](https://www.wowhead.com/forever/gear-planner/rogue) and [Death Mark Rank 4](https://www.wowhead.com/forever/spell=1325758/death-mark).
 - [Greater Insignia](https://www.wowhead.com/forever/item=274444/greater-insignia-of-the-horde) and [Brave Stonehide](https://foreverdb.net/npc/12793-brave-stonehide). The [December 13 capture record](../../data/pvp/horde-hall-of-legends.json) showed 1g and ForeverDB lists 1g 50s. Both indicate 5,250 Honor. [Walkers](https://www.wowhead.com/forever/item=272608/premier-shadowhide-walkers), [Feet Seal rank](https://www.wowhead.com/forever/item=275243/premier-emboldened-feet-seal) and [seal cost](https://foreverdb.net/item/275243-premier-emboldened-feet-seal) support the example. [Frostwolf vendor evidence](../../data/pvp/horde-frostwolf.json) distinguishes the two rings.
 
-**Disposition** — Accepted for Content only. Await owner review.
+**Disposition** — Superseded by the [revision 21 decision](#level-60-correction-and-reassessment).
 
 ### Revision 20 fingerprints
 
@@ -54,6 +87,7 @@ This is the current list for the reassessment. Earlier records preserve observat
 | Content · whole guide | After the last section, trace 1–60 without a planner and repeat affected transitions with saved settings. Resolve conflicting advice and identify outstanding blockers before Mechanics. |
 | Mechanics | Validate talent prerequisites, Legacy timing, skill and poison interactions, hit and rating assumptions, combo points and gear calculations for the level in question. |
 | Accuracy | Verify current trainer requirements, rank limits, map and event rewards, quest offers and mark turn-ins. Reconcile observed and listed prices including Greater Insignia, Mindfang, Warsong costs, mark icons and seller-specific discounts. Keep unconfirmed amounts out of required totals. |
+| Accuracy · Call to Arms | Checked 14 December 2026. [Blizzard’s Rank Points section](https://news.blizzard.com/en-us/article/24303316/how-pvp-progression-in-world-of-warcraft-forever-works) describes a holiday-week boost. [Wowhead Forever’s Call to Arms section](https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards) reports bonus objective Honor and reputation with unchanged Rank Points. Check whether the same event is meant. Revisit the earlier rank planner wording about event bonuses. Prefer current, specific Blizzard guidance. If unresolved, compare dated PvP-tab changes below cap for the same map, bracket and result in ordinary and event weeks, excluding quests and turn-ins. Keep Honor, reputation and Rank Points separate. No multiplier assumed. |
 | Accuracy · shared records | Match material claims to dated sources and affected fields. Resolve duplicate Legacy and vendor definitions and ten overlapping item IDs in the draft against the shared inputs. Check generated item facts and build precedence before removing any fallback. |
 | Optimization | Compare credible build alternatives and practical equipment per bracket, including set changes, off-hand restrictions, enchants and raid competition at 60. Keep weights editorial until supported by comparisons. |
 | Presentation and QA | Review actual desktop and mobile layouts, source access, offline behavior, keyboard and touch, dismissal and saved state across sections. Verify deliberate activation under the [preview rule](../../docs/TOOLTIPS.md#superseding-interaction-approval-2026-12-01). Retain the [existing regression cases](#keep-these-regression-cases). |
@@ -282,7 +316,7 @@ D means done for that pass only. Blank means pending in this reassessment. A mar
 | 30–39 | D | D | | | | | | | [Revision 16 decision](#content-decision-for-levels-30-to-39). Base defense, carrier route and XP decision checked. |
 | 40–49 | D | D | | | | | | | [Revision 17 decision](#content-decision-for-levels-40-to-49). Farm, rank, faction switch and XP checked. |
 | 50–59 | D | D | | | | | | | [Revision 19 correction](#content-decision-for-levels-50-to-59). Basin default, optional Valley, quest gate and exit checked. Owner reviewed. |
-| 60 | D | D | | | | | | | [Revision 20 decision](#content-decision-for-level-60). First purchase, flag return, one change and saved tasks checked. |
+| 60 | D | D | | | | | | | [Revision 21 reassessment](#level-60-correction-and-reassessment). Default, completed goals, gear tiers, armor jump and preview behavior checked. |
 | Builds, training and opponents | D |  | | | | | | | Draft. Check which learned skills change a decision. |
 | Maps, vendors and equipment | D |  | | | | | | | Draft. Verify acquisition advice and price exceptions. |
 | Planner, weights and sources | D |  | | | | | | | Draft. Check recommendations against the written defaults. |
