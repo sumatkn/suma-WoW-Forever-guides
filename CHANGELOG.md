@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — Shared mechanics (2026-12-28)
+
+- Archive the revised stats reference with its gearing preface alongside the December 13 notes.
+- Document Cat Form AP and level 60 haste and expertise. Separate raid observations, hand-specific bonuses, provisional NPC tables and spell-specific piercing effects. Extend the offline mechanics checks.
+
 ## Unreleased — Horde Rogue builds, training and opponents (2026-12-15)
 
 - Show the current and next talent with the actual rank limit. Distinguish the two Improved Sprint ranks and correct the Blood Splatter advice.

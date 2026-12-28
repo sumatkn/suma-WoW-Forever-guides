@@ -1,5 +1,27 @@
 {
-  "reviewed": "2026-12-13",
+  "reviewed": "2026-12-28",
+  "classTablesReviewed": "2026-12-13",
+  "sources": {
+    "feral": {
+      "title": "Feral Druid DPS Stat Priority & Attributes",
+      "publisher": "Wowhead",
+      "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/stat-priority-pve-dps",
+      "edition": "Forever",
+      "checked": "2026-12-28",
+      "published": null,
+      "build": null,
+      "fields": [
+        "classes.druid.forms.cat.apPerAgi"
+      ],
+      "observation": "The Cat Form modifier is specific to melee AP. The base record stays unchanged."
+    }
+  },
+  "level60RatingPerPoint": {
+    "haste": 10,
+    "expertise": 10,
+    "status": "corroborated",
+    "source": "combat.json#sources/caps"
+  },
   "build": "1.60.1.71346",
   "source": "https://foreverdb.net/stats",
   "levelIndex": "level minus 1",
@@ -92,6 +114,9 @@
     },
     "druid": {
       "source": "https://foreverdb.net/stats/druid",
+      "forms": {
+        "cat": { "apPerAgi": 1, "status": "corroborated", "source": "feral" }
+      },
       "apPerStr": 2,
       "apPerAgi": 0,
       "rapPerAgi": 0,
