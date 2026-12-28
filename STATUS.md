@@ -1,4 +1,4 @@
-# Project status • 15 December 2026
+# Project status • 28 December 2026
 
 ## Guide workflow and active branch
 
@@ -7,6 +7,14 @@
 [Builds, training and opponents](drafts/horde-rogue-pvp/ACTION-LIST.md#builds-training-and-opponents) now connects the current talent and trainer visit to an opponent and a return to the objective. Build, stale check, 1,080 route cases, 131 previews and browser checks at 360 and 1280 pixels passed. The three talent orders are unchanged. The [deferred findings](drafts/horde-rogue-pvp/ACTION-LIST.md#deferred-findings) include Blood Splatter durations, live trainer checks, Call to Arms and vendor prices.
 
 **Next action** — After owner review, assess Maps, vendors and equipment for Content. Start with a weak slot and follow the recommendation to the seller, requirements, price and fallback. Follow the [Content procedure](docs/PRODUCTION.md#keep-content-focused). Two sections and the whole-guide review remain before Mechanics.
+
+## Shared mechanics research • December 28
+
+[Stats and gearing](research/mechanics/primary-stats-2026-12-28.txt) preserves the nine posts, including the itemization preface. [Shared mechanics](data/mechanics/README.md) records the qualifications for guide authors. The December 13 archive and Rogue revision 23 remain unchanged. No guide pass advanced.
+
+Before the consistency pass, `python data/mechanics/check.py` passed. The source fields resolved and all nine posts passed the length, code fence and URL checks. No rendered artifact changed. Review the research changes separately. Keep +1/+2 NPC values provisional pending leveling evidence.
+
+The consistency pass distinguishes measured raid results, modeled targets and unresolved Forever behavior. The preface is unchanged. Static checks covered all nine posts, class values and evidence paths. The expanded `data/mechanics/check.py` passed at [171d7c4](https://github.com/sumatkn/suma-WoW-Forever-guides/commit/171d7c4175bc4809340fb34c6d2d0b5acc1f6bf4) with exit code 0 (`Mechanics checks passed`). The script and both JSON inputs matched their GitHub blob hashes. Leveling benchmarks remain deferred. Rogue revision 23 remains paused for owner review.
 
 ## Earlier Rogue implementation and tests
 
