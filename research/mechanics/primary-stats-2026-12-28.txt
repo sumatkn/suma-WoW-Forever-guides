@@ -167,7 +167,7 @@ Same level      5%        24%       4%
 +2 levels       5.4%      24.4%     6%
 Raid boss       8%        27%      17%
 ```
-Physical covers melee specials, single-weapon swings and ordinary ranged attacks. DW auto means melee auto-attacks while dual wielding.
+Physical covers melee specials and ordinary ranged attacks. Single-weapon swings are modeled with the same targets, pending separate verification. DW auto means melee auto-attacks while dual wielding.
 
 Level 60 Hunter, 300 bow skill, 2% hit:
 Vs. level 60 → (5 − 2) × 10 = 30 more rating.
@@ -289,13 +289,13 @@ Picture the target standing on a clock, facing 12. Its front half runs from 9 th
 Ordinary melee attacks
 ```
 Position              What the defender can do
-NPC facing you        Dodge, parry, block*
+NPC facing you        Dodge, parry, block [1]
 NPC facing away       Dodge
-Player facing you     Dodge, parry, block*
-Player facing away    None expected**
+Player facing you     Dodge, parry, block [1]
+Player facing away    None expected [2]
 ```
-*Only if the defender has that ability.
-**Standard facing model. Rear PvP avoidance still needs Forever-specific confirmation.
+[1] Only if the defender has that ability.
+[2] Standard facing model. Rear PvP avoidance still needs Forever-specific confirmation.
 
 Hit reduces your chance to MISS from any direction. Getting behind the target does not lower your hit requirement.
 
