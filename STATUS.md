@@ -14,7 +14,7 @@
 
 Before the consistency pass, `python data/mechanics/check.py` passed. The source fields resolved and all nine posts passed the length, code fence and URL checks. No rendered artifact changed. Review the research changes separately. Keep +1/+2 NPC values provisional pending leveling evidence.
 
-The consistency pass distinguishes measured raid results, modeled targets and unresolved Forever behavior. The preface is unchanged. Static checks covered all nine posts, class values and evidence paths. The expanded Python checks were not rerun. Leveling benchmarks remain deferred. Rogue revision 23 remains paused for owner review.
+The consistency pass distinguishes measured raid results, modeled targets and unresolved Forever behavior. The preface is unchanged. Static checks covered all nine posts, class values and evidence paths. The expanded `data/mechanics/check.py` passed at [171d7c4](https://github.com/sumatkn/suma-WoW-Forever-guides/commit/171d7c4175bc4809340fb34c6d2d0b5acc1f6bf4) with exit code 0 (`Mechanics checks passed`). The script and both JSON inputs matched their GitHub blob hashes. Leveling benchmarks remain deferred. Rogue revision 23 remains paused for owner review.
 
 ## Earlier Rogue implementation and tests
 
