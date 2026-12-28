@@ -12,7 +12,9 @@
 
 [Stats and gearing](research/mechanics/primary-stats-2026-12-28.txt) preserves the nine posts, including the itemization preface. [Shared mechanics](data/mechanics/README.md) records the qualifications for guide authors. The December 13 archive and Rogue revision 23 remain unchanged. No guide pass advanced.
 
-`python data/mechanics/check.py` passed. The source fields resolved and all nine posts passed the length, code fence and URL checks. No rendered artifact changed. Review the research changes separately. Keep +1/+2 NPC values provisional pending leveling evidence.
+Before the consistency pass, `python data/mechanics/check.py` passed. The source fields resolved and all nine posts passed the length, code fence and URL checks. No rendered artifact changed. Review the research changes separately. Keep +1/+2 NPC values provisional pending leveling evidence.
+
+The consistency pass distinguishes measured raid results, modeled targets and unresolved Forever behavior. The preface is unchanged. Static checks covered all nine posts, class values and evidence paths. The expanded Python checks were not rerun. Leveling benchmarks remain deferred. Rogue revision 23 remains paused for owner review.
 
 ## Earlier Rogue implementation and tests
 

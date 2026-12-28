@@ -44,12 +44,26 @@ assert raid["spells"]["mageCastsAtLeast17"] == {"casts": 1751, "misses": 0}
 assert raid["spells"]["mageCastsAtLeast16Below17"]["misses"] > 0
 assert raid["physical"]["allHunterShots"]["blocks"] is None
 assert raid["glancing"]["exactCritSuppression"] is None
-assert c["spellPiercing"]["bonusStepPercent"] == 10
+assert raid["physical"]["dualWield"]["endpointMeasured"] is False
+assert raid["physical"]["singleWeaponAutoSample"] is None
+piercing = c["spellPiercing"]
+assert piercing["partialResistStepPercent"] == 10
+assert piercing["bonusStepPercent"] == 10
 for record in (npc, raid["physical"], raid["fury"], raid["spells"],
                raid["spells"]["roguePoisons"], raid["glancing"], c["spellPiercing"]):
     assert record["source"] in c["sources"]
 assert raid["spells"]["roguePoisons"]["guidanceSource"] in c["sources"]
-for source in (*a["sources"].values(), *c["sources"].values()):
-    assert source["edition"] == "Forever" and source["url"].startswith("https://")
-    assert source["checked"] and source["fields"] and source["observation"]
+# Field paths are local to each file unless prefixed with "attributes.".
+for document in (a, c):
+    for source in document["sources"].values():
+        assert source["edition"] == "Forever" and source["url"].startswith("https://")
+        assert source["checked"] and source["fields"] and source["observation"]
+        for path in source["fields"]:
+            value = document
+            if path.startswith("attributes."):
+                value = a
+                path = path.split(".", 1)[1]
+            for key in path.split("."):
+                assert key in value, (source["title"], path)
+                value = value[key]
 print("Mechanics checks passed")

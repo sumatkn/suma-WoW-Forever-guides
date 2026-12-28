@@ -89,9 +89,10 @@
         "baseline.raidBoss",
         "raidEvidence.physical",
         "raidEvidence.fury",
-        "raidEvidence.glancing"
+        "raidEvidence.glancing",
+        "baseline.bossFrontalParry"
       ],
-      "observation": "December 9–15 raid logs. Hit reconstructed from equipment and talents. Single-weapon autos were not isolated. Below-cap miss rates differed from simple subtraction."
+      "observation": "December 9–15 raid logs. Hit reconstructed from equipment and talents. Single-weapon autos were not isolated. Below-cap miss rates differed from simple subtraction. The boss row covers melee specials and modeled dual-wield autos here. These hit observations do not resolve frontal parry."
     },
     "spellHit": {
       "title": "Spell hit cap against raid bosses",
@@ -102,9 +103,10 @@
       "published": "2026-12-15",
       "build": null,
       "fields": [
-        "raidEvidence.spells"
+        "raidEvidence.spells",
+        "baseline.raidBoss"
       ],
-      "observation": "Mage casts and Rogue poisons on level 63 bosses. Full resists excluded. Other casters and lower-level targets were not tested."
+      "observation": "Mage casts and Rogue poisons on level 63 bosses. Full resists excluded. Other casters and lower-level targets were not tested. Only the offensive spell column of the boss row applies."
     },
     "assassination": {
       "title": "Assassination Rogue Stat Priority & Attributes",
@@ -118,7 +120,7 @@
         "raidEvidence.spells.roguePoisons",
         "baseline.raidBoss"
       ],
-      "observation": "December 27 revision lists 8% ability hit and 17% poison hit in raid PvE. No transfer of PvE stat weights to PvP."
+      "observation": "December 27 revision lists 8% ability hit and 17% poison hit in raid PvE. No transfer of PvE stat weights to PvP. The boss row applies here only to specials and spell hit for poisons."
     },
     "piercing": {
       "title": "Spell resistance and Spell Piercing, issue 76",
@@ -229,6 +231,7 @@
     "status": "corroborated",
     "scope": "Observed on the cited November build. No universal coefficient.",
     "negativeResistancePossible": true,
+    "partialResistStepPercent": 10,
     "bonusStepPercent": 10,
     "fullInteraction": [
       "Mind Flay ticks",

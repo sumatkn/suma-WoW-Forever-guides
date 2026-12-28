@@ -49,13 +49,13 @@ AGI • Agility
 Every class gains physical crit, dodge and 2 armor per point of AGI. Only Cat Form gives Druids melee AP from AGI.
 
 STA • Stamina
-The first 20 points give 1 health each. Each point above 20 gives 15 health, up from 10 in Blizzard’s December 1 hotfix.
+Each point above 20 gives 15 health, up from 10 in Blizzard’s December 1 hotfix. The first 20 are generally modeled at 1 health each, pending confirmation.
 
 INT • Intellect
-Mana users gain spell crit and max mana. The first 20 points give 1 mana each, then 15 each. INT is intended to speed up weapon skill gains, including for Warriors and Rogues. Its live effect is uncertain.
+Mana users gain spell crit and max mana. Each point above 20 gives 15 mana. The first 20 are modeled at 1 mana each, pending confirmation. INT is intended to speed up weapon skill gains, including for Warriors and Rogues. Its live effect is uncertain.
 
 SPI • Spirit
-Improves out-of-combat health regeneration. Spirit-based mana regeneration resumes 5 seconds after spending mana, even in combat. Talents can allow some during those 5 seconds.
+Improves out-of-combat health regeneration. Spirit-based mana regeneration is generally understood to resume 5 seconds after spending mana, even in combat. Talents can allow some during that window. Exact Forever behavior still needs confirmation.
 
 <https://foreverdb.net/stats>
 <https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-1-2026>
@@ -75,7 +75,7 @@ Ranged weapon          5%           8%
 Dual-wield auto       24%          27%
 Offensive spell        4%          17%
 ```
-December 9–15 raid logs • Ask Mr. Robot found zero misses at 8%+ hit across 15,047 melee specials and 2,902 Hunter shots. Single-weapon autos weren’t counted separately.
+December 9–15 raid logs • Ask Mr. Robot found zero misses at 8%+ hit across 15,047 melee specials and 2,902 Hunter shots. The 8% single-weapon auto target remains an assumption because those swings weren’t isolated.
 
 Caster • At 17%+ spell hit, Mages missed 0 of 1,751 spells. At 16% to under 17%, they missed 10 of 2,893. This strongly supports 17% (170 rating before bonuses) with no unavoidable 1% miss floor. Resistance can still affect a landed spell.
 
@@ -109,13 +109,13 @@ Attack Power (AP / RAP) increases melee or ranged weapon damage respectively. 14
 
 Weapon DPS and speed: DPS measures damage over time. At equal DPS, a slower weapon hits harder per swing. Abilities that use weapon damage can therefore value speed differently from auto-attacks.
 
-Spell damage / healing increases eligible spells according to each spell’s coefficient. School-specific bonuses apply only to that school. In Forever, +healing gear also grants about one-third as much bonus spell damage: +60 healing gives +20 spell damage.
+Spell damage / healing increases eligible spells according to each spell’s coefficient. School-specific bonuses apply only to that school. A reported Forever conversion gives roughly 1 spell damage per 3 healing (+60 healing ≈ +20 spell damage). The exact conversion still needs confirmation.
 
 Spell Piercing lowers the target’s effective magic resistance and can push it below zero, giving eligible spell hits a chance to deal bonus damage.
 
 Armor Penetration bypasses armor for attacks affected by armor. Neither replaces Hit.
 
-MP5 / HP5 restores the listed mana or health per 5 seconds. MP5 continues while casting, including during Spirit’s five-second pause. No fixed gearing cap.
+MP5 / HP5 restores the listed mana or health per 5 seconds. MP5 continues while casting, independently of Spirit-based regeneration. No fixed gearing cap.
 
 <https://foreverdb.net/stats>
 <https://maxdps.com/forever/stat-caps>
@@ -157,8 +157,8 @@ Multiply the gap by 10. Round up to a whole rating point. If already capped, the
 
 Use percentage points: enter 5 for 5%. Count talents, racials and gear once each.
 
-HIT • 10 rating = 1%
-Reported character-sheet targets with weapon skill trained to 5 × your level.
+HIT • At level 60, 10 rating = 1%
+Reported targets assume fully trained weapon skill. The +1 and +2 NPC rows are provisional.
 
 ```
 Enemy        Physical   DW auto   Spell
@@ -169,15 +169,15 @@ Raid boss       8%        27%      17%
 ```
 Physical covers melee specials, single-weapon swings and ordinary ranged attacks. DW auto means melee auto-attacks while dual wielding.
 
-Level 24 Hunter, 120 bow skill, 2% hit:
-Vs. level 24 → (5 − 2) × 10 = 30 more rating.
-Vs. level 26 → (5.4 − 2) × 10 = 34 more rating.
+Level 60 Hunter, 300 bow skill, 2% hit:
+Vs. level 60 → (5 − 2) × 10 = 30 more rating.
+Vs. raid boss → (8 − 2) × 10 = 60 more rating.
 
 Level 60 Rogue, 6% applicable hit vs. raid boss:
 Specials → (8 − 6) × 10 = 20 more rating.
 DW autos → (27 − 6) × 10 = 210 more rating to reach the theoretical ceiling.
 
-EXPERTISE • 10 rating = 1% less dodge AND parry
+EXPERTISE • At level 60, 10 rating = 1% less dodge AND parry
 
 ```
 Enemy         Dodge    Frontal parry
@@ -191,7 +191,7 @@ Behind an NPC, target its dodge. In front, use the HIGHER of dodge or parry. Exp
 With 2% expertise behind a boss:
 (6.5 − 2) × 10 = 45 more rating.
 
-*16.5% is the sheet figure. Some models use 14%. Live boss parry remains uncertain. December raid testing didn’t verify the +1 and +2 rows.
+*16.5% is the sheet figure. Some models use 14%. Live boss parry remains uncertain. The +1 and +2 rows are reported values awaiting independent verification.
 
 <https://maxdps.com/forever/stat-caps>
 <https://www.askmrrobot.com/forever/mechanics/hit-cap>
@@ -200,11 +200,13 @@ With 2% expertise behind a boss:
 
 WoW: Forever • Cap formulas 2/3 • Tank defenses
 
-DEFENSE • Immunity to ordinary melee crits
+For all three calculations, a negative gap means 0 more is needed.
+
+DEFENSE • Melee crit immunity
 Normal trained Defense = 5 × your level.
 At 60 vs. a raid boss: target 440 TOTAL Defense, assuming no separate talent or effect reduces incoming crit chance.
 
-More Defense needed = 440 − current total Defense.
+Defense needed = 440 − total Defense.
 Example: 418 total → 22 more Defense.
 300 trained + 20 from talents leaves 120 more Defense.
 If a talent is already included on your sheet, it already counts.
@@ -230,7 +232,7 @@ Count a temporary block buff only while active and charges remain. Block VALUE c
 
 ARMOR
 Hard cap = 75% reduction against armor-affected damage.
-Remaining mitigation = 75% − reduction vs. that attacker.
+Gap = 75% − reduction vs. that attacker.
 That gives the gap in percentage points. Armor scales nonlinearly, and the exact all-level Forever formula for converting the gap to armor is unverified.
 
 <https://foreverdb.net/stats>
@@ -290,13 +292,14 @@ Position              What the defender can do
 NPC facing you        Dodge, parry, block*
 NPC facing away       Dodge
 Player facing you     Dodge, parry, block*
-Player facing away    None of those three
+Player facing away    None expected**
 ```
 *Only if the defender has that ability.
+**Standard facing model. Rear PvP avoidance still needs Forever-specific confirmation.
 
 Hit reduces your chance to MISS from any direction. Getting behind the target does not lower your hit requirement.
 
-Expertise reduces DODGE and PARRY. From the front, both can matter. Behind an NPC, expertise still helps until you remove its dodge chance. Behind a player, neither normally applies. Expertise never removes block.
+Expertise reduces DODGE and PARRY. From the front, both can matter. Behind an NPC, expertise still helps until you remove its dodge chance. Behind a player, neither is expected under the standard model. Expertise never removes block.
 
 For a tank: Face the enemies hitting you so your own dodge, parry and shield block can work. Turn the enemies away from the group. Melee DPS can then attack their backs.
 
