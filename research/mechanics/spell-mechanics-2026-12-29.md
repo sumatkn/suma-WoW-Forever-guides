@@ -11,7 +11,7 @@
 | Does SP cap? | No general hard cap or declining per-point coefficient identified. The percentage gain shrinks as existing damage grows. |
 | How do ranks work? | Use the particular rank and damage effect. Low ranks can have smaller coefficients. The tested damage ranks retain approximately their own coefficient even at level 60. |
 | Does hit or crit on gear include spells? | Yes for generic ratings. 10 Hit Rating or 14 Crit Rating adds one percentage point to the corresponding eligible rolls. |
-| How much offensive spell hit? | At level 60 use 4% against equal level, 5% against +1 NPCs, 6% against +2 NPCs and 17% against level 63 raid bosses. Subtract applicable bonuses. |
+| How much offensive spell hit? | At level 60 use 4% against equal level and 17% against level 63 raid bosses. Estimate 5% against +1 NPCs and 6% against +2 NPCs. Subtract applicable bonuses. |
 | What is the spell crit cap? | 100% effective chance on a landed, crit-eligible event. No general lower cap or fixed sheet target established. Ordinary magic crits use 1.5× in the PvE model. |
 
 Values are specific to Forever. Client rows establish listed values, published combat analyses establish observed behavior and the examples show the arithmetic. WoWSims links pin the reviewed revision. This is a synthesis of published investigations, without an independent replay of raw logs.
@@ -68,12 +68,16 @@ A useful first estimate for a simple direct spell is untalented cast time divide
 | 4 | 0.857 | 0.706 |
 | 5–11 | 1.000 | 0.814 |
 
-ForeverDB build 1.60.1.71619, December 24–28 extracts. Fireball R5 takes 3.5 seconds and lists 116–156 direct plus 16 over eight seconds. At 200 SP the mean direct hit is 336 before modifiers. Treat the burn separately. Frostbolt R5 takes three seconds. Its 0.814 is close to 3/3.5 × 0.95. That fit alone does not establish a universal slow penalty. Its tooltip and rank table differ by one at the high end (108 versus 109). Both support the same 162.8 gain at 200 SP.
+ForeverDB build 1.60.1.71619, December 28 extract. Fireball R5 takes 3.5 seconds and lists 116–156 direct plus 16 over eight seconds. At 200 SP the mean direct hit is 336 before modifiers. Treat the burn separately. Frostbolt R5 takes three seconds. Its 0.814 is close to 3/3.5 × 0.95. That fit alone does not establish a universal slow penalty. Its tooltip and rank table differ by one at the high end (108 versus 109). Both support the same 162.8 gain at 200 SP.
 
 | Instant damage effect | C | Average gain at 200 SP |
 | --- | ---: | ---: |
 | [Fire Blast R4](https://foreverdb.net/spell/8412) | 0.429 | 85.8 |
 | [Arcane Explosion](https://foreverdb.net/spell/8439), per enemy before cap | 0.143 | 28.6 |
+| [Ice Lance R6](https://www.wowhead.com/forever/spell=1240047/ice-lance), ordinary | ≈0.115 | ≈23 |
+| Ice Lance R6, frozen | 0.115 × 4 | ≈92 |
+
+**Ice Lance is an instant-cast exception.** [EV-0171](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0171-ice-lance-spell-power-coefficient.md) compared one level 60 Frost Mage's R6 hits after accounting for Frozen, Frigid Power and Ice Barrier. The 28 zero-SP hits averaged 147.1. Two geared samples without the Emblem buff averaged 173.3 at 228.5 SP (255 hits) and 176.4 at 242.4 SP (185 hits). The first slope is (173.3 − 147.1) / 228.5 ≈ 0.115. Estimates across both baselines ranged from 0.108 to 0.121. Use approximately 0.115 for gear SP. The [level 60 tooltip](https://foreverdb.net/spell/1240047) gives 136–161 base and 300% increased damage against Frozen targets. That multiplies the whole hit by four. Wowhead displays 140–164 without the same level context. For level 60 use 136–161 from the explicit client calculation and EV-0171. The two sources agree on the frozen multiplier. The exact share from the temporary Draconic Infused Emblem buff remains unresolved.
 
 ## 4. Downranking damage spells
 
@@ -89,7 +93,20 @@ Use the selected rank's own base and coefficient. Do not apply a second generic 
 | Shadow Word: Pain 1 | 0.200 | 20 | 941 | 0.97 (0.87–1.00) |
 | Corruption 5 | 0.200 | 18 | 19,790 | 0.99 (0.96–1.02) |
 
-The Priest healing model would retain just 0.10 of the coefficient for the first three rows. The damage observations strongly favor using the rank's own value. Frostbolt R1's fitted share varied with SP, so keep 0.407 as the client value rather than applying 1.08 as a permanent multiplier. Below level 60 the study had only 3–69 points per level gap. Triggered channels such as Blizzard were outside this study. Healing requires separate treatment.
+The Priest healing model would retain just 0.10 of the coefficient for the first three rows. The damage observations strongly favor using the rank's own value. Frostbolt R1's fitted share varied with SP, so keep 0.407 as the client value and avoid applying 1.08 as a permanent multiplier.
+
+**How the penalty models compared.** EV-0246 measured root mean square error in damage across the same 2,939 observations. Lower values fit better. L is caster level, S the rank's required level and U the rank's MaxLevel in the client. Clamp limits the result to the stated range.
+
+| Share of the rank coefficient retained | Error (damage) |
+| --- | ---: |
+| 100% | 14.4 |
+| Subtract 3.75 percentage points per level S falls below 20 | 48.4 |
+| min(1, (S + 11) / L) | 64.1 |
+| Under-20 share above × min(1, (S + 6) / L) | 79.0 |
+| Priest healing rule, clamp((32 + U − L) / 20, 0.1, 1) | 85.2 |
+| clamp(1 − 0.05 × (L − S − 17), 0.1, 1) | 85.7 |
+
+Using the 25th percentile hit instead of the median gave 13.3 for full scaling and 81.3 for the Priest healing rule. **Below level 60**, observed shares ran from 0.85 to 1.08 across gaps of 2–54 levels above U, with only 3–69 points per gap. The same rank-based estimate is reasonable while leveling. The range describes observations, not a multiplier to apply. Healing, ambiguous chain jumps and triggered damage such as Blizzard require separate evidence.
 
 ## 5. Damage over time and channels
 
@@ -106,12 +123,12 @@ Use the damage effect triggered by the active seal. The seal's weapon proc, the 
 | Judgement | Working coefficient | Average SP contribution at 200 SP |
 | --- | ---: | ---: |
 | [Righteousness R1–8](https://foreverdb.net/spell/20282) | 0.429 | 85.8 |
-| Fury [R1](https://foreverdb.net/spell/1311650) and [R3–7](https://foreverdb.net/spell/20414) | 0.352 | 70.4 |
-| Command [R1 damage](https://foreverdb.net/spell/20467) and [R4–5 comparison](https://foreverdb.net/spell/20425) | 0.429 | 85.8 in the model |
+| Fury [R1](https://foreverdb.net/spell/1311650), [R2](https://www.wowhead.com/forever/spell=1311655/judgement-of-fury) and [R3–7](https://foreverdb.net/spell/20414) | 0.352 | 70.4 |
+| Command [R1 damage](https://foreverdb.net/spell/20467), [R2](https://www.wowhead.com/forever/spell=20963/judgement-of-command), [R3](https://www.wowhead.com/forever/spell=20964/judgement-of-command) and [R4–5 comparison](https://foreverdb.net/spell/20425) | 0.429 | 85.8 in the model |
 
 - **Righteousness.** R8 lists 162–178 base, averaging 170. With 200 SP the mean is 255.8 before modifiers.
-- **Fury.** [November logs, EV-0143](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0143-seal-of-fury-versus-and-consecration-crusader.md) used 0.429 on build 70938. [Build 71309](https://foreverdb.net/changelog/1.60.1.71309) changed R3–7 to 0.352, still listed in 71619. That is about 18% less SP contribution. R1 independently lists 0.352. R2 was not independently resolved. The older study also places Judgement of the Crusader's added damage outside the caster's damage multipliers.
-- **Command.** The [R5 client tooltip](https://foreverdb.net/spell/20920) lists 178 ordinary damage and 339–373 against stunned or incapacitated targets. The [simulator](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/paladin/seal_of_command.go) halves the base for an unstunned target before adding SP. It does not double the SP term. Treat the conditional SP behavior as modeled. Use the client for base values where older code comments differ.
+- **Fury.** [November logs, EV-0143](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0143-seal-of-fury-versus-and-consecration-crusader.md) used 0.429 on build 70938. [Build 71309](https://foreverdb.net/changelog/1.60.1.71309) changed R3–7 to 0.352, still listed in 71619. That is about 18% less SP contribution. R1 independently lists 0.352. Wowhead Forever's level 18 R2 damage effect (1311655) also lists 0.352. Use 0.352 for R1–7. Older indexed [R3](https://www.wowhead.com/forever/spell=20183/judgement-of-fury) and [R6](https://www.wowhead.com/forever/spell=20413/judgement-of-fury) entries still show 0.429. The dated build change and later client extract resolve that conflict. The November study also places Judgement of the Crusader's added damage outside the caster's damage multipliers.
+- **Command.** The R2 and R3 damage effects (20963 and 20964) complete the 0.429 series across R1–5. The [R5 client tooltip](https://foreverdb.net/spell/20920) lists 178 ordinary damage and 339–373 against stunned or incapacitated targets. The [simulator](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/paladin/seal_of_command.go) halves the base for an unstunned target before adding SP. It does not double the SP term. Treat the conditional SP behavior as modeled. Use the client for base values where older code comments differ.
 - **Hit and crit.** The simulator uses ranged rolls for [Righteousness](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/paladin/seal_of_righteousness.go) and [Fury](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/paladin/seal_of_fury.go) and melee special rolls for Command. Holy damage alone does not establish a 17% spell hit requirement. [EV-0249](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0249-conviction-crit-misses-the-paladin-ranged-attacks.md) examined 14,219 reports from November 25–December 2. With 3/3 Conviction, Righteousness and Fury crit on 8.44% of 1,833,452 landed hits against 13.94% reference crit. Command had 16.46% on 954,461 against 16.24%. The observed talent exception is specific to those builds.
 
 ## 7. Spell hit and resistance
@@ -139,6 +156,8 @@ That is 10/2,893 below the threshold in the last percentage point versus 0/1,751
 
 **Hit and resistance are separate.** A capped spell can still be resisted. [Spell Piercing observations](https://github.com/wowsims/forever/issues/76) show that effective resistance can go below zero and produce bonus damage. [EV-0092](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0092-spell-piercing-on-dot-ticks.md) found major differences by effect in November 19–27 logs. Devouring Plague showed 3,454 bonus events against 3,332 expected at the direct-hit rate. Corruption showed only 201 against 16,032 expected. Do not assign the same piercing benefit to every tick.
 
+**Size of a resistance or piercing result.** [WoWSims issue 76, resistance measurements](https://github.com/wowsims/forever/issues/76#issuecomment-7062248548) observed partial resists in 10% steps from 10% through 70%, plus a distinct 75% step (69 direct hits). On a 200 hit, 20% resisted leaves 160 and 75% leaves 50. In the piercing sample, Mage nukes showed 15,747 bonuses of +10% and 7,432 of +20%, giving 220 or 240 on that same hit. Those percentages describe the size of a rolled outcome. They do not convert each point of Spell Piercing directly into damage.
+
 ## 8. Spell crit chance and damage
 
 Generic Crit Rating benefits eligible melee, ranged and spell events, including eligible heals. Their final chances can differ. For an eligible spell, the estimated gain in percentage points is `ΔINT / class denominator at this level + ΔCrit Rating / 14`, plus applicable bonuses. At 60, a Mage gaining 20 INT and 28 Crit Rating gains about 2.34 points.
@@ -148,3 +167,28 @@ Generic Crit Rating benefits eligible melee, ranged and spell events, including 
 [Base PvE multipliers](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/core/spell.go) are 1.5× for ordinary magic and 2× for melee/ranged in the simulator. Specific talents change them. [EV-0236](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0236-blizzard-aoe-cap-past-20-targets-before-crit-and-spell-piercing.md) observed Frost crits with Ice Shards averaging 1.999× the unrounded capped amount without a piercing bonus.
 
 For a simple spell with landing probability H, conditional crit probability P and crit multiplier K, use `average per cast ≈ H × normal landed damage × [1 + P × (K − 1)]` at fixed mitigation. At 95% landing, 20% crit and 1.5× crit damage, a 500 normal hit averages **522.5 per cast**. Only 19% of attempts crit. Hit affects how often damage lands, crit affects the share of landed events that deal extra damage.
+
+## Source records and confidence
+
+All records apply to WoW: Forever, checked 2026-12-29. Dates below are in 2026. Build numbers omit 1.60.1. Client rows marked 71619 use the December 28 ForeverDB extract. WoWSims code links pin revision `af82f5636f70f6e505d255b19d88f8f8a6f3e776`. A dash indicates a date or build unavailable for that source. A rating applies only to the stated field and sample. Derived examples inherit the assumptions of their inputs.
+
+| Record and publisher | Source | Observation date / build | Field and evidence |
+| --- | --- | --- | --- |
+| S01 ForeverDB | [ForeverDB class tables](https://foreverdb.net/stats), [Mage table](https://foreverdb.net/stats/mage) | Dec 28 / 71619 | Corroborated · INT, mana, class denominators and rating conversions. No general INT-to-SP conversion in these tables. |
+| S02 Blizzard and WoWSims | [Champion of the Light](https://worldofwarcraft.blizzard.com/en-us/news/24303313), [EV-0266](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0266-champion-of-the-light-intellect-share.md) | Dec 1–5 / 71139, 71309 (logs) | Verified-live · Champion of the Light rank 5. Temporary INT coverage unknown. |
+| S03 ForeverDB | [Arcane Blast buff 1337226](https://foreverdb.net/spell/1337226) | Dec 28 / 71619 | Corroborated · 12% INT per stack, four stacks, 18 seconds. |
+| S04 WoWSims | [EV-0112](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0112-caster-weapon-implicit-spell-power-tooltips.md) | — / — | Corroborated · paired weapon bonuses. Provisional · 3:1 estimate outside observed items. |
+| S05 WoWSims | [EV-0267](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0267-spell-school-hits-roll-base-and-power-apart.md) | Nov 29–Dec 4 / 71139 (Mage) | Verified-live · separate power and base variance in sampled hits. Linear examples hold modifiers fixed. A universal SP ceiling is unknown. |
+| S06 Wowhead and ForeverDB | [Frostbolt 8406](https://www.wowhead.com/forever/spell=8406/frostbolt), [Fireball direct](https://foreverdb.net/spell/8400), [Frostbolt](https://foreverdb.net/spell/8406), [Fire Blast R4](https://foreverdb.net/spell/8412), [Arcane Explosion](https://foreverdb.net/spell/8439) | Dec 28 / 71619 (client) | Corroborated · rank coefficients and instant examples. Disputed · Frostbolt R5 upper endpoint. Cast-time ratios are estimates. |
+| S07 Wowhead, ForeverDB and WoWSims | [R6 at 60](https://foreverdb.net/spell/1240047), [Ice Lance 1240047](https://www.wowhead.com/forever/spell=1240047/ice-lance), [EV-0171](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0171-ice-lance-spell-power-coefficient.md) | Nov 20–24 / 70959, 71037 and Dec 28 / 71619 | Verified-live · frozen multiplier. Corroborated · approximate gear coefficient. |
+| S08 WoWSims | [EV-0246](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0246-damage-spell-low-ranks-keep-their-coefficient-at-level-60.md) | Nov 10–Dec 1 / 70888–71139 | Verified-live · sampled damage ranks. Corroborated · full rank coefficient as leveling estimate. |
+| S09 Wowhead, ForeverDB and WoWSims | [Corruption 11672](https://www.wowhead.com/forever/spell=11672/corruption), [Corruption R6](https://foreverdb.net/spell/11672), [WoWSims Corruption](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/warlock/corruption.go) | Dec 28 / 71619 (client) | Corroborated · tick timing and coefficient with S08. Provisional · exact simulated roll sequence. Duration/15 is a check only. |
+| S10 WoWSims | [Blizzard's triggered damage](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0236-blizzard-aoe-cap-past-20-targets-before-crit-and-spell-piercing.md) | Nov 29–30 / 71139 | Verified-live · Blizzard ticks, cap and Ice Shards crits. |
+| S11 ForeverDB | [Righteousness R1–8](https://foreverdb.net/spell/20282) | Dec 28 / 71619 | Corroborated · Judgement of Righteousness 0.429. |
+| S12 Wowhead and ForeverDB | [R1](https://foreverdb.net/spell/1311650), [Judgement of Fury 1311655](https://www.wowhead.com/forever/spell=1311655/judgement-of-fury), [R3–7](https://foreverdb.net/spell/20414), [Build 71309](https://foreverdb.net/changelog/1.60.1.71309) | Dec 8, 28 / 71309, 71619 | Corroborated · Fury R1–7 at 0.352. Earlier values superseded. |
+| S13 WoWSims | [November logs, EV-0143](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0143-seal-of-fury-versus-and-consecration-crusader.md) | Nov 13 / 70938 (Stratholme) | Verified-live on that build · historical Fury value and target-side bonus behavior. |
+| S14 Wowhead and ForeverDB | [R1 damage](https://foreverdb.net/spell/20467), [Judgement of Command 20963](https://www.wowhead.com/forever/spell=20963/judgement-of-command), [Judgement of Command 20964](https://www.wowhead.com/forever/spell=20964/judgement-of-command), [R4–5 comparison](https://foreverdb.net/spell/20425), [R5 client tooltip](https://foreverdb.net/spell/20920) | Dec 28 / 71619 (client) | Corroborated · Command R1–5 coefficient and R5 conditional bases. |
+| S15 WoWSims | [simulator](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/paladin/seal_of_command.go), [Righteousness](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/paladin/seal_of_righteousness.go), [Fury](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/paladin/seal_of_fury.go), [EV-0249](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0249-conviction-crit-misses-the-paladin-ranged-attacks.md) | Nov 25–Dec 2 / 71091, 71139 (logs) | Verified-live · Conviction differences in sample. Provisional · attack tables and conditional Command SP handling in code. |
+| S16 Ask Mr. Robot and WoWForever.info | [Generic hit on gear](https://www.askmrrobot.com/forever/mechanics), [Forever target table](https://wowforever.info/guides/hit-cap), [Ask Mr. Robot, December 15](https://www.askmrrobot.com/forever/mechanics/spell-hit-cap) | Dec 9–14 logs, Dec 15 analysis, Dec 22 table / — | Verified-live · Mage boss threshold. Corroborated · generic hit and equal-level baseline. Provisional · +1 and +2 estimates. |
+| S17 WoWSims | [Spell Piercing observations](https://github.com/wowsims/forever/issues/76), [Partial resistance](https://github.com/wowsims/forever/issues/76#issuecomment-7062248548), [EV-0092](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0092-spell-piercing-on-dot-ticks.md) | Nov 19–22 / 71037, Nov 19–27 mixed builds | Verified-live · resistance steps, piercing bonuses and effect differences in the samples. |
+| S18 WoWSims | [WoWSims spell rolls](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/core/spell_result.go), [Base PvE multipliers](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/core/spell.go) | — / pinned code | Corroborated · ordinary PvE multiplier model and separate eligible crit roll. 100% is the probability ceiling. A universal sheet cap is unknown. |

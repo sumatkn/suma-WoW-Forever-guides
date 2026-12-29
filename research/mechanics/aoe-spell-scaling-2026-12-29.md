@@ -14,6 +14,28 @@ SP means applicable bonus spell damage. Values below are per enemy before talent
 | Arcane Explosion | 0.143 × SP on average per hit | Per enemy. WoWSims models the same reduction above 20. | Coefficient supported. The cap study reached only 11 with this spell. |
 | Consecration R5 | 0.042 × SP per marked tick, 0.336 × SP over eight. Zero observed on ordinary ticks. | First four entrants get bonus damage. Others still take the flat component. | Four-target distinction supported. Additional scaling above 20 remains unverified. |
 
+## What +100 SP adds across a pull
+
+Assume every eligible hit lands, enemies stay in range for all eight ticks, and no other multipliers apply. N is the number of enemies reached per event. These totals count only the increase from SP.
+
+| Spell | Calculation for +100 SP | Total extra damage | Evidence |
+| --- | --- | ---: | --- |
+| Blizzard | 100 × 0.042 × 8 × 20 | 672 | Measured scaling through 20 and 20/N beyond |
+| Arcane Explosion | 100 × 0.143 × 20 | 286 | Expected at 20. A plateau beyond 20 is modeled. |
+| Consecration R5 | 100 × 0.042 × 8 × 4 | 134.4 | Four marked enemies, before any large-pull reduction |
+
+For ten enemies the same calculations give 336, 143 and 134.4. At 40, Blizzard still adds 672 total. Under the WoWSims 20/N model Arcane Explosion would add 286 and Consecration would add 67.2 because only four enemies carry the SP component. The latter two predictions lack direct large-pull measurements. If enemies move, calculate each tick with its own count and marks.
+
+## Hit and crit rolls
+
+| Spell | Damage event | Evidence and limits |
+| --- | --- | --- |
+| Blizzard | Each tick deals a separate hit to each enemy. Crit and piercing resolve per enemy after the cap. | EV-0236 observed independent outcomes. The sample had no misses or full resists, so it cannot settle how a miss changes N. |
+| Arcane Explosion | One direct magic hit per enemy per cast. Each can hit, miss or crit separately. | The Mage implementation uses the [area damage helper](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/core/spelldata/hits.go), which selects magic hit and crit for eligible effects. EV-0267 supports per-enemy damage variation. |
+| Consecration | A cast can apply marks immediately. The first damage arrives one period later. The simulator rolls spell hit and crit separately per enemy on each tick. | The Paladin implementation explicitly enables tick crits despite the missing periodic-crit flag. Treat the exact roll sequence as modeled. |
+
+The shared cap scales damage. A single crit does not multiply every enemy's damage.
+
 ## Blizzard
 
 [WoWSims EV-0236](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0236-blizzard-aoe-cap-past-20-targets-before-crit-and-spell-piercing.md) analyzed two solo level 60 Frost Mage logs against level 38–42 enemies on November 29–30, build 1.60.1.71139 after hotfix 114399. Group damage events for the same triggered spell within 50 ms. Count the damage lines in **each tick** as N. Exclude seven ticks involving evades.
@@ -59,3 +81,18 @@ At 250 SP the model gives 49.5 per marked tick before rounding. The fifth enemy 
 Check subsequent hotfixes and the audited library before incorporating individual findings. For Arcane Explosion and Consecration, seek matched pulls at 20, 21 and 40 enemies with constant SP and buffs. Compare ordinary noncrit hits, separating marked and unmarked Consecration ticks. A shared 20/N rule predicts 100%, 95.24% and 50% of uncapped damage respectively. Keep this prediction separate from measured results.
 
 The [WoWSims cap discussion](https://github.com/wowsims/forever/pull/1306) records the modeling decision. All WoWSims file links above pin the version reviewed. The linked studies contain the underlying methodology and sample summaries. No raw combat logs are bundled here.
+
+## Source records and confidence
+
+All records apply to WoW: Forever, checked 2026-12-29. Dates below are in 2026. Build numbers omit 1.60.1. Client rows marked 71619 use the December 28 ForeverDB extract. WoWSims code links pin revision `af82f5636f70f6e505d255b19d88f8f8a6f3e776`. A dash indicates a date or build unavailable for that source. A rating applies only to the stated field and sample. Derived examples inherit the assumptions of their inputs.
+
+| Record and publisher | Source | Observation date / build | Field and evidence |
+| --- | --- | --- | --- |
+| A01 Wowhead and WoWSims | [Blizzard 1279949](https://www.wowhead.com/forever/spell=1279949/blizzard), [WoWSims EV-0236](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0236-blizzard-aoe-cap-past-20-targets-before-crit-and-spell-piercing.md), [triggered damage spell](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/mage/blizzard.go) | Nov 29–30 / 71139, hotfix 114399 | Verified-live · R1 and R6 tick behavior, 20/N, crit and piercing. 672 follows at full coverage. Miss counting unknown. |
+| A02 Wowhead and ForeverDB | [Arcane Explosion 10201](https://www.wowhead.com/forever/spell=10201/arcane-explosion), [ForeverDB, rank comparison](https://foreverdb.net/spell/8439) | Dec 28 / 71619 (client) | Corroborated · 0.143 across ranks. Expected 286 per 100 SP at 20 full hits. |
+| A03 WoWSims | [EV-0246](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0246-damage-spell-low-ranks-keep-their-coefficient-at-level-60.md), [EV-0267](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0267-spell-school-hits-roll-base-and-power-apart.md) | Nov 10–Dec 1 / 70888–71139, Nov 29–Dec 4 / 71139 (Mage) | Verified-live · R1 coefficient retention and R6 variance in their samples. |
+| A04 WoWSims | [Mage implementation](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/mage/arcane_explosion.go), [Area hit resolution](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/core/spelldata/hits.go), [WoWSims ruling R-0061](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/rulings/R-0061-areas-without-maxtargets-take-the-aoe-cap.md), [WoWSims cap discussion](https://github.com/wowsims/forever/pull/1306) | Nov 30 ruling / pinned code | Corroborated · separate eligible magic rolls. Provisional · 20/N for Arcane Explosion and Consecration. |
+| A05 Blizzard and Wowhead | [Blizzard's Paladin class deep dive](https://worldofwarcraft.blizzard.com/en-us/news/24302099), [Consecration 1280349](https://www.wowhead.com/forever/spell=1280349/consecration) | — / — | Corroborated · first four entrants and marked bonus of 27 + 0.042 × SP. |
+| A06 WoWSims | [Paladin implementation](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/paladin/consecration.go), [EV-0143](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0143-seal-of-fury-versus-and-consecration-crusader.md) | Nov 6–16 logs, Nov 13 Stratholme / 70938 for Stratholme | Verified-live · marked and flat distinction in sample. Corroborated · R5 split and derived 134.4. Provisional · exact tick hit and crit sequence in code. |
+| A07 WoWSims | [EV-0015](https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0015-consecration-mark-lands-at-cast.md) | Oct 17 / — | Provisional for current builds · historical R2 mark timing. |
+| A08 Blizzard EU forums | [independent December 4 player test](https://eu.forums.blizzard.com/en/wow/t/bug-paladin-consecration-spell-damage-bonus-not-working/648152) | Dec 4 / — | Corroborated with A06 · 12 damage on extra targets at four SP levels. Bug attribution unknown. |
