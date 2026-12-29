@@ -1,0 +1,611 @@
+{
+  "edition": "Forever",
+  "reviewed": "2026-12-29",
+  "references": {
+    "S": "research/mechanics/spell-mechanics-2026-12-29.md",
+    "A": "research/mechanics/aoe-spell-scaling-2026-12-29.md"
+  },
+  "inputs": {
+    "attributes": {
+      "status": "corroborated",
+      "sources": ["S01", "S16"],
+      "scope": "Percentage points. Select class and level before applying INT. No passive spell damage assumed.",
+      "value": {
+        "ratings": "attributes.json#ratingPerPoint",
+        "mana": "attributes.json#resources",
+        "classes": "attributes.json#classes",
+        "defaultSPPerInt": 0
+      }
+    },
+    "spellHit": {
+      "status": "corroborated",
+      "sources": ["S16"],
+      "scope": "Level 60 offensive spells. Use offensiveSpell column and eligible bonuses only. Boss evidence covers Mage direct casts.",
+      "value": {
+        "targets": "combat.json#baseline",
+        "sample": "combat.json#raidEvidence/spells"
+      }
+    },
+    "piercing": {
+      "status": "corroborated",
+      "sources": ["S17"],
+      "scope": "Separate from hit. Outcome sizes depend on effect.",
+      "value": "combat.json#spellPiercing"
+    },
+    "ordinaryMagic": {
+      "status": "corroborated",
+      "sources": ["S18"],
+      "scope": "PvE model for eligible landed spells, before talent overrides.",
+      "value": {
+        "critMultiplier": 1.5,
+        "effectiveCritCeilingPercent": 100
+      }
+    },
+    "championOfTheLight": {
+      "status": "corroborated",
+      "sources": ["S02"],
+      "scope": "Talent description. Only rank five tested in the cited sample.",
+      "value": {
+        "perRank": 0.12,
+        "maxRank": 5
+      }
+    },
+    "arcaneBlast": {
+      "status": "corroborated",
+      "sources": ["S03"],
+      "scope": "Active buff only.",
+      "value": {
+        "spellId": 1337226,
+        "perStack": 0.12,
+        "maxStacks": 4,
+        "seconds": 18
+      }
+    },
+    "pairedWeapon": {
+      "status": "corroborated",
+      "sources": ["S04"],
+      "scope": "Read both tooltip amounts once. Healing alone grants no assumed damage.",
+      "value": {
+        "item": 22380,
+        "healing": 139,
+        "damage": 46
+      }
+    },
+    "fireball": {
+      "status": "corroborated",
+      "sources": ["S06"],
+      "scope": "Direct hit only. Exclude the burn.",
+      "value": {
+        "byRank": [0.429, 0.571, 0.714, 0.857, 1, 1, 1, 1, 1, 1, 1],
+        "rank5Base": [116, 156]
+      }
+    },
+    "frostbolt": {
+      "status": "corroborated",
+      "sources": ["S06"],
+      "scope": "Direct hit. Do not recompute from modified cast time.",
+      "value": {
+        "byRank": [
+          0.407,
+          0.489,
+          0.597,
+          0.706,
+          0.814,
+          0.814,
+          0.814,
+          0.814,
+          0.814,
+          0.814,
+          0.814
+        ]
+      }
+    },
+    "fireBlast": {
+      "status": "corroborated",
+      "sources": ["S06"],
+      "scope": "Rank 4 instant hit.",
+      "value": {
+        "coefficient": 0.429
+      }
+    },
+    "iceLance": {
+      "status": "corroborated",
+      "sources": ["S07"],
+      "scope": "Rank 6 at 60, approximate gear slope. Exclude unresolved Emblem interaction.",
+      "value": {
+        "base": [136, 161],
+        "approxCoefficient": 0.115
+      }
+    },
+    "rankScaling": {
+      "status": "corroborated",
+      "sources": ["S08"],
+      "scope": "Use rank coefficients without a second healing penalty. Leveling estimate excludes chain jumps and triggers.",
+      "value": {
+        "earthShock1": 0.386,
+        "shadowWordPain1PerTick": 0.2,
+        "corruption5PerTick": 0.2
+      }
+    },
+    "corruption": {
+      "status": "corroborated",
+      "sources": ["S09", "S08"],
+      "scope": "Per tick. Sum only ticks that land.",
+      "value": {
+        "perTick": 0.2,
+        "periodSeconds": 3,
+        "rank1Seconds": 12,
+        "rank6Seconds": 18,
+        "rank6BaseTotal": 342
+      }
+    },
+    "righteousness": {
+      "status": "corroborated",
+      "sources": ["S11"],
+      "scope": "Judgement damage ranks 1–8.",
+      "value": {
+        "coefficient": 0.429,
+        "rank8Base": [162, 178]
+      }
+    },
+    "fury": {
+      "status": "corroborated",
+      "sources": ["S12"],
+      "scope": "Judgement damage ranks 1–7. Change dated for ranks 3–7 only. Ranks 1 and 2 checked separately.",
+      "value": {
+        "coefficient": 0.352,
+        "ranks3to7ChangedIn": 71309,
+        "clientBuild": 71619
+      }
+    },
+    "command": {
+      "status": "corroborated",
+      "sources": ["S14"],
+      "scope": "Judgement damage ranks 1–5. Conditional base applies against stunned or incapacitated targets.",
+      "value": {
+        "coefficient": 0.429,
+        "rank5Ordinary": 178,
+        "rank5Conditional": [339, 373]
+      }
+    },
+    "arcaneExplosion": {
+      "status": "corroborated",
+      "sources": ["A02", "A04"],
+      "scope": "Ranks 1–6 per enemy before reduction. Separate eligible rolls.",
+      "value": {
+        "perHit": 0.143
+      }
+    },
+    "consecration": {
+      "status": "corroborated",
+      "sources": ["A05", "A06", "A08"],
+      "scope": "Rank 5. All enemies take ground damage. Only the first entrants receive the marked component.",
+      "value": {
+        "ticks": 8,
+        "flatPerTick": 12,
+        "markedLimit": 4,
+        "extraPerMarkedTick": 27,
+        "perMarkedTick": 0.042
+      }
+    }
+  },
+  "observations": {
+    "resistance": {
+      "status": "verified-live",
+      "sources": ["S17"],
+      "scope": "Sampled direct hits include a distinct 75% partial resist. Bonus rates differ across periodic effects.",
+      "value": {
+        "maxRegularResistPercent": 70,
+        "additionalResistPercent": 75,
+        "observedBonusPercent": [10, 20]
+      }
+    },
+    "independentRolls": {
+      "status": "verified-live",
+      "sources": ["S05", "A03"],
+      "scope": "Base and power vary independently in sampled effects including Arcane Explosion R6.",
+      "value": {
+        "arcaneExplosionRank6Hits": 2719
+      }
+    },
+    "championRank5": {
+      "status": "verified-live",
+      "sources": ["S02"],
+      "scope": "Applicable INT, 47 Paladins. Talent omitted from logged SP.",
+      "value": {
+        "share": 0.6,
+        "hits": 4607
+      }
+    },
+    "iceLanceFrozen": {
+      "status": "verified-live",
+      "sources": ["S07"],
+      "scope": "Rank 6 against Frozen targets. Multiply the entire hit.",
+      "value": {
+        "multiplier": 4
+      }
+    },
+    "lowRanks": {
+      "status": "verified-live",
+      "sources": ["S08", "A03"],
+      "scope": "Level 60 damage samples retain approximately their own coefficients. Shares are observations, never additional multipliers.",
+      "value": {
+        "earthShock1": 0.96,
+        "frostbolt1": 1.08,
+        "arcaneExplosion1": 0.98,
+        "shadowWordPain1": 0.97,
+        "corruption5": 0.99
+      }
+    },
+    "historicalFury": {
+      "status": "verified-live",
+      "sources": ["S13"],
+      "scope": "Historical Stratholme sample only. Crusader bonus outside caster multipliers. Superseded for current damage.",
+      "value": {
+        "build": 70938,
+        "coefficient": 0.429
+      }
+    },
+    "couriersClasp": {
+      "status": "verified-live",
+      "sources": ["S13", "A06"],
+      "scope": "Historical Humanoid bonus only. Ordinary spell power remains eligible.",
+      "value": {
+        "build": 70938,
+        "item": 279833,
+        "bonusSP": 10,
+        "sealOfFury": false,
+        "judgementOfFury": false,
+        "markedConsecration": true,
+        "flatConsecration": false
+      }
+    },
+    "conviction": {
+      "status": "verified-live",
+      "sources": ["S15"],
+      "scope": "3/3 talent, sampled builds only. Landed crit percentages by Judgement.",
+      "value": {
+        "righteousnessAndFury": 8.44,
+        "command": 16.46
+      }
+    },
+    "blizzard": {
+      "status": "verified-live",
+      "sources": ["A01", "S10"],
+      "scope": "Per enemy per tick. Count damage lines anew each tick. Scale whole tick before individual crit and piercing. Sample excludes evades.",
+      "value": {
+        "rank1": {
+          "id": 1279976,
+          "base": 24.5
+        },
+        "rank6": {
+          "id": 1279949,
+          "base": 146
+        },
+        "perTick": 0.042,
+        "ticks": 8,
+        "fullThrough": 20,
+        "observedThrough": 103,
+        "includedTicks": 6685,
+        "aboveCap": 5244,
+        "iceShardsMeanCrit": 1.999
+      }
+    },
+    "arcaneExplosionCoverage": {
+      "status": "verified-live",
+      "sources": ["A01"],
+      "scope": "Largest pull in the cited cap study. No measured threshold.",
+      "value": {
+        "maxEnemies": 11
+      }
+    },
+    "consecrationSplit": {
+      "status": "verified-live",
+      "sources": ["A06"],
+      "scope": "Stratholme sample. Flat ticks showed no scaling. Marked Humanoid ticks matched the item bonus.",
+      "value": {
+        "markedMatches": 266,
+        "undeadMatches": 0,
+        "undeadControls": 30
+      }
+    }
+  },
+  "researchOnly": {
+    "npcHit": {
+      "status": "provisional",
+      "sources": ["S16"],
+      "scope": "Planning estimates only for +1 and +2 NPCs at 60.",
+      "value": "combat.json#reportedNpcTargets"
+    },
+    "sheetCritCap": {
+      "status": "unknown",
+      "sources": ["S18"],
+      "scope": "No universal character-sheet target established.",
+      "value": null
+    },
+    "spellPowerCap": {
+      "status": "unknown",
+      "sources": ["S05"],
+      "scope": "No universal hard cap established.",
+      "value": null
+    },
+    "temporaryInt": {
+      "status": "unknown",
+      "sources": ["S02"],
+      "scope": "Champion of the Light coverage of temporary buffs.",
+      "value": null
+    },
+    "healingBudget": {
+      "status": "provisional",
+      "sources": ["S04"],
+      "scope": "Rough item comparison outside the sample. Never convert sheet healing.",
+      "value": {
+        "healingPerDamage": 3
+      }
+    },
+    "frostboltRank5Max": {
+      "status": "disputed",
+      "sources": ["S06"],
+      "scope": "Tooltip and rank table disagree.",
+      "value": {
+        "candidates": [108, 109]
+      }
+    },
+    "corruptionRolls": {
+      "status": "provisional",
+      "sources": ["S09"],
+      "scope": "Simulator sequence only.",
+      "value": {
+        "hit": "application",
+        "crit": "eligible ticks"
+      }
+    },
+    "currentClasp": {
+      "status": "unknown",
+      "sources": ["S13"],
+      "scope": "Eligibility after Fury coefficient change has not been retested.",
+      "value": null
+    },
+    "judgementRolls": {
+      "status": "provisional",
+      "sources": ["S15"],
+      "scope": "Simulator only. Holy school alone does not select the hit table.",
+      "value": {
+        "righteousness": "ranged",
+        "fury": "ranged",
+        "command": "melee special",
+        "doubleCommandSP": false
+      }
+    },
+    "blizzardMisses": {
+      "status": "unknown",
+      "sources": ["A01"],
+      "scope": "Whether misses and full resists count toward N.",
+      "value": null
+    },
+    "areaReduction": {
+      "status": "provisional",
+      "sources": ["A04"],
+      "scope": "Simulator prediction only for Arcane Explosion and Consecration. Scale the entire event.",
+      "value": {
+        "fullThrough": 20
+      }
+    },
+    "consecrationRolls": {
+      "status": "provisional",
+      "sources": ["A06"],
+      "scope": "Simulator sequence for each enemy.",
+      "value": {
+        "hit": "per tick",
+        "crit": "per tick"
+      }
+    },
+    "markTiming": {
+      "status": "provisional",
+      "sources": ["A07"],
+      "scope": "Historical rank 2 with Consecrated Ground 2/2. Build unknown.",
+      "value": {
+        "mark": 1280353,
+        "applies": "cast",
+        "approxSecondsAfterLastTick": 0.6
+      }
+    }
+  },
+  "sources": {
+    "S01": {
+      "publisher": "ForeverDB",
+      "observedAndBuild": "Dec 28 / 71619",
+      "urls": ["https://foreverdb.net/stats", "https://foreverdb.net/stats/mage"]
+    },
+    "S02": {
+      "publisher": "Blizzard and WoWSims",
+      "observedAndBuild": "Dec 1–5 / 71139, 71309 (logs)",
+      "urls": [
+        "https://worldofwarcraft.blizzard.com/en-us/news/24303313",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0266-champion-of-the-light-intellect-share.md"
+      ],
+      "canonicalArticle": "https://news.blizzard.com/en-gb/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap"
+    },
+    "S03": {
+      "publisher": "ForeverDB",
+      "observedAndBuild": "Dec 28 / 71619",
+      "urls": ["https://foreverdb.net/spell/1337226"]
+    },
+    "S04": {
+      "publisher": "WoWSims",
+      "observedAndBuild": "— / —",
+      "urls": ["https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0112-caster-weapon-implicit-spell-power-tooltips.md"]
+    },
+    "S05": {
+      "publisher": "WoWSims",
+      "observedAndBuild": "Nov 29–Dec 4 / 71139 (Mage)",
+      "urls": ["https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0267-spell-school-hits-roll-base-and-power-apart.md"]
+    },
+    "S06": {
+      "publisher": "Wowhead and ForeverDB",
+      "observedAndBuild": "Dec 28 / 71619 (client)",
+      "urls": [
+        "https://www.wowhead.com/forever/spell=8406/frostbolt",
+        "https://foreverdb.net/spell/8400",
+        "https://foreverdb.net/spell/8406",
+        "https://foreverdb.net/spell/8412",
+        "https://foreverdb.net/spell/8439"
+      ]
+    },
+    "S07": {
+      "publisher": "Wowhead, ForeverDB and WoWSims",
+      "observedAndBuild": "Nov 20–24 / 70959, 71037 and Dec 28 / 71619",
+      "urls": [
+        "https://foreverdb.net/spell/1240047",
+        "https://www.wowhead.com/forever/spell=1240047/ice-lance",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0171-ice-lance-spell-power-coefficient.md"
+      ]
+    },
+    "S08": {
+      "publisher": "WoWSims",
+      "observedAndBuild": "Nov 10–Dec 1 / 70888–71139",
+      "urls": [
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0246-damage-spell-low-ranks-keep-their-coefficient-at-level-60.md"
+      ]
+    },
+    "S09": {
+      "publisher": "Wowhead, ForeverDB and WoWSims",
+      "observedAndBuild": "Dec 28 / 71619 (client)",
+      "urls": [
+        "https://www.wowhead.com/forever/spell=11672/corruption",
+        "https://foreverdb.net/spell/11672",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/warlock/corruption.go"
+      ]
+    },
+    "S10": {
+      "publisher": "WoWSims",
+      "observedAndBuild": "Nov 29–30 / 71139",
+      "urls": [
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0236-blizzard-aoe-cap-past-20-targets-before-crit-and-spell-piercing.md"
+      ]
+    },
+    "S11": {
+      "publisher": "ForeverDB",
+      "observedAndBuild": "Dec 28 / 71619",
+      "urls": ["https://foreverdb.net/spell/20282"]
+    },
+    "S12": {
+      "publisher": "Wowhead and ForeverDB",
+      "observedAndBuild": "Dec 8, 28 / 71309, 71619",
+      "urls": [
+        "https://foreverdb.net/spell/1311650",
+        "https://www.wowhead.com/forever/spell=1311655/judgement-of-fury",
+        "https://foreverdb.net/spell/20414",
+        "https://foreverdb.net/changelog/1.60.1.71309"
+      ]
+    },
+    "S13": {
+      "publisher": "WoWSims",
+      "observedAndBuild": "Nov 13 / 70938 (Stratholme)",
+      "urls": ["https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0143-seal-of-fury-versus-and-consecration-crusader.md"]
+    },
+    "S14": {
+      "publisher": "Wowhead and ForeverDB",
+      "observedAndBuild": "Dec 28 / 71619 (client)",
+      "urls": [
+        "https://foreverdb.net/spell/20467",
+        "https://www.wowhead.com/forever/spell=20963/judgement-of-command",
+        "https://www.wowhead.com/forever/spell=20964/judgement-of-command",
+        "https://foreverdb.net/spell/20425",
+        "https://foreverdb.net/spell/20920"
+      ]
+    },
+    "S15": {
+      "publisher": "WoWSims",
+      "observedAndBuild": "Nov 25–Dec 2 / 71091, 71139 (logs)",
+      "urls": [
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/paladin/seal_of_command.go",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/paladin/seal_of_righteousness.go",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/paladin/seal_of_fury.go",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0249-conviction-crit-misses-the-paladin-ranged-attacks.md"
+      ]
+    },
+    "S16": {
+      "publisher": "Ask Mr. Robot and WoWForever.info",
+      "observedAndBuild": "Dec 9–14 logs, Dec 15 analysis, Dec 22 table / —",
+      "urls": [
+        "https://www.askmrrobot.com/forever/mechanics",
+        "https://wowforever.info/guides/hit-cap",
+        "https://www.askmrrobot.com/forever/mechanics/spell-hit-cap"
+      ]
+    },
+    "S17": {
+      "publisher": "WoWSims",
+      "observedAndBuild": "Nov 19–22 / 71037, Nov 19–27 mixed builds",
+      "urls": [
+        "https://github.com/wowsims/forever/issues/76",
+        "https://github.com/wowsims/forever/issues/76#issuecomment-7062248548",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0092-spell-piercing-on-dot-ticks.md"
+      ]
+    },
+    "S18": {
+      "publisher": "WoWSims",
+      "observedAndBuild": "— / pinned code",
+      "urls": [
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/core/spell_result.go",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/core/spell.go"
+      ]
+    },
+    "A01": {
+      "publisher": "Wowhead and WoWSims",
+      "observedAndBuild": "Nov 29–30 / 71139, hotfix 114399",
+      "urls": [
+        "https://www.wowhead.com/forever/spell=1279949/blizzard",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0236-blizzard-aoe-cap-past-20-targets-before-crit-and-spell-piercing.md",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/mage/blizzard.go"
+      ]
+    },
+    "A02": {
+      "publisher": "Wowhead and ForeverDB",
+      "observedAndBuild": "Dec 28 / 71619 (client)",
+      "urls": ["https://www.wowhead.com/forever/spell=10201/arcane-explosion", "https://foreverdb.net/spell/8439"]
+    },
+    "A03": {
+      "publisher": "WoWSims",
+      "observedAndBuild": "Nov 10–Dec 1 / 70888–71139, Nov 29–Dec 4 / 71139 (Mage)",
+      "urls": [
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0246-damage-spell-low-ranks-keep-their-coefficient-at-level-60.md",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0267-spell-school-hits-roll-base-and-power-apart.md"
+      ]
+    },
+    "A04": {
+      "publisher": "WoWSims",
+      "observedAndBuild": "Nov 30 ruling / pinned code",
+      "urls": [
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/mage/arcane_explosion.go",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/core/spelldata/hits.go",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/rulings/R-0061-areas-without-maxtargets-take-the-aoe-cap.md",
+        "https://github.com/wowsims/forever/pull/1306"
+      ]
+    },
+    "A05": {
+      "publisher": "Blizzard and Wowhead",
+      "observedAndBuild": "— / —",
+      "urls": ["https://worldofwarcraft.blizzard.com/en-us/news/24302099", "https://www.wowhead.com/forever/spell=1280349/consecration"],
+      "canonicalArticle": "https://news.blizzard.com/en-gb/article/24302099/world-of-warcraft-forever-class-deep-dives-paladin"
+    },
+    "A06": {
+      "publisher": "WoWSims",
+      "observedAndBuild": "Nov 6–16 logs, Nov 13 Stratholme / 70938 for Stratholme",
+      "urls": [
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/sim/paladin/consecration.go",
+        "https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0143-seal-of-fury-versus-and-consecration-crusader.md"
+      ]
+    },
+    "A07": {
+      "publisher": "WoWSims",
+      "observedAndBuild": "Oct 17 / —",
+      "urls": ["https://github.com/wowsims/forever/blob/af82f5636f70f6e505d255b19d88f8f8a6f3e776/docs/evidence/EV-0015-consecration-mark-lands-at-cast.md"]
+    },
+    "A08": {
+      "publisher": "Blizzard EU forums",
+      "observedAndBuild": "Dec 4 / —",
+      "urls": ["https://eu.forums.blizzard.com/en/wow/t/bug-paladin-consecration-spell-damage-bonus-not-working/648152"]
+    }
+  }
+}
