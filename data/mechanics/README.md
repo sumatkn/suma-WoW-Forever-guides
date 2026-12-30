@@ -1,6 +1,6 @@
 # Forever mechanics for guide authors
 
-Reviewed 2026-12-28. The [original research notes](../../research/mechanics/primary-stats-2026-12-13.txt) preserve the full theorycrafting document. Treat claims outside the reviewed scope below as research leads. Use [attributes.json](attributes.json) and [combat.json](combat.json) as shared inputs. Bundle them at build time for offline guides.
+Attributes and combat reviewed 2026-12-28. Spell effects reviewed 2026-12-29. The [original research notes](../../research/mechanics/primary-stats-2026-12-13.txt) preserve the full theorycrafting document. Treat claims outside the reviewed scope below as research leads. Use [attributes.json](attributes.json) and [combat.json](combat.json) as shared inputs. Bundle them at build time for offline guides.
 
 ## A few words about gearing and itemization
 
@@ -37,5 +37,19 @@ Use rating conversions only within their supported level range. The reported +1 
 - [Kovarel](https://kovarel.com/wow-forever/tools/stat-caps) documents the disputed frontal boss parry values. Keep both scenarios separate. For the notes' rear boss example, 27% dual-wield miss minus 8% hit leaves 19%. With zero remaining dodge and 40% glancing, 41% of swings remain for crits. A 45.8% sheet target assumes 4.8 points of suppression. The Cat sample ranged from 34% to 43% glancing blows. Neither crit estimate applies to PvP.
 - [ForeverDB](https://foreverdb.net/stats/warrior) gives 440 total Defense against raid boss crits and a 75% armor mitigation ceiling. [Wowhead Protection](https://www.wowhead.com/forever/guide/classes/warrior/protection/stat-priority-pve-tank) models 102.4% combined miss, dodge, parry and block for normal swing coverage. These answer different questions. The exact armor curve remains provisional.
 - [WoWSims issue 76](https://github.com/wowsims/forever/issues/76) reports combat logs consistent with 10% partial resist steps and bonus damage at negative resistance. Mind Flay and Insect Swarm ticks showed the full interaction. Immolate’s initial hit benefited much more than its ticks. These results are specific to the observed build. Partial resistance increments and bonus damage increments below zero resistance are separate observations, even where both use 10% steps. Check eligibility separately for poisons.
+
+## Spell damage and area effects
+
+[spells.json](spells.json) indexes the [spell research](../../research/mechanics/spell-mechanics-2026-12-29.md) and [area study](../../research/mechanics/aoe-spell-scaling-2026-12-29.md). S and A IDs resolve to the source rows in those files. The review date belongs to the snapshots. Read observation dates as 2026 and numeric client builds as 1.60.1 suffixes. A dash means unreported. Original links are preserved. Two Blizzard articles also have direct News links.
+
+- `inputs` holds corroborated values within each stated scope. Follow `file.json#key/subkey` relative to this directory for existing ratings, class arrays and hit tables. Use rank minus one for `byRank`. An absent rank has no default.
+- `observations` holds verified-live results for the cited samples only. Recheck the build and effect before reuse. Fury uses 0.352 in the reviewed data. The 0.429 observation and Courier’s Clasp exceptions belong to build 70938.
+- `researchOnly` contains provisional models, disputed alternatives and unknowns (null). Exclude these from published calculations. The checker uses some as labeled predictions to detect drift.
+
+For each eligible landed event, start with base + applicable SP × coefficient. Apply effect-specific multipliers and mitigation. For fixed mitigation, expected damage per attempt is landing probability × normal landed damage × (1 + conditional crit probability × (crit multiplier − 1)). Keep resistance separate from misses. Never apply a fitted retention ratio as another rank penalty. Use the paired damage printed on an item once.
+
+Count enemies again each tick. For Blizzard R1 and R6, multiply the entire tick by min(1, 20/N) for N positive damage lines before individual crit and piercing. The sample reached 103 enemies. Whether misses count is unresolved. Arcane Explosion's 11 enemies describe sample coverage. Consecration R5 deals 12 per tick to everyone and adds 27 + 0.042 × SP to each of the first four entrants. Track actual marks as enemies move.
+
+At +100 SP with full coverage, Blizzard adds 336 across ten enemies and 672 across forty. At forty, 286 for Arcane Explosion and 67.2 for Consecration are **model predictions only**. Seek matched pulls at 20, 21 and 40 before adopting either reduction.
 
 Run `python data/mechanics/check.py` after updating the tables. Recheck dated overrides whenever the client build changes.

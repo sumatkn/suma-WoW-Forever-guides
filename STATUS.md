@@ -1,4 +1,4 @@
-# Project status • 28 December 2026
+# Project status • 29 December 2026
 
 ## Guide workflow and active branch
 
@@ -7,6 +7,10 @@
 [Builds, training and opponents](drafts/horde-rogue-pvp/ACTION-LIST.md#builds-training-and-opponents) now connects the current talent and trainer visit to an opponent and a return to the objective. Build, stale check, 1,080 route cases, 131 previews and browser checks at 360 and 1280 pixels passed. The three talent orders are unchanged. The [deferred findings](drafts/horde-rogue-pvp/ACTION-LIST.md#deferred-findings) include Blood Splatter durations, live trainer checks, Call to Arms and vendor prices.
 
 **Next action** — After owner review, assess Maps, vendors and equipment for Content. Start with a weak slot and follow the recommendation to the seller, requirements, price and fallback. Follow the [Content procedure](docs/PRODUCTION.md#keep-content-focused). Two sections and the whole-guide review remain before Mechanics.
+
+## Shared mechanics research • December 29
+
+[Spell and area effects](data/mechanics/README.md#spell-damage-and-area-effects) are recorded in `data/mechanics/spells.json`. The offline checker passed with both research snapshots and rejected seven deliberate errors in a temporary copy. Source references were checked against all 26 rows. No independent combat log replay or guide build. Review the shared data separately. Keep large-pull predictions for Arcane Explosion and Consecration provisional pending matched measurements. The guide review hold is unchanged.
 
 ## Shared mechanics research • December 28
 
