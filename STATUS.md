@@ -10,15 +10,17 @@
 
 ## Shared mechanics validation
 
-[Validate shared mechanics](.github/workflows/validate-shared-mechanics.yml) runs the offline checker on pull requests into `guide/horde-rogue-pvp` that touch mechanics data, research or the workflow itself. See the PR’s **Check shared mechanics** job for the result. Guide-only changes are outside this check. The guide review hold remains in effect.
+The [WoW: Forever reference manual](https://github.com/sumatkn/wow-forever-mechanics/blob/main/README.md) is the source for mechanics and research. Its [validation workflow](https://github.com/sumatkn/wow-forever-mechanics/blob/main/.github/workflows/validate-shared-mechanics.yml) runs on relevant pull requests to `main` in that repository. The guide review hold remains in effect.
+
+All 12 retired files matched the [preserved snapshot](https://github.com/sumatkn/wow-forever-mechanics/tree/39c1a0d1aafe70171d3340193dcd8567bd818e48) by path, file mode, size and Git blob ID. The December entries below describe the original checks and paths. Their links open the archived versions.
 
 ## Shared mechanics research • December 29
 
-[Spell and area effects](data/mechanics/README.md#spell-damage-and-area-effects) are recorded in `data/mechanics/spells.json`. The offline checker passed with both research snapshots and rejected seven deliberate errors in a temporary copy. Source references were checked against all 26 rows. No independent combat log replay or guide build. Review the shared data separately. Keep large-pull predictions for Arcane Explosion and Consecration provisional pending matched measurements. The guide review hold is unchanged.
+[Spell and area effects](https://github.com/sumatkn/wow-forever-mechanics/blob/39c1a0d1aafe70171d3340193dcd8567bd818e48/data/mechanics/README.md#spell-damage-and-area-effects) are recorded in `data/mechanics/spells.json`. The offline checker passed with both research snapshots and rejected seven deliberate errors in a temporary copy. Source references were checked against all 26 rows. No independent combat log replay or guide build. Review the shared data separately. Keep large-pull predictions for Arcane Explosion and Consecration provisional pending matched measurements. The guide review hold is unchanged.
 
 ## Shared mechanics research • December 28
 
-[Stats and gearing](research/mechanics/primary-stats-2026-12-28.txt) preserves the nine posts, including the itemization preface. [Shared mechanics](data/mechanics/README.md) records the qualifications for guide authors. The December 13 archive and Rogue revision 23 remain unchanged. No guide pass advanced.
+[Stats and gearing](https://github.com/sumatkn/wow-forever-mechanics/blob/39c1a0d1aafe70171d3340193dcd8567bd818e48/research/mechanics/primary-stats-2026-12-28.txt) preserves the nine posts, including the itemization preface. [Shared mechanics](https://github.com/sumatkn/wow-forever-mechanics/blob/39c1a0d1aafe70171d3340193dcd8567bd818e48/data/mechanics/README.md) records the qualifications for guide authors. The December 13 archive and Rogue revision 23 remain unchanged. No guide pass advanced.
 
 Before the consistency pass, `python data/mechanics/check.py` passed. The source fields resolved and all nine posts passed the length, code fence and URL checks. No rendered artifact changed. Review the research changes separately. Keep +1/+2 NPC values provisional pending leveling evidence.
 
